@@ -5615,5 +5615,10 @@ DIMENSIONS.update(_dgp_wall.DIMENSIONS)
 HELD.update(_dgp_wall.HELD)
 RATES.update(_dgp_wall.RATES)
 
+import gutowski_reall as _gutowski_reall
+DIMENSIONS.update(_gutowski_reall.DIMENSIONS)
+HELD.update(_gutowski_reall.HELD)
+RATES.update(_gutowski_reall.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
