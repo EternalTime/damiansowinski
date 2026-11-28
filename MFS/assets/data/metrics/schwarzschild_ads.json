@@ -128,6 +128,11 @@
       "id": "brane_black_holes",
       "kind": "family",
       "text": "A slice through the equator of this black hole is the metric induced on a wall in the C-metric of anti-de Sitter space, where its mass is negative [emparan2000branes2]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "family",
+      "text": "A collapse in anti-de Sitter space with no horizon around it. Its singularity reaches the boundary at the global time $\\pi L/2c$ [hertog2004crunch]."
     }
   ],
   "references": [
@@ -169,7 +174,8 @@
     "aman2008",
     "cai2002constant",
     "behrndt1999",
-    "emparan2000branes2"
+    "emparan2000branes2",
+    "hertog2004crunch"
   ],
   "coordinates": [
     {

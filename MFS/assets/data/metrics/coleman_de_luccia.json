@@ -91,6 +91,11 @@
       "id": "hawking_turok_instanton",
       "kind": "generalisation",
       "text": "Coleman and De Luccia's bounce with the field at its regular pole set anywhere. The field then runs off to infinity at the other pole, and the open universe needs no false vacuum [hawking1998open]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "family",
+      "text": "Hertog and Horowitz's collapse in anti-de Sitter space, the continuation of a bounce whose field tends to a maximum of its potential far away. The crunch reaches the boundary in a finite time [hertog2004crunch]."
     }
   ],
   "references": [
@@ -120,7 +125,8 @@
     "giddings1988",
     "coleman1988",
     "brout1979causal",
-    "hawking1998open"
+    "hawking1998open",
+    "hertog2004crunch"
   ],
   "coordinates": [
     {

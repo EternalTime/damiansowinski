@@ -86,6 +86,11 @@
       "id": "israel_shell",
       "kind": "family",
       "text": "The collapse with the dust on one thin shell. Yoav Peleg and Alan Steif let a ring of dust fall in three dimensions, with and without a cosmological constant [peleg1995]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "family",
+      "text": "The collapse of an open universe filled by a scalar field, in which the singularity reaches the boundary of anti-de Sitter space [hertog2004crunch]."
     }
   ],
   "references": [
@@ -109,7 +114,8 @@
     "mena2010",
     "mann1997negative",
     "smith1998",
-    "lemos1999"
+    "lemos1999",
+    "hertog2004crunch"
   ],
   "coordinates": [
     {

@@ -266,6 +266,11 @@
       "id": "chaplygin_gas",
       "kind": "special_case",
       "text": "Friedmann's universe filled with one gas whose pressure is minus a constant over its density, so that it passes from the expansion of dust to that of a cosmological constant [kamenshchik2001alternative]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "composite",
+      "text": "Anti-de Sitter space far away, and inside a light cone an open Friedmann universe that collapses with a rolling scalar field [hertog2004crunch]."
     }
   ],
   "references": [
@@ -357,7 +362,8 @@
     "krasnikov1998wec",
     "hawking1998open",
     "deffayet2001cosmology",
-    "kamenshchik2001alternative"
+    "kamenshchik2001alternative",
+    "hertog2004crunch"
   ],
   "coordinates": [
     {

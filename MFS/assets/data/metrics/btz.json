@@ -196,6 +196,11 @@
       "id": "chaplygin_gas",
       "kind": "family",
       "text": "A universe of the gas that Alexander Kamenshchik, Ugo Moschella, and Vincent Pasquier found on a wall in this black hole, where tension alone cannot support the wall [kamenshchik2000branes]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "family",
+      "text": "A big crunch of four dimensions. As its scalar field grows without limit, the correlators of its dual theory come to resemble those of this black hole [kumar2016quasinormal]."
     }
   ],
   "references": [
@@ -242,7 +247,8 @@
     "banados1998",
     "emparan2000branes2",
     "gutowski2004",
-    "kamenshchik2000branes"
+    "kamenshchik2000branes",
+    "kumar2016quasinormal"
   ],
   "coordinates": [
     {

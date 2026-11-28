@@ -138,6 +138,11 @@
       "id": "stu_black_holes",
       "kind": "family",
       "text": "Black holes of anti-de Sitter space in five dimensions with three charges, whose horizons are 3-spheres, flat, or hyperbolic as $k$ is $1$, $0$, or $-1$ [behrndt1999]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "family",
+      "text": "A big crunch with the scalar field and the potential that Martínez, Troncoso, and Zanelli gave a hyperbolic hole in 2004 [martinez2004, kumar2016probing]."
     }
   ],
   "references": [
@@ -178,7 +183,9 @@
     "cai1999",
     "cai1998",
     "holst1997",
-    "behrndt1999"
+    "behrndt1999",
+    "martinez2004",
+    "kumar2016probing"
   ],
   "coordinates": [
     {

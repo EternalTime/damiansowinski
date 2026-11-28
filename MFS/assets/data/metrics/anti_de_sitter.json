@@ -252,6 +252,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "Anti-de Sitter space of five dimensions with a supersymmetric black hole in it. The hole is charged and spins, and its horizon turns at the speed of light relative to the boundary [gutowski2004]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "generalisation",
+      "text": "Anti-de Sitter space with a scalar field in it, whose open universe ends in a crunch that reaches the boundary at the global time $\\pi L/2c$ [hertog2004crunch, kumar2016probing]."
     }
   ],
   "references": [
@@ -324,7 +329,9 @@
     "girardello1998",
     "freedman1999",
     "emparan2000branes",
-    "gutowski2004"
+    "gutowski2004",
+    "hertog2004crunch",
+    "kumar2016probing"
   ],
   "coordinates": [
     {

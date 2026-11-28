@@ -66,6 +66,11 @@
       "id": "elliptic_de_sitter",
       "kind": "family",
       "text": "Kirklin, Turok, and Wiseman found the instanton to be conformal to a regular space with the topology of $RP^4$, the 4-sphere with antipodal points identified, with its singularity on a noncontractible $RP^3$ [kirklin2001]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "family",
+      "text": "An instanton of gravity and a scalar field that is regular everywhere, in anti-de Sitter space. The open universe inside its light cone collapses [hertog2004crunch]."
     }
   ],
   "references": [
@@ -90,7 +95,8 @@
     "gratton1999",
     "gratton2000observational",
     "vilenkin1999debate",
-    "chudaykin2026"
+    "chudaykin2026",
+    "hertog2004crunch"
   ],
   "coordinates": [
     {

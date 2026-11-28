@@ -69,6 +69,11 @@
       "id": "swirling_universe_black_hole",
       "kind": "family",
       "text": "Schwarzschild's black hole in a swirling universe. Adolfo Cisterna, Keanu Müller, Konstantinos Pallikaris, and Adriano Viganò set a wormhole of this class in the same rotating background in 2023 [cisterna2023]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "family",
+      "text": "A big crunch in anti-de Sitter space. Rescaled, its scalar field has the coupling $1/6$ and a quartic potential, and its metric is that of anti-de Sitter space [deharo2007]."
     }
   ],
   "references": [
@@ -85,7 +90,8 @@
     "butcher2015",
     "willenborg2018",
     "cisterna2023",
-    "vidal2026"
+    "vidal2026",
+    "deharo2007"
   ],
   "coordinates": [
     {

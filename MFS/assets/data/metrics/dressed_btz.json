@@ -79,6 +79,11 @@
       "id": "conformal_scalar_wormholes",
       "kind": "family",
       "text": "Wormholes of four dimensions held open by a conformally coupled scalar field, with no cosmological constant [barcelo1999]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "family",
+      "text": "A big crunch of four dimensions whose scalar field is conformally coupled once the metric is rescaled, as this black hole's is in three [papadimitriou2007]."
     }
   ],
   "references": [
@@ -95,7 +100,8 @@
     "gegenberg2003",
     "cardenas2014",
     "aviles2018",
-    "barcelo1999"
+    "barcelo1999",
+    "papadimitriou2007"
   ],
   "coordinates": [
     {

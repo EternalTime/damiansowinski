@@ -52,6 +52,11 @@
       "id": "heterotic_m_theory_wall",
       "kind": "family",
       "text": "A wall of five dimensional gauged supergravity from M-theory, with the volume of a Calabi-Yau space as its scalar, falling toward one of the two walls that end the fifth dimension [lukas1999universe]."
+    },
+    {
+      "id": "ads_big_crunch",
+      "kind": "family",
+      "text": "A wall of scalar field in four dimensions whose slices are de Sitter spaces. Behind their horizon an open universe collapses [kumar2016probing]."
     }
   ],
   "references": [
@@ -71,7 +76,8 @@
     "gubser2000",
     "myers2010seeing",
     "deddo2024",
-    "lukas1999universe"
+    "lukas1999universe",
+    "kumar2016probing"
   ],
   "coordinates": [
     {
