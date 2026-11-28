@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 285,
+  "count": 286,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -1661,6 +1661,11 @@
           "id": "ads_big_crunch",
           "kind": "generalisation",
           "text": "Anti-de Sitter space with a scalar field in it, whose open universe ends in a crunch that reaches the boundary at the global time $\\pi L/2c$ [hertog2004crunch, kumar2016probing]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "A throat of ten dimensions that ends smoothly on a 3-sphere. Far up, it is anti-de Sitter space of five dimensions times a compact space, corrected by a logarithm [klebanovstrassler2000]."
         }
       ],
       "references": [
@@ -1735,7 +1740,8 @@
         "emparan2000branes",
         "gutowski2004",
         "hertog2004crunch",
-        "kumar2016probing"
+        "kumar2016probing",
+        "klebanovstrassler2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -3161,6 +3167,11 @@
           "id": "linet_tian",
           "kind": "generalisation",
           "text": "Static fields around a line of mass with a cosmological constant. In four dimensions the soliton is the member with $\\Lambda < 0$ and $\\sigma = 0$, William Bonnor's second anti-de Sitter universe [sarioglu2009comment, bonnor2008second]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "A throat of ten dimensions that ends smoothly, with no horizon, where a 2-sphere shrinks to a point. The gauge theory dual to it confines [klebanovstrassler2000]."
         }
       ],
       "references": [
@@ -3186,7 +3197,8 @@
         "bah2021",
         "bannister1987",
         "sarioglu2009comment",
-        "bonnor2008second"
+        "bonnor2008second",
+        "klebanovstrassler2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ads_soliton.json",
@@ -17003,6 +17015,11 @@
           "id": "gutowski_reall",
           "kind": "family",
           "text": "A spinning black hole of anti-de Sitter space in five dimensions. Lifted to ten dimensions it has a sixteenth of the supersymmetry of type IIB supergravity, where the droplets have half [gauntlett2004deformation, lin2004]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "A throat whose wrapped branes have become flux through a 3-sphere of finite radius at its tip [giddings2002hierarchies]."
         }
       ],
       "references": [
@@ -17014,7 +17031,8 @@
         "blau2002",
         "myers2001",
         "blau2002penrose",
-        "gauntlett2004deformation"
+        "gauntlett2004deformation",
+        "giddings2002hierarchies"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bubbling_ads.json",
@@ -18217,6 +18235,11 @@
           "id": "minkowski",
           "kind": "family",
           "text": "The plane of $t$ and $\\rho$ is conformal to half of the flat plane, so the monopole has the conformal diagram of Minkowski space, although its curvature does not vanish [chamseddine1997]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "Another throat that ends with a 2-sphere shrunk to a point and a 3-sphere left. Agostino Butti and four coauthors joined it to the lift of the monopole by a family of smooth supersymmetric solutions in 2005 [butti2005]."
         }
       ],
       "references": [
@@ -18229,7 +18252,8 @@
         "chamseddine2004",
         "kleihaus2008",
         "chamseddine2011",
-        "podesta2026"
+        "podesta2026",
+        "butti2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/chamseddine_volkov_monopole.json",
@@ -27807,6 +27831,11 @@
           "id": "atiyah_hitchin",
           "kind": "family",
           "text": "Atiyah and Hitchin's space of two magnetic monopoles, on the other branch of the same classification, where the rotations turn the complex structures. It closes on a 2-sphere as well, once the two identical monopoles are exchanged [weinbergyi2007]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "A throat of ten dimensions over the deformed conifold, a cone of six dimensions with its tip replaced by a 3-sphere, smooth and Ricci flat like the Eguchi-Hanson space [klebanovstrassler2000]."
         }
       ],
       "references": [
@@ -27830,7 +27859,8 @@
         "page1978k3",
         "gibbonspope1979",
         "sorkin1983",
-        "weinbergyi2007"
+        "weinbergyi2007",
+        "klebanovstrassler2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/eguchi_hanson.json",
@@ -42576,6 +42606,11 @@
           "id": "ads_big_crunch",
           "kind": "family",
           "text": "A wall of scalar field in four dimensions whose slices are de Sitter spaces. Behind their horizon an open universe collapses [kumar2016probing]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "A flow in ten dimensions whose gauge group shrinks step by step as the energy falls, until the theory confines. It ends at a smooth tip [klebanovstrassler2000]."
         }
       ],
       "references": [
@@ -42596,7 +42631,8 @@
         "myers2010seeing",
         "deddo2024",
         "lukas1999universe",
-        "kumar2016probing"
+        "kumar2016probing",
+        "klebanovstrassler2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/holographic_rg_flow.json",
@@ -52505,6 +52541,640 @@
       ]
     },
     {
+      "id": "klebanov_strassler",
+      "name": "Klebanov-Strassler Throat",
+      "short_name": "Klebanov-Strassler",
+      "description": "A throat of ten dimensions, flat space of four warped over the deformed conifold, that ends smoothly on a 3-sphere of finite radius. Igor R. Klebanov and Matthew J. Strassler found it in 2000, and far up the throat it approaches the singular metric of Klebanov and Arkady A. Tseytlin.",
+      "tags": [
+        "static",
+        "stationary",
+        "ten-dimensional",
+        "higher dimensions",
+        "string theory",
+        "supergravity",
+        "supersymmetric",
+        "D3-brane",
+        "brane",
+        "throat",
+        "AdS/CFT",
+        "holography",
+        "compact dimension",
+        "topology",
+        "self-dual",
+        "no horizon",
+        "no singularity",
+        "naked singularity",
+        "curvature singularity",
+        "exact solution",
+        "Lorentzian",
+        "idealized model"
+      ],
+      "signature": "(-,+,\\ldots,+)",
+      "convention": "We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. The metric solves the equations of type IIB supergravity with a constant dilaton, $R_{\\mu\\nu} = \\frac{g_s^2}{96}F_{\\mu\\alpha\\beta\\gamma\\delta}F_\\nu{}^{\\alpha\\beta\\gamma\\delta} + \\frac{1}{4}\\left(H_{\\mu\\alpha\\beta}H_\\nu{}^{\\alpha\\beta} + g_s^2F_{\\mu\\alpha\\beta}F_\\nu{}^{\\alpha\\beta}\\right) - \\frac{1}{48}g_{\\mu\\nu}\\left(H_{\\alpha\\beta\\gamma}H^{\\alpha\\beta\\gamma} + g_s^2F_{\\alpha\\beta\\gamma}F^{\\alpha\\beta\\gamma}\\right)$, with $F_{\\mu\\alpha\\beta}$ the Ramond-Ramond 3-form, of $M$ units of flux through the 3-sphere of $T^{1,1}$, $H_{\\mu\\alpha\\beta}$ the Neveu-Schwarz 3-form, $F_{\\mu\\alpha\\beta\\gamma\\delta}$ the self dual 5-form, and $g_s$ the string coupling.",
+      "related": [
+        {
+          "id": "klebanov_witten",
+          "kind": "family",
+          "text": "The throat with no wrapped branes, anti-de Sitter space of five dimensions times $T^{1,1}$. With $M$ of them the square of the radius of $T^{1,1}$ grows as the square root of a logarithm up the throat, and the tip of the cone is rounded into a 3-sphere [klebanovtseytlin2000, klebanovstrassler2000]."
+        },
+        {
+          "id": "three_brane_throat",
+          "kind": "family",
+          "text": "The throat of threebranes in flat space, infinitely long, with a horizon at its end. The throat over the deformed conifold ends on a 3-sphere, with no horizon [klebanovstrassler2000]."
+        },
+        {
+          "id": "chamseddine_volkov_monopole",
+          "kind": "family",
+          "text": "Lifted to ten dimensions, this monopole is the geometry of fivebranes wrapped on a 2-sphere, and it ends on a 3-sphere too [maldacena2001]. A family of smooth supersymmetric solutions joins the two [butti2005]."
+        },
+        {
+          "id": "randall_sundrum",
+          "kind": "family",
+          "text": "Two walls in anti-de Sitter space of five dimensions, with a ratio of energies set by the distance between them. In string theory a finite length of the throat sets the ratio by two whole numbers of flux [giddings2002hierarchies]."
+        },
+        {
+          "id": "holographic_rg_flow",
+          "kind": "family",
+          "text": "Walls of scalar field, along which a gauge theory changes with energy. The gauge group of the throat changes too, through a cascade of dualities, down to a smooth tip [klebanovstrassler2000]."
+        },
+        {
+          "id": "eguchi_hanson",
+          "kind": "family",
+          "text": "A cone of four dimensions with its tip replaced by a 2-sphere, smooth and Ricci flat. The deformed conifold is a cone of six dimensions with its tip replaced by a 3-sphere [klebanovstrassler2000]."
+        },
+        {
+          "id": "repulson",
+          "kind": "family",
+          "text": "Naked singularities that repel every massive particle. Close to the singularity of Klebanov and Tseytlin's throat gravity repels a threebrane [klebanovtseytlin2000]."
+        },
+        {
+          "id": "ads_soliton",
+          "kind": "family",
+          "text": "Another smooth end of space with no horizon, where a circle shrinks to a point. At the tip of the throat a 2-sphere shrinks, and a 3-sphere is left [klebanovstrassler2000]."
+        },
+        {
+          "id": "bubbling_ads",
+          "kind": "family",
+          "text": "Droplets of branes that turn into flux through a sphere as they grow. The branes of the throat are gone as well, and their flux passes through the 3-sphere at the tip [giddings2002hierarchies]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "family",
+          "text": "Anti-de Sitter space of five dimensions times $T^{1,1}$ is the throat with $M = 0$. Far up the throat the logarithm of the radius is a small correction to it [klebanovstrassler2000]."
+        }
+      ],
+      "references": [
+        "klebanovtseytlin2000",
+        "klebanovstrassler2000",
+        "gubserklebanov1998baryons",
+        "klebanovnekrasov2000",
+        "candelas1990conifold",
+        "minasiantsimpis2000",
+        "herzog2003",
+        "gubser2000deformed",
+        "grana2001",
+        "maldacena2001",
+        "giddings2002hierarchies",
+        "kachru2002",
+        "kachru2003",
+        "bena2010",
+        "gubser2004",
+        "butti2005",
+        "buchel2019",
+        "bena2019",
+        "moroni2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/klebanov_strassler.json",
+      "charts": [
+        {
+          "id": "deformed",
+          "name": "Deformed Conifold",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z",
+            "\\tau",
+            "\\theta",
+            "\\phi",
+            "\\alpha",
+            "\\beta",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\tau \\in [0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\alpha \\in [0, \\pi]",
+            "\\beta \\in [0, 2\\pi)",
+            "\\psi \\in [0, 4\\pi)",
+            "\\tau = 0 \\;\\text{(the tip, a 3-sphere)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\ell",
+              "description": "The length $\\varepsilon^{2/3}$, with $\\varepsilon$ the parameter of the deformation"
+            },
+            {
+              "symbol": "h = h(\\tau)",
+              "description": "Warp factor, a pure number, $h = 2^{2/3}\\left(g_sM\\alpha'\\right)^2\\ell^{-4}\\int_\\tau^\\infty\\frac{x\\coth x - 1}{\\sinh^2x}\\left(\\sinh 2x - 2x\\right)^{1/3}dx$, with $\\alpha'$ the square of the string length; the integral is $0.718$ at the tip and approaches $3\\cdot2^{-1/3}\\left(\\tau - \\frac{1}{4}\\right)e^{-4\\tau/3}$ far from it"
+            },
+            {
+              "symbol": "\\kappa = \\dfrac{\\left(\\sinh(2\\tau) - 2\\tau\\right)^{1/3}}{2^{1/3}\\sinh\\tau}",
+              "description": "Klebanov and Strassler's $K(\\tau)$, a pure number, with $\\partial_\\tau\\kappa = 2/(3\\kappa^2\\sinh\\tau) - \\kappa\\coth\\tau$; it is $(2/3)^{1/3}$ at the tip and approaches $2^{1/3}e^{-\\tau/3}$ far from it"
+            }
+          ],
+          "convention": "We use coordinates $(t, x, y, z, \\tau, \\theta, \\phi, \\alpha, \\beta, \\psi)$, with $t$ having dimensions of time, $x$, $y$, and $z$ lengths, $\\tau$ a dimensionless radial coordinate, $(\\theta, \\phi)$ and $(\\alpha, \\beta)$ the angles of two 2-spheres, and $\\psi$ the angle of the circle fibred over them. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = h^{-1/2}\\left(-c^2dt^2 + dx^2 + dy^2 + dz^2\\right) + \\dfrac{\\ell^2h^{1/2}\\kappa}{2}\\left(\\dfrac{1}{3\\kappa^3}\\left(d\\tau^2 + \\left(d\\psi + \\cos\\theta\\,d\\phi + \\cos\\alpha\\,d\\beta\\right)^2\\right) + \\dfrac{\\cosh\\tau}{2}\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2 + d\\alpha^2 + \\sin^2\\alpha\\,d\\beta^2\\right) + \\cos\\psi\\left(d\\theta\\,d\\alpha - \\sin\\theta\\sin\\alpha\\,d\\phi\\,d\\beta\\right) + \\sin\\psi\\left(\\sin\\theta\\,d\\phi\\,d\\alpha + \\sin\\alpha\\,d\\theta\\,d\\beta\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{1}{\\sqrt{h}}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{1}{\\sqrt{h}}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{1}{\\sqrt{h}}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{1}{\\sqrt{h}}"
+            },
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}}{6\\kappa^2}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}}{6\\kappa^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\kappa\\cosh\\tau}{4}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\kappa\\cosh\\tau}{4}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\kappa\\cos\\psi}{4}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\kappa\\cos\\psi}{4}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\beta"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\kappa\\sin\\alpha\\sin\\psi}{4}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\kappa\\sin\\alpha\\sin\\psi}{4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\left(3\\kappa^3\\cosh\\tau\\sin^2\\theta - 2\\sin^2\\theta + 2\\right)}{12\\kappa^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\kappa\\sin\\psi\\sin\\theta}{4}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\kappa\\sin\\psi\\sin\\theta}{4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\beta"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\left(2\\cos\\alpha\\cos\\theta - 3\\kappa^3\\sin\\alpha\\cos\\psi\\sin\\theta\\right)}{12\\kappa^2}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\left(2\\cos\\alpha\\cos\\theta - 3\\kappa^3\\sin\\alpha\\cos\\psi\\sin\\theta\\right)}{12\\kappa^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\cos\\theta}{6\\kappa^2}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\cos\\theta}{6\\kappa^2}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\beta"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\left(3\\kappa^3\\sin^2\\alpha\\cosh\\tau - 2\\sin^2\\alpha + 2\\right)}{12\\kappa^2}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\psi"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\cos\\alpha}{6\\kappa^2}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\beta"
+              ],
+              "value": "\\dfrac{\\ell^2\\,\\sqrt{h}\\cos\\alpha}{6\\kappa^2}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{3\\kappa^3\\,h''\\,\\sinh\\tau + 4h'}{\\ell^2\\,h^{3/2}\\kappa\\sinh\\tau}",
+          "kretschmann": "K = \\dfrac{64\\left(108\\kappa^{12}\\cosh^2\\tau + 27\\kappa^{12} - 90\\kappa^9\\cosh\\tau + 42\\kappa^6\\cosh^2\\tau - 12\\kappa^6 - 80\\kappa^3\\cosh\\tau + 40\\right)}{3\\ell^4h\\kappa^8\\sinh^4\\tau} + \\dfrac{\\left(h'\\right)^2\\left(144\\kappa^6\\cosh^2\\tau + 72\\kappa^6 - 192\\kappa^3\\cosh\\tau + 112\\right)}{\\ell^4h^3\\kappa^2\\sinh^2\\tau} + \\dfrac{24\\kappa h'h''\\left(5 - 6\\kappa^3\\cosh\\tau\\right)}{\\ell^4h^3\\sinh\\tau} + \\dfrac{81\\kappa^4\\left(h''\\right)^2}{\\ell^4h^3} + \\dfrac{24\\kappa\\left(h'\\right)^3\\left(9\\kappa^3\\cosh\\tau - 5\\right)}{\\ell^4h^4\\sinh\\tau} - \\dfrac{198\\kappa^4\\left(h'\\right)^2h''}{\\ell^4h^4} + \\dfrac{585\\kappa^4\\left(h'\\right)^4}{4\\ell^4h^5}"
+        },
+        {
+          "id": "klebanov_tseytlin",
+          "name": "Klebanov-Tseytlin",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\alpha",
+            "\\beta",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "r \\in (r_s, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\alpha \\in [0, \\pi]",
+            "\\beta \\in [0, 2\\pi)",
+            "\\psi \\in [0, 4\\pi)",
+            "r \\to r_s \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Length set by the fluxes, $L^2 = 9g_sM\\alpha'/(2\\sqrt{2})$, with $\\alpha'$ the square of the string length"
+            },
+            {
+              "symbol": "r_s",
+              "description": "Radius of the singularity, a length"
+            },
+            {
+              "symbol": "w = \\ln\\dfrac{r}{r_s}",
+              "description": "Logarithm of the radius, a pure number, with $\\partial_rw = 1/r$; it is 0 at the singularity"
+            }
+          ],
+          "convention": "We use coordinates $(t, x, y, z, r, \\theta, \\phi, \\alpha, \\beta, \\psi)$, with $t$ having dimensions of time, $x$, $y$, and $z$ lengths, $r$ a radial length, $(\\theta, \\phi)$ and $(\\alpha, \\beta)$ the angles of two 2-spheres, and $\\psi$ the angle of the circle fibred over them. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{r^2}{L^2w^{1/2}}\\left(-c^2dt^2 + dx^2 + dy^2 + dz^2\\right) + L^2w^{1/2}\\left(\\dfrac{dr^2}{r^2} + \\dfrac{1}{9}\\left(d\\psi + \\cos\\theta\\,d\\phi + \\cos\\alpha\\,d\\beta\\right)^2 + \\dfrac{1}{6}\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2 + d\\alpha^2 + \\sin^2\\alpha\\,d\\beta^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^2}{L^2\\,\\sqrt{w}}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{r^2}{L^2\\,\\sqrt{w}}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{r^2}{L^2\\,\\sqrt{w}}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{r^2}{L^2\\,\\sqrt{w}}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}}{r^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}}{6}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}}{6}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\left(\\sin^2\\theta + 2\\right)}{18}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\beta"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\alpha\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\phi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\alpha\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\beta"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\left(\\sin^2\\alpha + 2\\right)}{18}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\psi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\alpha}{9}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\beta"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\alpha}{9}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}}{9}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2}{L^2w^{3/2}}",
+          "kretschmann": "K = \\dfrac{2816w^4 - 768w^3 + 480w^2 - 208w + 65}{16L^4\\,w^5}"
+        },
+        {
+          "id": "klebanov_tseytlin_u",
+          "name": "Klebanov-Tseytlin, Coordinate $u$",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z",
+            "u",
+            "\\theta",
+            "\\phi",
+            "\\alpha",
+            "\\beta",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "u \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\alpha \\in [0, \\pi]",
+            "\\beta \\in [0, 2\\pi)",
+            "\\psi \\in [0, 4\\pi)",
+            "u \\to 0 \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Length set by the fluxes, $L^2 = 9g_sM\\alpha'/(2\\sqrt{2})$, with $\\alpha'$ the square of the string length"
+            },
+            {
+              "symbol": "r_s",
+              "description": "Radius of the singularity, a length"
+            },
+            {
+              "symbol": "w = \\left(\\dfrac{5u}{3}\\right)^{3/5}",
+              "description": "Logarithm $\\ln(r/r_s)$ of the radius $r$, a pure number, with $\\partial_uw = w^{-2/3}$; it is 0 at the singularity"
+            }
+          ],
+          "convention": "We use coordinates $(t, x, y, z, u, \\theta, \\phi, \\alpha, \\beta, \\psi)$, with $t$ having dimensions of time, $x$, $y$, and $z$ lengths, $u$ a dimensionless radial coordinate, $(\\theta, \\phi)$ and $(\\alpha, \\beta)$ the angles of two 2-spheres, and $\\psi$ the angle of the circle fibred over them. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{r_s^2e^{2w}}{L^2w^{1/2}}\\left(-c^2dt^2 + dx^2 + dy^2 + dz^2\\right) + L^2\\left(\\dfrac{du^2}{w^{5/6}} + w^{1/2}\\left(\\dfrac{1}{9}\\left(d\\psi + \\cos\\theta\\,d\\phi + \\cos\\alpha\\,d\\beta\\right)^2 + \\dfrac{1}{6}\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2 + d\\alpha^2 + \\sin^2\\alpha\\,d\\beta^2\\right)\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r_s^2e^{2w}}{L^2\\,\\sqrt{w}}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{r_s^2e^{2w}}{L^2\\,\\sqrt{w}}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{r_s^2e^{2w}}{L^2\\,\\sqrt{w}}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{r_s^2e^{2w}}{L^2\\,\\sqrt{w}}"
+            },
+            {
+              "indices": [
+                "u",
+                "u"
+              ],
+              "value": "\\dfrac{L^2}{w^{5/6}}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}}{6}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}}{6}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\left(\\sin^2\\theta + 2\\right)}{18}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\beta"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\alpha\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\phi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\alpha\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\beta"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\left(\\sin^2\\alpha + 2\\right)}{18}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\psi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\alpha}{9}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\beta"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}\\cos\\alpha}{9}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{L^2\\,\\sqrt{w}}{9}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2}{L^2w^{3/2}}",
+          "kretschmann": "K = \\dfrac{2816w^4 - 768w^3 + 480w^2 - 208w + 65}{16L^4\\,w^5}"
+        }
+      ]
+    },
+    {
       "id": "klebanov_witten",
       "name": "Klebanov-Witten Conifold Throat",
       "short_name": "Klebanov-Witten",
@@ -52551,6 +53221,11 @@
           "id": "taub_nut",
           "kind": "family",
           "text": "The angular connection in Taub-NUT and the circle fibre of $T^{1,1}$ both twist over a 2-sphere. The throat's fibre is spatial and extends over two spheres [klebanovwitten1998]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "The same cone with $M$ fivebranes wrapped on the 2-sphere at its tip. The branes turn into flux, the radius of $T^{1,1}$ grows slowly up the throat, and the tip is rounded into a 3-sphere [klebanovstrassler2000]."
         }
       ],
       "references": [
@@ -52581,7 +53256,8 @@
         "gonzalez2026giants",
         "choi2026fortuity",
         "amariti2026grey",
-        "deddo2026giants"
+        "deddo2026giants",
+        "klebanovstrassler2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/klebanov_witten.json",
@@ -75470,6 +76146,11 @@
           "id": "dgp_wall",
           "kind": "family",
           "text": "A wall in flat space of five dimensions, the fifth of infinite volume, on which a curvature term in the wall's own action makes gravity four dimensional below a crossover length [dvali2000brane]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "A throat of string theory with a smooth end. Steven B. Giddings, Shamit Kachru, and Joseph Polchinski joined a finite length of it to a compact space in 2002, where two whole numbers of flux set the ratio of energies [giddings2002hierarchies]."
         }
       ],
       "references": [
@@ -75502,7 +76183,8 @@
         "dewolfe2000",
         "lukas1999universe",
         "emparan2000branes",
-        "dvali2000brane"
+        "dvali2000brane",
+        "giddings2002hierarchies"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/randall_sundrum.json",
@@ -77288,6 +77970,11 @@
           "id": "bmpv",
           "kind": "family",
           "text": "A supersymmetric hole of five dimensions that, spun past its bound, turns back every causal geodesic and has no singularity [gibbons1999susy]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "A throat of ten dimensions made by threebranes and wrapped fivebranes. In the singular metric that it approaches far up, gravity repels a threebrane close to the singularity [klebanovtseytlin2000]."
         }
       ],
       "references": [
@@ -77305,7 +77992,8 @@
         "johnson2001",
         "natsuume2002",
         "cano2019",
-        "gibbons1999susy"
+        "gibbons1999susy",
+        "klebanovtseytlin2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/repulson.json",
@@ -91044,6 +91732,11 @@
           "id": "gutowski_reall",
           "kind": "family",
           "text": "A black hole in the anti-de Sitter space of the throat. Lifted to ten dimensions it preserves two of the 32 supersymmetries [gauntlett2004deformation]."
+        },
+        {
+          "id": "klebanov_strassler",
+          "kind": "family",
+          "text": "A throat of threebranes and wrapped fivebranes at the tip of a cone. It ends on a 3-sphere of finite radius, with no horizon [klebanovstrassler2000]."
         }
       ],
       "references": [
@@ -91069,7 +91762,8 @@
         "horowitz1997naked",
         "freedman2000",
         "cvetic1999embed",
-        "gauntlett2004deformation"
+        "gauntlett2004deformation",
+        "klebanovstrassler2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/three_brane_throat.json",

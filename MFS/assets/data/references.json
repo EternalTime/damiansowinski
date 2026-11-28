@@ -1,5 +1,5 @@
 {
-  "version": "6c1718b013e63020",
+  "version": "6b2791f95dad2bc7",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -53421,6 +53421,250 @@
         "eprint": "2411.03297",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1103/PhysRevD.111.024044"
+      }
+    },
+    "klebanovtseytlin2000": {
+      "type": "article",
+      "fields": {
+        "title": "Gravity duals of supersymmetric $SU(N)\\times SU(N+M)$ gauge theories",
+        "author": "Klebanov, Igor R. and Tseytlin, Arkady A.",
+        "journal": "Nuclear Physics B",
+        "volume": "578",
+        "number": "1-2",
+        "pages": "123--138",
+        "year": "2000",
+        "doi": "10.1016/S0550-3213(00)00206-6",
+        "eprint": "hep-th/0002159",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0550-3213(00)00206-6"
+      }
+    },
+    "klebanovstrassler2000": {
+      "type": "article",
+      "fields": {
+        "title": "Supergravity and a confining gauge theory: duality cascades and $\\chi${SB}-resolution of naked singularities",
+        "author": "Klebanov, Igor R. and Strassler, Matthew J.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2000",
+        "number": "08",
+        "pages": "052",
+        "year": "2000",
+        "doi": "10.1088/1126-6708/2000/08/052",
+        "eprint": "hep-th/0007191",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2000/08/052"
+      }
+    },
+    "klebanovnekrasov2000": {
+      "type": "article",
+      "fields": {
+        "title": "Gravity duals of fractional branes and logarithmic {RG} flow",
+        "author": "Klebanov, Igor R. and Nekrasov, Nikita A.",
+        "journal": "Nuclear Physics B",
+        "volume": "574",
+        "number": "1-2",
+        "pages": "263--274",
+        "year": "2000",
+        "doi": "10.1016/S0550-3213(00)00016-X",
+        "eprint": "hep-th/9911096",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0550-3213(00)00016-X"
+      }
+    },
+    "minasiantsimpis2000": {
+      "type": "article",
+      "fields": {
+        "title": "On the geometry of non-trivially embedded branes",
+        "author": "Minasian, Ruben and Tsimpis, Dimitrios",
+        "journal": "Nuclear Physics B",
+        "volume": "572",
+        "number": "1-2",
+        "pages": "499--513",
+        "year": "2000",
+        "doi": "10.1016/S0550-3213(00)00035-3",
+        "eprint": "hep-th/9911042",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0550-3213(00)00035-3"
+      }
+    },
+    "herzog2003": {
+      "type": "incollection",
+      "fields": {
+        "title": "D-branes on the conifold and $N = 1$ gauge/gravity dualities",
+        "author": "Herzog, Christopher P. and Klebanov, Igor R. and Ouyang, Peter",
+        "booktitle": "Progress in String, Field and Particle Theory",
+        "publisher": "Springer Netherlands",
+        "pages": "189--223",
+        "year": "2003",
+        "doi": "10.1007/978-94-010-0211-0_5",
+        "eprint": "hep-th/0205100",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/978-94-010-0211-0_5"
+      }
+    },
+    "gubser2000deformed": {
+      "type": "misc",
+      "fields": {
+        "title": "Supersymmetry and {F}-theory realization of the deformed conifold with three-form flux",
+        "author": "Gubser, Steven S.",
+        "year": "2000",
+        "eprint": "hep-th/0010010",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/hep-th/0010010"
+      }
+    },
+    "grana2001": {
+      "type": "article",
+      "fields": {
+        "title": "Supersymmetric three-form flux perturbations on {AdS}$_5$",
+        "author": "Gra\\~na, Mariana and Polchinski, Joseph",
+        "journal": "Physical Review D",
+        "volume": "63",
+        "number": "2",
+        "pages": "026001",
+        "year": "2001",
+        "doi": "10.1103/PhysRevD.63.026001",
+        "eprint": "hep-th/0009211",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.63.026001"
+      }
+    },
+    "giddings2002hierarchies": {
+      "type": "article",
+      "fields": {
+        "title": "Hierarchies from fluxes in string compactifications",
+        "author": "Giddings, Steven B. and Kachru, Shamit and Polchinski, Joseph",
+        "journal": "Physical Review D",
+        "volume": "66",
+        "number": "10",
+        "pages": "106006",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.66.106006",
+        "eprint": "hep-th/0105097",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.66.106006"
+      }
+    },
+    "kachru2002": {
+      "type": "article",
+      "fields": {
+        "title": "Brane/flux annihilation and the string dual of a non-supersymmetric field theory",
+        "author": "Kachru, Shamit and Pearson, John and Verlinde, Herman",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "06",
+        "pages": "021",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/06/021",
+        "eprint": "hep-th/0112197",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/06/021"
+      }
+    },
+    "kachru2003": {
+      "type": "article",
+      "fields": {
+        "title": "de {Sitter} vacua in string theory",
+        "author": "Kachru, Shamit and Kallosh, Renata and Linde, Andrei and Trivedi, Sandip P.",
+        "journal": "Physical Review D",
+        "volume": "68",
+        "number": "4",
+        "pages": "046005",
+        "year": "2003",
+        "doi": "10.1103/PhysRevD.68.046005",
+        "eprint": "hep-th/0301240",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.68.046005"
+      }
+    },
+    "bena2010": {
+      "type": "article",
+      "fields": {
+        "title": "On the existence of meta-stable vacua in {Klebanov-Strassler}",
+        "author": "Bena, Iosif and Gra\\~na, Mariana and Halmagyi, Nick",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2010",
+        "number": "09",
+        "pages": "087",
+        "year": "2010",
+        "doi": "10.1007/JHEP09(2010)087",
+        "eprint": "0912.3519",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP09(2010)087"
+      }
+    },
+    "gubser2004": {
+      "type": "article",
+      "fields": {
+        "title": "Symmetry breaking and axionic strings in the warped deformed conifold",
+        "author": "Gubser, Steven S. and Herzog, Christopher P. and Klebanov, Igor R.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "09",
+        "pages": "036",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/09/036",
+        "eprint": "hep-th/0405282",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/09/036"
+      }
+    },
+    "butti2005": {
+      "type": "article",
+      "fields": {
+        "title": "The baryonic branch of {Klebanov-Strassler} solution: a supersymmetric family of $SU(3)$ structure backgrounds",
+        "author": "Butti, Agostino and Gra\\~na, Mariana and Minasian, Ruben and Petrini, Michela and Zaffaroni, Alberto",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2005",
+        "number": "03",
+        "pages": "069",
+        "year": "2005",
+        "doi": "10.1088/1126-6708/2005/03/069",
+        "eprint": "hep-th/0412187",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2005/03/069"
+      }
+    },
+    "buchel2019": {
+      "type": "article",
+      "fields": {
+        "title": "{Klebanov-Strassler} black hole",
+        "author": "Buchel, Alex",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2019",
+        "number": "01",
+        "pages": "207",
+        "year": "2019",
+        "doi": "10.1007/JHEP01(2019)207",
+        "eprint": "1809.08484",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP01(2019)207"
+      }
+    },
+    "bena2019": {
+      "type": "misc",
+      "fields": {
+        "title": "Throat destabilization (for profit and for fun)",
+        "author": "Bena, Iosif and Buchel, Alex and L\\\"ust, Severin",
+        "year": "2019",
+        "eprint": "1910.08094",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/1910.08094"
+      }
+    },
+    "moroni2026": {
+      "type": "article",
+      "fields": {
+        "title": "The supergravity dual of a finite duality cascade",
+        "author": "Moroni, Pietro and Aramini, Fabrizio and Argurio, Riccardo and Bertolini, Matteo and Garc\\'ia-Valdecasas, Eduardo",
+        "journal": "Proceedings of Science",
+        "volume": "CORFU2025",
+        "pages": "273",
+        "year": "2026",
+        "doi": "10.22323/1.509.0273",
+        "eprint": "2606.16630",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.22323/1.509.0273"
       }
     }
   }

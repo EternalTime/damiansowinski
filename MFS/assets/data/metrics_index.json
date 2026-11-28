@@ -99,7 +99,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "7bae47d575fe8159",
+    "version": "d2a514034208858b",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -216,7 +216,7 @@
       "idealized model",
       "Einstein space"
     ],
-    "version": "7d625ee0351a00bd",
+    "version": "519705e8e17de3d6",
     "diagrams": "222337856526a602",
     "conformal": "be0bf05b08f0c825",
     "embedding": "819ee1c2da820b20"
@@ -1488,7 +1488,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "ae5b70c54b00a1d3",
+    "version": "69b860538c404686",
     "diagrams": "bdaefdbb18d751c9",
     "conformal": "b92adf8ac5f81806",
     "embedding": "eabc5caf8eb84bcd",
@@ -1608,7 +1608,7 @@
       "Lorentzian",
       "four-dimensional"
     ],
-    "version": "1d29b503d998c9d9",
+    "version": "d954405ed50148df",
     "diagrams": "259f306d9389d4f9",
     "conformal": "63e8bd6cc1c70ee8",
     "embedding": "0bf897927a182277",
@@ -2409,7 +2409,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "c273fac3f1ef0b6e",
+    "version": "7f468dbef1cc41fe",
     "embedding": "6bc48a526283dfca",
     "curvature": "22c75e43617d680d"
   },
@@ -3631,7 +3631,7 @@
       "stationary",
       "conformally flat"
     ],
-    "version": "663114947ac79bf1",
+    "version": "4e4fda07969a6d02",
     "diagrams": "d06eb1ad90def94c",
     "conformal": "f1c3c868d9a562cf",
     "embedding": "8a5dcbc8852398b8",
@@ -4572,6 +4572,39 @@
     "curvature": "13998c981a29af56"
   },
   {
+    "id": "klebanov_strassler",
+    "name": "Klebanov-Strassler",
+    "tags": [
+      "static",
+      "stationary",
+      "ten-dimensional",
+      "higher dimensions",
+      "string theory",
+      "supergravity",
+      "supersymmetric",
+      "D3-brane",
+      "brane",
+      "throat",
+      "AdS/CFT",
+      "holography",
+      "compact dimension",
+      "topology",
+      "self-dual",
+      "no horizon",
+      "no singularity",
+      "naked singularity",
+      "curvature singularity",
+      "exact solution",
+      "Lorentzian",
+      "idealized model"
+    ],
+    "version": "7293f4a9ec334bad",
+    "diagrams": "f8626d207bf60745",
+    "conformal": "904b8b5aac11d088",
+    "embedding": "c46541f6972c42a6",
+    "curvature": "3d203564e83606da"
+  },
+  {
     "id": "klebanov_witten",
     "name": "Klebanov-Witten",
     "tags": [
@@ -4594,7 +4627,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "5b67309355bd700e",
+    "version": "9b9957f7f2747dc3",
     "diagrams": "990c8f303900f750",
     "conformal": "a4d672cb360c0ce0",
     "embedding": "ec43b4fdedcaee5d",
@@ -6645,7 +6678,7 @@
       "idealized model",
       "stationary"
     ],
-    "version": "b620e28c8b98c7d7",
+    "version": "6df8c2210a99364e",
     "diagrams": "598394eb07802f5f",
     "conformal": "c88536bb72659ebe",
     "embedding": "69d23ef08a8a8c79"
@@ -6831,7 +6864,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "20816db1f501e573",
+    "version": "ccfee5e8e78c9f61",
     "diagrams": "092fa9897cedb47f",
     "conformal": "444a6ffb245b1a50",
     "embedding": "c79c615f799fef4b",
@@ -8033,7 +8066,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "3a2ec72620058854",
+    "version": "725b94a416edb5a4",
     "diagrams": "e574af654990108c",
     "conformal": "5eac0de61d9d83c8",
     "embedding": "7006f557a81541c6",
