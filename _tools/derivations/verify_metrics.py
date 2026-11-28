@@ -5620,5 +5620,10 @@ DIMENSIONS.update(_gutowski_reall.DIMENSIONS)
 HELD.update(_gutowski_reall.HELD)
 RATES.update(_gutowski_reall.RATES)
 
+import chaplygin_gas as _chaplygin_gas
+DIMENSIONS.update(_chaplygin_gas.DIMENSIONS)
+HELD.update(_chaplygin_gas.HELD)
+RATES.update(_chaplygin_gas.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())

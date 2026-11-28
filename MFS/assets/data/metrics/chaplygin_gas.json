@@ -1,0 +1,4063 @@
+{
+  "id": "chaplygin_gas",
+  "name": "Chaplygin Gas Universe",
+  "short_name": "Chaplygin Gas",
+  "description": "A Friedmann universe filled with one fluid, the Chaplygin gas, whose pressure is minus a constant divided by its density, proposed by Alexander Kamenshchik, Ugo Moschella, and Vincent Pasquier in 2001. Its density falls as that of dust while the universe is small and tends to a constant, as that of a cosmological constant, when it is large.",
+  "tags": [
+    "cosmology",
+    "expanding universe",
+    "homogeneous",
+    "isotropic",
+    "FLRW",
+    "perfect fluid",
+    "equation of state",
+    "dark energy",
+    "dark matter",
+    "scalar field",
+    "minimally coupled scalar field",
+    "tachyon",
+    "big bang",
+    "curvature singularity",
+    "spacelike singularity",
+    "event horizon",
+    "closed universe",
+    "open universe",
+    "de Sitter",
+    "energy condition violation",
+    "structure formation",
+    "time-dependent",
+    "exact solution",
+    "Lorentzian",
+    "Einstein equations",
+    "idealized model",
+    "four-dimensional",
+    "conformally flat",
+    "spherically symmetric"
+  ],
+  "signature": "(-,+,+,+)",
+  "convention": "We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\lambda{}_{\\mu\\lambda\\nu}$.",
+  "history": "Alexander Kamenshchik, Ugo Moschella, and Vincent Pasquier filled a Friedmann universe in 2001 with a single fluid, the Chaplygin gas, whose pressure is $p = -Ac^2/\\rho$ for a mass density $\\rho$ and a positive constant $A$ [kamenshchik2001alternative]. By the conservation of energy the density is $\\rho = \\sqrt{A + B/a^6}$ at the scale factor $a$, with $B$ a constant of integration, and for $B > 0$ it falls as the density of dust while the universe is small and tends to $\\sqrt{A}$, the density of a de Sitter universe, when it is large [kamenshchik2001alternative]. A flat or open universe of the gas slows down from its big bang until $a^6 = B/(2A)$ and speeds up from then on [kamenshchik2001alternative]. With seventy percent of the energy of the present universe in a cosmological constant $\\Lambda$, they expected that \"the observed value $\\Lambda$ of the (effective) cosmological constant will increase up to $1.2 \\, \\Lambda$\" [kamenshchik2001alternative]. Vittorio Gorini, Kamenshchik, and Moschella showed that the speed of sound, $c\\sqrt{A}/\\rho$, rises from zero at the big bang to the speed of light in the far future [gorini2003plausible].¶Sergei Chaplygin had approximated the adiabatic law of a gas in a memoir of 1902 on gas jets [chaplygin1902jets], by one tangent to it at a single state with the pressure linear in $1/\\rho$ [jackiw2000lectures]. Martin Bordemann and Jens Hoppe reduced the motion of a membrane in Minkowski space in 1993, in the light cone gauge, to that of a gas in the plane whose pressure is negative and inversely proportional to its density [bordemann1993membranes]. Kamenshchik, Moschella, and Pasquier found in 2000 that tension alone cannot support a wall in the BTZ black hole, and that the matter needed on the wall is the Chaplygin gas wherever the wall stands [kamenshchik2000branes]. Neven Bilić, Gary B. Tupper, and Raoul D. Viollier wrote the gas in 2002 as a field $\\theta$ with the Lagrangian of Born and Infeld, the displacement along a fifth dimension of the wall that is our space [bilic2002unification]. Andrei Frolov, Lev Kofman, and Alexei Starobinsky noted the same year that a field with the Lagrangian of the string theory tachyon is this gas when its potential is constant [frolov2002tachyon].¶Kamenshchik, Moschella, and Pasquier replaced the gas of the flat universe by a scalar field $\\psi$ with the potential $V = \\frac{1}{2}\\sqrt{A}(\\cosh 3\\psi + 1/\\cosh 3\\psi)$, in units with $8\\pi G/3 = c = 1$, whose value fixes the scale factor through $a^6 = (B/A)/\\sinh^2 3\\psi$ [kamenshchik2001alternative]. With Gorini and Starobinsky they showed in 2005 that the solution of the field that reproduces the gas is stable, with nearby solutions converging on it [gorini2005stability]. In a closed universe Kamenshchik, Moschella, and Pasquier found that the gas can stay at rest, as in Einstein's static universe, at the radius $a_0$ fixed by $A$, $a_0^2 = 3c^2/(8\\pi G\\sqrt{3A})$, when $B = 2Aa_0^6$ [kamenshchik2001alternative]. With $B$ larger the radius takes every value, and with $B$ smaller a universe either recollapses from a radius below $a_0$ or bounces at a radius above $a_0$ [kamenshchik2001alternative]. They noted that the flat universe obeys the same equations as one of John D. Barrow's universes of 1988 [barrow1988string], whose fluid has a bulk viscosity proportional to a power of its density, and that the two differ once space is curved [kamenshchik2001alternative]. Philippe G. LeFloch and Changhua Wei proved in 2021 that a universe of the gas whose space is a flat torus, disturbed slightly and without vorticity, stays close to the undisturbed one for all later times [lefloch2021chaplygin].¶Kamenshchik, Moschella, and Pasquier noted that a gas of pressure $-Ac^2/\\rho^\\alpha$ has a similar history [kamenshchik2001alternative], and Maria da Conceição Bento, Orfeu Bertolami, and Anjan Ananda Sen studied this generalised gas in 2002 for $0 < \\alpha \\leq 1$, with $\\rho^{1+\\alpha} = A + B/a^{3(1+\\alpha)}$ [bento2002generalized]. Bilić, Tupper, and Viollier proposed that the gas is dark matter in the halos where it collects and dark energy in the voids between them [bilic2002unification]. Håvard B. Sandvik, Max Tegmark, Matias Zaldarriaga, and Ioav Waga found in 2004 \"oscillations or exponential blowup of the matter power spectrum inconsistent with observation\" for $|\\alpha|$ much larger than $10^{-5}$, and at $\\alpha = 0$ the gas is the same as dust with a cosmological constant [sandvik2004end]. Gorini, Kamenshchik, Moschella, Oliver F. Piattella, and Starobinsky added baryons in 2008, and found that the spectrum of the baryons agrees with the observed one for almost every $\\alpha$, and that inhomogeneities seem to grow most readily for small $\\alpha$ or for $\\alpha \\gtrsim 3$, where sound at late times is faster than light [gorini2008gauge].¶Pedro Pina Avelino, Krzysztof Bolejko, and Geraint F. Lewis let a part of the gas collapse into halos early on, and found in 2014 that the generalised gas fits the observations for any $\\alpha$ between 0 and 1 when that part is large enough [avelino2014nonlinear]. Abdelrahman Abdullah, Amr A. El-Zant, and Ali Ellithi found in 2022, in a simple model of infall, that clumps of the gas of a kiloparsec or more can collapse although small perturbations on that scale are stable, since the pressure forces decrease as the density increases [abdullah2022growth]. Mahmoud Hashim and El-Zant found in 2025 that the collapsed part has to be nearly the whole of the gas to agree with the microwave background, and about 0.99 of it with the late expansion fitted as well [hashim2025clustered]. Abdulla Al Mamon, Andronikos Paliathanasis, and Subhajit Saha fitted the generalised gas, with $A$ varying with the scale factor, to supernovae, cosmic chronometers, and the baryon oscillations of the Dark Energy Spectroscopic Instrument in 2026, and found it statistically indistinguishable from a cosmological constant with cold dark matter by the Akaike criterion and the Bayesian evidence [almamon2026unifying].¶Mariam Bouhmadi-López and José A. Jiménez Madrid took $B < 0$ in 2005, a phantom gas that grows denser as the universe expands, and found that the universe tends to de Sitter space with no Big Rip [bouhmadi2005escaping]. Such a universe has a smallest scale factor, where $\\rho = 0$, and Sen and Robert J. Scherrer found for $\\alpha > 0$ that the pressure diverges there, a sudden singularity in the past [sen2005generalizing, bouhmadi2008worse]. For $\\alpha < -1$ the density diverges at a finite scale factor in the future, an ending that Bouhmadi-López, Pedro F. González-Díaz, and Prado Martín-Moruno called a big freeze [bouhmadi2008worse]. Gorini, Kamenshchik, Moschella, and Pasquier reversed the sign of the pressure in 2004, $p = Ac^2/\\rho$, and found that the universe of this \"anti-Chaplygin gas\" reaches a largest size in a finite time with an infinite deceleration, a \"big brake\" [gorini2004tachyons].",
+  "related": [
+    {
+      "id": "frw",
+      "kind": "generalisation",
+      "text": "Friedmann's universe with its scale factor and its matter left free. Filled with the Chaplygin gas alone, it expands at the rate fixed by the density $\\sqrt{A + B/a^6}$ [kamenshchik2001alternative]."
+    },
+    {
+      "id": "de_sitter",
+      "kind": "special_case",
+      "text": "At $B = 0$ the gas has the constant density $\\sqrt{A}$, and the universe is de Sitter space. A flat or open universe of the gas with $B > 0$ tends to it [kamenshchik2001alternative]."
+    },
+    {
+      "id": "einstein_static",
+      "kind": "family",
+      "text": "A closed universe of dust held at rest by a cosmological constant. The gas alone can stay at rest, with $B = 2Aa_0^6$, at the radius $a_0$ fixed by $A$ [kamenshchik2001alternative]."
+    },
+    {
+      "id": "big_rip",
+      "kind": "family",
+      "text": "A universe of phantom energy whose ratio of pressure to density is constant ends in a rip at a finite time. With $B < 0$ the gas is a phantom as well, and its universe tends to de Sitter space [bouhmadi2005escaping]."
+    },
+    {
+      "id": "murphy_viscous_universe",
+      "kind": "family",
+      "text": "A flat universe of one viscous fluid that starts from de Sitter space and slows into a power law. With a viscosity proportional to another power of the density, a viscous fluid can follow the universe of the gas [kamenshchik2001alternative]."
+    },
+    {
+      "id": "exponential_scalar_universes",
+      "kind": "family",
+      "text": "The potential of the scalar field that mimics the gas tends to $\\frac{1}{4}\\sqrt{A}\\,e^{3|\\psi|}$ at early times, an exponential of slope $\\lambda = \\sqrt{3}$, whose universe expands as $t^{2/3}$ [gorini2005stability]."
+    },
+    {
+      "id": "stiff_fluid_universes",
+      "kind": "family",
+      "text": "Universes of a fluid whose pressure equals its energy density. Between dust and a cosmological constant the gas is a mixture of a cosmological constant and such a fluid [kamenshchik2001alternative]."
+    },
+    {
+      "id": "lqc_bounce",
+      "kind": "family",
+      "text": "A flat universe that contracts to a least size and expands again in loop quantum cosmology. With $B$ smaller than its value $2Aa_0^6$ for the closed universe at rest, a closed universe of the gas can bounce in Einstein's theory, at a radius above $a_0$ [kamenshchik2001alternative]."
+    },
+    {
+      "id": "btz",
+      "kind": "family",
+      "text": "A wall in the black hole of three dimensions needs matter on it with the pressure of the Chaplygin gas, as Kamenshchik, Moschella, and Pasquier found a year before they filled a universe with it [kamenshchik2000branes]."
+    },
+    {
+      "id": "born_infeld_charge",
+      "kind": "family",
+      "text": "The charge of Max Born and Leopold Infeld, with the square root in its Lagrangian that limits the field. A scalar field with a Lagrangian of the same form is the Chaplygin gas [bilic2002unification]."
+    }
+  ],
+  "references": [
+    "kamenshchik2001alternative",
+    "gorini2003plausible",
+    "chaplygin1902jets",
+    "jackiw2000lectures",
+    "bordemann1993membranes",
+    "kamenshchik2000branes",
+    "bilic2002unification",
+    "frolov2002tachyon",
+    "gorini2005stability",
+    "barrow1988string",
+    "lefloch2021chaplygin",
+    "bento2002generalized",
+    "sandvik2004end",
+    "gorini2008gauge",
+    "avelino2014nonlinear",
+    "abdullah2022growth",
+    "hashim2025clustered",
+    "almamon2026unifying",
+    "bouhmadi2005escaping",
+    "sen2005generalizing",
+    "bouhmadi2008worse",
+    "gorini2004tachyons"
+  ],
+  "coordinates": [
+    {
+      "id": "cosmic",
+      "name": "Cosmic Time",
+      "coords": [
+        "t",
+        "x",
+        "y",
+        "z"
+      ],
+      "domains": [
+        "t \\in (0, \\infty)",
+        "x \\in (-\\infty, \\infty)",
+        "y \\in (-\\infty, \\infty)",
+        "z \\in (-\\infty, \\infty)",
+        "t \\to 0 \\;\\text{(the big bang)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "b",
+          "description": "Ratio $b = B/A$ of the two constants in the density, $\\rho = \\sqrt{A + B/a^6}$, a positive pure number"
+        },
+        {
+          "symbol": "\\ell",
+          "description": "Radius of the de Sitter space the universe tends to, a length, $\\ell^2 = 3c^2/(8\\pi G\\sqrt{A})$"
+        },
+        {
+          "symbol": "a = a(t)",
+          "description": "Scale factor, a pure number, with $6ct/\\ell = \\ln((q + 1)/(q - 1)) - 2\\arctan q + \\pi$ for $q = (1 + b/a^6)^{1/4}$; the Hubble rate is $cq/\\ell$, the density $\\rho = \\sqrt{A}\\,q^2$, and the pressure $p = -Ac^2/\\rho$"
+        }
+      ],
+      "convention": "We use comoving coordinates $(t, x, y, z)$, with $t$ the proper time of a comoving observer, having dimensions of time and zero at the big bang, and $x$, $y$, and $z$ comoving lengths. We take components in the chart $x^0 = ct$, so $a'$ means $da/d(ct)$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ is the derivative of $ct$.",
+      "line_element": "ds^2 = -c^2dt^2 + a^2\\left(dx^2 + dy^2 + dz^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "a^2"
+        },
+        {
+          "indices": [
+            "y",
+            "y"
+          ],
+          "value": "a^2"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "a^2"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "\\dfrac{1}{a^2}"
+        },
+        {
+          "indices": [
+            "y",
+            "y"
+          ],
+          "value": "\\dfrac{1}{a^2}"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "\\dfrac{1}{a^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x"
+                ],
+                "value": "a\\,a'"
+              },
+              {
+                "indices": [
+                  "t",
+                  "y",
+                  "y"
+                ],
+                "value": "a\\,a'"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "z"
+                ],
+                "value": "a\\,a'"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{a'}{a}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{a'}{a}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "t",
+                  "y"
+                ],
+                "value": "\\dfrac{a'}{a}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y",
+                  "t"
+                ],
+                "value": "\\dfrac{a'}{a}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "z"
+                ],
+                "value": "\\dfrac{a'}{a}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "t"
+                ],
+                "value": "\\dfrac{a'}{a}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x"
+                ],
+                "value": "-a\\,a'"
+              },
+              {
+                "indices": [
+                  "t",
+                  "y",
+                  "y"
+                ],
+                "value": "-a\\,a'"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "z"
+                ],
+                "value": "-a\\,a'"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "a\\,a'"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "a\\,a'"
+              },
+              {
+                "indices": [
+                  "y",
+                  "t",
+                  "y"
+                ],
+                "value": "a\\,a'"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y",
+                  "t"
+                ],
+                "value": "a\\,a'"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "z"
+                ],
+                "value": "a\\,a'"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "t"
+                ],
+                "value": "a\\,a'"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "-a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "y",
+                  "t",
+                  "y"
+                ],
+                "value": "a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "y",
+                  "y",
+                  "t"
+                ],
+                "value": "-a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "t",
+                  "z"
+                ],
+                "value": "a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "z",
+                  "t"
+                ],
+                "value": "-a\\,a''"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{a''}{a}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "-\\dfrac{a''}{a}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "t",
+                  "t",
+                  "y"
+                ],
+                "value": "\\dfrac{a''}{a}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "t",
+                  "y",
+                  "t"
+                ],
+                "value": "-\\dfrac{a''}{a}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "t",
+                  "z"
+                ],
+                "value": "\\dfrac{a''}{a}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "z",
+                  "t"
+                ],
+                "value": "-\\dfrac{a''}{a}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "x",
+                  "y"
+                ],
+                "value": "-\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "y",
+                  "x"
+                ],
+                "value": "\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "x",
+                  "z"
+                ],
+                "value": "-\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "z",
+                  "x"
+                ],
+                "value": "\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "x",
+                  "y"
+                ],
+                "value": "\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "y",
+                  "x"
+                ],
+                "value": "-\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "y",
+                  "z"
+                ],
+                "value": "-\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "z",
+                  "y"
+                ],
+                "value": "\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "x",
+                  "z"
+                ],
+                "value": "\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "z",
+                  "x"
+                ],
+                "value": "-\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "y",
+                  "z"
+                ],
+                "value": "\\left(-\\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "z",
+                  "y"
+                ],
+                "value": "-\\left(-\\left(a'\\right)^2\\right)"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "-a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "y",
+                  "t",
+                  "y"
+                ],
+                "value": "-a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "y",
+                  "y",
+                  "t"
+                ],
+                "value": "a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "t",
+                  "z"
+                ],
+                "value": "-a\\,a''"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "z",
+                  "t"
+                ],
+                "value": "a\\,a''"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "a\\,a''"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "-a\\,a''"
+              },
+              {
+                "indices": [
+                  "y",
+                  "t",
+                  "t",
+                  "y"
+                ],
+                "value": "a\\,a''"
+              },
+              {
+                "indices": [
+                  "y",
+                  "t",
+                  "y",
+                  "t"
+                ],
+                "value": "-a\\,a''"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "t",
+                  "z"
+                ],
+                "value": "a\\,a''"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "z",
+                  "t"
+                ],
+                "value": "-a\\,a''"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "x",
+                  "y"
+                ],
+                "value": "a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "y",
+                  "x"
+                ],
+                "value": "-a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "x",
+                  "z"
+                ],
+                "value": "a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "z",
+                  "x"
+                ],
+                "value": "-a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "x",
+                  "y"
+                ],
+                "value": "-a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "y",
+                  "x"
+                ],
+                "value": "a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "y",
+                  "z"
+                ],
+                "value": "a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "z",
+                  "y"
+                ],
+                "value": "-a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "x",
+                  "z"
+                ],
+                "value": "-a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "z",
+                  "x"
+                ],
+                "value": "a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "y",
+                  "z"
+                ],
+                "value": "-a^2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "z",
+                  "y"
+                ],
+                "value": "a^2\\left(a'\\right)^2"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3a''}{a}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "a\\,a'' + 2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "a\\,a'' + 2\\left(a'\\right)^2"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "a\\,a'' + 2\\left(a'\\right)^2"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3a''}{a}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{a\\,a'' + 2\\left(a'\\right)^2}{a^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{a\\,a'' + 2\\left(a'\\right)^2}{a^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{a\\,a'' + 2\\left(a'\\right)^2}{a^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3a''}{a}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{a\\,a'' + 2\\left(a'\\right)^2}{a^4}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{a\\,a'' + 2\\left(a'\\right)^2}{a^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{a\\,a'' + 2\\left(a'\\right)^2}{a^4}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = 6\\left(\\dfrac{a''}{a} + \\dfrac{\\left(a'\\right)^2}{a^2}\\right)",
+      "kretschmann": "K = 12\\left(\\left(\\dfrac{a''}{a}\\right)^2 + \\dfrac{\\left(a'\\right)^4}{a^4}\\right)",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3\\left(a'\\right)^2}{a^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\left(2a\\,a'' + \\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "-\\left(2a\\,a'' + \\left(a'\\right)^2\\right)"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\left(2a\\,a'' + \\left(a'\\right)^2\\right)"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3\\left(a'\\right)^2}{a^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{2a\\,a'' + \\left(a'\\right)^2}{a^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "-\\dfrac{2a\\,a'' + \\left(a'\\right)^2}{a^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{2a\\,a'' + \\left(a'\\right)^2}{a^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3\\left(a'\\right)^2}{a^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{2a\\,a'' + \\left(a'\\right)^2}{a^4}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "-\\dfrac{2a\\,a'' + \\left(a'\\right)^2}{a^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{2a\\,a'' + \\left(a'\\right)^2}{a^4}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} + a\\,a'\\,\\dot{x}^2 + a\\,a'\\,\\dot{y}^2 + a\\,a'\\,\\dot{z}^2 = 0",
+        "\\ddot{x} + \\dfrac{2a'}{a}\\dot{t}\\dot{x} = 0",
+        "\\ddot{y} + \\dfrac{2a'}{a}\\dot{t}\\dot{y} = 0",
+        "\\ddot{z} + \\dfrac{2a'}{a}\\dot{t}\\dot{z} = 0"
+      ]
+    },
+    {
+      "id": "scale_factor",
+      "name": "Scale Factor Time",
+      "coords": [
+        "a",
+        "x",
+        "y",
+        "z"
+      ],
+      "domains": [
+        "a \\in (0, \\infty)",
+        "x \\in (-\\infty, \\infty)",
+        "y \\in (-\\infty, \\infty)",
+        "z \\in (-\\infty, \\infty)",
+        "a^n > -b",
+        "a \\to 0 \\;\\text{(the big bang of a gas with}\\; b > 0 \\;\\text{and}\\; n > 0\\text{)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "n",
+          "description": "Exponent $n = 3(1 + \\alpha)$ of the gas of pressure $p = -Ac^2/\\rho^\\alpha$, with $\\rho$ its mass density, $A$ a positive constant, and $\\alpha \\ne -1$; $n = 6$ is the Chaplygin gas, and $n = 3$ is dust with a cosmological constant"
+        },
+        {
+          "symbol": "b",
+          "description": "Ratio $b = B/A$ of the two constants in the density, $\\rho^{n/3} = A + B/a^n$; at $b = 0$ the universe is de Sitter space, and for $b < 0$ the gas is a phantom"
+        },
+        {
+          "symbol": "\\ell",
+          "description": "Radius of the de Sitter space of density $A^{3/n}$, a length, $\\ell^2 = 3c^2/(8\\pi GA^{3/n})$"
+        },
+        {
+          "symbol": "F = \\left(1 + \\dfrac{b}{a^n}\\right)^{\\frac{3}{n}}",
+          "description": "Density of the gas in units of $A^{3/n}$, $\\rho = A^{3/n}F$; the Hubble rate is $c\\sqrt{F}/\\ell$"
+        },
+        {
+          "symbol": "w = -\\dfrac{a^n}{a^n + b}",
+          "description": "Ratio of the pressure of the gas to its energy density, $w = p/(\\rho c^2)$, between $-1$ and $0$ for $b > 0$ and less than $-1$ for $b < 0$"
+        }
+      ],
+      "convention": "We use the scale factor $a$ as the time coordinate, a pure number, with $x$, $y$, and $z$ comoving lengths. With $t$ the proper time of a comoving observer, $c\\,dt = \\ell\\,da/(a\\sqrt{F})$ in an expanding universe, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = -\\dfrac{\\ell^2}{a^2F}da^2 + a^2\\left(dx^2 + dy^2 + dz^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "a",
+            "a"
+          ],
+          "value": "-\\dfrac{\\ell^2}{a^2\\,F}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "a^2"
+        },
+        {
+          "indices": [
+            "y",
+            "y"
+          ],
+          "value": "a^2"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "a^2"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "a",
+            "a"
+          ],
+          "value": "-\\dfrac{a^2\\,F}{\\ell^2}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "\\dfrac{1}{a^2}"
+        },
+        {
+          "indices": [
+            "y",
+            "y"
+          ],
+          "value": "\\dfrac{1}{a^2}"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "\\dfrac{1}{a^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{1 + 3w}{2a}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{a^3\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{a^3\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{a^3\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "a",
+                  "x"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "a"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "a",
+                  "y"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y",
+                  "a"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "a",
+                  "z"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "a"
+                ],
+                "value": "\\dfrac{1}{a}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a",
+                  "a"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(1 + 3w\\right)}{2a^3\\,F}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "x",
+                  "x"
+                ],
+                "value": "-a"
+              },
+              {
+                "indices": [
+                  "a",
+                  "y",
+                  "y"
+                ],
+                "value": "-a"
+              },
+              {
+                "indices": [
+                  "a",
+                  "z",
+                  "z"
+                ],
+                "value": "-a"
+              },
+              {
+                "indices": [
+                  "x",
+                  "a",
+                  "x"
+                ],
+                "value": "a"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "a"
+                ],
+                "value": "a"
+              },
+              {
+                "indices": [
+                  "y",
+                  "a",
+                  "y"
+                ],
+                "value": "a"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y",
+                  "a"
+                ],
+                "value": "a"
+              },
+              {
+                "indices": [
+                  "z",
+                  "a",
+                  "z"
+                ],
+                "value": "a"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "a"
+                ],
+                "value": "a"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "x",
+                  "a",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "x",
+                  "x",
+                  "a"
+                ],
+                "value": "\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "y",
+                  "a",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "y",
+                  "y",
+                  "a"
+                ],
+                "value": "\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "z",
+                  "a",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "z",
+                  "z",
+                  "a"
+                ],
+                "value": "\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "a",
+                  "a",
+                  "x"
+                ],
+                "value": "-\\dfrac{1 + 3w}{2a^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "a",
+                  "x",
+                  "a"
+                ],
+                "value": "\\dfrac{1 + 3w}{2a^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "a",
+                  "a",
+                  "y"
+                ],
+                "value": "-\\dfrac{1 + 3w}{2a^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "a",
+                  "y",
+                  "a"
+                ],
+                "value": "\\dfrac{1 + 3w}{2a^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "a",
+                  "a",
+                  "z"
+                ],
+                "value": "-\\dfrac{1 + 3w}{2a^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "a",
+                  "z",
+                  "a"
+                ],
+                "value": "\\dfrac{1 + 3w}{2a^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "x",
+                  "y"
+                ],
+                "value": "\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "y",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "x",
+                  "z"
+                ],
+                "value": "\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "z",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "x",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "y",
+                  "x"
+                ],
+                "value": "\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "y",
+                  "z"
+                ],
+                "value": "\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "z",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "x",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "z",
+                  "x"
+                ],
+                "value": "\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "y",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "z",
+                  "y"
+                ],
+                "value": "\\dfrac{a^2\\,F}{\\ell^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "x",
+                  "a",
+                  "x"
+                ],
+                "value": "\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "x",
+                  "x",
+                  "a"
+                ],
+                "value": "-\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "y",
+                  "a",
+                  "y"
+                ],
+                "value": "\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "y",
+                  "y",
+                  "a"
+                ],
+                "value": "-\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "z",
+                  "a",
+                  "z"
+                ],
+                "value": "\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "z",
+                  "z",
+                  "a"
+                ],
+                "value": "-\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "a",
+                  "a",
+                  "x"
+                ],
+                "value": "-\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "a",
+                  "x",
+                  "a"
+                ],
+                "value": "\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "a",
+                  "a",
+                  "y"
+                ],
+                "value": "-\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "a",
+                  "y",
+                  "a"
+                ],
+                "value": "\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "a",
+                  "a",
+                  "z"
+                ],
+                "value": "-\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "a",
+                  "z",
+                  "a"
+                ],
+                "value": "\\dfrac{1 + 3w}{2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "x",
+                  "y"
+                ],
+                "value": "\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "y",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "x",
+                  "z"
+                ],
+                "value": "\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "z",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "x",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "y",
+                  "x"
+                ],
+                "value": "\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "y",
+                  "z"
+                ],
+                "value": "\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "z",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "x",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "z",
+                  "x"
+                ],
+                "value": "\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "y",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^4\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "z",
+                  "y"
+                ],
+                "value": "\\dfrac{a^4\\,F}{\\ell^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{3 + 9w}{2a^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3a^2\\,F\\left(1 - w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{3a^2\\,F\\left(1 - w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{3a^2\\,F\\left(1 - w\\right)}{2\\ell^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "-\\dfrac{3F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{3a^2\\,F^2\\left(1 + 3w\\right)}{2\\ell^4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2\\,a^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2\\,a^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2\\,a^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{3\\left(1 - 3w\\right)F}{\\ell^2}",
+      "kretschmann": "K = \\dfrac{3F^2\\left(4 + \\left(1 + 3w\\right)^2\\right)}{\\ell^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{3}{a^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3a^2\\,F\\,w}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{3a^2\\,F\\,w}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{3a^2\\,F\\,w}{\\ell^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "-\\dfrac{3F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{3a^2\\,F^2}{\\ell^4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2\\,a^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2\\,a^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2\\,a^2}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{a} + \\dfrac{1 + 3w}{2a}\\dot{a}^2 + \\dfrac{a^3\\,F}{\\ell^2}\\dot{x}^2 + \\dfrac{a^3\\,F}{\\ell^2}\\dot{y}^2 + \\dfrac{a^3\\,F}{\\ell^2}\\dot{z}^2 = 0",
+        "\\ddot{x} + \\dfrac{2}{a}\\dot{a}\\dot{x} = 0",
+        "\\ddot{y} + \\dfrac{2}{a}\\dot{a}\\dot{y} = 0",
+        "\\ddot{z} + \\dfrac{2}{a}\\dot{a}\\dot{z} = 0"
+      ]
+    },
+    {
+      "id": "curved_scale_factor",
+      "name": "Scale Factor Time, Curved",
+      "coords": [
+        "a",
+        "r",
+        "\\theta",
+        "\\phi"
+      ],
+      "domains": [
+        "a \\in (0, \\infty)",
+        "r \\in [0, \\infty) \\;\\text{for}\\; k \\le 0",
+        "r \\in [0, 1/\\sqrt{k}) \\;\\text{for}\\; k > 0",
+        "\\theta \\in [0, \\pi]",
+        "\\phi \\in [0, 2\\pi)",
+        "a^n > -b",
+        "a^2F > k\\ell^2",
+        "r = 1/\\sqrt{k} \\;\\text{(the equator of the closed space, of which the chart covers half)}",
+        "a^2F = k\\ell^2 \\;\\text{(the least or the greatest scale factor)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "n",
+          "description": "Exponent $n = 3(1 + \\alpha)$ of the gas of pressure $p = -Ac^2/\\rho^\\alpha$, with $\\rho$ its mass density, $A$ a positive constant, and $\\alpha \\ne -1$; $n = 6$ is the Chaplygin gas, and $n = 3$ is dust with a cosmological constant"
+        },
+        {
+          "symbol": "b",
+          "description": "Ratio $b = B/A$ of the two constants in the density, $\\rho^{n/3} = A + B/a^n$; at $b = 0$ the universe is de Sitter space, and for $b < 0$ the gas is a phantom"
+        },
+        {
+          "symbol": "k",
+          "description": "Curvature of space at $a = 1$, an inverse area; space is a 3-sphere of radius $a/\\sqrt{k}$ for $k > 0$, flat for $k = 0$, and hyperbolic for $k < 0$"
+        },
+        {
+          "symbol": "\\ell",
+          "description": "Radius of the de Sitter space of density $A^{3/n}$, a length, $\\ell^2 = 3c^2/(8\\pi GA^{3/n})$"
+        },
+        {
+          "symbol": "F = \\left(1 + \\dfrac{b}{a^n}\\right)^{\\frac{3}{n}}",
+          "description": "Density of the gas in units of $A^{3/n}$, $\\rho = A^{3/n}F$; the Hubble rate is $c\\sqrt{F/\\ell^2 - k/a^2}$"
+        },
+        {
+          "symbol": "w = -\\dfrac{a^n}{a^n + b}",
+          "description": "Ratio of the pressure of the gas to its energy density, $w = p/(\\rho c^2)$, between $-1$ and $0$ for $b > 0$ and less than $-1$ for $b < 0$"
+        }
+      ],
+      "convention": "We use the scale factor $a$ as the time coordinate, a pure number, with $r$ a comoving radius, a length, and $\\theta$ and $\\phi$ the angles about the origin. With $t$ the proper time of a comoving observer, $da/d(ct) = \\sqrt{a^2F/\\ell^2 - k}$ in an expanding universe, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = -\\dfrac{\\ell^2}{a^2F - k\\ell^2}da^2 + a^2\\left(\\dfrac{dr^2}{1 - kr^2} + r^2d\\theta^2 + r^2\\sin^2\\theta\\,d\\phi^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "a",
+            "a"
+          ],
+          "value": "-\\dfrac{\\ell^2}{a^2F - k\\ell^2}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "\\dfrac{a^2}{1 - kr^2}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "a^2\\,r^2"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "a^2\\,r^2\\sin^2\\theta"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "a",
+            "a"
+          ],
+          "value": "-\\dfrac{a^2F - k\\ell^2}{\\ell^2}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "\\dfrac{1 - kr^2}{a^2}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{1}{a^2\\,r^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{\\csc^2\\theta}{a^2\\,r^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{a\\,F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{a\\left(a^2F - k\\ell^2\\right)}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a\\,r^2\\left(a^2F - k\\ell^2\\right)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a\\,r^2\\left(a^2F - k\\ell^2\\right)\\sin^2\\theta}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "a",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "a"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "a",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "a"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "a",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "a"
+                ],
+                "value": "\\dfrac{1}{a}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{r\\,k}{1 - kr^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-r\\left(1 - kr^2\\right)"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-r\\left(1 - kr^2\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\cot\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\cot\\theta"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a",
+                  "a"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,a\\,F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{a}{1 - kr^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "a",
+                  "r"
+                ],
+                "value": "\\dfrac{a}{1 - kr^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "a"
+                ],
+                "value": "\\dfrac{a}{1 - kr^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-a\\,r^2"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "a",
+                  "\\theta"
+                ],
+                "value": "a\\,r^2"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "a"
+                ],
+                "value": "a\\,r^2"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-a\\,r^2\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "a",
+                  "\\phi"
+                ],
+                "value": "a\\,r^2\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "a"
+                ],
+                "value": "a\\,r^2\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{a^2\\,r\\,k}{\\left(1 - kr^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-a^2\\,r"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "a^2\\,r"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "a^2\\,r"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-a^2\\,r\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "a^2\\,r\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "a^2\\,r\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-a^2\\,r^2\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "a^2\\,r^2\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "a^2\\,r^2\\sin\\theta\\cos\\theta"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "r",
+                  "a",
+                  "r"
+                ],
+                "value": "-\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "r",
+                  "r",
+                  "a"
+                ],
+                "value": "\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\theta",
+                  "a",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\theta",
+                  "\\theta",
+                  "a"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\phi",
+                  "a",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)\\sin^2\\theta}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\phi",
+                  "\\phi",
+                  "a"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)\\sin^2\\theta}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "a",
+                  "a",
+                  "r"
+                ],
+                "value": "-\\dfrac{F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "a",
+                  "r",
+                  "a"
+                ],
+                "value": "\\dfrac{F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "a",
+                  "a",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "a",
+                  "\\theta",
+                  "a"
+                ],
+                "value": "\\dfrac{F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "a",
+                  "a",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "a",
+                  "\\phi",
+                  "a"
+                ],
+                "value": "\\dfrac{F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F\\sin^2\\theta}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F\\sin^2\\theta}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F\\sin^2\\theta}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F\\sin^2\\theta}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a^2\\,F}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{a^2\\,F}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^2\\,F}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{a^2\\,F}{\\ell^2\\left(1 - kr^2\\right)}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "r",
+                  "a",
+                  "r"
+                ],
+                "value": "\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\left(1 - kr^2\\right)\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "r",
+                  "r",
+                  "a"
+                ],
+                "value": "-\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\left(1 - kr^2\\right)\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "a",
+                  "a",
+                  "r"
+                ],
+                "value": "-\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\left(1 - kr^2\\right)\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "a",
+                  "r",
+                  "a"
+                ],
+                "value": "\\dfrac{a^2\\,F\\left(1 + 3w\\right)}{2\\left(1 - kr^2\\right)\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\theta",
+                  "a",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\theta",
+                  "\\theta",
+                  "a"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "a",
+                  "a",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "a",
+                  "\\theta",
+                  "a"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\phi",
+                  "a",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)\\sin^2\\theta}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "a",
+                  "\\phi",
+                  "\\phi",
+                  "a"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)\\sin^2\\theta}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "a",
+                  "a",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)\\sin^2\\theta}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "a",
+                  "\\phi",
+                  "a"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\,F\\left(1 + 3w\\right)\\sin^2\\theta}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a^4\\,r^2\\,F}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{a^4\\,r^2\\,F}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a^4\\,r^2\\,F}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{a^4\\,r^2\\,F}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a^4\\,r^2\\,F\\sin^2\\theta}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{a^4\\,r^2\\,F\\sin^2\\theta}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^4\\,r^2\\,F\\sin^2\\theta}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{a^4\\,r^2\\,F\\sin^2\\theta}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a^4\\,r^4\\,F\\sin^2\\theta}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a^4\\,r^4\\,F\\sin^2\\theta}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^4\\,r^4\\,F\\sin^2\\theta}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a^4\\,r^4\\,F\\sin^2\\theta}{\\ell^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{3F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{3a^2\\,F\\left(1 - w\\right)}{2\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{3a^2\\,r^2\\,F\\left(1 - w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3a^2\\,r^2\\,F\\left(1 - w\\right)\\sin^2\\theta}{2\\ell^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "-\\dfrac{3F\\left(1 + 3w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{3F\\left(1 + 3w\\right)\\left(a^2F - k\\ell^2\\right)}{2\\ell^4}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)\\left(1 - kr^2\\right)}{2\\ell^2\\,a^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)}{2\\ell^2\\,a^2\\,r^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3F\\left(1 - w\\right)\\csc^2\\theta}{2\\ell^2\\,a^2\\,r^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{3\\left(1 - 3w\\right)F}{\\ell^2}",
+      "kretschmann": "K = \\dfrac{3F^2\\left(4 + \\left(1 + 3w\\right)^2\\right)}{\\ell^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{3F}{a^2F - k\\ell^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{3a^2\\,F\\,w}{\\ell^2\\left(1 - kr^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{3a^2\\,r^2\\,F\\,w}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3a^2\\,r^2\\,F\\,w\\sin^2\\theta}{\\ell^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "-\\dfrac{3F}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "a",
+                  "a"
+                ],
+                "value": "\\dfrac{3F\\left(a^2F - k\\ell^2\\right)}{\\ell^4}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{3F\\,w\\left(1 - kr^2\\right)}{\\ell^2\\,a^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{3F\\,w}{\\ell^2\\,a^2\\,r^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3F\\,w\\csc^2\\theta}{\\ell^2\\,a^2\\,r^2}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{a} + \\dfrac{a\\,F\\left(1 + 3w\\right)}{2\\left(a^2F - k\\ell^2\\right)}\\dot{a}^2 + \\dfrac{a\\left(a^2F - k\\ell^2\\right)}{\\ell^2\\left(1 - kr^2\\right)}\\dot{r}^2 + \\dfrac{a\\,r^2\\left(a^2F - k\\ell^2\\right)}{\\ell^2}\\dot{\\theta}^2 + \\dfrac{a\\,r^2\\left(a^2F - k\\ell^2\\right)\\sin^2\\theta}{\\ell^2}\\dot{\\phi}^2 = 0",
+        "\\ddot{r} + \\dfrac{2}{a}\\dot{a}\\dot{r} + \\dfrac{r\\,k}{1 - kr^2}\\dot{r}^2 - r\\left(1 - kr^2\\right)\\dot{\\theta}^2 - r\\left(1 - kr^2\\right)\\sin^2\\theta\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2}{a}\\dot{a}\\dot{\\theta} + \\dfrac{2}{r}\\dot{r}\\dot{\\theta} - \\sin\\theta\\cos\\theta\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\phi} + \\dfrac{2}{a}\\dot{a}\\dot{\\phi} + \\dfrac{2}{r}\\dot{r}\\dot{\\phi} + 2\\cot\\theta\\,\\dot{\\theta}\\dot{\\phi} = 0"
+      ]
+    },
+    {
+      "id": "scalar_field",
+      "name": "Scalar Field Time",
+      "coords": [
+        "\\psi",
+        "x",
+        "y",
+        "z"
+      ],
+      "domains": [
+        "\\psi \\in (-\\infty, 0)",
+        "x \\in (-\\infty, \\infty)",
+        "y \\in (-\\infty, \\infty)",
+        "z \\in (-\\infty, \\infty)",
+        "\\psi \\to -\\infty \\;\\text{(the big bang)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "b",
+          "description": "Ratio $b = B/A$ of the two constants in the density, $\\rho = \\sqrt{A + B/a^6}$, a positive pure number"
+        },
+        {
+          "symbol": "\\ell",
+          "description": "Radius of the de Sitter space the universe tends to, a length, $\\ell^2 = 3c^2/(8\\pi G\\sqrt{A})$"
+        },
+        {
+          "symbol": "a = \\left(\\dfrac{\\sqrt{b}}{\\sinh(-3\\psi)}\\right)^{\\frac{1}{3}}",
+          "description": "Scale factor, a pure number; the density is $\\rho = \\sqrt{A}\\cosh(3\\psi)$, the Hubble rate $(c/\\ell)\\sqrt{\\cosh(3\\psi)}$, and the potential of the field $V = \\frac{1}{2}\\sqrt{A}(\\cosh(3\\psi) + 1/\\cosh(3\\psi))$ in units with $8\\pi G/3 = c = 1$"
+        }
+      ],
+      "convention": "We use the scalar field whose universe is that of the gas, written $\\psi$, as the time coordinate, a pure number in units with $8\\pi G/3 = c = 1$, with $x$, $y$, and $z$ comoving lengths. With $t$ the proper time of a comoving observer, $c\\,dt = \\ell\\sqrt{\\cosh(3\\psi)}\\,d\\psi/|\\sinh(3\\psi)|$, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = -\\dfrac{\\ell^2\\cosh(3\\psi)}{\\sinh^2(3\\psi)}d\\psi^2 + a^2\\left(dx^2 + dy^2 + dz^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "\\psi",
+            "\\psi"
+          ],
+          "value": "-\\dfrac{\\ell^2\\cosh(3\\psi)}{\\sinh^2(3\\psi)}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "a^2"
+        },
+        {
+          "indices": [
+            "y",
+            "y"
+          ],
+          "value": "a^2"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "a^2"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "\\psi",
+            "\\psi"
+          ],
+          "value": "-\\dfrac{\\sinh^2(3\\psi)}{\\ell^2\\cosh(3\\psi)}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "\\dfrac{1}{a^2}"
+        },
+        {
+          "indices": [
+            "y",
+            "y"
+          ],
+          "value": "\\dfrac{1}{a^2}"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "\\dfrac{1}{a^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{3\\cosh^2(3\\psi) + 3}{2\\sinh(3\\psi)\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^2\\sinh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "y",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^2\\sinh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^2\\sinh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\psi",
+                  "x"
+                ],
+                "value": "-\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "\\psi"
+                ],
+                "value": "-\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "y",
+                  "\\psi",
+                  "y"
+                ],
+                "value": "-\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y",
+                  "\\psi"
+                ],
+                "value": "-\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "z",
+                  "\\psi",
+                  "z"
+                ],
+                "value": "-\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "\\psi"
+                ],
+                "value": "-\\coth(3\\psi)"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{3\\ell^2\\left(\\cosh^2(3\\psi) + 1\\right)}{2\\sinh^3(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "x",
+                  "x"
+                ],
+                "value": "a^2\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "y",
+                  "y"
+                ],
+                "value": "a^2\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "z",
+                  "z"
+                ],
+                "value": "a^2\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\psi",
+                  "x"
+                ],
+                "value": "-a^2\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "\\psi"
+                ],
+                "value": "-a^2\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "y",
+                  "\\psi",
+                  "y"
+                ],
+                "value": "-a^2\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y",
+                  "\\psi"
+                ],
+                "value": "-a^2\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "z",
+                  "\\psi",
+                  "z"
+                ],
+                "value": "-a^2\\coth(3\\psi)"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "\\psi"
+                ],
+                "value": "-a^2\\coth(3\\psi)"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "x",
+                  "\\psi",
+                  "x"
+                ],
+                "value": "\\dfrac{a^2\\left(3 - \\cosh^2(3\\psi)\\right)}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "x",
+                  "x",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{a^2\\left(3 - \\cosh^2(3\\psi)\\right)}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "y",
+                  "\\psi",
+                  "y"
+                ],
+                "value": "\\dfrac{a^2\\left(3 - \\cosh^2(3\\psi)\\right)}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "y",
+                  "y",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{a^2\\left(3 - \\cosh^2(3\\psi)\\right)}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "z",
+                  "\\psi",
+                  "z"
+                ],
+                "value": "\\dfrac{a^2\\left(3 - \\cosh^2(3\\psi)\\right)}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "z",
+                  "z",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{a^2\\left(3 - \\cosh^2(3\\psi)\\right)}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\psi",
+                  "\\psi",
+                  "x"
+                ],
+                "value": "\\dfrac{3 - \\cosh^2(3\\psi)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\psi",
+                  "x",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{3 - \\cosh^2(3\\psi)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "\\psi",
+                  "\\psi",
+                  "y"
+                ],
+                "value": "\\dfrac{3 - \\cosh^2(3\\psi)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "\\psi",
+                  "y",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{3 - \\cosh^2(3\\psi)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "\\psi",
+                  "\\psi",
+                  "z"
+                ],
+                "value": "\\dfrac{3 - \\cosh^2(3\\psi)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "\\psi",
+                  "z",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{3 - \\cosh^2(3\\psi)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "x",
+                  "y"
+                ],
+                "value": "\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "y",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "x",
+                  "z"
+                ],
+                "value": "\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "z",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "x",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "y",
+                  "x"
+                ],
+                "value": "\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "y",
+                  "z"
+                ],
+                "value": "\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "z",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "x",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "z",
+                  "x"
+                ],
+                "value": "\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "y",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "z",
+                  "y"
+                ],
+                "value": "\\dfrac{a^2\\cosh(3\\psi)}{\\ell^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "x",
+                  "\\psi",
+                  "x"
+                ],
+                "value": "\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "x",
+                  "x",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "y",
+                  "\\psi",
+                  "y"
+                ],
+                "value": "\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "y",
+                  "y",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "z",
+                  "\\psi",
+                  "z"
+                ],
+                "value": "\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "z",
+                  "z",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\psi",
+                  "\\psi",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\psi",
+                  "x",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "\\psi",
+                  "\\psi",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "\\psi",
+                  "y",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "\\psi",
+                  "\\psi",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "\\psi",
+                  "z",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{a^2\\left(\\cosh^2(3\\psi) - 3\\right)}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "x",
+                  "y"
+                ],
+                "value": "\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "y",
+                  "y",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "x",
+                  "z"
+                ],
+                "value": "\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "z",
+                  "z",
+                  "x"
+                ],
+                "value": "-\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "x",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "x",
+                  "y",
+                  "x"
+                ],
+                "value": "\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "y",
+                  "z"
+                ],
+                "value": "\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "z",
+                  "z",
+                  "y"
+                ],
+                "value": "-\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "x",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x",
+                  "z",
+                  "x"
+                ],
+                "value": "\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "y",
+                  "z"
+                ],
+                "value": "-\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "y",
+                  "z",
+                  "y"
+                ],
+                "value": "\\dfrac{a^4\\cosh(3\\psi)}{\\ell^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{3\\cosh^2(3\\psi) - 9}{2\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3a^2\\left(\\cosh^2(3\\psi) + 1\\right)}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{3a^2\\left(\\cosh^2(3\\psi) + 1\\right)}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{3a^2\\left(\\cosh^2(3\\psi) + 1\\right)}{2\\ell^2\\cosh(3\\psi)}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{9 - 3\\cosh^2(3\\psi)}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3\\cosh^2(3\\psi) + 3}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{3\\cosh^2(3\\psi) + 3}{2\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{3\\cosh^2(3\\psi) + 3}{2\\ell^2\\cosh(3\\psi)}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{3\\left(\\cosh^2(3\\psi) - 3\\right)\\tanh^2(3\\psi)}{2\\ell^4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3\\cosh^2(3\\psi) + 3}{2\\ell^2\\,a^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "\\dfrac{3\\cosh^2(3\\psi) + 3}{2\\ell^2\\,a^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{3\\cosh^2(3\\psi) + 3}{2\\ell^2\\,a^2\\cosh(3\\psi)}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{3}{\\ell^2}\\left(\\cosh(3\\psi) + \\dfrac{3}{\\cosh(3\\psi)}\\right)",
+      "kretschmann": "K = \\dfrac{3}{\\ell^4}\\left(5\\cosh^2(3\\psi) - 6 + \\dfrac{9}{\\cosh^2(3\\psi)}\\right)",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{3\\cosh^2(3\\psi)}{\\sinh^2(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{3a^2}{\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "-\\dfrac{3a^2}{\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{3a^2}{\\ell^2\\cosh(3\\psi)}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{3\\cosh(3\\psi)}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\cosh(3\\psi)}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{3\\sinh^2(3\\psi)}{\\ell^4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\,a^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "y",
+                  "y"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\,a^2\\cosh(3\\psi)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\,a^2\\cosh(3\\psi)}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{\\psi} - \\dfrac{3\\cosh^2(3\\psi) + 3}{2\\sinh(3\\psi)\\cosh(3\\psi)}\\dot{\\psi}^2 - \\dfrac{a^2\\sinh(3\\psi)}{\\ell^2}\\dot{x}^2 - \\dfrac{a^2\\sinh(3\\psi)}{\\ell^2}\\dot{y}^2 - \\dfrac{a^2\\sinh(3\\psi)}{\\ell^2}\\dot{z}^2 = 0",
+        "\\ddot{x} - 2\\coth(3\\psi)\\dot{\\psi}\\dot{x} = 0",
+        "\\ddot{y} - 2\\coth(3\\psi)\\dot{\\psi}\\dot{y} = 0",
+        "\\ddot{z} - 2\\coth(3\\psi)\\dot{\\psi}\\dot{z} = 0"
+      ]
+    }
+  ]
+}
