@@ -37949,5 +37949,9 @@ import rg_improved_black_hole as _rg_improved_black_hole
 _rg_improved_black_hole.register(sys.modules[__name__])
 
 
+import ads_big_crunch as _ads_big_crunch
+_ads_big_crunch.register(sys.modules[__name__])
+
+
 if __name__ == "__main__":
     main()

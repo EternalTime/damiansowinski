@@ -5628,5 +5628,11 @@ RATES.update(_chaplygin_gas.RATES)
 import rg_improved_black_hole as _rg_improved_black_hole
 DIMENSIONS.update(_rg_improved_black_hole.DIMENSIONS)
 
+import ads_big_crunch as _ads_big_crunch
+DIMENSIONS.update(_ads_big_crunch.DIMENSIONS)
+HELD.update(_ads_big_crunch.HELD)
+RATES.update(_ads_big_crunch.RATES)
+SYSTEM_BUDGET_SECONDS.update(_ads_big_crunch.BUDGETS)
+
 if __name__ == "__main__":
     sys.exit(main())
