@@ -1,5 +1,5 @@
 {
-  "version": "178f289741d5c530",
+  "version": "6c1718b013e63020",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -53148,6 +53148,279 @@
         "eprint": "2603.11741",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1016/j.nuclphysb.2026.117407"
+      }
+    },
+    "hertog2004crunch": {
+      "type": "article",
+      "fields": {
+        "title": "Towards a Big Crunch Dual",
+        "author": "Hertog, Thomas and Horowitz, Gary T.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "07",
+        "pages": "073",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/07/073",
+        "eprint": "hep-th/0406134",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/07/073"
+      }
+    },
+    "hertog2004hairy": {
+      "type": "article",
+      "fields": {
+        "title": "Black Holes with Scalar Hair and Asymptotics in $\\mathcal{N} = 8$ Supergravity",
+        "author": "Hertog, Thomas and Maeda, Kengo",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "07",
+        "pages": "051",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/07/051",
+        "eprint": "hep-th/0404261",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/07/051"
+      }
+    },
+    "deharo2007": {
+      "type": "article",
+      "fields": {
+        "title": "Conformally Coupled Scalars, Instantons, and Vacuum Instability in {4D} Anti-de {Sitter} Space",
+        "author": "de Haro, Sebastian and Papadimitriou, Ioannis and Petkou, Anastasios C.",
+        "journal": "Physical Review Letters",
+        "volume": "98",
+        "number": "23",
+        "pages": "231601",
+        "year": "2007",
+        "doi": "10.1103/PhysRevLett.98.231601",
+        "eprint": "hep-th/0611315",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.98.231601"
+      }
+    },
+    "papadimitriou2007": {
+      "type": "article",
+      "fields": {
+        "title": "Multi-trace deformations in {AdS/CFT}: exploring the vacuum structure of the deformed {CFT}",
+        "author": "Papadimitriou, Ioannis",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2007",
+        "number": "05",
+        "pages": "075",
+        "year": "2007",
+        "doi": "10.1088/1126-6708/2007/05/075",
+        "eprint": "hep-th/0703152",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2007/05/075"
+      }
+    },
+    "martinez2004": {
+      "type": "article",
+      "fields": {
+        "title": "Exact black hole solution with a minimally coupled scalar field",
+        "author": "Mart{\\'i}nez, Cristi{\\'a}n and Troncoso, Ricardo and Zanelli, Jorge",
+        "journal": "Physical Review D",
+        "volume": "70",
+        "number": "8",
+        "pages": "084035",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.70.084035",
+        "eprint": "hep-th/0406111",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.70.084035"
+      }
+    },
+    "kumar2016probing": {
+      "type": "article",
+      "fields": {
+        "title": "Probing crunching {AdS} cosmologies",
+        "author": "Kumar, S. Prem and Vaganov, Vladislav",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2016",
+        "number": "2",
+        "pages": "26",
+        "year": "2016",
+        "doi": "10.1007/JHEP02(2016)026",
+        "eprint": "1510.03281",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP02(2016)026"
+      }
+    },
+    "kumar2016quasinormal": {
+      "type": "article",
+      "fields": {
+        "title": "Quasinormal modes and holographic correlators in a crunching {AdS} geometry",
+        "author": "Kumar, S. Prem and Vaganov, Vladislav",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2016",
+        "number": "2",
+        "pages": "65",
+        "year": "2016",
+        "doi": "10.1007/JHEP02(2016)065",
+        "eprint": "1512.07184",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP02(2016)065"
+      }
+    },
+    "tetradis2023": {
+      "type": "article",
+      "fields": {
+        "title": "Exact solutions for vacuum decay in unbounded potentials",
+        "author": "Tetradis, N.",
+        "journal": "Physical Review D",
+        "volume": "108",
+        "number": "3",
+        "pages": "036008",
+        "year": "2023",
+        "doi": "10.1103/PhysRevD.108.036008",
+        "eprint": "2302.12132",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.108.036008"
+      }
+    },
+    "hertog2005": {
+      "type": "article",
+      "fields": {
+        "title": "Holographic description of {AdS} cosmologies",
+        "author": "Hertog, Thomas and Horowitz, Gary T.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2005",
+        "number": "04",
+        "pages": "005",
+        "year": "2005",
+        "doi": "10.1088/1126-6708/2005/04/005",
+        "eprint": "hep-th/0503071",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2005/04/005"
+      }
+    },
+    "turok2007": {
+      "type": "misc",
+      "fields": {
+        "title": "From Big Crunch to Big Bang with {AdS/CFT}",
+        "author": "Turok, Neil and Craps, Ben and Hertog, Thomas",
+        "year": "2007",
+        "eprint": "0711.1824",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/0711.1824"
+      }
+    },
+    "craps2012": {
+      "type": "article",
+      "fields": {
+        "title": "Quantum resolution of cosmological singularities using {AdS/CFT} correspondence",
+        "author": "Craps, Ben and Hertog, Thomas and Turok, Neil",
+        "journal": "Physical Review D",
+        "volume": "86",
+        "number": "4",
+        "pages": "043513",
+        "year": "2012",
+        "doi": "10.1103/PhysRevD.86.043513",
+        "eprint": "0712.4180",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.86.043513"
+      }
+    },
+    "craps2009": {
+      "type": "article",
+      "fields": {
+        "title": "Multitrace deformation of the {Aharony-Bergman-Jafferis-Maldacena} theory",
+        "author": "Craps, Ben and Hertog, Thomas and Turok, Neil",
+        "journal": "Physical Review D",
+        "volume": "80",
+        "number": "8",
+        "pages": "086007",
+        "year": "2009",
+        "doi": "10.1103/PhysRevD.80.086007",
+        "eprint": "0905.0709",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.80.086007"
+      }
+    },
+    "battarra2010": {
+      "type": "article",
+      "fields": {
+        "title": "Particle production near an {AdS} crunch",
+        "author": "Battarra, Lorenzo and Hertog, Thomas",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2010",
+        "number": "12",
+        "pages": "17",
+        "year": "2010",
+        "doi": "10.1007/JHEP12(2010)017",
+        "eprint": "1009.0992",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP12(2010)017"
+      }
+    },
+    "maldacena2010": {
+      "type": "misc",
+      "fields": {
+        "title": "Vacuum decay into Anti de {Sitter} space",
+        "author": "Maldacena, Juan",
+        "year": "2010",
+        "eprint": "1012.0274",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/1012.0274"
+      }
+    },
+    "barbon2011": {
+      "type": "article",
+      "fields": {
+        "title": "{AdS} crunches, {CFT} falls and cosmological complementarity",
+        "author": "Barb{\\'o}n, Jos{\\'e} L. F. and Rabinovici, Eliezer",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2011",
+        "number": "4",
+        "pages": "44",
+        "year": "2011",
+        "doi": "10.1007/JHEP04(2011)044",
+        "eprint": "1102.3015",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP04(2011)044"
+      }
+    },
+    "smolkin2012": {
+      "type": "misc",
+      "fields": {
+        "title": "Dual description of a {4d} cosmology",
+        "author": "Smolkin, Michael and Turok, Neil",
+        "year": "2012",
+        "eprint": "1211.1322",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/1211.1322"
+      }
+    },
+    "bzowski2016": {
+      "type": "article",
+      "fields": {
+        "title": "Cosmological singularities encoded in {IR} boundary correlations",
+        "author": "Bzowski, Adam and Hertog, Thomas and Schillo, Marjorie",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2016",
+        "number": "5",
+        "pages": "168",
+        "year": "2016",
+        "doi": "10.1007/JHEP05(2016)168",
+        "eprint": "1512.05761",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP05(2016)168"
+      }
+    },
+    "serantes2025": {
+      "type": "article",
+      "fields": {
+        "title": "Multitrace deformations and the nonlinear stability of anti-de {Sitter} space",
+        "author": "Serantes, Alexandre and Travieso Mayo, David and Mas, Javier",
+        "journal": "Physical Review D",
+        "volume": "111",
+        "number": "2",
+        "pages": "024044",
+        "year": "2025",
+        "doi": "10.1103/PhysRevD.111.024044",
+        "eprint": "2411.03297",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.111.024044"
       }
     }
   }

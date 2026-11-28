@@ -260,6 +260,22 @@ The maximally symmetric vacuum solution with constant negative curvature, arisin
 - chart Static global: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 + \dfrac{r^2}{L^2}\right)c^2dt^2 + \dfrac{dr^2}{1 + \dfrac{r^2}{L^2}} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 - chart Poincare patch: coordinates $(t, x, y, z)$, $$ds^2 = \dfrac{L^2}{z^2}\left(-c^2dt^2 + dx^2 + dy^2 + dz^2\right)$$
 
+### Big Crunch in Anti-de Sitter Space
+
+A scalar field in anti-de Sitter space, smooth and at rest at one moment, that collapses to a big crunch reaching the boundary in a finite time. Thomas Hertog and Gary T. Horowitz found such crunches in supergravity in 2004, and one from another truncation of that theory is known in closed form.
+
+- id: `ads_big_crunch`
+- tags: cosmology, open universe, hyperbolic space, big bang, gravitational collapse, time-dependent, time symmetric, inhomogeneous, spherically symmetric, scalar field, minimally coupled scalar field, Einstein-scalar, conformal transformation, conformally flat, anti-de Sitter, negative cosmological constant, cosmological constant, AdS/CFT, holography, supergravity, string theory, tunnelling, bubble, gravitational instanton, spacelike singularity, curvature singularity, cosmic censorship, causal structure, quasinormal modes, exact solution, Lorentzian, Einstein equations, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/ads_big_crunch.json
+- chart Global: coordinates $(t, \psi, \theta, \phi)$, $$ds^2 = \dfrac{1 - h^2}{\cos^2\psi}\left(-c^2dt^2 + L^2\left(d\psi^2 + \sin^2\psi\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)\right)$$
+- chart Outside the Light Cone: coordinates $(\tau, z, \theta, \phi)$, $$ds^2 = L^2\left(A^2 - B^2\right)\left(-d\tau^2 + dz^2 + \cosh^2\tau\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+- chart Open Universe: coordinates $(\eta, \chi, \theta, \phi)$, $$ds^2 = L^2\left(1 - h^2\right)\left(-d\eta^2 + \sin^2\eta\left(d\chi^2 + \sinh^2\chi\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)\right)$$
+- chart Open Universe, Conformal Time: coordinates $(w, \chi, \theta, \phi)$, $$ds^2 = L^2\left(B^2 - A^2\right)\left(-dw^2 + d\chi^2 + \sinh^2\chi\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+- chart Null: coordinates $(U, V, \theta, \phi)$, $$ds^2 = \dfrac{L^2\left(1 - h^2\right)}{\left(1 + UV\right)^2}\left(-4\,dU\,dV + \left(V - U\right)^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+- chart Half Space: coordinates $(t, x, y, \zeta)$, $$ds^2 = \dfrac{L^2\left(1 - h^2\right)}{\zeta^2}\left(-c^2dt^2 + dx^2 + dy^2 + d\zeta^2\right)$$
+- chart Instanton: coordinates $(z, \psi, \theta, \phi)$, $$ds^2 = L^2\left(A^2 - B^2\right)\left(dz^2 + d\psi^2 + \sin^2\psi\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+
 ### Dust Collapse to Black Holes in Anti-de Sitter Space
 
 A cloud of pressureless dust collapsing under a negative cosmological constant, joined across its surface to a static black hole. In three dimensions a disc of dust dense enough makes the black hole of Bañados, Teitelboim, and Zanelli, and in four a slab of dust with hyperbolic or flat faces makes a black hole whose horizon is a surface of higher genus or a torus.

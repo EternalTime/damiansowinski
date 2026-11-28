@@ -99,10 +99,55 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "8843a3478d42bb8f",
+    "version": "7bae47d575fe8159",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
+  },
+  {
+    "id": "ads_big_crunch",
+    "name": "Anti-de Sitter Big Crunch",
+    "tags": [
+      "cosmology",
+      "open universe",
+      "hyperbolic space",
+      "big bang",
+      "gravitational collapse",
+      "time-dependent",
+      "time symmetric",
+      "inhomogeneous",
+      "spherically symmetric",
+      "scalar field",
+      "minimally coupled scalar field",
+      "Einstein-scalar",
+      "conformal transformation",
+      "conformally flat",
+      "anti-de Sitter",
+      "negative cosmological constant",
+      "cosmological constant",
+      "AdS/CFT",
+      "holography",
+      "supergravity",
+      "string theory",
+      "tunnelling",
+      "bubble",
+      "gravitational instanton",
+      "spacelike singularity",
+      "curvature singularity",
+      "cosmic censorship",
+      "causal structure",
+      "quasinormal modes",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "b530dafe5098a1b1",
+    "diagrams": "5cf858273ebc5ecd",
+    "conformal": "0b550e59016ea2f2",
+    "embedding": "f11107f537c1399c",
+    "curvature": "43b092cbd80447bd"
   },
   {
     "id": "ads_dust_collapse",
@@ -137,7 +182,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "bde86baf5aaab21e",
+    "version": "2b129d2fec8a77f7",
     "diagrams": "f4b2d462348b867c",
     "conformal": "768966e355af7bfe",
     "embedding": "00b4bcab2bbac7ab",
@@ -299,7 +344,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "b00bfbb8199f7dc5",
+    "version": "42ac11ca7c9cf8fb",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -330,7 +375,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "93ff8aa9288cf5ab",
+    "version": "23bea0bc0f729980",
     "diagrams": "dc39e74fb4a6ab08",
     "conformal": "2c82e4a4cbbd723e",
     "embedding": "1fb20e5243003e57",
@@ -1828,7 +1873,7 @@
       "idealized model",
       "conformally flat"
     ],
-    "version": "32ccd97202ad7a0a",
+    "version": "1864601e08516b2a",
     "diagrams": "0a8a12ca162aa30b",
     "conformal": "c502811813a25858",
     "embedding": "eb3e037703b01e9d"
@@ -2885,7 +2930,7 @@
       "conformally flat",
       "spherically symmetric"
     ],
-    "version": "ef7d8c0211b0e83d",
+    "version": "f6250cb24b4fa331",
     "diagrams": "8ba167a0fd9be7b3",
     "conformal": "8eae1f29962efe8c",
     "embedding": "36a4b8cf07813dbb"
@@ -3419,7 +3464,7 @@
       "conformally flat",
       "spherically symmetric"
     ],
-    "version": "5ff85ce109f787ac",
+    "version": "4e11657741f6e715",
     "embedding": "0151146abadde0fe",
     "curvature": "b20351ee97bb315d"
   },
@@ -3586,7 +3631,7 @@
       "stationary",
       "conformally flat"
     ],
-    "version": "504be3a2e4e400f0",
+    "version": "663114947ac79bf1",
     "diagrams": "d06eb1ad90def94c",
     "conformal": "f1c3c868d9a562cf",
     "embedding": "8a5dcbc8852398b8",
@@ -5239,7 +5284,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "c65e407568254e1b",
+    "version": "03be01fe373f771d",
     "diagrams": "ca8bf75612e79bf6",
     "conformal": "32db07462da34649",
     "embedding": "3767b530fda53d4b",
@@ -7133,7 +7178,7 @@
       "idealized model",
       "Einstein space"
     ],
-    "version": "f6ddb7e7ad6d087a",
+    "version": "a61b71df51d79b81",
     "diagrams": "1fc6612302f13cf4",
     "conformal": "01527c3f93dbe1c9",
     "embedding": "d3f0fd120a6d665b"
@@ -8156,7 +8201,7 @@
       "Einstein space",
       "torus"
     ],
-    "version": "eb2c392f0932a19b",
+    "version": "48930cbebc9176f6",
     "diagrams": "70598c77af726b80",
     "conformal": "6872f29e07f595c3",
     "embedding": "930f06c7003fad35"

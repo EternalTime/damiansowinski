@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 284,
+  "count": 285,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -1656,6 +1656,11 @@
           "id": "gutowski_reall",
           "kind": "family",
           "text": "Anti-de Sitter space of five dimensions with a supersymmetric black hole in it. The hole is charged and spins, and its horizon turns at the speed of light relative to the boundary [gutowski2004]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "generalisation",
+          "text": "Anti-de Sitter space with a scalar field in it, whose open universe ends in a crunch that reaches the boundary at the global time $\\pi L/2c$ [hertog2004crunch, kumar2016probing]."
         }
       ],
       "references": [
@@ -1728,7 +1733,9 @@
         "girardello1998",
         "freedman1999",
         "emparan2000branes",
-        "gutowski2004"
+        "gutowski2004",
+        "hertog2004crunch",
+        "kumar2016probing"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -1848,6 +1855,622 @@
       ]
     },
     {
+      "id": "ads_big_crunch",
+      "name": "Big Crunch in Anti-de Sitter Space",
+      "short_name": "Anti-de Sitter Big Crunch",
+      "description": "A scalar field in anti-de Sitter space, smooth and at rest at one moment, that collapses to a big crunch reaching the boundary in a finite time. Thomas Hertog and Gary T. Horowitz found such crunches in supergravity in 2004, and one from another truncation of that theory is known in closed form.",
+      "tags": [
+        "cosmology",
+        "open universe",
+        "hyperbolic space",
+        "big bang",
+        "gravitational collapse",
+        "time-dependent",
+        "time symmetric",
+        "inhomogeneous",
+        "spherically symmetric",
+        "scalar field",
+        "minimally coupled scalar field",
+        "Einstein-scalar",
+        "conformal transformation",
+        "conformally flat",
+        "anti-de Sitter",
+        "negative cosmological constant",
+        "cosmological constant",
+        "AdS/CFT",
+        "holography",
+        "supergravity",
+        "string theory",
+        "tunnelling",
+        "bubble",
+        "gravitational instanton",
+        "spacelike singularity",
+        "curvature singularity",
+        "cosmic censorship",
+        "causal structure",
+        "quasinormal modes",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "The scalar field $\\Phi$ has the potential $-\\frac{3}{\\kappa^2L^2}\\cosh\\left(\\sqrt{2/3}\\,\\kappa\\Phi\\right)$, with $\\kappa^2 = 8\\pi G/c^4$. We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "anti_de_sitter",
+          "kind": "special_case",
+          "text": "The spacetime with the field switched off, $z_0 \\to \\infty$. The scale factor of its open universe returns to zero too, at a light cone where the curvature stays finite [kumar2016probing]."
+        },
+        {
+          "id": "coleman_de_luccia",
+          "kind": "family",
+          "text": "The bubble of negative vacuum energy whose inside collapses. Here the field falls off all the way to the boundary of anti-de Sitter space, and the collapse gets there in a finite time [hertog2004crunch]."
+        },
+        {
+          "id": "frw",
+          "kind": "piece",
+          "text": "Inside the light cone, an open Friedmann universe, $k = -1$, filled by a scalar field that rolls down its potential [hertog2004crunch]."
+        },
+        {
+          "id": "hawking_turok_instanton",
+          "kind": "family",
+          "text": "Another instanton of gravity and a scalar field, continued to an open universe. The one here is regular and opens out to anti-de Sitter space [papadimitriou2007]."
+        },
+        {
+          "id": "schwarzschild_ads",
+          "kind": "family",
+          "text": "The black hole of the same theory with no scalar field, a solution for every $f$ [hertog2004hairy]. Hertog and Horowitz argued that with the dual potential bounded below the evolution ends in a black hole with scalar hair [hertog2005]."
+        },
+        {
+          "id": "topological_black_hole",
+          "kind": "family",
+          "text": "Black holes of anti-de Sitter space with flat and hyperbolic horizons. Martínez, Troncoso, and Zanelli gave a hyperbolic one the scalar field and the potential that this crunch has in closed form [martinez2004]."
+        },
+        {
+          "id": "holographic_rg_flow",
+          "kind": "family",
+          "text": "Walls of scalar field in anti-de Sitter space with flat slices. The slices here are de Sitter spaces, and the crunch lies behind their horizon [kumar2016probing]."
+        },
+        {
+          "id": "conformal_scalar_wormholes",
+          "kind": "family",
+          "text": "Wormholes held open by a scalar field coupled to the curvature, with no cosmological constant. The field here has the same coupling, $1/6$, once the metric is rescaled [deharo2007]."
+        },
+        {
+          "id": "dressed_btz",
+          "kind": "family",
+          "text": "A black hole of three dimensions with a conformally coupled scalar field, in anti-de Sitter space. The field of each becomes minimally coupled when the metric is rescaled [papadimitriou2007]."
+        },
+        {
+          "id": "ads_dust_collapse",
+          "kind": "family",
+          "text": "Clouds of dust in anti-de Sitter space that end as black holes, in four dimensions with an open Friedmann universe inside. The collapse here reaches the boundary [hertog2004crunch]."
+        },
+        {
+          "id": "btz",
+          "kind": "family",
+          "text": "The black hole of three dimensions. As $z_0 \\to 0$ the correlators of the dual theory come to resemble those of this hole [kumar2016quasinormal]."
+        }
+      ],
+      "references": [
+        "coleman1980",
+        "abbott1985",
+        "hertog2004crunch",
+        "hertog2004hairy",
+        "deharo2007",
+        "papadimitriou2007",
+        "martinez2004",
+        "kumar2016probing",
+        "kumar2016quasinormal",
+        "tetradis2023",
+        "hertog2005",
+        "turok2007",
+        "craps2009",
+        "battarra2010",
+        "craps2012",
+        "maldacena2010",
+        "barbon2011",
+        "smolkin2012",
+        "bzowski2016",
+        "serantes2025"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ads_big_crunch.json",
+      "charts": [
+        {
+          "id": "global",
+          "name": "Global",
+          "coordinates": [
+            "t",
+            "\\psi",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "ct/L \\in (-\\pi, \\pi)",
+            "\\psi \\in [0, \\pi/2)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "z_0 \\in (0, \\infty)",
+            "\\cos(ct/L) > -\\tanh(z_0/2)\\cos\\psi",
+            "\\psi = \\pi/2 \\;\\text{(the boundary)}",
+            "c|t| = L\\psi \\;\\text{(the light cone)}",
+            "\\cos(ct/L) = -\\tanh(z_0/2)\\cos\\psi \\;\\text{(the crunch for } t > 0 \\text{, the big bang for } t < 0\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "z_0",
+              "description": "Constant of the solution, a pure number. As $z_0 \\to \\infty$ the field vanishes and the metric is that of anti-de Sitter space"
+            },
+            {
+              "symbol": "L",
+              "description": "Anti-de Sitter radius, a length"
+            },
+            {
+              "symbol": "h = \\dfrac{\\cos\\psi}{\\cosh z_0\\cos\\psi + \\sinh z_0\\cos(ct/L)}",
+              "description": "Hyperbolic tangent of the scalar field, $h = \\tanh(\\kappa\\Phi/\\sqrt{6})$, a pure number"
+            }
+          ],
+          "convention": "We use the global coordinates $(t, \\psi, \\theta, \\phi)$, with $t$ having dimensions of time and $\\psi$, $\\theta$, and $\\phi$ angles [kumar2016probing]. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{1 - h^2}{\\cos^2\\psi}\\left(-c^2dt^2 + L^2\\left(d\\psi^2 + \\sin^2\\psi\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{1 - h^2}{\\cos^2\\psi}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{L^2\\left(1 - h^2\\right)}{\\cos^2\\psi}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{L^2\\left(1 - h^2\\right)\\sin^2\\psi}{\\cos^2\\psi}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{L^2\\left(1 - h^2\\right)\\sin^2\\psi\\sin^2\\theta}{\\cos^2\\psi}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6}{L^2}\\left(\\dfrac{h^2\\left(1 - 2h\\cosh z_0 + h^2\\right)}{\\left(1 - h^2\\right)^3} - \\dfrac{2\\left(1 + h^2\\right)}{1 - h^2}\\right)",
+          "kretschmann": "K = \\dfrac{12}{L^4}\\left(\\left(\\dfrac{2h^2\\left(1 - 2h\\cosh z_0 + h^2\\right)}{\\left(1 - h^2\\right)^3} - \\dfrac{1 + h^2}{1 - h^2}\\right)^2 + \\left(\\dfrac{h^2\\left(1 - 2h\\cosh z_0 + h^2\\right)}{\\left(1 - h^2\\right)^3} + \\dfrac{1 + h^2}{1 - h^2}\\right)^2\\right)"
+        },
+        {
+          "id": "outside",
+          "name": "Outside the Light Cone",
+          "coordinates": [
+            "\\tau",
+            "z",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "\\tau \\in (-\\infty, \\infty)",
+            "z \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "z_0 \\in (0, \\infty)",
+            "z = 0 \\;\\text{(the boundary)}",
+            "z \\to \\infty \\;\\text{(the light cone)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "z_0",
+              "description": "Constant of the solution, a pure number. As $z_0 \\to \\infty$ the field vanishes and the metric is that of anti-de Sitter space"
+            },
+            {
+              "symbol": "L",
+              "description": "Anti-de Sitter radius, a length"
+            },
+            {
+              "symbol": "A = \\coth z",
+              "description": "A pure number. The scalar field is $\\kappa\\Phi = \\sqrt{6}\\,\\mathrm{artanh}\\left(\\sinh z/\\sinh(z + z_0)\\right)$"
+            },
+            {
+              "symbol": "B = \\coth\\left(z + z_0\\right)",
+              "description": "A pure number, $A$ at $z + z_0$"
+            }
+          ],
+          "convention": "We use the coordinates $(\\tau, z, \\theta, \\phi)$ outside the light cone of the centre at $t = 0$, with $\\tau$ the time of the de Sitter spaces of constant $z$, a pure number and itself the chart's $x^0$ [kumar2016quasinormal]. The conformal factor is $A^2 - B^2 = 1/\\sinh^2z - 1/\\sinh^2(z + z_0)$, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = L^2\\left(A^2 - B^2\\right)\\left(-d\\tau^2 + dz^2 + \\cosh^2\\tau\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-L^2\\left(A^2 - B^2\\right)"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "L^2\\left(A^2 - B^2\\right)"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "L^2\\left(A^2 - B^2\\right)\\cosh^2\\tau"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "L^2\\left(A^2 - B^2\\right)\\cosh^2\\tau\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6}{L^2\\left(A^2 - B^2\\right)}\\left(\\dfrac{\\left(A^2 - 1\\right)\\left(B^2 - 1\\right)}{\\left(A + B\\right)^2} - 2\\left(A^2 + B^2 - 2\\right)\\right)",
+          "kretschmann": "K = \\dfrac{12}{L^4\\left(A^2 - B^2\\right)^2}\\left(\\left(\\dfrac{2\\left(A^2 - 1\\right)\\left(B^2 - 1\\right)}{\\left(A + B\\right)^2} - \\left(A^2 + B^2 - 2\\right)\\right)^2 + \\left(\\dfrac{\\left(A^2 - 1\\right)\\left(B^2 - 1\\right)}{\\left(A + B\\right)^2} + A^2 + B^2 - 2\\right)^2\\right)"
+        },
+        {
+          "id": "open",
+          "name": "Open Universe",
+          "coordinates": [
+            "\\eta",
+            "\\chi",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "\\eta \\in (0, \\arccos(-\\tanh(z_0/2)))",
+            "\\chi \\in [0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "z_0 \\in (0, \\infty)",
+            "\\eta = 0 \\;\\text{(the light cone)}",
+            "\\eta = \\arccos(-\\tanh(z_0/2)) \\;\\text{(the crunch)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "z_0",
+              "description": "Constant of the solution, a pure number. As $z_0 \\to \\infty$ the field vanishes and the metric is that of anti-de Sitter space"
+            },
+            {
+              "symbol": "L",
+              "description": "Anti-de Sitter radius, a length"
+            },
+            {
+              "symbol": "h = \\dfrac{1}{\\cosh z_0 + \\sinh z_0\\cos\\eta}",
+              "description": "Hyperbolic tangent of the scalar field, $h = \\tanh(\\kappa\\Phi/\\sqrt{6})$, a pure number"
+            }
+          ],
+          "convention": "We use the coordinates $(\\eta, \\chi, \\theta, \\phi)$ of the open universe inside the light cone of the centre at $t = 0$, with $\\chi$ a rapidity [kumar2016probing]. The time $\\eta$, a pure number and itself the chart's $x^0$, is the proper time of the comoving world lines in the anti-de Sitter space the metric is conformal to, in units of $L/c$. In the geodesic equations a dot is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = L^2\\left(1 - h^2\\right)\\left(-d\\eta^2 + \\sin^2\\eta\\left(d\\chi^2 + \\sinh^2\\chi\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\eta",
+                "\\eta"
+              ],
+              "value": "-L^2\\left(1 - h^2\\right)"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "L^2\\left(1 - h^2\\right)\\sin^2\\eta"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "L^2\\left(1 - h^2\\right)\\sinh^2\\chi\\sin^2\\eta"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "L^2\\left(1 - h^2\\right)\\sinh^2\\chi\\sin^2\\eta\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6}{L^2}\\left(\\dfrac{h^2\\left(1 - 2h\\cosh z_0 + h^2\\right)}{\\left(1 - h^2\\right)^3} - \\dfrac{2\\left(1 + h^2\\right)}{1 - h^2}\\right)",
+          "kretschmann": "K = \\dfrac{12}{L^4}\\left(\\left(\\dfrac{2h^2\\left(1 - 2h\\cosh z_0 + h^2\\right)}{\\left(1 - h^2\\right)^3} - \\dfrac{1 + h^2}{1 - h^2}\\right)^2 + \\left(\\dfrac{h^2\\left(1 - 2h\\cosh z_0 + h^2\\right)}{\\left(1 - h^2\\right)^3} + \\dfrac{1 + h^2}{1 - h^2}\\right)^2\\right)"
+        },
+        {
+          "id": "open_conformal",
+          "name": "Open Universe, Conformal Time",
+          "coordinates": [
+            "w",
+            "\\chi",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "w \\in (-z_0/2, \\infty)",
+            "\\chi \\in [0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "z_0 \\in (0, \\infty)",
+            "w \\to \\infty \\;\\text{(the light cone)}",
+            "w = -z_0/2 \\;\\text{(the crunch)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "z_0",
+              "description": "Constant of the solution, a pure number. As $z_0 \\to \\infty$ the field vanishes and the metric is that of anti-de Sitter space"
+            },
+            {
+              "symbol": "L",
+              "description": "Anti-de Sitter radius, a length"
+            },
+            {
+              "symbol": "A = \\tanh w",
+              "description": "A pure number. The scalar field is $\\kappa\\Phi = \\sqrt{6}\\,\\mathrm{artanh}\\left(\\cosh w/\\cosh(w + z_0)\\right)$"
+            },
+            {
+              "symbol": "B = \\tanh\\left(w + z_0\\right)",
+              "description": "A pure number, $A$ at $w + z_0$"
+            }
+          ],
+          "convention": "We use the conformal time $w$ of the open universe inside the light cone of the centre at $t = 0$, a pure number and itself the chart's $x^0$, with the future toward smaller $w$, and the comoving $\\chi$, $\\theta$, and $\\phi$ [kumar2016quasinormal]. The squared scale factor is $L^2(B^2 - A^2) = L^2/\\cosh^2w - L^2/\\cosh^2(w + z_0)$, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = L^2\\left(B^2 - A^2\\right)\\left(-dw^2 + d\\chi^2 + \\sinh^2\\chi\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "w",
+                "w"
+              ],
+              "value": "-L^2\\left(B^2 - A^2\\right)"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "L^2\\left(B^2 - A^2\\right)"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "L^2\\left(B^2 - A^2\\right)\\sinh^2\\chi"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "L^2\\left(B^2 - A^2\\right)\\sinh^2\\chi\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6}{L^2\\left(B^2 - A^2\\right)}\\left(\\dfrac{\\left(1 - A^2\\right)\\left(1 - B^2\\right)}{\\left(A + B\\right)^2} + 2\\left(2 - A^2 - B^2\\right)\\right)",
+          "kretschmann": "K = \\dfrac{12}{L^4\\left(B^2 - A^2\\right)^2}\\left(\\left(\\dfrac{2\\left(1 - A^2\\right)\\left(1 - B^2\\right)}{\\left(A + B\\right)^2} + 2 - A^2 - B^2\\right)^2 + \\left(2 - A^2 - B^2 - \\dfrac{\\left(1 - A^2\\right)\\left(1 - B^2\\right)}{\\left(A + B\\right)^2}\\right)^2\\right)"
+        },
+        {
+          "id": "null",
+          "name": "Null",
+          "coordinates": [
+            "U",
+            "V",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "UV \\in (-1, 1/g_0)",
+            "V \\ge U",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "g_0 \\in (0, 1)",
+            "UV = -1 \\;\\text{(the boundary)}",
+            "UV = 0 \\;\\text{(the light cone)}",
+            "UV = 1/g_0 \\;\\text{(the crunch for } V > 0 \\text{, the big bang for } V < 0\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "g_0",
+              "description": "Constant of the solution, a pure number, $g_0 = e^{-z_0}$ for Kumar and Vaganov's $z_0 > 0$. As $g_0 \\to 0$ the field vanishes and the metric is that of anti-de Sitter space"
+            },
+            {
+              "symbol": "L",
+              "description": "Anti-de Sitter radius, a length"
+            },
+            {
+              "symbol": "h = \\dfrac{g_0\\left(1 + UV\\right)}{1 + g_0^2UV}",
+              "description": "Hyperbolic tangent of the scalar field, $h = \\tanh(\\kappa\\Phi/\\sqrt{6})$, a pure number"
+            }
+          ],
+          "convention": "We use the null coordinates $U$ and $V$, pure numbers, with $U = \\tan\\left(ct/2L - \\psi/2\\right)$ and $V = \\tan\\left(ct/2L + \\psi/2\\right)$ for the global $t$ and $\\psi$, and the angles $\\theta$ and $\\phi$ [kumar2016probing]. In the geodesic equations a dot is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = \\dfrac{L^2\\left(1 - h^2\\right)}{\\left(1 + UV\\right)^2}\\left(-4\\,dU\\,dV + \\left(V - U\\right)^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "U",
+                "V"
+              ],
+              "value": "-\\dfrac{2L^2\\left(1 - h^2\\right)}{\\left(1 + UV\\right)^2}"
+            },
+            {
+              "indices": [
+                "V",
+                "U"
+              ],
+              "value": "-\\dfrac{2L^2\\left(1 - h^2\\right)}{\\left(1 + UV\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{L^2\\left(1 - h^2\\right)\\left(V - U\\right)^2}{\\left(1 + UV\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{L^2\\left(1 - h^2\\right)\\left(V - U\\right)^2\\sin^2\\theta}{\\left(1 + UV\\right)^2}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6}{L^2}\\left(\\dfrac{h^2\\left(1 - g_0\\,h\\right)\\left(1 - h/g_0\\right)}{\\left(1 - h^2\\right)^3} - \\dfrac{2\\left(1 + h^2\\right)}{1 - h^2}\\right)",
+          "kretschmann": "K = \\dfrac{12}{L^4}\\left(\\left(\\dfrac{2h^2\\left(1 - g_0\\,h\\right)\\left(1 - h/g_0\\right)}{\\left(1 - h^2\\right)^3} - \\dfrac{1 + h^2}{1 - h^2}\\right)^2 + \\left(\\dfrac{h^2\\left(1 - g_0\\,h\\right)\\left(1 - h/g_0\\right)}{\\left(1 - h^2\\right)^3} + \\dfrac{1 + h^2}{1 - h^2}\\right)^2\\right)"
+        },
+        {
+          "id": "half_space",
+          "name": "Half Space",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "\\zeta"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "\\zeta \\in (0, \\infty)",
+            "a > b > 0",
+            "c^2t^2 < (\\zeta + a - b)^2 + x^2 + y^2 + 2b(a - b)",
+            "\\zeta = 0 \\;\\text{(the boundary)}",
+            "c^2t^2 = (\\zeta + a - b)^2 + x^2 + y^2 + 2b(a - b) \\;\\text{(the crunch for } t > 0 \\text{, the big bang for } t < 0\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "a",
+              "description": "Length, with $a = b\\cosh z_0$ for Kumar and Vaganov's constant $z_0 > 0$"
+            },
+            {
+              "symbol": "b",
+              "description": "Length, fixed up to a common rescaling of the four coordinates and $a$"
+            },
+            {
+              "symbol": "L",
+              "description": "Anti-de Sitter radius, a length"
+            },
+            {
+              "symbol": "h = \\dfrac{2b\\zeta}{\\left(\\zeta + a\\right)^2 - b^2 + x^2 + y^2 - c^2t^2}",
+              "description": "Hyperbolic tangent of the scalar field, $h = \\tanh(\\kappa\\Phi/\\sqrt{6})$, a pure number"
+            }
+          ],
+          "convention": "We use the half space coordinates $(t, x, y, \\zeta)$ of anti-de Sitter space, with $t$ having dimensions of time and $x$, $y$, and $\\zeta$ lengths, in which de Haro, Papadimitriou, and Petkou found the instanton [deharo2007]. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{L^2\\left(1 - h^2\\right)}{\\zeta^2}\\left(-c^2dt^2 + dx^2 + dy^2 + d\\zeta^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{L^2\\left(1 - h^2\\right)}{\\zeta^2}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{L^2\\left(1 - h^2\\right)}{\\zeta^2}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{L^2\\left(1 - h^2\\right)}{\\zeta^2}"
+            },
+            {
+              "indices": [
+                "\\zeta",
+                "\\zeta"
+              ],
+              "value": "\\dfrac{L^2\\left(1 - h^2\\right)}{\\zeta^2}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6}{L^2}\\left(\\dfrac{h^2\\left(1 - 2ah/b + h^2\\right)}{\\left(1 - h^2\\right)^3} - \\dfrac{2\\left(1 + h^2\\right)}{1 - h^2}\\right)",
+          "kretschmann": "K = \\dfrac{12}{L^4}\\left(\\left(\\dfrac{2h^2\\left(1 - 2ah/b + h^2\\right)}{\\left(1 - h^2\\right)^3} - \\dfrac{1 + h^2}{1 - h^2}\\right)^2 + \\left(\\dfrac{h^2\\left(1 - 2ah/b + h^2\\right)}{\\left(1 - h^2\\right)^3} + \\dfrac{1 + h^2}{1 - h^2}\\right)^2\\right)"
+        },
+        {
+          "id": "instanton",
+          "name": "Instanton",
+          "coordinates": [
+            "z",
+            "\\psi",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "z \\in (0, \\infty)",
+            "\\psi \\in [0, \\pi]",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "z_0 \\in (0, \\infty)",
+            "z = 0 \\;\\text{(the boundary)}",
+            "z \\to \\infty \\;\\text{(the centre)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "z_0",
+              "description": "Constant of the solution, a pure number. As $z_0 \\to \\infty$ the field vanishes and the metric is that of anti-de Sitter space"
+            },
+            {
+              "symbol": "L",
+              "description": "Anti-de Sitter radius, a length"
+            },
+            {
+              "symbol": "A = \\coth z",
+              "description": "A pure number. The scalar field is $\\kappa\\Phi = \\sqrt{6}\\,\\mathrm{artanh}\\left(\\sinh z/\\sinh(z + z_0)\\right)$"
+            },
+            {
+              "symbol": "B = \\coth\\left(z + z_0\\right)",
+              "description": "A pure number, $A$ at $z + z_0$"
+            }
+          ],
+          "convention": "We use the coordinate $z$ and the angles $\\psi$, $\\theta$, and $\\phi$ on the 3-spheres about the centre, all pure numbers [kumar2016probing]. The instanton is Riemannian, of signature $(+,+,+,+)$, and a dot in the geodesic equations is a derivative with respect to arc length.",
+          "line_element": "ds^2 = L^2\\left(A^2 - B^2\\right)\\left(dz^2 + d\\psi^2 + \\sin^2\\psi\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "L^2\\left(A^2 - B^2\\right)"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "L^2\\left(A^2 - B^2\\right)"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "L^2\\left(A^2 - B^2\\right)\\sin^2\\psi"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "L^2\\left(A^2 - B^2\\right)\\sin^2\\psi\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6}{L^2\\left(A^2 - B^2\\right)}\\left(\\dfrac{\\left(A^2 - 1\\right)\\left(B^2 - 1\\right)}{\\left(A + B\\right)^2} - 2\\left(A^2 + B^2 - 2\\right)\\right)",
+          "kretschmann": "K = \\dfrac{12}{L^4\\left(A^2 - B^2\\right)^2}\\left(\\left(\\dfrac{2\\left(A^2 - 1\\right)\\left(B^2 - 1\\right)}{\\left(A + B\\right)^2} - \\left(A^2 + B^2 - 2\\right)\\right)^2 + \\left(\\dfrac{\\left(A^2 - 1\\right)\\left(B^2 - 1\\right)}{\\left(A + B\\right)^2} + A^2 + B^2 - 2\\right)^2\\right)"
+        }
+      ]
+    },
+    {
       "id": "ads_dust_collapse",
       "name": "Dust Collapse to Black Holes in Anti-de Sitter Space",
       "short_name": "Anti-de Sitter Dust Collapse",
@@ -1934,6 +2557,11 @@
           "id": "israel_shell",
           "kind": "family",
           "text": "The collapse with the dust on one thin shell. Yoav Peleg and Alan Steif let a ring of dust fall in three dimensions, with and without a cosmological constant [peleg1995]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "The collapse of an open universe filled by a scalar field, in which the singularity reaches the boundary of anti-de Sitter space [hertog2004crunch]."
         }
       ],
       "references": [
@@ -1957,7 +2585,8 @@
         "mena2010",
         "mann1997negative",
         "smith1998",
-        "lemos1999"
+        "lemos1999",
+        "hertog2004crunch"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ads_dust_collapse.json",
@@ -3988,6 +4617,11 @@
           "id": "chaplygin_gas",
           "kind": "family",
           "text": "A universe of the gas that Alexander Kamenshchik, Ugo Moschella, and Vincent Pasquier found on a wall in this black hole, where tension alone cannot support the wall [kamenshchik2000branes]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "A big crunch of four dimensions. As its scalar field grows without limit, the correlators of its dual theory come to resemble those of this black hole [kumar2016quasinormal]."
         }
       ],
       "references": [
@@ -4034,7 +4668,8 @@
         "banados1998",
         "emparan2000branes2",
         "gutowski2004",
-        "kamenshchik2000branes"
+        "kamenshchik2000branes",
+        "kumar2016quasinormal"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/btz.json",
@@ -4332,6 +4967,11 @@
           "id": "swirling_universe_black_hole",
           "kind": "family",
           "text": "Schwarzschild's black hole in a swirling universe. Adolfo Cisterna, Keanu Müller, Konstantinos Pallikaris, and Adriano Viganò set a wormhole of this class in the same rotating background in 2023 [cisterna2023]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "A big crunch in anti-de Sitter space. Rescaled, its scalar field has the coupling $1/6$ and a quartic potential, and its metric is that of anti-de Sitter space [deharo2007]."
         }
       ],
       "references": [
@@ -4348,7 +4988,8 @@
         "butcher2015",
         "willenborg2018",
         "cisterna2023",
-        "vidal2026"
+        "vidal2026",
+        "deharo2007"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/conformal_scalar_wormholes.json",
@@ -20555,6 +21196,11 @@
           "id": "hawking_turok_instanton",
           "kind": "generalisation",
           "text": "Coleman and De Luccia's bounce with the field at its regular pole set anywhere. The field then runs off to infinity at the other pole, and the open universe needs no false vacuum [hawking1998open]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "Hertog and Horowitz's collapse in anti-de Sitter space, the continuation of a bounce whose field tends to a maximum of its potential far away. The crunch reaches the boundary in a finite time [hertog2004crunch]."
         }
       ],
       "references": [
@@ -20584,7 +21230,8 @@
         "giddings1988",
         "coleman1988",
         "brout1979causal",
-        "hawking1998open"
+        "hawking1998open",
+        "hertog2004crunch"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/coleman_de_luccia.json",
@@ -33633,6 +34280,11 @@
           "id": "chaplygin_gas",
           "kind": "special_case",
           "text": "Friedmann's universe filled with one gas whose pressure is minus a constant over its density, so that it passes from the expansion of dust to that of a cosmological constant [kamenshchik2001alternative]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "composite",
+          "text": "Anti-de Sitter space far away, and inside a light cone an open Friedmann universe that collapses with a rolling scalar field [hertog2004crunch]."
         }
       ],
       "references": [
@@ -33724,7 +34376,8 @@
         "krasnikov1998wec",
         "hawking1998open",
         "deffayet2001cosmology",
-        "kamenshchik2001alternative"
+        "kamenshchik2001alternative",
+        "hertog2004crunch"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/frw.json",
@@ -40205,6 +40858,11 @@
           "id": "elliptic_de_sitter",
           "kind": "family",
           "text": "Kirklin, Turok, and Wiseman found the instanton to be conformal to a regular space with the topology of $RP^4$, the 4-sphere with antipodal points identified, with its singularity on a noncontractible $RP^3$ [kirklin2001]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "An instanton of gravity and a scalar field that is regular everywhere, in anti-de Sitter space. The open universe inside its light cone collapses [hertog2004crunch]."
         }
       ],
       "references": [
@@ -40229,7 +40887,8 @@
         "gratton1999",
         "gratton2000observational",
         "vilenkin1999debate",
-        "chudaykin2026"
+        "chudaykin2026",
+        "hertog2004crunch"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/hawking_turok_instanton.json",
@@ -41912,6 +42571,11 @@
           "id": "heterotic_m_theory_wall",
           "kind": "family",
           "text": "A wall of five dimensional gauged supergravity from M-theory, with the volume of a Calabi-Yau space as its scalar, falling toward one of the two walls that end the fifth dimension [lukas1999universe]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "A wall of scalar field in four dimensions whose slices are de Sitter spaces. Behind their horizon an open universe collapses [kumar2016probing]."
         }
       ],
       "references": [
@@ -41931,7 +42595,8 @@
         "gubser2000",
         "myers2010seeing",
         "deddo2024",
-        "lukas1999universe"
+        "lukas1999universe",
+        "kumar2016probing"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/holographic_rg_flow.json",
@@ -59081,6 +59746,11 @@
           "id": "conformal_scalar_wormholes",
           "kind": "family",
           "text": "Wormholes of four dimensions held open by a conformally coupled scalar field, with no cosmological constant [barcelo1999]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "A big crunch of four dimensions whose scalar field is conformally coupled once the metric is rescaled, as this black hole's is in three [papadimitriou2007]."
         }
       ],
       "references": [
@@ -59097,7 +59767,8 @@
         "gegenberg2003",
         "cardenas2014",
         "aviles2018",
-        "barcelo1999"
+        "barcelo1999",
+        "papadimitriou2007"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/dressed_btz.json",
@@ -80340,6 +81011,11 @@
           "id": "brane_black_holes",
           "kind": "family",
           "text": "A slice through the equator of this black hole is the metric induced on a wall in the C-metric of anti-de Sitter space, where its mass is negative [emparan2000branes2]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "A collapse in anti-de Sitter space with no horizon around it. Its singularity reaches the boundary at the global time $\\pi L/2c$ [hertog2004crunch]."
         }
       ],
       "references": [
@@ -80381,7 +81057,8 @@
         "aman2008",
         "cai2002constant",
         "behrndt1999",
-        "emparan2000branes2"
+        "emparan2000branes2",
+        "hertog2004crunch"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild_ads.json",
@@ -92446,6 +93123,11 @@
           "id": "stu_black_holes",
           "kind": "family",
           "text": "Black holes of anti-de Sitter space in five dimensions with three charges, whose horizons are 3-spheres, flat, or hyperbolic as $k$ is $1$, $0$, or $-1$ [behrndt1999]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "A big crunch with the scalar field and the potential that Martínez, Troncoso, and Zanelli gave a hyperbolic hole in 2004 [martinez2004, kumar2016probing]."
         }
       ],
       "references": [
@@ -92486,7 +93168,9 @@
         "cai1999",
         "cai1998",
         "holst1997",
-        "behrndt1999"
+        "behrndt1999",
+        "martinez2004",
+        "kumar2016probing"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/topological_black_hole.json",
