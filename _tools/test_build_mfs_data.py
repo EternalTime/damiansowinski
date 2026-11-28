@@ -5852,6 +5852,9 @@ class Slices(unittest.TestCase):
         if key == "holographic_rg_flow/bfs_u/tu":
             # The coordinate u = 1 - e^{-2r/L} of the circles the embedding reaches in the proper distance r, at L = 1.
             return (lambda X: 0.0), [-math.expm1(-2 * r) for r in self.reach(surface)]
+        if key == "klebanov_strassler/klebanov_tseytlin_u/tu":
+            # The coordinate u = (3/5) ln^{5/3}(r/r_s) of the circles the embedding reaches in r, at L = r_s = 1.
+            return (lambda X: 0.0), [0.6 * math.log(r) ** (5 / 3) for r in self.reach(surface)]
         if key == "randall_sundrum/poincare/tz":
             # One side, from the wall at z = 1/k to z = e^{ky}/k of the farthest circle.
             return (lambda X: 0.0), [1.0, math.exp(self.reach(surface)[1])]

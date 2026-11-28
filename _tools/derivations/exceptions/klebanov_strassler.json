@@ -1,0 +1,32 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The singular throat is another spacetime than the smooth throat that these drawings show.",
+      "drawings": {
+        "klebanov_strassler/deformed/through": [
+          "singular"
+        ],
+        "conformal klebanov_strassler/deformed": [
+          "singular"
+        ]
+      }
+    },
+    {
+      "reason": "The smooth throat is another spacetime than the singular throat that these drawings show.",
+      "drawings": {
+        "klebanov_strassler/klebanov_tseytlin/radial": [
+          "three_sphere",
+          "two_sphere"
+        ],
+        "klebanov_strassler/klebanov_tseytlin_u/tu": [
+          "three_sphere",
+          "two_sphere"
+        ],
+        "conformal klebanov_strassler/klebanov_tseytlin": [
+          "three_sphere",
+          "two_sphere"
+        ]
+      }
+    }
+  ]
+}
