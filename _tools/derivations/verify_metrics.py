@@ -5634,5 +5634,10 @@ HELD.update(_ads_big_crunch.HELD)
 RATES.update(_ads_big_crunch.RATES)
 SYSTEM_BUDGET_SECONDS.update(_ads_big_crunch.BUDGETS)
 
+import klebanov_strassler as _klebanov_strassler
+DIMENSIONS.update(_klebanov_strassler.DIMENSIONS)
+HELD.update(_klebanov_strassler.HELD)
+RATES.update(_klebanov_strassler.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
