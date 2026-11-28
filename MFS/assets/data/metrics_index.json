@@ -99,7 +99,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "3d6463414283f994",
+    "version": "8843a3478d42bb8f",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -299,7 +299,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "d1cb6efc8c3ed288",
+    "version": "ae61a51521080883",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -730,7 +730,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "6d329a9cd4f5235f",
+    "version": "b61a99f4c251f81c",
     "diagrams": "e06db6cd616f0ae4",
     "conformal": "3b2693a7a9691132",
     "embedding": "7d07c7f54d0959fc",
@@ -1401,7 +1401,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "e20e471e19a2da3a",
+    "version": "ae5b70c54b00a1d3",
     "diagrams": "bdaefdbb18d751c9",
     "conformal": "b92adf8ac5f81806",
     "embedding": "eabc5caf8eb84bcd",
@@ -3179,6 +3179,55 @@
     "curvature": "c69ba0965ba4f95e"
   },
   {
+    "id": "gutowski_reall",
+    "name": "Gutowski-Reall",
+    "tags": [
+      "black hole",
+      "charged black hole",
+      "rotating",
+      "rotating black hole",
+      "stationary",
+      "extremal",
+      "supersymmetric",
+      "supergravity",
+      "string theory",
+      "five-dimensional",
+      "higher dimensions",
+      "anti-de Sitter",
+      "negative cosmological constant",
+      "cosmological constant",
+      "AdS/CFT",
+      "holography",
+      "electric charge",
+      "angular momentum",
+      "mass",
+      "frame dragging",
+      "ergoregion",
+      "horizon",
+      "event horizon",
+      "Killing horizon",
+      "horizon topology",
+      "curvature singularity",
+      "closed timelike curves",
+      "causal structure",
+      "near-horizon limit",
+      "Hopf fibration",
+      "Kähler",
+      "black hole entropy",
+      "black hole thermodynamics",
+      "black hole uniqueness",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "77be536dc26ca856",
+    "diagrams": "5e17bbc76a59da32",
+    "conformal": "964dbe697f846950",
+    "embedding": "664b454c1108d1e2",
+    "curvature": "eb6607974dcc80f0"
+  },
+  {
     "id": "hartle_thorne",
     "name": "Hartle-Thorne",
     "tags": [
@@ -4221,7 +4270,7 @@
       "idealized model",
       "Einstein space"
     ],
-    "version": "2dde458c443d8a3a",
+    "version": "db6ac61ee34c2bc1",
     "diagrams": "eb02ad0dffd9be82",
     "conformal": "66b0f084486a21ae",
     "embedding": "f1315ee1ffa48ebb"
@@ -5648,7 +5697,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "1ad6a04d87e03fd6",
+    "version": "598520159d4d5559",
     "diagrams": "fbe2465fce912260",
     "conformal": "42cc22e76d6903e7",
     "embedding": "b633d0ecea5ae29e",
@@ -5799,7 +5848,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "dd67b7896980a6b3",
+    "version": "3ca4823ad113790a",
     "diagrams": "762c153757fcd27b",
     "conformal": "ad18bb59a6c85dec",
     "embedding": "7667dd747e7d1a4d",
@@ -6578,7 +6627,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "75721ce4dd61b598",
+    "version": "f8e06739ecc3b0ef",
     "diagrams": "84d8aa4c800066d0",
     "conformal": "3d5ddd92f7851875",
     "embedding": "b5e538549e42926e"
@@ -7527,7 +7576,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "46b0f7e7e2ff8c01",
+    "version": "27200dcbdc58e9e1",
     "diagrams": "d1309cfdf25404cb",
     "conformal": "62e456dd903bca12",
     "embedding": "4810c28815ff0761",
@@ -7815,7 +7864,7 @@
       "idealized model",
       "dyon"
     ],
-    "version": "b24e99b37dae2d8d",
+    "version": "337bc730ed94b408",
     "diagrams": "3ed264d5e1cddbce",
     "conformal": "0d346a206bbd9515",
     "embedding": "1154c266ff9d9f93"
@@ -7857,7 +7906,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "5c603bf77d1ed9f2",
+    "version": "3a2ec72620058854",
     "diagrams": "e574af654990108c",
     "conformal": "5eac0de61d9d83c8",
     "embedding": "7006f557a81541c6",

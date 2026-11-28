@@ -1,5 +1,5 @@
 {
-  "version": "f16bc3ce81ec6eaf",
+  "version": "1a29bfadc2f01c41",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -52253,6 +52253,305 @@
         "eprint": "2507.07193",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1088/1475-7516/2025/11/018"
+      }
+    },
+    "gauntlett2003gauged": {
+      "type": "article",
+      "fields": {
+        "title": "Supersymmetric solutions of minimal gauged supergravity in five dimensions",
+        "author": "Gauntlett, Jerome P. and Gutowski, Jan B.",
+        "journal": "Physical Review D",
+        "volume": "68",
+        "number": "10",
+        "pages": "105009",
+        "year": "2003",
+        "doi": "10.1103/PhysRevD.68.105009",
+        "eprint": "hep-th/0304064",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.68.105009"
+      }
+    },
+    "gutowski2004general": {
+      "type": "article",
+      "fields": {
+        "title": "General supersymmetric {AdS}$_5$ black holes",
+        "author": "Gutowski, Jan B. and Reall, Harvey S.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "04",
+        "pages": "048",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/04/048",
+        "eprint": "hep-th/0401129",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/04/048"
+      }
+    },
+    "gauntlett2004deformation": {
+      "type": "article",
+      "fields": {
+        "title": "A deformation of {AdS}$_5 \\times S^5$",
+        "author": "Gauntlett, Jerome P. and Gutowski, Jan B. and Suryanarayana, Nemani V.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "21",
+        "number": "22",
+        "pages": "5021--5034",
+        "year": "2004",
+        "doi": "10.1088/0264-9381/21/22/001",
+        "eprint": "hep-th/0406188",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/21/22/001"
+      }
+    },
+    "cvetic2004charged": {
+      "type": "article",
+      "fields": {
+        "title": "Charged {Kerr-de Sitter} black holes in five dimensions",
+        "author": "Cveti\\v{c}, M. and L\\\"u, H. and Pope, C. N.",
+        "journal": "Physics Letters B",
+        "volume": "598",
+        "number": "3-4",
+        "pages": "273--278",
+        "year": "2004",
+        "doi": "10.1016/j.physletb.2004.08.011",
+        "eprint": "hep-th/0406196",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2004.08.011"
+      }
+    },
+    "chong2005": {
+      "type": "article",
+      "fields": {
+        "title": "General Nonextremal Rotating Black Holes in Minimal Five-Dimensional Gauged Supergravity",
+        "author": "Chong, Z.-W. and Cveti\\v{c}, M. and L\\\"u, H. and Pope, C. N.",
+        "journal": "Physical Review Letters",
+        "volume": "95",
+        "number": "16",
+        "pages": "161301",
+        "year": "2005",
+        "doi": "10.1103/PhysRevLett.95.161301",
+        "eprint": "hep-th/0506029",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.95.161301"
+      }
+    },
+    "kunduri2006": {
+      "type": "article",
+      "fields": {
+        "title": "Supersymmetric multi-charge {AdS}$_5$ black holes",
+        "author": "Kunduri, Hari K. and Lucietti, James and Reall, Harvey S.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2006",
+        "number": "04",
+        "pages": "036",
+        "year": "2006",
+        "doi": "10.1088/1126-6708/2006/04/036",
+        "eprint": "hep-th/0601156",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2006/04/036"
+      }
+    },
+    "davis2005": {
+      "type": "article",
+      "fields": {
+        "title": "Special symmetries of the charged {Kerr-AdS} black hole of $D=5$ minimal gauged supergravity",
+        "author": "Davis, Paul and Kunduri, Hari K. and Lucietti, James",
+        "journal": "Physics Letters B",
+        "volume": "628",
+        "number": "3-4",
+        "pages": "275--280",
+        "year": "2005",
+        "doi": "10.1016/j.physletb.2005.09.062",
+        "eprint": "hep-th/0508169",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2005.09.062"
+      }
+    },
+    "kunduri2007": {
+      "type": "article",
+      "fields": {
+        "title": "Do supersymmetric anti-de {Sitter} black rings exist?",
+        "author": "Kunduri, Hari K. and Lucietti, James and Reall, Harvey S.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2007",
+        "number": "02",
+        "pages": "026",
+        "year": "2007",
+        "doi": "10.1088/1126-6708/2007/02/026",
+        "eprint": "hep-th/0611351",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2007/02/026"
+      }
+    },
+    "grover2014": {
+      "type": "article",
+      "fields": {
+        "title": "Non-existence of supersymmetric {AdS}$_5$ black rings",
+        "author": "Grover, J. and Gutowski, J. and Sabra, W. A.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2014",
+        "number": "11",
+        "pages": "027",
+        "year": "2014",
+        "doi": "10.1007/JHEP11(2014)027",
+        "eprint": "1306.0017",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP11(2014)027"
+      }
+    },
+    "drawer2020": {
+      "type": "article",
+      "fields": {
+        "title": "Geodesic motion around a supersymmetric {AdS}$_5$ black hole",
+        "author": "Drawer, Jens-Christian and Grunau, Saskia",
+        "journal": "The European Physical Journal C",
+        "volume": "80",
+        "number": "6",
+        "pages": "536",
+        "year": "2020",
+        "doi": "10.1140/epjc/s10052-020-8101-9",
+        "eprint": "2002.05481",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1140/epjc/s10052-020-8101-9"
+      }
+    },
+    "lucietti2021": {
+      "type": "article",
+      "fields": {
+        "title": "Uniqueness of supersymmetric {AdS}$_5$ black holes with $SU(2)$ symmetry",
+        "author": "Lucietti, James and Ovchinnikov, Sergei G.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "38",
+        "number": "19",
+        "pages": "195019",
+        "year": "2021",
+        "doi": "10.1088/1361-6382/ac13b7",
+        "eprint": "2105.08542",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/ac13b7"
+      }
+    },
+    "kinney2007": {
+      "type": "article",
+      "fields": {
+        "title": "An Index for 4 Dimensional Super Conformal Theories",
+        "author": "Kinney, Justin and Maldacena, Juan and Minwalla, Shiraz and Raju, Suvrat",
+        "journal": "Communications in Mathematical Physics",
+        "volume": "275",
+        "number": "1",
+        "pages": "209--254",
+        "year": "2007",
+        "doi": "10.1007/s00220-007-0258-7",
+        "eprint": "hep-th/0510251",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s00220-007-0258-7"
+      }
+    },
+    "hosseini2017": {
+      "type": "article",
+      "fields": {
+        "title": "An extremization principle for the entropy of rotating {BPS} black holes in {AdS}$_5$",
+        "author": "Hosseini, Seyed Morteza and Hristov, Kiril and Zaffaroni, Alberto",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2017",
+        "number": "7",
+        "pages": "106",
+        "year": "2017",
+        "doi": "10.1007/JHEP07(2017)106",
+        "eprint": "1705.05383",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP07(2017)106"
+      }
+    },
+    "cabobizet2019": {
+      "type": "article",
+      "fields": {
+        "title": "Microscopic origin of the {Bekenstein-Hawking} entropy of supersymmetric {AdS}$_5$ black holes",
+        "author": "Cabo-Bizet, Alejandro and Cassani, Davide and Martelli, Dario and Murthy, Sameer",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2019",
+        "number": "10",
+        "pages": "062",
+        "year": "2019",
+        "doi": "10.1007/JHEP10(2019)062",
+        "eprint": "1810.11442",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP10(2019)062"
+      }
+    },
+    "choi2026": {
+      "type": "article",
+      "fields": {
+        "title": "Large {AdS} black holes from {QFT}",
+        "author": "Choi, Sunjin and Kim, Joonho and Kim, Seok and Nahmgoong, June",
+        "journal": "Journal of the Korean Physical Society",
+        "volume": "89",
+        "number": "7",
+        "pages": "697--729",
+        "year": "2026",
+        "doi": "10.1007/s40042-026-01671-z",
+        "eprint": "1810.12067",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s40042-026-01671-z"
+      }
+    },
+    "benini2020": {
+      "type": "article",
+      "fields": {
+        "title": "Black Holes in 4D $\\mathcal{N}=4$ Super-{Yang-Mills} Field Theory",
+        "author": "Benini, Francesco and Milan, Elisa",
+        "journal": "Physical Review X",
+        "volume": "10",
+        "number": "2",
+        "pages": "021037",
+        "year": "2020",
+        "doi": "10.1103/PhysRevX.10.021037",
+        "eprint": "1812.09613",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevX.10.021037"
+      }
+    },
+    "boruch2025": {
+      "type": "article",
+      "fields": {
+        "title": "{BPS} and near-{BPS} black holes in {AdS}$_5$ and their spectrum in $\\mathcal{N}=4$ {SYM}",
+        "author": "Boruch, J. and Heydeman, M. and Iliesiu, L. V. and Turiaci, G. J.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2025",
+        "number": "7",
+        "pages": "220",
+        "year": "2025",
+        "doi": "10.1007/JHEP07(2025)220",
+        "eprint": "2203.01331",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP07(2025)220"
+      }
+    },
+    "deddo2025": {
+      "type": "article",
+      "fields": {
+        "title": "The superconformal index and black hole instabilities",
+        "author": "Deddo, Evan and Pando Zayas, Leopoldo A. and Zhou, Wenjie",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2025",
+        "number": "5",
+        "pages": "170",
+        "year": "2025",
+        "doi": "10.1007/JHEP05(2025)170",
+        "eprint": "2502.01614",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP05(2025)170"
+      }
+    },
+    "mondal2025": {
+      "type": "misc",
+      "fields": {
+        "title": "Super-Giants in {Gutowski-Reall} Black Hole",
+        "author": "Mondal, Nayan and Suryanarayana, Nemani V.",
+        "year": "2025",
+        "eprint": "2512.22649",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2512.22649"
       }
     }
   }

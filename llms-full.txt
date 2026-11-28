@@ -1489,6 +1489,21 @@ Exact vacuum solutions made by the inverse scattering method of Vladimir Belinsk
 - chart Pole Coordinates: coordinates $(\tau, \xi, x, y)$, $$ds^2 = \dfrac{w^2N}{\sqrt{\sinh\tau\cosh\xi}}\left(-d\tau^2 + d\xi^2\right) + \dfrac{\sinh\tau\cosh\xi}{N}\left(\left(N + 2 + 2\cosh\beta\cosh\tau\right)dx^2 - 4\sinh\beta\sinh\xi\,dx\,dy + \left(N + 2 - 2\cosh\beta\cosh\tau\right)dy^2\right)$$
 - chart Belinski and Zakharov's Chart: coordinates $(t, z, x, y)$, $$ds^2 = f\left(-c^2dt^2 + dz^2\right) + \dfrac{ct}{w}\left(e^{P}\left(dx + Q\,dy\right)^2 + e^{-P}dy^2\right)$$
 
+### Gutowski-Reall Black Hole
+
+The supersymmetric black hole of anti-de Sitter space in five dimensions that Jan B. Gutowski and Harvey S. Reall found in 2004, a charged hole with a regular horizon. It spins equally in two planes, its angular momentum cannot vanish, and its horizon turns at the speed of light relative to infinity.
+
+- id: `gutowski_reall`
+- tags: black hole, charged black hole, rotating, rotating black hole, stationary, extremal, supersymmetric, supergravity, string theory, five-dimensional, higher dimensions, anti-de Sitter, negative cosmological constant, cosmological constant, AdS/CFT, holography, electric charge, angular momentum, mass, frame dragging, ergoregion, horizon, event horizon, Killing horizon, horizon topology, curvature singularity, closed timelike curves, causal structure, near-horizon limit, Hopf fibration, Kähler, black hole entropy, black hole thermodynamics, black hole uniqueness, exact solution, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/gutowski_reall.json
+- chart Static at Infinity: coordinates $(t, R, \theta, \phi, \psi)$, $$ds^2 = -\dfrac{U}{\Lambda}c^2dt^2 + \dfrac{dR^2}{U} + \dfrac{R^2}{4}\left(d\theta^2 + \sin^2\theta\,d\psi^2 + \Lambda\left(d\phi + \cos\theta\,d\psi - \Omega\,c\,dt\right)^2\right)$$
+- chart Corotating: coordinates $(t, R, \theta, \phi, \psi)$, $$ds^2 = -f^2c^2dt^2 - 2f^2\Psi\,c\,dt\,\left(d\phi + \cos\theta\,d\psi\right) + \dfrac{dR^2}{U} + \dfrac{R^2}{4}\left(d\theta^2 + \sin^2\theta\,d\psi^2 + \Lambda\left(d\phi + \cos\theta\,d\psi\right)^2\right)$$
+- chart Corotating, Kähler Base: coordinates $(t, r, \theta, \phi, \psi)$, $$ds^2 = -f^2\left(c\,dt + \Psi\left(d\phi + \cos\theta\,d\psi\right)\right)^2 + \dfrac{1}{f}\left(\dfrac{dr^2}{V} + \dfrac{r^2}{4}\left(d\theta^2 + \sin^2\theta\,d\psi^2 + V\left(d\phi + \cos\theta\,d\psi\right)^2\right)\right)$$
+- chart Ingoing: coordinates $(u, R, \theta, \tilde\phi, \psi)$, $$ds^2 = -f^2c^2du^2 + \dfrac{2}{\sqrt{\Lambda}}c\,du\,dR - 2f^2\Psi\,c\,du\,\left(d\tilde\phi + \cos\theta\,d\psi\right) + \dfrac{R^2}{4}\left(d\theta^2 + \sin^2\theta\,d\psi^2 + \Lambda\left(d\tilde\phi + \cos\theta\,d\psi\right)^2\right)$$
+- chart Near Horizon: coordinates $(u, r, \theta, \phi, \psi)$, $$ds^2 = -\Delta^2r^2c^2du^2 + 2c\,du\,dr + \dfrac{6\Delta\,r}{L\,k^2}c\,du\,\left(d\phi + \cos\theta\,d\psi\right) + \dfrac{1}{k^2}\left(d\theta^2 + \sin^2\theta\,d\psi^2 + \dfrac{\Delta^2}{k^2}\left(d\phi + \cos\theta\,d\psi\right)^2\right)$$
+- chart Infinite Hole, Nil Horizon: coordinates $(t, S, x, y, z)$, $$ds^2 = -\left(1 - \dfrac{1}{S^2}\right)^2\left(c^2dt^2 - \dfrac{4}{\sqrt{3}}\left(S^2 + 2 + \dfrac{3}{2\left(S^2 - 1\right)}\right)c\,dt\,\left(dz + \dfrac{\sqrt{3}}{2L}\left(y\,dx - x\,dy\right)\right)\right) + \dfrac{L^2dS^2}{\left(1 - S^{-2}\right)^2\left(S^2 + 2\right)} + S^2\left(dx^2 + dy^2\right) + \dfrac{4S^2 - 1}{3S^4}\left(dz + \dfrac{\sqrt{3}}{2L}\left(y\,dx - x\,dy\right)\right)^2$$
+
 ### Hartle-Thorne Slowly Rotating Star
 
 The gravitational field outside a slowly rotating star, through second order in its spin: Schwarzschild's exterior, the dragging of inertial frames, and a quadrupole moment set by the star's interior. Far from the star it is the field of Lense and Thirring, whose frame dragging Gravity Probe B measured around the Earth.
