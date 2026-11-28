@@ -253,6 +253,11 @@
       "id": "brane_black_holes",
       "kind": "family",
       "text": "With a tidal charge from a fifth dimension in place of the electric charge, this metric solves the equations induced on a wall with three dimensions of space, and with a negative tidal charge it has one horizon, outside Schwarzschild's [dadhich2000]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "family",
+      "text": "A hole with no charge and the same chain of regions in its extension. Alfio Bonanno and Martin Reuter compared its critical mass, where the two horizons merge, with the extreme charged hole [bonanno2000]."
     }
   ],
   "references": [
@@ -314,7 +319,8 @@
     "schein1996",
     "gauntlett1999",
     "horowitz1997naked",
-    "dadhich2000"
+    "dadhich2000",
+    "bonanno2000"
   ],
   "coordinates": [
     {

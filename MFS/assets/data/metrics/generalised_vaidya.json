@@ -77,6 +77,11 @@
       "id": "ads_vaidya",
       "kind": "family",
       "text": "Vaidya's ingoing light in anti-de Sitter space. In four dimensions it is the case $m = m(v) + \\Lambda r^3/6$ with $\\Lambda < 0$ [wang1999generalized]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "special_case",
+      "text": "The case $m = Mr^3/(r^3 + \\tilde\\omega\\ell_P^2(r + \\gamma M))$, with $\\ell_P$ the Planck length and $\\tilde\\omega$ and $\\gamma$ numbers. Alfio Bonanno and Martin Reuter reached it by letting Newton's constant run with distance, and let $M$ fall with null time in 2006 [bonanno2000, bonanno2006]."
     }
   ],
   "references": [
@@ -96,7 +101,9 @@
     "vertogradov2025horizon",
     "chakrabarti2026limitations",
     "vertogradov2026shadow",
-    "hayward2006"
+    "hayward2006",
+    "bonanno2000",
+    "bonanno2006"
   ],
   "coordinates": [
     {

@@ -574,6 +574,11 @@
       "id": "naked_black_holes",
       "kind": "generalisation",
       "text": "Charged black holes with a dilaton, which with no charge are Schwarzschild's. Close to extremality their curvature grows under a radial boost, and a body falling in is crushed sideways outside the horizon [horowitz1997naked]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "generalisation",
+      "text": "Schwarzschild's hole with a Newton's constant that weakens close to the centre, by a term with a number $\\tilde\\omega$. At $\\tilde\\omega = 0$ the metric is Schwarzschild's [bonanno2000]."
     }
   ],
   "references": [
@@ -728,7 +733,8 @@
     "chan1995",
     "clement2004",
     "kallosh1995white",
-    "horowitz1997naked"
+    "horowitz1997naked",
+    "bonanno2000"
   ],
   "coordinates": [
     {

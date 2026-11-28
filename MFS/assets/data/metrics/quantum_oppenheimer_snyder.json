@@ -76,6 +76,11 @@
       "id": "ads_dust_collapse",
       "kind": "family",
       "text": "The classical collapse in anti-de Sitter space, in three dimensions and in four. Zijian Shi and Xiangdong Zhang gave the disc of three dimensions the modified Friedmann equation of loop quantum cosmology in 2026, and found a hole joined through a transition region to a white hole [shi2026]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "family",
+      "text": "A hole corrected by the running of Newton's constant in asymptotic safety. Its two horizons merge at a critical mass of a few Planck masses [bonanno2000]."
     }
   ],
   "references": [
@@ -89,7 +94,8 @@
     "bonanno2024",
     "hayward2006",
     "ashtekar2006improved",
-    "shi2026"
+    "shi2026",
+    "bonanno2000"
   ],
   "coordinates": [
     {

@@ -97,6 +97,11 @@
       "id": "limiting_curvature",
       "kind": "family",
       "text": "Universes in a theory of gravity whose curvature has an upper limit, where a collapse turns into de Sitter space as the centre of Bardeen's black hole is de Sitter's [brandenberger1993]. The bound comes from the action of gravity with ordinary matter as the source, and Frolov, Markov, and Mukhanov put a de Sitter core inside a black hole on the same hypothesis in 1989 [brandenberger1993, frolov1989]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "family",
+      "text": "A regular black hole from a Newton's constant that runs with distance. It shares Bardeen's two horizons and de Sitter core [bonanno2000]."
     }
   ],
   "references": [
@@ -127,7 +132,8 @@
     "kelly2020",
     "bueno2025regular",
     "simpson2022eye",
-    "brandenberger1993"
+    "brandenberger1993",
+    "bonanno2000"
   ],
   "coordinates": [
     {

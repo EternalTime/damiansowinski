@@ -170,6 +170,11 @@
       "id": "generalised_vaidya",
       "kind": "generalisation",
       "text": "Vaidya's metric with the mass inside each sphere depending on the radius too, so that a fluid with density and pressure streams in beside the null dust. Viqar Husain found the first of these in 1996, and Anzhong Wang and Yumei Wu showed that such solutions add [husain1996null, wang1999generalized]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "generalisation",
+      "text": "Vaidya's metric with a Newton's constant that weakens close to the centre, by a term with a number $\\tilde\\omega$. At $\\tilde\\omega = 0$ it is Vaidya's, and otherwise an evaporating hole keeps a cold remnant [bonanno2006]."
     }
   ],
   "references": [
@@ -215,7 +220,8 @@
     "nozawa2006",
     "wang2019critical",
     "husain1996null",
-    "wang1999generalized"
+    "wang1999generalized",
+    "bonanno2006"
   ],
   "coordinates": [
     {

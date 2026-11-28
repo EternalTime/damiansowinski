@@ -100,6 +100,11 @@
       "id": "ads_vaidya",
       "kind": "family",
       "text": "Vaidya's metric in three dimensions with a negative cosmological constant. Viqar Husain wrote it in 1994 to build Ori's model there, and concluded that \"mass inflation also occurs in three dimensions\" [husain1994]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "programme",
+      "text": "Schwarzschild's hole with a running Newton's constant, from the pair who damped mass inflation with it a year earlier [bonanno1999, bonanno2000]."
     }
   ],
   "references": [
@@ -127,7 +132,9 @@
     "delacruz1967",
     "husain2022",
     "hartnoll2021diving",
-    "husain1994"
+    "husain1994",
+    "bonanno1999",
+    "bonanno2000"
   ],
   "coordinates": [
     {

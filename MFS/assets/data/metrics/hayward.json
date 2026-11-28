@@ -115,6 +115,11 @@
       "id": "generalised_vaidya",
       "kind": "generalisation",
       "text": "Hayward's regular black hole with its mass function free to depend on null time and on the radius in any way. The hole that Hayward let form and evaporate in 2006 is one such spacetime [hayward2006, mkenyeleye2014]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "limit_source",
+      "text": "Schwarzschild's metric with a running Newton's constant and a parameter $\\gamma$ in its cutoff. As $\\gamma \\to \\infty$ at fixed $\\gamma\\tilde\\omega$ it becomes Hayward's, with $2\\ell^2 = \\gamma\\tilde\\omega\\ell_P^2$ [bonanno2000]."
     }
   ],
   "references": [
@@ -144,7 +149,8 @@
     "bueno2025regular",
     "simpson2022eye",
     "brandenberger1993",
-    "mkenyeleye2014"
+    "mkenyeleye2014",
+    "bonanno2000"
   ],
   "coordinates": [
     {

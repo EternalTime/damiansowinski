@@ -224,6 +224,11 @@
       "id": "chaplygin_gas",
       "kind": "generalisation",
       "text": "A universe of one gas whose density falls toward a constant as space expands. With $B = 0$ in its density $\\sqrt{A + B/a^6}$ it is de Sitter space [kamenshchik2001alternative]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "limit_source",
+      "text": "Schwarzschild's hole with a running Newton's constant, whose core is de Sitter's. As $m \\to \\infty$ the whole metric becomes de Sitter's static one [bonanno2000]."
     }
   ],
   "references": [
@@ -283,7 +288,8 @@
     "hawking1998open",
     "deffayet2001cosmology",
     "deffayet2002accelerated",
-    "kamenshchik2001alternative"
+    "kamenshchik2001alternative",
+    "bonanno2000"
   ],
   "coordinates": [
     {

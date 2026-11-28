@@ -276,6 +276,11 @@
       "id": "brane_black_holes",
       "kind": "family",
       "text": "The equator of this black hole is the geometry a spinning hole induces on a flat wall in the C-metric of anti-de Sitter space, and a small one has the same angular momentum on the wall as in four dimensions [emparan2000branes2]."
+    },
+    {
+      "id": "rg_improved_black_hole",
+      "kind": "generalisation",
+      "text": "Kerr's hole with a Newton's constant that weakens close to the centre, by a term with a number $\\tilde\\omega$. At $\\tilde\\omega = 0$ the metric is Kerr's [reuter2011]."
     }
   ],
   "references": [
@@ -357,7 +362,8 @@
     "xanthopoulos1986rotating",
     "bini2009",
     "bicak1993kerr",
-    "emparan2000branes2"
+    "emparan2000branes2",
+    "reuter2011"
   ],
   "coordinates": [
     {
