@@ -32548,5 +32548,8 @@ _gutowski_reall_drawings.register_conformal(sys.modules[__name__])
 import chaplygin_gas_drawings as _chaplygin_gas_drawings
 _chaplygin_gas_drawings.register_conformal(sys.modules[__name__])
 
+import rg_improved_black_hole_drawings as _rg_improved_black_hole_drawings
+_rg_improved_black_hole_drawings.register_conformal(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())

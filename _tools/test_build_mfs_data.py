@@ -3332,6 +3332,7 @@ class StacksAndMovies(unittest.TestCase):
               ("domain_wall", "moments"): "$kct$", ("kantowski_sachs", "dust"): "$\\eta$",
               ("dgp_wall", "moments"): "$ct/r_c$",
               **{("chaplygin_gas", member): "$ct/\\ell$" for member in ("flat", "recollapse", "bounce")},
+              ("rg_improved_black_hole", "evaporating"): "$v - r$",
               ("robinson_trautman", "fronts"): "$cu$", ("mcvittie", "flamm"): "$ct$",
               ("supertranslation_hair", "shells"): "$\\rho$",
               ("sultana_dyer", "paraboloid"): "$\\eta$",
@@ -5165,7 +5166,30 @@ class Slices(unittest.TestCase):
                 return (r + 10 / 7 * math.log(abs((r - 0.8) / (r + 0.8)))
                         - 15 / 14 * math.log(abs((r - 0.6) / (r + 0.6))))
             return (lambda X: sign * (rstar(X) - (X if finkelstein else 0))), list(self.reach(surface))
-        if key in ("hayward/evaporating/history", "mass_inflation/ingoing/tail"):
+        if key == "rg_improved_black_hole/eddington_finkelstein_ingoing/finkelstein":
+            # At m = 1, gamma = 9/2 and sigma = 7/20, 1/f = 1 + 2r^2/((r - 7/4)(r - 7/10)(r + 9/20)), and
+            # r_* = r + (175/66) ln|1 - 4r/7| - (56/69) ln|1 - 10r/7| + (81/506) ln(1 + 20r/9), which vanishes
+            # at r = 0. Static t = 0 is v = r_*, outside r_+ and inside r_-, drawn against v - r.
+            def rstar(r):
+                return (r + 175 / 66 * math.log(abs(1 - 4 * r / 7)) - 56 / 69 * math.log(abs(1 - 10 * r / 7))
+                        + 81 / 506 * math.log(1 + 20 * r / 9))
+            return (lambda X: rstar(X) - X), list(self.reach(surface))
+        if key == "rg_improved_black_hole/rotating_ingoing/finkelstein":
+            # At m = 1, a = 10/17 and sigma^2 = 18/289, on the axis, dr_*/dr = 1 + 2r^3/P with P = (r - 30/17)
+            # (r - 6/17)(r^2 + 2r/17 + 10/289), and r_* = r + Re sum_i c_i ln(1 - r/r_i), c_i = 2 r_i^3/P'(r_i),
+            # vanishes at r = 0. Static t = 0 is v = r_*, drawn against v - r.
+            roots = [30 / 17, 6 / 17, complex(-1, 3) / 17, complex(-1, -3) / 17]
+
+            def rstar(r):
+                total = r
+                for z in roots:
+                    slope = 1
+                    for w in roots:
+                        slope = slope * (z - w) if w != z else slope
+                    total += (2 * z ** 3 / slope * cmath.log(1 - r / z)).real
+                return total
+            return (lambda X: rstar(X) - X), list(self.reach(surface))
+        if key in ("hayward/evaporating/history", "mass_inflation/ingoing/tail", "rg_improved_black_hole/evaporating/history"):
             # A slice of constant v - r, level against v - r.
             return (lambda X: t), list(self.reach(surface))
         if key == "hiscock/ingoing/history":
@@ -6943,7 +6967,8 @@ class Slices(unittest.TestCase):
                         # outgoing chart's view, whose exterior is the one above the white hole.
                         height = math.pi if mark["view"] == "inside" else 2 * math.pi if view["id"] == "outgoing" else 0.0
                         self.assertTrue(all(abs(T - height) < 2e-4 for _, T in points), where)
-                    elif metric_id in ("hayward", "regular_black_hole_pure_gravity") and mark["view"] == "inside":
+                    elif (metric_id in ("hayward", "regular_black_hole_pure_gravity", "rg_improved_black_hole")
+                          and mark["view"] == "inside"):
                         # Through the inner bifurcation point above the exteriors on the static and ingoing
                         # views, and through the one below them on the outgoing view, whose chart covers it.
                         height = -math.pi if view["id"] == "outgoing" else math.pi

@@ -1,0 +1,59 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The static hole, the evaporating one, the throat of the hole of the critical mass, and the rotating one are four spacetimes, and each drawing marks the moments of its own.",
+      "drawings": {
+        "rg_improved_black_hole/static/radial": [
+          "evaporating",
+          "rotating",
+          "throat"
+        ],
+        "rg_improved_black_hole/eddington_finkelstein_ingoing/finkelstein": [
+          "evaporating",
+          "rotating",
+          "throat"
+        ],
+        "rg_improved_black_hole/evaporating/history": [
+          "inside",
+          "outside",
+          "rotating",
+          "throat"
+        ],
+        "rg_improved_black_hole/near_horizon/radial": [
+          "evaporating",
+          "inside",
+          "outside",
+          "rotating"
+        ],
+        "rg_improved_black_hole/rotating/radial": [
+          "evaporating",
+          "inside",
+          "outside",
+          "throat"
+        ],
+        "rg_improved_black_hole/rotating_ingoing/finkelstein": [
+          "evaporating",
+          "inside",
+          "outside",
+          "throat"
+        ],
+        "conformal rg_improved_black_hole/static": [
+          "evaporating",
+          "rotating",
+          "throat"
+        ],
+        "conformal rg_improved_black_hole/ingoing": [
+          "evaporating",
+          "rotating",
+          "throat"
+        ],
+        "conformal rg_improved_black_hole/near_horizon": [
+          "evaporating",
+          "inside",
+          "outside",
+          "rotating"
+        ]
+      }
+    }
+  ]
+}
