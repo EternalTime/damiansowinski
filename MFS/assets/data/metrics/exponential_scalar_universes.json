@@ -36,7 +36,8 @@
     "liddle_mazumdar_schunck1998",
     "emparan_garriga2003",
     "agrawal_obied_steinhardt_vafa2018",
-    "akrami_alestas_nesseris2025"
+    "akrami_alestas_nesseris2025",
+    "gorini2005stability"
   ],
   "related": [
     {
@@ -48,6 +49,11 @@
       "id": "minkowski",
       "kind": "conformal",
       "text": "Conformal time brings the flat spatial geometry to $ds^2=a^2(-d\\eta^2+dx^2+dy^2+dz^2)$, with a conformal time interval fixed by the exponent $p$."
+    },
+    {
+      "id": "chaplygin_gas",
+      "kind": "family",
+      "text": "A flat universe of one gas, or of a scalar field whose potential is $\\frac{1}{2}\\sqrt{A}\\left(\\cosh 3\\psi + 1/\\cosh 3\\psi\\right)$ in units with $8\\pi G/3 = c = 1$. At early times the potential is an exponential of slope $\\lambda = \\sqrt{3}$ [gorini2005stability]."
     }
   ],
   "coordinates": [

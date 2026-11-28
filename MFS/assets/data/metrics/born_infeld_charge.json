@@ -61,6 +61,11 @@
       "id": "boulware_deser",
       "kind": "family",
       "text": "String theory's correction to Einstein's gravity, beside its correction to Maxwell's field. The Gauss-Bonnet term gives the metric function a radical of the same kind, the square root of $r^4$ plus a constant, and David Wiltshire solved for both corrections together in 1988 [boulware1985, wiltshire1988]."
+    },
+    {
+      "id": "chaplygin_gas",
+      "kind": "family",
+      "text": "A universe of one gas, whose Lagrangian is the square root of Born and Infeld written for a scalar field [bilic2002unification]."
     }
   ],
   "references": [
@@ -82,7 +87,8 @@
     "bronnikov2001",
     "einstein1935",
     "boulware1985",
-    "wiltshire1988"
+    "wiltshire1988",
+    "bilic2002unification"
   ],
   "coordinates": [
     {

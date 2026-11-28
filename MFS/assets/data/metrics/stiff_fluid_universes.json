@@ -33,6 +33,11 @@
       "id": "waves_in_friedmann",
       "kind": "family",
       "text": "Plane gravitational waves running into the spatially flat Friedmann universe of stiff fluid. Georgii A. Alekseev and Jerry B. Griffiths generated these waves by the method of John Wainwright, W. C. W. Ince and B. J. Marshman [alekseev1995, wainwright1979stiff]."
+    },
+    {
+      "id": "chaplygin_gas",
+      "kind": "family",
+      "text": "A universe of one gas that is a mixture of a cosmological constant and a stiff fluid late in its expansion, with the density of the stiff fluid falling as $1/a^6$ with the scale factor $a$ [kamenshchik2001alternative]."
     }
   ],
   "references": [
@@ -43,7 +48,8 @@
     "wainwright1979stiff",
     "belinskii1973",
     "andersson2001",
-    "alekseev1995"
+    "alekseev1995",
+    "kamenshchik2001alternative"
   ],
   "coordinates": [
     {

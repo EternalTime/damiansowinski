@@ -56,6 +56,11 @@
       "id": "murphy_viscous_universe",
       "kind": "family",
       "text": "A flat universe of one fluid whose viscous pressure tends to minus its energy density in the infinite past, so that it starts from the steady state and slows into the ordinary expansion of the fluid [murphy1973]."
+    },
+    {
+      "id": "chaplygin_gas",
+      "kind": "family",
+      "text": "With $B < 0$ in its density $\\sqrt{A + B/a^6}$ the gas is a phantom whose density grows toward a constant. Its universe tends to de Sitter space and has no Big Rip [bouhmadi2005escaping]."
     }
   ],
   "references": [
@@ -69,7 +74,8 @@
     "fernandezjambrina2004",
     "ellis1973",
     "bronnikov2022",
-    "murphy1973"
+    "murphy1973",
+    "bouhmadi2005escaping"
   ],
   "coordinates": [
     {

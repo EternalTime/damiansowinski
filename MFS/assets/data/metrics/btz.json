@@ -191,6 +191,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "A supersymmetric hole of anti-de Sitter space in five dimensions, which has to spin as the supersymmetric hole here does [gutowski2004]."
+    },
+    {
+      "id": "chaplygin_gas",
+      "kind": "family",
+      "text": "A universe of the gas that Alexander Kamenshchik, Ugo Moschella, and Vincent Pasquier found on a wall in this black hole, where tension alone cannot support the wall [kamenshchik2000branes]."
     }
   ],
   "references": [
@@ -236,7 +241,8 @@
     "martinez1996",
     "banados1998",
     "emparan2000branes2",
-    "gutowski2004"
+    "gutowski2004",
+    "kamenshchik2000branes"
   ],
   "coordinates": [
     {

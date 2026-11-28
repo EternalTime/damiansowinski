@@ -219,6 +219,11 @@
       "id": "dgp_wall",
       "kind": "family",
       "text": "De Sitter space as a wall in flat space of five dimensions, which expands with no cosmological constant because the wall has a curvature term of its own [deffayet2001cosmology, deffayet2002accelerated]."
+    },
+    {
+      "id": "chaplygin_gas",
+      "kind": "generalisation",
+      "text": "A universe of one gas whose density falls toward a constant as space expands. With $B = 0$ in its density $\\sqrt{A + B/a^6}$ it is de Sitter space [kamenshchik2001alternative]."
     }
   ],
   "references": [
@@ -277,7 +282,8 @@
     "gott1983",
     "hawking1998open",
     "deffayet2001cosmology",
-    "deffayet2002accelerated"
+    "deffayet2002accelerated",
+    "kamenshchik2001alternative"
   ],
   "coordinates": [
     {

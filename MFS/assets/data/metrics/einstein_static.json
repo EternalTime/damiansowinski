@@ -115,6 +115,11 @@
       "id": "linear_dilaton",
       "kind": "family",
       "text": "A linear dilaton accompanies an expanding string universe in the Einstein frame. Ignatios Antoniadis, Constantin Bachas, John R. Ellis, and Dimitri V. Nanopoulos also identified static Einstein universes in string cosmologies without dynamic matter [antoniadis1988cosmology]."
+    },
+    {
+      "id": "chaplygin_gas",
+      "kind": "family",
+      "text": "A universe of one gas with a negative pressure. A closed one can stand still at one radius with no cosmological constant [kamenshchik2001alternative]."
     }
   ],
   "references": [
@@ -146,7 +151,8 @@
     "vaidya1977kerr",
     "gibbons1994ym",
     "griffiths2010linettian",
-    "antoniadis1988cosmology"
+    "antoniadis1988cosmology",
+    "kamenshchik2001alternative"
   ],
   "coordinates": [
     {
