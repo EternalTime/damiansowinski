@@ -5340,3 +5340,6 @@ HIDDEN.update(_brane_black_holes_drawings.HIDDEN)
 
 import dgp_wall_drawings as _dgp_wall_drawings  # noqa: E402
 _dgp_wall_drawings.register_slices(sys.modules[__name__])
+
+import gutowski_reall_drawings as _gutowski_reall_drawings  # noqa: E402
+_gutowski_reall_drawings.register_slices(sys.modules[__name__])

@@ -19359,6 +19359,8 @@ _heterotic_m_theory_wall_drawings.register_curvature(sys.modules[__name__])
 import brane_black_holes_drawings as _brane_black_holes_drawings
 _brane_black_holes_drawings.register_curvature(sys.modules[__name__])
 
+import gutowski_reall_drawings as _gutowski_reall_drawings
+_gutowski_reall_drawings.register_curvature(sys.modules[__name__])
 
 if __name__ == "__main__":
     sys.exit(main())

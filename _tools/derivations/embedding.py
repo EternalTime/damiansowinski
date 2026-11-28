@@ -22925,6 +22925,9 @@ _brane_black_holes_drawings.register_embedding(sys.modules[__name__])
 import dgp_wall_drawings as _dgp_wall_drawings
 _dgp_wall_drawings.register_embedding(sys.modules[__name__])
 
+import gutowski_reall_drawings as _gutowski_reall_drawings
+_gutowski_reall_drawings.register_embedding(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())
 
