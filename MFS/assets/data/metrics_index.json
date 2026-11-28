@@ -370,7 +370,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "aa1fe883d799a749",
+    "version": "0dc540637cc0b0eb",
     "diagrams": "af782319d0ede812",
     "conformal": "7ea8e08d66397efe",
     "embedding": "94e932a537f5c39f",
@@ -735,6 +735,48 @@
     "conformal": "3b2693a7a9691132",
     "embedding": "7d07c7f54d0959fc",
     "curvature": "90dd46f4a5356c2f"
+  },
+  {
+    "id": "rg_improved_black_hole",
+    "name": "Bonanno-Reuter",
+    "tags": [
+      "black hole",
+      "regular black hole",
+      "regular centre",
+      "de Sitter core",
+      "quantum gravity",
+      "mass",
+      "horizon",
+      "event horizon",
+      "inner horizon",
+      "Cauchy horizon",
+      "apparent horizon",
+      "extremal",
+      "near-horizon limit",
+      "Hawking temperature",
+      "black hole thermodynamics",
+      "black hole evaporation",
+      "mass inflation",
+      "Vaidya",
+      "time-dependent",
+      "rotating black hole",
+      "quasinormal modes",
+      "black hole shadow",
+      "causal structure",
+      "maximal extension",
+      "asymptotically flat",
+      "Lorentzian",
+      "four-dimensional",
+      "idealized model",
+      "static",
+      "stationary",
+      "spherically symmetric"
+    ],
+    "version": "f2e10d960a8c3b5b",
+    "diagrams": "4342c5ae42d3632f",
+    "conformal": "93bcee5aec60ffa4",
+    "embedding": "ab8ca396f6cb5583",
+    "curvature": "242f7415b8fc6222"
   },
   {
     "id": "bondi_sachs",
@@ -2054,7 +2096,7 @@
       "spherically symmetric",
       "dark energy"
     ],
-    "version": "6e6bf4b468406713",
+    "version": "94b502c2b514efee",
     "diagrams": "b1166493c0272984",
     "conformal": "5b2642d34289c174",
     "embedding": "168a0415f5dda720"
@@ -2900,7 +2942,7 @@
       "spherically symmetric",
       "four-dimensional"
     ],
-    "version": "2d31a836471ef323",
+    "version": "9344d28429d89a65",
     "diagrams": "eeeec821960426e5",
     "embedding": "a2104ed5c1fb6a3a",
     "curvature": "e68dfb59225f4959"
@@ -3413,7 +3455,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "238db59d15351f15",
+    "version": "bcc9659366341f86",
     "diagrams": "a15527f5015cc33a",
     "conformal": "17d38d5b746db304",
     "embedding": "69d565d6dacdbb99",
@@ -4154,7 +4196,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "181b3c76d403261b",
+    "version": "16c86d463c46363e",
     "diagrams": "46c8aa74dccf2dc8",
     "conformal": "20eac56de27af9d3",
     "embedding": "48db04f9a5970be7",
@@ -5235,7 +5277,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "33c3f6c675324375",
+    "version": "4a533a117a8df42f",
     "diagrams": "b56d3fe3ca86d14a",
     "conformal": "43d2fa3533d022a9",
     "embedding": "097ceae878d9ed12",
@@ -6504,7 +6546,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "ee4cd8485904723c",
+    "version": "7558eb89aa76ca25",
     "diagrams": "43178260a751b2b6",
     "conformal": "92decf923312cfa1",
     "embedding": "cb0d19b9439bbe73",
@@ -6621,7 +6663,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "c8ecb7d18d7a9b9e",
+    "version": "c1c270a76a5e4674",
     "diagrams": "4565bff8ba921a42",
     "conformal": "40fb815a0f8a324b",
     "embedding": "1f6d4a7541295881",
@@ -7029,7 +7071,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "1fac43c834c6b239",
+    "version": "ce9f3d4b3bfdf530",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -8274,7 +8316,7 @@
       "cosmic censorship",
       "Birkhoff theorem"
     ],
-    "version": "7f7139d77b185f7e",
+    "version": "a2e4802ee78fab9b",
     "diagrams": "87052dae566b6395",
     "conformal": "d81c68a5362e7d21",
     "embedding": "dc1a255a7631d404",
