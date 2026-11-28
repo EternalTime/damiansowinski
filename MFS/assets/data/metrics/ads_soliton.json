@@ -66,6 +66,11 @@
       "id": "linet_tian",
       "kind": "generalisation",
       "text": "Static fields around a line of mass with a cosmological constant. In four dimensions the soliton is the member with $\\Lambda < 0$ and $\\sigma = 0$, William Bonnor's second anti-de Sitter universe [sarioglu2009comment, bonnor2008second]."
+    },
+    {
+      "id": "klebanov_strassler",
+      "kind": "family",
+      "text": "A throat of ten dimensions that ends smoothly, with no horizon, where a 2-sphere shrinks to a point. The gauge theory dual to it confines [klebanovstrassler2000]."
     }
   ],
   "references": [
@@ -91,7 +96,8 @@
     "bah2021",
     "bannister1987",
     "sarioglu2009comment",
-    "bonnor2008second"
+    "bonnor2008second",
+    "klebanovstrassler2000"
   ],
   "coordinates": [
     {

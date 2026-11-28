@@ -57,6 +57,11 @@
       "id": "ads_big_crunch",
       "kind": "family",
       "text": "A wall of scalar field in four dimensions whose slices are de Sitter spaces. Behind their horizon an open universe collapses [kumar2016probing]."
+    },
+    {
+      "id": "klebanov_strassler",
+      "kind": "family",
+      "text": "A flow in ten dimensions whose gauge group shrinks step by step as the energy falls, until the theory confines. It ends at a smooth tip [klebanovstrassler2000]."
     }
   ],
   "references": [
@@ -77,7 +82,8 @@
     "myers2010seeing",
     "deddo2024",
     "lukas1999universe",
-    "kumar2016probing"
+    "kumar2016probing",
+    "klebanovstrassler2000"
   ],
   "coordinates": [
     {

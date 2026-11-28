@@ -64,6 +64,11 @@
       "id": "minkowski",
       "kind": "family",
       "text": "The plane of $t$ and $\\rho$ is conformal to half of the flat plane, so the monopole has the conformal diagram of Minkowski space, although its curvature does not vanish [chamseddine1997]."
+    },
+    {
+      "id": "klebanov_strassler",
+      "kind": "family",
+      "text": "Another throat that ends with a 2-sphere shrunk to a point and a 3-sphere left. Agostino Butti and four coauthors joined it to the lift of the monopole by a family of smooth supersymmetric solutions in 2005 [butti2005]."
     }
   ],
   "references": [
@@ -76,7 +81,8 @@
     "chamseddine2004",
     "kleihaus2008",
     "chamseddine2011",
-    "podesta2026"
+    "podesta2026",
+    "butti2005"
   ],
   "coordinates": [
     {

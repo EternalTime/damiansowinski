@@ -63,6 +63,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "A spinning black hole of anti-de Sitter space in five dimensions. Lifted to ten dimensions it has a sixteenth of the supersymmetry of type IIB supergravity, where the droplets have half [gauntlett2004deformation, lin2004]."
+    },
+    {
+      "id": "klebanov_strassler",
+      "kind": "family",
+      "text": "A throat whose wrapped branes have become flux through a 3-sphere of finite radius at its tip [giddings2002hierarchies]."
     }
   ],
   "references": [
@@ -74,7 +79,8 @@
     "blau2002",
     "myers2001",
     "blau2002penrose",
-    "gauntlett2004deformation"
+    "gauntlett2004deformation",
+    "giddings2002hierarchies"
   ],
   "coordinates": [
     {

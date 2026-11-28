@@ -115,6 +115,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "A black hole in the anti-de Sitter space of the throat. Lifted to ten dimensions it preserves two of the 32 supersymmetries [gauntlett2004deformation]."
+    },
+    {
+      "id": "klebanov_strassler",
+      "kind": "family",
+      "text": "A throat of threebranes and wrapped fivebranes at the tip of a cone. It ends on a 3-sphere of finite radius, with no horizon [klebanovstrassler2000]."
     }
   ],
   "references": [
@@ -140,7 +145,8 @@
     "horowitz1997naked",
     "freedman2000",
     "cvetic1999embed",
-    "gauntlett2004deformation"
+    "gauntlett2004deformation",
+    "klebanovstrassler2000"
   ],
   "coordinates": [
     {

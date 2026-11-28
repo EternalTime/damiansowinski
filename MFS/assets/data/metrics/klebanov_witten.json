@@ -46,6 +46,11 @@
       "id": "taub_nut",
       "kind": "family",
       "text": "The angular connection in Taub-NUT and the circle fibre of $T^{1,1}$ both twist over a 2-sphere. The throat's fibre is spatial and extends over two spheres [klebanovwitten1998]."
+    },
+    {
+      "id": "klebanov_strassler",
+      "kind": "family",
+      "text": "The same cone with $M$ fivebranes wrapped on the 2-sphere at its tip. The branes turn into flux, the radius of $T^{1,1}$ grows slowly up the throat, and the tip is rounded into a 3-sphere [klebanovstrassler2000]."
     }
   ],
   "references": [
@@ -76,7 +81,8 @@
     "gonzalez2026giants",
     "choi2026fortuity",
     "amariti2026grey",
-    "deddo2026giants"
+    "deddo2026giants",
+    "klebanovstrassler2000"
   ],
   "coordinates": [
     {

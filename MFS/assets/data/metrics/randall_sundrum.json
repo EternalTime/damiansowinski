@@ -115,6 +115,11 @@
       "id": "dgp_wall",
       "kind": "family",
       "text": "A wall in flat space of five dimensions, the fifth of infinite volume, on which a curvature term in the wall's own action makes gravity four dimensional below a crossover length [dvali2000brane]."
+    },
+    {
+      "id": "klebanov_strassler",
+      "kind": "family",
+      "text": "A throat of string theory with a smooth end. Steven B. Giddings, Shamit Kachru, and Joseph Polchinski joined a finite length of it to a compact space in 2002, where two whole numbers of flux set the ratio of energies [giddings2002hierarchies]."
     }
   ],
   "references": [
@@ -147,7 +152,8 @@
     "dewolfe2000",
     "lukas1999universe",
     "emparan2000branes",
-    "dvali2000brane"
+    "dvali2000brane",
+    "giddings2002hierarchies"
   ],
   "coordinates": [
     {

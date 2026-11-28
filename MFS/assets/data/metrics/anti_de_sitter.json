@@ -257,6 +257,11 @@
       "id": "ads_big_crunch",
       "kind": "generalisation",
       "text": "Anti-de Sitter space with a scalar field in it, whose open universe ends in a crunch that reaches the boundary at the global time $\\pi L/2c$ [hertog2004crunch, kumar2016probing]."
+    },
+    {
+      "id": "klebanov_strassler",
+      "kind": "family",
+      "text": "A throat of ten dimensions that ends smoothly on a 3-sphere. Far up, it is anti-de Sitter space of five dimensions times a compact space, corrected by a logarithm [klebanovstrassler2000]."
     }
   ],
   "references": [
@@ -331,7 +336,8 @@
     "emparan2000branes",
     "gutowski2004",
     "hertog2004crunch",
-    "kumar2016probing"
+    "kumar2016probing",
+    "klebanovstrassler2000"
   ],
   "coordinates": [
     {
