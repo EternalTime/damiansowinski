@@ -344,6 +344,10 @@ REGIONS = {
                "constant; multi_centre leaves V and omega free, and with them it is a vacuum only where "
                "curl omega = grad V",
     },
+    "black_hole_bound_states": {
+        "regions": [["cylindrical", "spherical"]],
+        "why": "the single chart is one hole of the pair alone, as an unbound hole",
+    },
     "majumdar_papapetrou": {
         "regions": [["cartesian"]],
         "why": "isotropic is the single hole, which alone is spherically symmetric, and "

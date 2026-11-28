@@ -5639,5 +5639,10 @@ DIMENSIONS.update(_klebanov_strassler.DIMENSIONS)
 HELD.update(_klebanov_strassler.HELD)
 RATES.update(_klebanov_strassler.RATES)
 
+import black_hole_bound_states as _black_hole_bound_states
+DIMENSIONS.update(_black_hole_bound_states.DIMENSIONS)
+HELD.update(_black_hole_bound_states.HELD)
+RATES.update(_black_hole_bound_states.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())

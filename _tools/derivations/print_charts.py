@@ -37956,5 +37956,9 @@ import ads_big_crunch as _ads_big_crunch
 _ads_big_crunch.register(sys.modules[__name__])
 
 
+import black_hole_bound_states as _black_hole_bound_states
+_black_hole_bound_states.register(sys.modules[__name__])
+
+
 if __name__ == "__main__":
     main()
