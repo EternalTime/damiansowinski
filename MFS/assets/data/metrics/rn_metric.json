@@ -258,6 +258,11 @@
       "id": "rg_improved_black_hole",
       "kind": "family",
       "text": "A hole with no charge and the same chain of regions in its extension. Alfio Bonanno and Martin Reuter compared its critical mass, where the two horizons merge, with the extreme charged hole [bonanno2000]."
+    },
+    {
+      "id": "black_hole_bound_states",
+      "kind": "generalisation",
+      "text": "Several extremal charged holes of different charges, electric and magnetic, bound to one another at fixed distances. One of them alone, with its scalar fields constant, is the extremal Reissner-Nordström black hole [denef2000supergravity, ferrara1995]."
     }
   ],
   "references": [
@@ -320,7 +325,9 @@
     "gauntlett1999",
     "horowitz1997naked",
     "dadhich2000",
-    "bonanno2000"
+    "bonanno2000",
+    "denef2000supergravity",
+    "ferrara1995"
   ],
   "coordinates": [
     {

@@ -154,6 +154,11 @@
       "id": "bmpv",
       "kind": "family",
       "text": "A charged hole of five dimensions whose throat, with no spin, is anti-de Sitter space of two dimensions times a round 3-sphere [gauntlett1999]."
+    },
+    {
+      "id": "black_hole_bound_states",
+      "kind": "limit_source",
+      "text": "Extremal holes of different charges, bound to one another. In the limit toward any one of them the metric is Bertotti and Robinson's [denef2000supergravity]."
     }
   ],
   "references": [
@@ -192,7 +197,8 @@
     "evtyagin2021mtt",
     "anderson2022noninheriting",
     "clement2004",
-    "gauntlett1999"
+    "gauntlett1999",
+    "denef2000supergravity"
   ],
   "coordinates": [
     {

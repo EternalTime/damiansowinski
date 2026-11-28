@@ -100,6 +100,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "The supersymmetric hole with its three charges equal, set spinning. With equal angular momenta in two planes it has a regular horizon [gutowski2004]."
+    },
+    {
+      "id": "black_hole_bound_states",
+      "kind": "family",
+      "text": "Bound states of black holes in the STU model of four dimensions with its three scalar fields equal, where each pair has a fixed distance [bates2011]."
     }
   ],
   "references": [
@@ -110,7 +115,8 @@
     "myers2001",
     "gutowski2004",
     "son2006",
-    "gladden2025"
+    "gladden2025",
+    "bates2011"
   ],
   "coordinates": [
     {

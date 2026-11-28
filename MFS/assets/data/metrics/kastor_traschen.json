@@ -81,6 +81,11 @@
       "id": "charged_shell_wormhole",
       "kind": "family",
       "text": "The same charged spheres in Majumdar and Papapetrou's static field, with no expansion, joined through a Reissner-Nordström black hole into a wormhole with both mouths in one universe. Alexey Smirnov made it expand in 2016 [schein1996, smirnov2016]."
+    },
+    {
+      "id": "black_hole_bound_states",
+      "kind": "family",
+      "text": "Extremal holes in flat space that stay at distances their charges fix. The charges are of different kinds, as an electron's and a monopole's are [denef2000supergravity]."
     }
   ],
   "references": [
@@ -103,7 +108,8 @@
     "horowitzmaeda2002",
     "myers1987compact",
     "schein1996",
-    "smirnov2016"
+    "smirnov2016",
+    "denef2000supergravity"
   ],
   "coordinates": [
     {

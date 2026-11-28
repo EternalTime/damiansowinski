@@ -102,6 +102,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "Its extreme hole of five dimensions with equal charges, put in anti-de Sitter space with its supersymmetry. There the hole has to spin [gutowski2004]."
+    },
+    {
+      "id": "black_hole_bound_states",
+      "kind": "family",
+      "text": "Brandon Bates and Denef's torus has one such hole, with three of the four charges equal, and bound states of two whose charges are of different kinds [bates2011]."
     }
   ],
   "references": [
@@ -125,7 +130,8 @@
     "gauntlett1999",
     "horowitz1997naked",
     "behrndt1999",
-    "gutowski2004"
+    "gutowski2004",
+    "bates2011"
   ],
   "coordinates": [
     {

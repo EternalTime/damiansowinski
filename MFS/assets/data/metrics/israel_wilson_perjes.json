@@ -63,6 +63,11 @@
       "id": "repulson",
       "kind": "family",
       "text": "Klaus Behrndt's stationary solutions of the heterotic string are a string version of these metrics, and at one point of their moduli some of them lose their mass [behrndt1995]."
+    },
+    {
+      "id": "black_hole_bound_states",
+      "kind": "family",
+      "text": "Klaus Behrndt, Dieter Lüst, and Wafic A. Sabra found solutions of this form in 1998 with a harmonic function for each charge and scalar fields beside the electromagnetic ones [behrndt1998stationary]. Frederik Denef's bound states of black holes have the same form [denef2000supergravity]."
     }
   ],
   "references": [
@@ -83,7 +88,9 @@
     "kramer1980",
     "neugebauer2009",
     "clement2016",
-    "behrndt1995"
+    "behrndt1995",
+    "behrndt1998stationary",
+    "denef2000supergravity"
   ],
   "coordinates": [
     {

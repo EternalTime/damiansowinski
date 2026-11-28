@@ -113,6 +113,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "A supersymmetric spinning hole of five dimensions in anti-de Sitter space. Its horizon turns at the speed of light relative to infinity, and its spin cannot be set to zero [gutowski2004]."
+    },
+    {
+      "id": "black_hole_bound_states",
+      "kind": "family",
+      "text": "The five dimensional lift of one hole of a bound state in four. Gaiotto, Strominger, and Yin found in 2006 that its partner lifts to a spinning black hole too or to a black ring [gaiotto2006rings]."
     }
   ],
   "references": [
@@ -138,7 +143,8 @@
     "sen2012",
     "ruiperez2026",
     "behrndt1998bps",
-    "gutowski2004"
+    "gutowski2004",
+    "gaiotto2006rings"
   ],
   "coordinates": [
     {

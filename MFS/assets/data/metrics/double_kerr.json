@@ -78,6 +78,11 @@
       "id": "swirling_universe_black_hole",
       "kind": "family",
       "text": "A black hole in a swirling universe. Two extremal Kerr holes set in that universe are held apart by the spin of each against the swirl, with no strut between them [astorino2025binary]."
+    },
+    {
+      "id": "black_hole_bound_states",
+      "kind": "family",
+      "text": "Two extremal holes at rest whose field has angular momentum. Their charges fix a distance at which the axis between them is regular, with no strut [bates2011]."
     }
   ],
   "references": [
@@ -109,7 +114,8 @@
     "neugebauer1995",
     "neugebauer2003",
     "alekseev2010",
-    "astorino2025binary"
+    "astorino2025binary",
+    "bates2011"
   ],
   "coordinates": [
     {
