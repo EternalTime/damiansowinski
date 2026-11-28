@@ -108,6 +108,11 @@
       "id": "stu_black_holes",
       "kind": "family",
       "text": "Static black holes of five dimensions with three charges in anti-de Sitter space, where no supersymmetric one has a regular horizon [behrndt1998bps]."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "A supersymmetric spinning hole of five dimensions in anti-de Sitter space. Its horizon turns at the speed of light relative to infinity, and its spin cannot be set to zero [gutowski2004]."
     }
   ],
   "references": [
@@ -132,7 +137,8 @@
     "gaiotto2006",
     "sen2012",
     "ruiperez2026",
-    "behrndt1998bps"
+    "behrndt1998bps",
+    "gutowski2004"
   ],
   "coordinates": [
     {

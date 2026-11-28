@@ -97,6 +97,11 @@
       "id": "stu_black_holes",
       "kind": "generalisation",
       "text": "Its hole of five dimensions put in anti-de Sitter space, with a horizon that is a 3-sphere, flat, or hyperbolic. With the gauging only the metric function changes, gaining $r^2H_1H_2H_3/L^2$ [behrndt1999]."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "Its extreme hole of five dimensions with equal charges, put in anti-de Sitter space with its supersymmetry. There the hole has to spin [gutowski2004]."
     }
   ],
   "references": [
@@ -119,7 +124,8 @@
     "breckenridge1997",
     "gauntlett1999",
     "horowitz1997naked",
-    "behrndt1999"
+    "behrndt1999",
+    "gutowski2004"
   ],
   "coordinates": [
     {

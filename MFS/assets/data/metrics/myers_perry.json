@@ -82,6 +82,11 @@
       "id": "bmpv",
       "kind": "family",
       "text": "A charged hole made from this one by boosts and dualities of string theory, with equal and opposite spins. It is supersymmetric and its horizon does not rotate [breckenridge1997, gauntlett1999]."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "A charged hole of anti-de Sitter space that spins equally in two planes. It is supersymmetric, and its size fixes its charge and its spin [gutowski2004]."
     }
   ],
   "references": [
@@ -109,7 +114,8 @@
     "myers1987compact",
     "dowker1995",
     "breckenridge1997",
-    "gauntlett1999"
+    "gauntlett1999",
+    "gutowski2004"
   ],
   "coordinates": [
     {

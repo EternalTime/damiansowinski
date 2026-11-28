@@ -247,6 +247,11 @@
       "id": "brane_black_holes",
       "kind": "composite",
       "text": "Two pieces of anti-de Sitter space of four dimensions glued along a flat wall are the black hole on the wall with its mass set to zero [emparan2000branes]."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "Anti-de Sitter space of five dimensions with a supersymmetric black hole in it. The hole is charged and spins, and its horizon turns at the speed of light relative to the boundary [gutowski2004]."
     }
   ],
   "references": [
@@ -318,7 +323,8 @@
     "chamseddine2004",
     "girardello1998",
     "freedman1999",
-    "emparan2000branes"
+    "emparan2000branes",
+    "gutowski2004"
   ],
   "coordinates": [
     {

@@ -58,6 +58,11 @@
       "id": "stu_black_holes",
       "kind": "family",
       "text": "Black holes of anti-de Sitter space in five dimensions with three charges. With no mass above their charges, $\\mu = 0$, they lift to the superstars of ten dimensions [myers2001]."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "A spinning black hole of anti-de Sitter space in five dimensions. Lifted to ten dimensions it has a sixteenth of the supersymmetry of type IIB supergravity, where the droplets have half [gauntlett2004deformation, lin2004]."
     }
   ],
   "references": [
@@ -68,7 +73,8 @@
     "corley2002",
     "blau2002",
     "myers2001",
-    "blau2002penrose"
+    "blau2002penrose",
+    "gauntlett2004deformation"
   ],
   "coordinates": [
     {

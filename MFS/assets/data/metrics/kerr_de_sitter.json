@@ -113,6 +113,11 @@
       "id": "vaidya_patel_kerr",
       "kind": "family",
       "text": "Kerr's black hole set in Einstein's static universe and in an expanding one, two other cosmic backgrounds for a spinning hole [vaidya1977kerr]."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "A supersymmetric charged hole of anti-de Sitter space in five dimensions. It spins, as the supersymmetric charged holes of Brandon Carter's family in four dimensions do [gutowski2004]."
     }
   ],
   "references": [
@@ -143,7 +148,8 @@
     "page1978compact",
     "gibbonshawking1979",
     "hennigar2015prl",
-    "vaidya1977kerr"
+    "vaidya1977kerr",
+    "gutowski2004"
   ],
   "coordinates": [
     {

@@ -72,6 +72,11 @@
       "id": "bmpv",
       "kind": "family",
       "text": "A supersymmetric spinning hole of five dimensions whose region next to the horizon is homogeneous, a squashed 3-sphere fibred over anti-de Sitter space of two dimensions [gauntlett1999]."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "A supersymmetric hole of anti-de Sitter space in five dimensions. The region next to its horizon is homogeneous, a squashed 3-sphere fibred over anti-de Sitter space of two dimensions [gutowski2004]."
     }
   ],
   "references": [
@@ -90,7 +95,8 @@
     "meinel2002",
     "bengtsson2006",
     "maldacena2018",
-    "gauntlett1999"
+    "gauntlett1999",
+    "gutowski2004"
   ],
   "coordinates": [
     {

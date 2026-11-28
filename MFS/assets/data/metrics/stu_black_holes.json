@@ -95,6 +95,11 @@
       "id": "anti_de_sitter",
       "kind": "family",
       "text": "The vacuum of these holes, in four dimensions. With $\\mu = q_1 = q_2 = q_3 = 0$ and $k = 1$ the metric here is anti-de Sitter space of five dimensions."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "The supersymmetric hole with its three charges equal, set spinning. With equal angular momenta in two planes it has a regular horizon [gutowski2004]."
     }
   ],
   "references": [

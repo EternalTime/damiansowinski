@@ -83,6 +83,11 @@
       "id": "stu_black_holes",
       "kind": "family",
       "text": "Black holes of anti-de Sitter space in five dimensions with three charges and two scalar fields. With the three charges equal they are this hole's counterpart in five dimensions [myers2001]."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "A charged hole of anti-de Sitter space in five dimensions that is supersymmetric and has a horizon. It has to spin [gutowski2004]."
     }
   ],
   "references": [
@@ -103,7 +108,8 @@
     "brill1997",
     "awada1983",
     "hartnoll2021diving",
-    "myers2001"
+    "myers2001",
+    "gutowski2004"
   ],
   "coordinates": [
     {

@@ -186,6 +186,11 @@
       "id": "brane_black_holes",
       "kind": "family",
       "text": "A large black hole on a wall curved like anti-de Sitter space in four dimensions is this one on the wall, stretched off it as a black string to a second wall [emparan2000branes2]."
+    },
+    {
+      "id": "gutowski_reall",
+      "kind": "family",
+      "text": "A supersymmetric hole of anti-de Sitter space in five dimensions, which has to spin as the supersymmetric hole here does [gutowski2004]."
     }
   ],
   "references": [
@@ -230,7 +235,8 @@
     "chan1995",
     "martinez1996",
     "banados1998",
-    "emparan2000branes2"
+    "emparan2000branes2",
+    "gutowski2004"
   ],
   "coordinates": [
     {
