@@ -940,6 +940,7 @@ The Mixmaster's scale factors reach the singularity through an endless sequence 
 Gott's core, the cosmic string's interior, is flat on its plane of $t$ and $\chi$, and acts on light across it, in the cap of $\chi$ and $\phi$.
 The Eguchi-Hanson space is Riemannian, with no time and no null direction in any chart, so it has no spacetime diagram; what it has to show, the bolt and the boundary at infinity, is in the three surfaces of its embedding diagram.
 The gravitational instantons of 1977 and 1978 are Riemannian too, every chart of them, so they have no spacetime diagram; each chart's nut or bolt is in its own view of the embedding diagram.
+The instanton of the big crunch in anti-de Sitter space is Riemannian, so that chart has no spacetime diagram; its equator is the moment $t = 0$ of the embedding diagram.
 Misner's and Brill and Lindquist's initial data for two black holes are one moment, a Riemannian space of three dimensions, so they have no spacetime diagram either; the two throats are in the three views of the embedding diagram.
 
 ## Conformal diagrams

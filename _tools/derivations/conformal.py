@@ -32551,5 +32551,8 @@ _chaplygin_gas_drawings.register_conformal(sys.modules[__name__])
 import rg_improved_black_hole_drawings as _rg_improved_black_hole_drawings
 _rg_improved_black_hole_drawings.register_conformal(sys.modules[__name__])
 
+import ads_big_crunch_drawings as _ads_big_crunch_drawings
+_ads_big_crunch_drawings.register_conformal(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())
