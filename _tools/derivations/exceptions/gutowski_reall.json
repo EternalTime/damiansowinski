@@ -1,0 +1,16 @@
+{
+  "hidden": [
+    {
+      "reason": "The geometry next to the horizon is the limit of the hole at its horizon, another geometry than the hole whose moment is embedded.",
+      "drawings": [
+        "gutowski_reall/near_horizon/radial"
+      ]
+    },
+    {
+      "reason": "The chart of the infinite hole is the limit of the hole as R_0 grows without bound, another geometry than the hole of R_0 = L whose moment is embedded.",
+      "drawings": [
+        "gutowski_reall/nil/radial"
+      ]
+    }
+  ]
+}

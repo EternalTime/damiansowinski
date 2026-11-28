@@ -5954,6 +5954,22 @@ class Slices(unittest.TestCase):
         if key == "dimensionally_continued/conformal/radial":
             # The embedding is read in the static r, and the conformal chart's rho is arccos(r_+/r) at r_+ = 1.
             return (lambda X: 0.0), [math.acos(1 / r) for r in self.reach(surface)]
+        if key.startswith("gutowski_reall/"):
+            # The moment t = 0 of the static chart at R_0 = L = 1: t = 0 along the same R on the static chart,
+            # along the radius sqrt(R^2 - 1) of the Kahler base, and on the ingoing chart cu = r_*, drawn
+            # against cu - R, with r_* = -int_R^inf sqrt(Lambda)/U dR, taken here by mpmath's quadrature.
+            lo, hi = self.reach(surface)
+            if "/kahler/" in key:
+                return (lambda X: 0.0), [math.sqrt(R * R - 1) for R in (lo, hi)]
+            if "/ingoing/" in key:
+                import mpmath
+
+                def rstar(R):
+                    return -float(mpmath.quad(
+                        lambda s: mpmath.sqrt(1 + s ** -4 - s ** -6 / 4) / ((1 - s ** -2) ** 2 * (3 + s * s)),
+                        [R, 2 * R, 10, mpmath.inf]))
+                return (lambda X: rstar(X) - X), [lo, hi]
+            return (lambda X: 0.0), [lo, hi]
         if key.startswith("bmpv/"):
             # The moment t = 0 of the Hopf chart at mu = 1 and j = 1/2: t = 0 along the same radius on the
             # Euler chart, along the isotropic sqrt(r^2 - mu), and on the ingoing chart cv = r_*, drawn against
