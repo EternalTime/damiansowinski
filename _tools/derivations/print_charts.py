@@ -22,8 +22,8 @@ bach_weyl_ring, kerr_bertotti_robinson, einstein_dirac_maxwell_wormhole, quantum
 jackiw_teitelboim_black_hole, eternal_traversable_wormhole, unruh_acoustic_hole, vuorio_warped_ads, interstellar_wormhole, btz_shock_wave, supertranslation_hair,
 poincare_dodecahedral, black_to_white_hole, big_rip, kerr_scalar_hair, bubbling_ads, lqc_bounce, limiting_curvature,
 maximally_supersymmetric_plane_wave, kodama_kink, bardeen_perturbations, holographic_superconductor, eye_of_the_storm,
-buchdahl_sphere, ozsvath_dust, kerr_disc_source, cahen_wallach, stu_black_holes, heterotic_m_theory_wall, dgp_wall and
-chaplygin_gas, and Godel's cylindrical chart.
+buchdahl_sphere, ozsvath_dust, kerr_disc_source, cahen_wallach, stu_black_holes, heterotic_m_theory_wall, dgp_wall,
+chaplygin_gas and rg_improved_black_hole, and Godel's cylindrical chart.
 
     .venv.noindex/bin/python _tools/derivations/print_charts.py [--metric <id>]... [--budget <seconds>]
     .venv.noindex/bin/python _tools/derivations/verify_metrics.py --system <id>/<system>
@@ -37944,6 +37944,9 @@ _chaplygin_gas.register(sys.modules[__name__])
 
 import gutowski_reall as _gutowski_reall
 _gutowski_reall.register(sys.modules[__name__])
+
+import rg_improved_black_hole as _rg_improved_black_hole
+_rg_improved_black_hole.register(sys.modules[__name__])
 
 
 if __name__ == "__main__":

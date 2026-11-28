@@ -5625,5 +5625,8 @@ DIMENSIONS.update(_chaplygin_gas.DIMENSIONS)
 HELD.update(_chaplygin_gas.HELD)
 RATES.update(_chaplygin_gas.RATES)
 
+import rg_improved_black_hole as _rg_improved_black_hole
+DIMENSIONS.update(_rg_improved_black_hole.DIMENSIONS)
+
 if __name__ == "__main__":
     sys.exit(main())
