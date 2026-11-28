@@ -1,5 +1,5 @@
 {
-  "version": "1a29bfadc2f01c41",
+  "version": "c3f6ea56ef428b60",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -52552,6 +52552,347 @@
         "eprint": "2512.22649",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/2512.22649"
+      }
+    },
+    "kamenshchik2001alternative": {
+      "type": "article",
+      "fields": {
+        "title": "An alternative to quintessence",
+        "author": "Kamenshchik, Alexander and Moschella, Ugo and Pasquier, Vincent",
+        "journal": "Physics Letters B",
+        "volume": "511",
+        "number": "2-4",
+        "pages": "265--268",
+        "year": "2001",
+        "doi": "10.1016/S0370-2693(01)00571-8",
+        "eprint": "gr-qc/0103004",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(01)00571-8"
+      }
+    },
+    "gorini2003plausible": {
+      "type": "article",
+      "fields": {
+        "title": "Can the {Chaplygin} gas be a plausible model for dark energy?",
+        "author": "Gorini, Vittorio and Kamenshchik, Alexander and Moschella, Ugo",
+        "journal": "Physical Review D",
+        "volume": "67",
+        "number": "6",
+        "pages": "063509",
+        "year": "2003",
+        "doi": "10.1103/PhysRevD.67.063509",
+        "eprint": "astro-ph/0209395",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.67.063509"
+      }
+    },
+    "chaplygin1902jets": {
+      "type": "article",
+      "fields": {
+        "title": "On gas jets",
+        "author": "Chaplygin, S.",
+        "journal": "Scientific Memoirs, Moscow University",
+        "pages": "1--121",
+        "year": "1902",
+        "note": "Translated as NACA Technical Memorandum 1063 (1944)",
+        "url": "https://ntrs.nasa.gov/citations/20030066368"
+      }
+    },
+    "jackiw2000lectures": {
+      "type": "misc",
+      "fields": {
+        "title": "A Particle Field Theorist's Lectures on Supersymmetric, Non-{Abelian} Fluid Mechanics and d-Branes",
+        "author": "Jackiw, R.",
+        "year": "2000",
+        "eprint": "physics/0010042",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/physics/0010042"
+      }
+    },
+    "bordemann1993membranes": {
+      "type": "article",
+      "fields": {
+        "title": "The dynamics of relativistic membranes. Reduction to 2-dimensional fluid dynamics",
+        "author": "Bordemann, Martin and Hoppe, Jens",
+        "journal": "Physics Letters B",
+        "volume": "317",
+        "number": "3",
+        "pages": "315--320",
+        "year": "1993",
+        "doi": "10.1016/0370-2693(93)91002-5",
+        "eprint": "hep-th/9307036",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/0370-2693(93)91002-5"
+      }
+    },
+    "kamenshchik2000branes": {
+      "type": "article",
+      "fields": {
+        "title": "{Chaplygin}-like gas and branes in black hole bulks",
+        "author": "Kamenshchik, Alexander and Moschella, Ugo and Pasquier, Vincent",
+        "journal": "Physics Letters B",
+        "volume": "487",
+        "number": "1-2",
+        "pages": "7--13",
+        "year": "2000",
+        "doi": "10.1016/S0370-2693(00)00805-4",
+        "eprint": "gr-qc/0005011",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(00)00805-4"
+      }
+    },
+    "bilic2002unification": {
+      "type": "article",
+      "fields": {
+        "title": "Unification of dark matter and dark energy: the inhomogeneous {Chaplygin} gas",
+        "author": "Bili\\'c, Neven and Tupper, Gary B. and Viollier, Raoul D.",
+        "journal": "Physics Letters B",
+        "volume": "535",
+        "number": "1-4",
+        "pages": "17--21",
+        "year": "2002",
+        "doi": "10.1016/S0370-2693(02)01716-1",
+        "eprint": "astro-ph/0111325",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(02)01716-1"
+      }
+    },
+    "frolov2002tachyon": {
+      "type": "article",
+      "fields": {
+        "title": "Prospects and problems of tachyon matter cosmology",
+        "author": "Frolov, Andrei and Kofman, Lev and Starobinsky, Alexei",
+        "journal": "Physics Letters B",
+        "volume": "545",
+        "number": "1-2",
+        "pages": "8--16",
+        "year": "2002",
+        "doi": "10.1016/S0370-2693(02)02582-0",
+        "eprint": "hep-th/0204187",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(02)02582-0"
+      }
+    },
+    "gorini2005stability": {
+      "type": "article",
+      "fields": {
+        "title": "Stability properties of some perfect fluid cosmological models",
+        "author": "Gorini, Vittorio and Kamenshchik, Alexander and Moschella, Ugo and Pasquier, Vincent and Starobinsky, Alexei",
+        "journal": "Physical Review D",
+        "volume": "72",
+        "number": "10",
+        "pages": "103518",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.72.103518",
+        "eprint": "astro-ph/0504576",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.72.103518"
+      }
+    },
+    "barrow1988string": {
+      "type": "article",
+      "fields": {
+        "title": "String-driven inflationary and deflationary cosmological models",
+        "author": "Barrow, John D.",
+        "journal": "Nuclear Physics B",
+        "volume": "310",
+        "number": "3-4",
+        "pages": "743--763",
+        "year": "1988",
+        "doi": "10.1016/0550-3213(88)90101-0",
+        "url": "https://doi.org/10.1016/0550-3213(88)90101-0"
+      }
+    },
+    "lefloch2021chaplygin": {
+      "type": "article",
+      "fields": {
+        "title": "Nonlinear stability of self-gravitating irrotational {Chaplygin} fluids in a {FLRW} geometry",
+        "author": "LeFloch, Philippe G. and Wei, Changhua",
+        "journal": "Annales de l'Institut Henri Poincar\\'e C, Analyse non lin\\'eaire",
+        "volume": "38",
+        "number": "3",
+        "pages": "787--814",
+        "year": "2021",
+        "doi": "10.1016/j.anihpc.2020.09.005",
+        "eprint": "1512.03754",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.anihpc.2020.09.005"
+      }
+    },
+    "bento2002generalized": {
+      "type": "article",
+      "fields": {
+        "title": "Generalized {Chaplygin} gas, accelerated expansion, and dark-energy-matter unification",
+        "author": "Bento, M. C. and Bertolami, O. and Sen, A. A.",
+        "journal": "Physical Review D",
+        "volume": "66",
+        "number": "4",
+        "pages": "043507",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.66.043507",
+        "eprint": "gr-qc/0202064",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.66.043507"
+      }
+    },
+    "sandvik2004end": {
+      "type": "article",
+      "fields": {
+        "title": "The end of unified dark matter?",
+        "author": "Sandvik, H\\r{a}vard B. and Tegmark, Max and Zaldarriaga, Matias and Waga, Ioav",
+        "journal": "Physical Review D",
+        "volume": "69",
+        "number": "12",
+        "pages": "123524",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.69.123524",
+        "eprint": "astro-ph/0212114",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.69.123524"
+      }
+    },
+    "gorini2008gauge": {
+      "type": "article",
+      "fields": {
+        "title": "Gauge-invariant analysis of perturbations in {Chaplygin} gas unified models of dark matter and dark energy",
+        "author": "Gorini, V. and Kamenshchik, A. Y. and Moschella, U. and Piattella, O. F. and Starobinsky, A. A.",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2008",
+        "number": "02",
+        "pages": "016",
+        "year": "2008",
+        "doi": "10.1088/1475-7516/2008/02/016",
+        "eprint": "0711.4242",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2008/02/016"
+      }
+    },
+    "avelino2014nonlinear": {
+      "type": "article",
+      "fields": {
+        "title": "Nonlinear {Chaplygin} gas cosmologies",
+        "author": "Avelino, P. P. and Bolejko, K. and Lewis, G. F.",
+        "journal": "Physical Review D",
+        "volume": "89",
+        "number": "10",
+        "pages": "103004",
+        "year": "2014",
+        "doi": "10.1103/PhysRevD.89.103004",
+        "eprint": "1403.1718",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.89.103004"
+      }
+    },
+    "abdullah2022growth": {
+      "type": "article",
+      "fields": {
+        "title": "Growth of fluctuations in {Chaplygin} gas cosmologies: A nonlinear {Jeans} scale for unified dark matter",
+        "author": "Abdullah, Abdelrahman and El-Zant, Amr A. and Ellithi, Ali",
+        "journal": "Physical Review D",
+        "volume": "106",
+        "number": "8",
+        "pages": "083524",
+        "year": "2022",
+        "doi": "10.1103/PhysRevD.106.083524",
+        "eprint": "2108.03260",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.106.083524"
+      }
+    },
+    "hashim2025clustered": {
+      "type": "article",
+      "fields": {
+        "title": "Clustered unified dark sector cosmology: Background evolution and linear perturbations in light of observations",
+        "author": "Hashim, Mahmoud and El-Zant, Amr A.",
+        "journal": "Physical Review D",
+        "volume": "111",
+        "number": "6",
+        "pages": "063522",
+        "year": "2025",
+        "doi": "10.1103/PhysRevD.111.063522",
+        "eprint": "2502.01751",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.111.063522"
+      }
+    },
+    "almamon2026unifying": {
+      "type": "article",
+      "fields": {
+        "title": "Unifying the Dark Sector With the New Generalized {Chaplygin} Gas: Observational Constraints",
+        "author": "Al Mamon, Abdulla and Paliathanasis, Andronikos and Saha, Subhajit",
+        "journal": "Fortschritte der Physik",
+        "volume": "74",
+        "number": "6",
+        "pages": "e70127",
+        "year": "2026",
+        "doi": "10.1002/prop.70127",
+        "eprint": "2606.23563",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1002/prop.70127"
+      }
+    },
+    "bouhmadi2005escaping": {
+      "type": "article",
+      "fields": {
+        "title": "Escaping the big rip?",
+        "author": "Bouhmadi-L\\'opez, Mariam and Jim\\'enez Madrid, Jos\\'e A.",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2005",
+        "number": "05",
+        "pages": "005",
+        "year": "2005",
+        "doi": "10.1088/1475-7516/2005/05/005",
+        "eprint": "astro-ph/0404540",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2005/05/005"
+      }
+    },
+    "bouhmadi2008worse": {
+      "type": "article",
+      "fields": {
+        "title": "On the generalized {Chaplygin} gas: Worse than a big rip or quieter than a sudden singularity?",
+        "author": "Bouhmadi-L\\'opez, Mariam and Gonz\\'alez-D\\'iaz, Pedro F. and Mart\\'in-Moruno, Prado",
+        "journal": "International Journal of Modern Physics D",
+        "volume": "17",
+        "number": "12",
+        "pages": "2269--2290",
+        "year": "2008",
+        "doi": "10.1142/S0218271808013856",
+        "eprint": "0707.2390",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1142/S0218271808013856"
+      }
+    },
+    "sen2005generalizing": {
+      "type": "article",
+      "fields": {
+        "title": "Generalizing the generalized {Chaplygin} gas",
+        "author": "Sen, A. A. and Scherrer, Robert J.",
+        "journal": "Physical Review D",
+        "volume": "72",
+        "number": "6",
+        "pages": "063511",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.72.063511",
+        "eprint": "astro-ph/0507717",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.72.063511"
+      }
+    },
+    "gorini2004tachyons": {
+      "type": "article",
+      "fields": {
+        "title": "Tachyons, scalar fields, and cosmology",
+        "author": "Gorini, Vittorio and Kamenshchik, Alexander and Moschella, Ugo and Pasquier, Vincent",
+        "journal": "Physical Review D",
+        "volume": "69",
+        "number": "12",
+        "pages": "123512",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.69.123512",
+        "eprint": "hep-th/0311111",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.69.123512"
       }
     }
   }

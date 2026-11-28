@@ -299,7 +299,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "ae61a51521080883",
+    "version": "b00bfbb8199f7dc5",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -546,7 +546,7 @@
       "spherically symmetric",
       "quantum cosmology"
     ],
-    "version": "a61c364ad8c6574e",
+    "version": "be40ffbfd209a41f",
     "diagrams": "3db667c16a7e7f5b",
     "conformal": "ccbbac884fd12a06",
     "embedding": "ceeab6a7ab8b327f"
@@ -579,7 +579,7 @@
       "spherically symmetric",
       "dark energy"
     ],
-    "version": "0c20d3695a719bf3",
+    "version": "49337b10e04a5dc6",
     "diagrams": "bf402edf362bfa5e",
     "conformal": "1634e5cc998338f9",
     "embedding": "c88dabd552d50013"
@@ -987,7 +987,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "b2eee88ef150b28c",
+    "version": "811e4bfe0e79d9e8",
     "diagrams": "57ee5c7562cefd4b",
     "conformal": "e2bbbb9cac6bd337",
     "embedding": "72dcd461d21c5120",
@@ -1601,6 +1601,46 @@
     "curvature": "a98ece8b3bfa41c1"
   },
   {
+    "id": "chaplygin_gas",
+    "name": "Chaplygin Gas",
+    "tags": [
+      "cosmology",
+      "expanding universe",
+      "homogeneous",
+      "isotropic",
+      "FLRW",
+      "perfect fluid",
+      "equation of state",
+      "dark energy",
+      "dark matter",
+      "scalar field",
+      "minimally coupled scalar field",
+      "tachyon",
+      "big bang",
+      "curvature singularity",
+      "spacelike singularity",
+      "event horizon",
+      "closed universe",
+      "open universe",
+      "de Sitter",
+      "energy condition violation",
+      "structure formation",
+      "time-dependent",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model",
+      "four-dimensional",
+      "conformally flat",
+      "spherically symmetric"
+    ],
+    "version": "56829e9c9948adc1",
+    "diagrams": "03ec65b3580c3196",
+    "conformal": "bc8b57d54dcfeb16",
+    "embedding": "3994ce7718093626",
+    "curvature": "e3d0652d75b933b4"
+  },
+  {
     "id": "charach_malin",
     "name": "Charach-Malin",
     "tags": [
@@ -2014,7 +2054,7 @@
       "spherically symmetric",
       "dark energy"
     ],
-    "version": "df0009e9ba50a83c",
+    "version": "6e6bf4b468406713",
     "diagrams": "b1166493c0272984",
     "conformal": "5b2642d34289c174",
     "embedding": "168a0415f5dda720"
@@ -2339,7 +2379,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "4925cc47825371f0",
+    "version": "2e7c17a27b0c08c9",
     "diagrams": "9afed8951c5aec50",
     "conformal": "c7734072db0d7622",
     "embedding": "07b92b646e316b86"
@@ -2645,7 +2685,7 @@
       "inflation",
       "perfect fluid"
     ],
-    "version": "36f8fde47bc4ba42",
+    "version": "1e97556f3643b318",
     "diagrams": "4a085f9e9a39bfec",
     "conformal": "b7616465a3c1a404",
     "embedding": "0c3ef648fdb55f49",
@@ -2803,7 +2843,7 @@
       "conformally flat",
       "spherically symmetric"
     ],
-    "version": "e947332069805ea0",
+    "version": "ef7d8c0211b0e83d",
     "diagrams": "8ba167a0fd9be7b3",
     "conformal": "8eae1f29962efe8c",
     "embedding": "36a4b8cf07813dbb"
@@ -5628,7 +5668,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "00337303b65aaae5",
+    "version": "aa98904a77c51fdd",
     "diagrams": "125170e57ca89e2d",
     "conformal": "7e80c8a2afadfdd1",
     "embedding": "6789f9195b146543",
@@ -7478,7 +7518,7 @@
       "time-dependent",
       "stiff fluid"
     ],
-    "version": "d1d647c5b1769558",
+    "version": "9dd0eeae222ac248",
     "diagrams": "9a09c4b51f310826",
     "conformal": "6e7c7e70e1ad204e",
     "embedding": "7b7bf4c26da13330",

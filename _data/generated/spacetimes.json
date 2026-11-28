@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 282,
+  "count": 283,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -3983,6 +3983,11 @@
           "id": "gutowski_reall",
           "kind": "family",
           "text": "A supersymmetric hole of anti-de Sitter space in five dimensions, which has to spin as the supersymmetric hole here does [gutowski2004]."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "family",
+          "text": "A universe of the gas that Alexander Kamenshchik, Ugo Moschella, and Vincent Pasquier found on a wall in this black hole, where tension alone cannot support the wall [kamenshchik2000branes]."
         }
       ],
       "references": [
@@ -4028,7 +4033,8 @@
         "martinez1996",
         "banados1998",
         "emparan2000branes2",
-        "gutowski2004"
+        "gutowski2004",
+        "kamenshchik2000branes"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/btz.json",
@@ -6550,6 +6556,11 @@
           "id": "limiting_curvature",
           "kind": "family",
           "text": "A universe kept from its singularity by a classical action that bounds the curvature, written to stand in for quantum gravity at Planck curvatures [brandenberger1993]. Its closed universe bounces through a stage of de Sitter space, and its flat universe contracts toward de Sitter space for all time."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "family",
+          "text": "A universe of one gas with a negative pressure. With $B$ in its density $\\sqrt{A + B/a^6}$ smaller than its value for the closed universe at rest, a closed one can bounce in Einstein's theory [kamenshchik2001alternative]."
         }
       ],
       "references": [
@@ -6570,7 +6581,8 @@
         "binetruy2000nonconventional",
         "murphy1973",
         "gasperini2003prebigbang",
-        "brandenberger1993"
+        "brandenberger1993",
+        "kamenshchik2001alternative"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/lqc_bounce.json",
@@ -6814,6 +6826,11 @@
           "id": "murphy_viscous_universe",
           "kind": "family",
           "text": "A flat universe of one fluid whose viscous pressure tends to minus its energy density in the infinite past, so that it starts from the steady state and slows into the ordinary expansion of the fluid [murphy1973]."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "family",
+          "text": "With $B < 0$ in its density $\\sqrt{A + B/a^6}$ the gas is a phantom whose density grows toward a constant. Its universe tends to de Sitter space and has no Big Rip [bouhmadi2005escaping]."
         }
       ],
       "references": [
@@ -6827,7 +6844,8 @@
         "fernandezjambrina2004",
         "ellis1973",
         "bronnikov2022",
-        "murphy1973"
+        "murphy1973",
+        "bouhmadi2005escaping"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/big_rip.json",
@@ -11437,6 +11455,11 @@
           "id": "boulware_deser",
           "kind": "family",
           "text": "String theory's correction to Einstein's gravity, beside its correction to Maxwell's field. The Gauss-Bonnet term gives the metric function a radical of the same kind, the square root of $r^4$ plus a constant, and David Wiltshire solved for both corrections together in 1988 [boulware1985, wiltshire1988]."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "family",
+          "text": "A universe of one gas, whose Lagrangian is the square root of Born and Infeld written for a scalar field [bilic2002unification]."
         }
       ],
       "references": [
@@ -11458,7 +11481,8 @@
         "bronnikov2001",
         "einstein1935",
         "boulware1985",
-        "wiltshire1988"
+        "wiltshire1988",
+        "bilic2002unification"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/born_infeld_charge.json",
@@ -18195,6 +18219,410 @@
       ]
     },
     {
+      "id": "chaplygin_gas",
+      "name": "Chaplygin Gas Universe",
+      "short_name": "Chaplygin Gas",
+      "description": "A Friedmann universe filled with one fluid, the Chaplygin gas, whose pressure is minus a constant divided by its density, proposed by Alexander Kamenshchik, Ugo Moschella, and Vincent Pasquier in 2001. Its density falls as that of dust while the universe is small and tends to a constant, as that of a cosmological constant, when it is large.",
+      "tags": [
+        "cosmology",
+        "expanding universe",
+        "homogeneous",
+        "isotropic",
+        "FLRW",
+        "perfect fluid",
+        "equation of state",
+        "dark energy",
+        "dark matter",
+        "scalar field",
+        "minimally coupled scalar field",
+        "tachyon",
+        "big bang",
+        "curvature singularity",
+        "spacelike singularity",
+        "event horizon",
+        "closed universe",
+        "open universe",
+        "de Sitter",
+        "energy condition violation",
+        "structure formation",
+        "time-dependent",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model",
+        "four-dimensional",
+        "conformally flat",
+        "spherically symmetric"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\lambda{}_{\\mu\\lambda\\nu}$.",
+      "related": [
+        {
+          "id": "frw",
+          "kind": "generalisation",
+          "text": "Friedmann's universe with its scale factor and its matter left free. Filled with the Chaplygin gas alone, it expands at the rate fixed by the density $\\sqrt{A + B/a^6}$ [kamenshchik2001alternative]."
+        },
+        {
+          "id": "de_sitter",
+          "kind": "special_case",
+          "text": "At $B = 0$ the gas has the constant density $\\sqrt{A}$, and the universe is de Sitter space. A flat or open universe of the gas with $B > 0$ tends to it [kamenshchik2001alternative]."
+        },
+        {
+          "id": "einstein_static",
+          "kind": "family",
+          "text": "A closed universe of dust held at rest by a cosmological constant. The gas alone can stay at rest, with $B = 2Aa_0^6$, at the radius $a_0$ fixed by $A$ [kamenshchik2001alternative]."
+        },
+        {
+          "id": "big_rip",
+          "kind": "family",
+          "text": "A universe of phantom energy whose ratio of pressure to density is constant ends in a rip at a finite time. With $B < 0$ the gas is a phantom as well, and its universe tends to de Sitter space [bouhmadi2005escaping]."
+        },
+        {
+          "id": "murphy_viscous_universe",
+          "kind": "family",
+          "text": "A flat universe of one viscous fluid that starts from de Sitter space and slows into a power law. With a viscosity proportional to another power of the density, a viscous fluid can follow the universe of the gas [kamenshchik2001alternative]."
+        },
+        {
+          "id": "exponential_scalar_universes",
+          "kind": "family",
+          "text": "The potential of the scalar field that mimics the gas tends to $\\frac{1}{4}\\sqrt{A}\\,e^{3|\\psi|}$ at early times, an exponential of slope $\\lambda = \\sqrt{3}$, whose universe expands as $t^{2/3}$ [gorini2005stability]."
+        },
+        {
+          "id": "stiff_fluid_universes",
+          "kind": "family",
+          "text": "Universes of a fluid whose pressure equals its energy density. Between dust and a cosmological constant the gas is a mixture of a cosmological constant and such a fluid [kamenshchik2001alternative]."
+        },
+        {
+          "id": "lqc_bounce",
+          "kind": "family",
+          "text": "A flat universe that contracts to a least size and expands again in loop quantum cosmology. With $B$ smaller than its value $2Aa_0^6$ for the closed universe at rest, a closed universe of the gas can bounce in Einstein's theory, at a radius above $a_0$ [kamenshchik2001alternative]."
+        },
+        {
+          "id": "btz",
+          "kind": "family",
+          "text": "A wall in the black hole of three dimensions needs matter on it with the pressure of the Chaplygin gas, as Kamenshchik, Moschella, and Pasquier found a year before they filled a universe with it [kamenshchik2000branes]."
+        },
+        {
+          "id": "born_infeld_charge",
+          "kind": "family",
+          "text": "The charge of Max Born and Leopold Infeld, with the square root in its Lagrangian that limits the field. A scalar field with a Lagrangian of the same form is the Chaplygin gas [bilic2002unification]."
+        }
+      ],
+      "references": [
+        "kamenshchik2001alternative",
+        "gorini2003plausible",
+        "chaplygin1902jets",
+        "jackiw2000lectures",
+        "bordemann1993membranes",
+        "kamenshchik2000branes",
+        "bilic2002unification",
+        "frolov2002tachyon",
+        "gorini2005stability",
+        "barrow1988string",
+        "lefloch2021chaplygin",
+        "bento2002generalized",
+        "sandvik2004end",
+        "gorini2008gauge",
+        "avelino2014nonlinear",
+        "abdullah2022growth",
+        "hashim2025clustered",
+        "almamon2026unifying",
+        "bouhmadi2005escaping",
+        "sen2005generalizing",
+        "bouhmadi2008worse",
+        "gorini2004tachyons"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/chaplygin_gas.json",
+      "charts": [
+        {
+          "id": "cosmic",
+          "name": "Cosmic Time",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z"
+          ],
+          "domains": [
+            "t \\in (0, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "t \\to 0 \\;\\text{(the big bang)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "b",
+              "description": "Ratio $b = B/A$ of the two constants in the density, $\\rho = \\sqrt{A + B/a^6}$, a positive pure number"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "Radius of the de Sitter space the universe tends to, a length, $\\ell^2 = 3c^2/(8\\pi G\\sqrt{A})$"
+            },
+            {
+              "symbol": "a = a(t)",
+              "description": "Scale factor, a pure number, with $6ct/\\ell = \\ln((q + 1)/(q - 1)) - 2\\arctan q + \\pi$ for $q = (1 + b/a^6)^{1/4}$; the Hubble rate is $cq/\\ell$, the density $\\rho = \\sqrt{A}\\,q^2$, and the pressure $p = -Ac^2/\\rho$"
+            }
+          ],
+          "convention": "We use comoving coordinates $(t, x, y, z)$, with $t$ the proper time of a comoving observer, having dimensions of time and zero at the big bang, and $x$, $y$, and $z$ comoving lengths. We take components in the chart $x^0 = ct$, so $a'$ means $da/d(ct)$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ is the derivative of $ct$.",
+          "line_element": "ds^2 = -c^2dt^2 + a^2\\left(dx^2 + dy^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "a^2"
+            }
+          ],
+          "ricci_scalar": "R = 6\\left(\\dfrac{a''}{a} + \\dfrac{\\left(a'\\right)^2}{a^2}\\right)",
+          "kretschmann": "K = 12\\left(\\left(\\dfrac{a''}{a}\\right)^2 + \\dfrac{\\left(a'\\right)^4}{a^4}\\right)"
+        },
+        {
+          "id": "scale_factor",
+          "name": "Scale Factor Time",
+          "coordinates": [
+            "a",
+            "x",
+            "y",
+            "z"
+          ],
+          "domains": [
+            "a \\in (0, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "a^n > -b",
+            "a \\to 0 \\;\\text{(the big bang of a gas with}\\; b > 0 \\;\\text{and}\\; n > 0\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "n",
+              "description": "Exponent $n = 3(1 + \\alpha)$ of the gas of pressure $p = -Ac^2/\\rho^\\alpha$, with $\\rho$ its mass density, $A$ a positive constant, and $\\alpha \\ne -1$; $n = 6$ is the Chaplygin gas, and $n = 3$ is dust with a cosmological constant"
+            },
+            {
+              "symbol": "b",
+              "description": "Ratio $b = B/A$ of the two constants in the density, $\\rho^{n/3} = A + B/a^n$; at $b = 0$ the universe is de Sitter space, and for $b < 0$ the gas is a phantom"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "Radius of the de Sitter space of density $A^{3/n}$, a length, $\\ell^2 = 3c^2/(8\\pi GA^{3/n})$"
+            },
+            {
+              "symbol": "F = \\left(1 + \\dfrac{b}{a^n}\\right)^{\\frac{3}{n}}",
+              "description": "Density of the gas in units of $A^{3/n}$, $\\rho = A^{3/n}F$; the Hubble rate is $c\\sqrt{F}/\\ell$"
+            },
+            {
+              "symbol": "w = -\\dfrac{a^n}{a^n + b}",
+              "description": "Ratio of the pressure of the gas to its energy density, $w = p/(\\rho c^2)$, between $-1$ and $0$ for $b > 0$ and less than $-1$ for $b < 0$"
+            }
+          ],
+          "convention": "We use the scale factor $a$ as the time coordinate, a pure number, with $x$, $y$, and $z$ comoving lengths. With $t$ the proper time of a comoving observer, $c\\,dt = \\ell\\,da/(a\\sqrt{F})$ in an expanding universe, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\dfrac{\\ell^2}{a^2F}da^2 + a^2\\left(dx^2 + dy^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "a",
+                "a"
+              ],
+              "value": "-\\dfrac{\\ell^2}{a^2\\,F}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "a^2"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{3\\left(1 - 3w\\right)F}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{3F^2\\left(4 + \\left(1 + 3w\\right)^2\\right)}{\\ell^4}"
+        },
+        {
+          "id": "curved_scale_factor",
+          "name": "Scale Factor Time, Curved",
+          "coordinates": [
+            "a",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "a \\in (0, \\infty)",
+            "r \\in [0, \\infty) \\;\\text{for}\\; k \\le 0",
+            "r \\in [0, 1/\\sqrt{k}) \\;\\text{for}\\; k > 0",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "a^n > -b",
+            "a^2F > k\\ell^2",
+            "r = 1/\\sqrt{k} \\;\\text{(the equator of the closed space, of which the chart covers half)}",
+            "a^2F = k\\ell^2 \\;\\text{(the least or the greatest scale factor)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "n",
+              "description": "Exponent $n = 3(1 + \\alpha)$ of the gas of pressure $p = -Ac^2/\\rho^\\alpha$, with $\\rho$ its mass density, $A$ a positive constant, and $\\alpha \\ne -1$; $n = 6$ is the Chaplygin gas, and $n = 3$ is dust with a cosmological constant"
+            },
+            {
+              "symbol": "b",
+              "description": "Ratio $b = B/A$ of the two constants in the density, $\\rho^{n/3} = A + B/a^n$; at $b = 0$ the universe is de Sitter space, and for $b < 0$ the gas is a phantom"
+            },
+            {
+              "symbol": "k",
+              "description": "Curvature of space at $a = 1$, an inverse area; space is a 3-sphere of radius $a/\\sqrt{k}$ for $k > 0$, flat for $k = 0$, and hyperbolic for $k < 0$"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "Radius of the de Sitter space of density $A^{3/n}$, a length, $\\ell^2 = 3c^2/(8\\pi GA^{3/n})$"
+            },
+            {
+              "symbol": "F = \\left(1 + \\dfrac{b}{a^n}\\right)^{\\frac{3}{n}}",
+              "description": "Density of the gas in units of $A^{3/n}$, $\\rho = A^{3/n}F$; the Hubble rate is $c\\sqrt{F/\\ell^2 - k/a^2}$"
+            },
+            {
+              "symbol": "w = -\\dfrac{a^n}{a^n + b}",
+              "description": "Ratio of the pressure of the gas to its energy density, $w = p/(\\rho c^2)$, between $-1$ and $0$ for $b > 0$ and less than $-1$ for $b < 0$"
+            }
+          ],
+          "convention": "We use the scale factor $a$ as the time coordinate, a pure number, with $r$ a comoving radius, a length, and $\\theta$ and $\\phi$ the angles about the origin. With $t$ the proper time of a comoving observer, $da/d(ct) = \\sqrt{a^2F/\\ell^2 - k}$ in an expanding universe, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\dfrac{\\ell^2}{a^2F - k\\ell^2}da^2 + a^2\\left(\\dfrac{dr^2}{1 - kr^2} + r^2d\\theta^2 + r^2\\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "a",
+                "a"
+              ],
+              "value": "-\\dfrac{\\ell^2}{a^2F - k\\ell^2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{a^2}{1 - kr^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "a^2\\,r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "a^2\\,r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{3\\left(1 - 3w\\right)F}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{3F^2\\left(4 + \\left(1 + 3w\\right)^2\\right)}{\\ell^4}"
+        },
+        {
+          "id": "scalar_field",
+          "name": "Scalar Field Time",
+          "coordinates": [
+            "\\psi",
+            "x",
+            "y",
+            "z"
+          ],
+          "domains": [
+            "\\psi \\in (-\\infty, 0)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\psi \\to -\\infty \\;\\text{(the big bang)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "b",
+              "description": "Ratio $b = B/A$ of the two constants in the density, $\\rho = \\sqrt{A + B/a^6}$, a positive pure number"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "Radius of the de Sitter space the universe tends to, a length, $\\ell^2 = 3c^2/(8\\pi G\\sqrt{A})$"
+            },
+            {
+              "symbol": "a = \\left(\\dfrac{\\sqrt{b}}{\\sinh(-3\\psi)}\\right)^{\\frac{1}{3}}",
+              "description": "Scale factor, a pure number; the density is $\\rho = \\sqrt{A}\\cosh(3\\psi)$, the Hubble rate $(c/\\ell)\\sqrt{\\cosh(3\\psi)}$, and the potential of the field $V = \\frac{1}{2}\\sqrt{A}(\\cosh(3\\psi) + 1/\\cosh(3\\psi))$ in units with $8\\pi G/3 = c = 1$"
+            }
+          ],
+          "convention": "We use the scalar field whose universe is that of the gas, written $\\psi$, as the time coordinate, a pure number in units with $8\\pi G/3 = c = 1$, with $x$, $y$, and $z$ comoving lengths. With $t$ the proper time of a comoving observer, $c\\,dt = \\ell\\sqrt{\\cosh(3\\psi)}\\,d\\psi/|\\sinh(3\\psi)|$, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\dfrac{\\ell^2\\cosh(3\\psi)}{\\sinh^2(3\\psi)}d\\psi^2 + a^2\\left(dx^2 + dy^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{\\ell^2\\cosh(3\\psi)}{\\sinh^2(3\\psi)}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "a^2"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{3}{\\ell^2}\\left(\\cosh(3\\psi) + \\dfrac{3}{\\cosh(3\\psi)}\\right)",
+          "kretschmann": "K = \\dfrac{3}{\\ell^4}\\left(5\\cosh^2(3\\psi) - 6 + \\dfrac{9}{\\cosh^2(3\\psi)}\\right)"
+        }
+      ]
+    },
+    {
       "id": "charach_malin",
       "name": "Gowdy Universes with Scalar and Electromagnetic Waves",
       "short_name": "Charach-Malin",
@@ -22747,6 +23175,11 @@
           "id": "dgp_wall",
           "kind": "family",
           "text": "De Sitter space as a wall in flat space of five dimensions, which expands with no cosmological constant because the wall has a curvature term of its own [deffayet2001cosmology, deffayet2002accelerated]."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "generalisation",
+          "text": "A universe of one gas whose density falls toward a constant as space expands. With $B = 0$ in its density $\\sqrt{A + B/a^6}$ it is de Sitter space [kamenshchik2001alternative]."
         }
       ],
       "references": [
@@ -22805,7 +23238,8 @@
         "gott1983",
         "hawking1998open",
         "deffayet2001cosmology",
-        "deffayet2002accelerated"
+        "deffayet2002accelerated",
+        "kamenshchik2001alternative"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/de_sitter.json",
@@ -26966,6 +27400,11 @@
           "id": "linear_dilaton",
           "kind": "family",
           "text": "A linear dilaton accompanies an expanding string universe in the Einstein frame. Ignatios Antoniadis, Constantin Bachas, John R. Ellis, and Dimitri V. Nanopoulos also identified static Einstein universes in string cosmologies without dynamic matter [antoniadis1988cosmology]."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "family",
+          "text": "A universe of one gas with a negative pressure. A closed one can stand still at one radius with no cosmological constant [kamenshchik2001alternative]."
         }
       ],
       "references": [
@@ -26997,7 +27436,8 @@
         "vaidya1977kerr",
         "gibbons1994ym",
         "griffiths2010linettian",
-        "antoniadis1988cosmology"
+        "antoniadis1988cosmology",
+        "kamenshchik2001alternative"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/einstein_static.json",
@@ -30467,6 +30907,11 @@
           "id": "minkowski",
           "kind": "conformal",
           "text": "Conformal time brings the flat spatial geometry to $ds^2=a^2(-d\\eta^2+dx^2+dy^2+dz^2)$, with a conformal time interval fixed by the exponent $p$."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "family",
+          "text": "A flat universe of one gas, or of a scalar field whose potential is $\\frac{1}{2}\\sqrt{A}\\left(\\cosh 3\\psi + 1/\\cosh 3\\psi\\right)$ in units with $8\\pi G/3 = c = 1$. At early times the potential is an exponential of slope $\\lambda = \\sqrt{3}$ [gorini2005stability]."
         }
       ],
       "references": [
@@ -30481,7 +30926,8 @@
         "liddle_mazumdar_schunck1998",
         "emparan_garriga2003",
         "agrawal_obied_steinhardt_vafa2018",
-        "akrami_alestas_nesseris2025"
+        "akrami_alestas_nesseris2025",
+        "gorini2005stability"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/exponential_scalar_universes.json",
@@ -32612,6 +33058,11 @@
           "id": "dgp_wall",
           "kind": "family",
           "text": "Friedmann's universe on a wall in flat space of five dimensions, whose Friedmann equation gains a term in the square root of its own left side and on one branch accelerates with no cosmological constant [deffayet2001cosmology]."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "special_case",
+          "text": "Friedmann's universe filled with one gas whose pressure is minus a constant over its density, so that it passes from the expansion of dust to that of a cosmological constant [kamenshchik2001alternative]."
         }
       ],
       "references": [
@@ -32702,7 +33153,8 @@
         "bicak1996",
         "krasnikov1998wec",
         "hawking1998open",
-        "deffayet2001cosmology"
+        "deffayet2001cosmology",
+        "kamenshchik2001alternative"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/frw.json",
@@ -63518,6 +63970,11 @@
           "id": "bekenstein_universes",
           "kind": "family",
           "text": "Another Friedmann universe of the 1970s whose matter breaks the strong energy condition. Its dust interacts with a conformally coupled scalar field, and its scale factor need never reach zero."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "family",
+          "text": "A flat universe of one fluid that begins as dust does and ends in de Sitter space. Its founders noted that a fluid with a bulk viscosity proportional to a power of its density can follow the same expansion [kamenshchik2001alternative]."
         }
       ],
       "references": [
@@ -63535,7 +63992,8 @@
         "lima2012",
         "cruz2022",
         "cruz2023",
-        "borde2003"
+        "borde2003",
+        "kamenshchik2001alternative"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/murphy_viscous_universe.json",
@@ -84855,6 +85313,11 @@
           "id": "waves_in_friedmann",
           "kind": "family",
           "text": "Plane gravitational waves running into the spatially flat Friedmann universe of stiff fluid. Georgii A. Alekseev and Jerry B. Griffiths generated these waves by the method of John Wainwright, W. C. W. Ince and B. J. Marshman [alekseev1995, wainwright1979stiff]."
+        },
+        {
+          "id": "chaplygin_gas",
+          "kind": "family",
+          "text": "A universe of one gas that is a mixture of a cosmological constant and a stiff fluid late in its expansion, with the density of the stiff fluid falling as $1/a^6$ with the scale factor $a$ [kamenshchik2001alternative]."
         }
       ],
       "references": [
@@ -84865,7 +85328,8 @@
         "wainwright1979stiff",
         "belinskii1973",
         "andersson2001",
-        "alekseev1995"
+        "alekseev1995",
+        "kamenshchik2001alternative"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/stiff_fluid_universes.json",
