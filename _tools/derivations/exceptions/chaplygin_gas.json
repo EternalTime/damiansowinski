@@ -1,0 +1,108 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The flat universe at b = 1, the closed one that recollapses, and the closed one that bounces are three members of the family, and each drawing marks the moments of its own.",
+      "drawings": {
+        "chaplygin_gas/cosmic/tx": [
+          "bounce",
+          "recollapse"
+        ],
+        "chaplygin_gas/scale_factor/ax": [
+          "bounce",
+          "recollapse"
+        ],
+        "chaplygin_gas/scalar_field/psix": [
+          "bounce",
+          "recollapse"
+        ],
+        "conformal chaplygin_gas/spherical": [
+          "bounce",
+          "recollapse"
+        ],
+        "conformal chaplygin_gas/scale_factor": [
+          "bounce",
+          "recollapse"
+        ],
+        "conformal chaplygin_gas/cosmic": [
+          "bounce",
+          "recollapse"
+        ],
+        "conformal chaplygin_gas/scalar_field": [
+          "bounce",
+          "recollapse"
+        ],
+        "chaplygin_gas/curved_scale_factor/through": [
+          "flat"
+        ],
+        "conformal chaplygin_gas/recollapse": [
+          "bounce",
+          "flat"
+        ],
+        "conformal chaplygin_gas/bounce": [
+          "flat",
+          "recollapse"
+        ]
+      }
+    }
+  ],
+  "hidden_surfaces": [
+    {
+      "reason": "The chart has the scale factor as its time, so it holds a closed universe as it expands, and neither the moment of the turn, where the scale factor is stationary, nor a moment of the contraction.",
+      "drawings": {
+        "chaplygin_gas/curved_scale_factor/through": [
+          [
+            "recollapse",
+            2
+          ],
+          [
+            "recollapse",
+            3
+          ],
+          [
+            "recollapse",
+            4
+          ],
+          [
+            "bounce",
+            0
+          ],
+          [
+            "bounce",
+            1
+          ],
+          [
+            "bounce",
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  "flat_moments": [
+    {
+      "reason": "The moments of cosmic time of the flat universe are flat planes, a^2(dx^2 + dy^2), and a ring of free particles at rest in the chart shows the scale factor beside the event horizon of the observer at its centre.",
+      "moments": [
+        [
+          "flat",
+          0
+        ],
+        [
+          "flat",
+          1
+        ],
+        [
+          "flat",
+          2
+        ],
+        [
+          "flat",
+          3
+        ],
+        [
+          "flat",
+          4
+        ]
+      ]
+    }
+  ]
+}

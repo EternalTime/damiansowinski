@@ -3331,6 +3331,7 @@ class StacksAndMovies(unittest.TestCase):
               ("twisting_cylindrical_waves", "pulse"): "$ct$",
               ("domain_wall", "moments"): "$kct$", ("kantowski_sachs", "dust"): "$\\eta$",
               ("dgp_wall", "moments"): "$ct/r_c$",
+              **{("chaplygin_gas", member): "$ct/\\ell$" for member in ("flat", "recollapse", "bounce")},
               ("robinson_trautman", "fronts"): "$cu$", ("mcvittie", "flamm"): "$ct$",
               ("supertranslation_hair", "shells"): "$\\rho$",
               ("sultana_dyer", "paraboloid"): "$\\eta$",
@@ -4381,6 +4382,15 @@ def murphy_scale(t):
     return math.exp((lo + hi) / 2)
 
 
+def chaplygin_gas_drawings():
+    """The flat and closed universes of the Chaplygin gas as chaplygin_gas_drawings.py integrates them, which
+    test_chaplygin_gas.py holds to the gas's own equations."""
+    import sys
+    sys.path.insert(0, str(build.ROOT / "_tools" / "derivations"))
+    import chaplygin_gas_drawings as drawings
+    return drawings
+
+
 def lqc_bounce_eta(t, n=2000):
     """The conformal time of the bounce of loop quantum cosmology at the proper time t, in units of t_b:
     the integral of dt/(1 + t^2)^(1/6) from the bounce, by Simpson's rule."""
@@ -5186,6 +5196,18 @@ class Slices(unittest.TestCase):
             if "/schwarzschild_interior/" in key:
                 return (lambda X: surface["pieces"][0]["points"][0][1]), None
             return (lambda X: t if "/dust/" in key else math.pi / 2 + t + math.sin(t) * math.cos(t)), None
+        if key.startswith("chaplygin_gas/"):
+            # A moment ct/l of the flat universe is a whole line at that t, at its scale factor and at its scalar
+            # field; a moment of a closed universe as it expands is a line of its scale factor, from the observer
+            # to the equator r = l, where the mirrored plane ends.
+            drawings = chaplygin_gas_drawings()
+            chart = key.split("/")[1]
+            if chart == "curved_scale_factor":
+                height = drawings.closed_scale(mark["view"], t)
+            else:
+                a = float(drawings.scale_of(t))
+                height = {"cosmic": t, "scale_factor": a, "scalar_field": float(drawings.psi_of(a))}[chart]
+            return (lambda X: height), None
         if key.startswith("dgp_wall/"):
             # A moment ct/r_c of the global chart meets the plane x_i = 0 of the planar chart along t = const,
             # the Gaussian normal chart's at a = r_c cosh(ct/r_c) along t = const on its side y > 0, and the
@@ -6401,6 +6423,19 @@ class Slices(unittest.TestCase):
                             k = min(max(k, 0.0), 1.0)
                             return math.hypot(X - ax - k * (bx - ax), T - ay - k * (by - ay))
                         self.assertLess(min(off(a, b) for a, b in zip(tube, tube[1:])), 5e-3, where)
+                    elif metric_id == "chaplygin_gas":
+                        # p, q = arctan(eta -+ x) on the flat universe, eta the conformal time from the big bang to
+                        # the moment ct/l; the strip X = chi and T, the conformal time from the turn, on a closed one.
+                        drawings = chaplygin_gas_drawings()
+                        eta = float(drawings.eta_of(drawings.scale_of(t)))
+                        for X, T in points:
+                            if mark["view"] == "flat":
+                                tp, tq = math.tan((T - X) / 2), math.tan((T + X) / 2)
+                                self.assertLess(abs((tp + tq) / 2 - eta), 2e-4 * (1 + tp * tp + tq * tq), f"{where} at {(X, T)}")
+                            else:
+                                a = drawings.closed_scale(mark["view"], t)
+                                want = math.copysign(abs(float(drawings.closed_tau(mark["view"], a))), t)
+                                self.assertLess(abs(T - want), 2e-4, f"{where} at {(X, T)}")
                     elif metric_id == "dgp_wall":
                         # The side y > 0 is the part X >= pi/2 of Minkowski's triangle outside the wall, the side
                         # y < 0 its mirror image in the wall, and the moment ct/r_c runs along cT = R tanh(ct/r_c).

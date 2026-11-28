@@ -5343,3 +5343,6 @@ _dgp_wall_drawings.register_slices(sys.modules[__name__])
 
 import gutowski_reall_drawings as _gutowski_reall_drawings  # noqa: E402
 _gutowski_reall_drawings.register_slices(sys.modules[__name__])
+
+import chaplygin_gas_drawings as _chaplygin_gas_drawings
+_chaplygin_gas_drawings.register_slices(sys.modules[__name__])

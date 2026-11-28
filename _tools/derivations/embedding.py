@@ -22928,6 +22928,9 @@ _dgp_wall_drawings.register_embedding(sys.modules[__name__])
 import gutowski_reall_drawings as _gutowski_reall_drawings
 _gutowski_reall_drawings.register_embedding(sys.modules[__name__])
 
+import chaplygin_gas_drawings as _chaplygin_gas_drawings
+_chaplygin_gas_drawings.register_embedding(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())
 
