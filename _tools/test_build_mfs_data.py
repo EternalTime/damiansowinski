@@ -3326,7 +3326,7 @@ class StacksAndMovies(unittest.TestCase):
               ("ab_metrics", "neck"): "$\\tau$",
               ("cosmic_string", "unroll"): "$\\Delta\\phi$", ("point_particle_2plus1", "unroll"): "$\\Delta\\phi$",
               ("milne", "hyperboloids"): "$ct$",
-              ("coleman_de_luccia", "hyperboloids"): "$c\\tau$",
+              ("coleman_de_luccia", "hyperboloids"): "$c\\tau$", ("ads_big_crunch", "universe"): "$\\eta$",
               ("einstein_rosen_waves", "pulse"): "$ct$", ("nariai", "universe"): "$ct$",
               ("twisting_cylindrical_waves", "pulse"): "$ct$",
               ("domain_wall", "moments"): "$kct$", ("kantowski_sachs", "dust"): "$\\eta$",
@@ -3439,7 +3439,7 @@ class StacksAndMovies(unittest.TestCase):
     def test_the_movies_are_these(self):
         self.assertEqual({key: v["movie"]["variable"] for key, v in self.movies().items()}, self.MOVIES)
         self.assertEqual({name for (name, _), v in self.movies().items() if v["movie"].get("turns") is False},
-                         set(filter(chosen, {"frw", "milne", "coleman_de_luccia"})))
+                         set(filter(chosen, {"frw", "milne", "coleman_de_luccia", "ads_big_crunch"})))
 
     def test_every_movie_runs_through_its_frames_in_order_and_holds_its_moments(self):
         for (metric_id, view_id), view in self.movies().items():
@@ -6000,6 +6000,27 @@ class Slices(unittest.TestCase):
         if key == "dimensionally_continued/conformal/radial":
             # The embedding is read in the static r, and the conformal chart's rho is arccos(r_+/r) at r_+ = 1.
             return (lambda X: 0.0), [math.acos(1 / r) for r in self.reach(surface)]
+        if key.startswith("ads_big_crunch/"):
+            # At z_0 = 1, the moment t = 0 is level on each chart that holds it, with z = arsinh(cot psi),
+            # (V - U)/2 = tan(psi/2), and zeta = sinh(1)/(1/cos psi -+ tan psi) there, b = 1; and a moment of
+            # the open universe is cos(ct) = cos(eta) cos(psi), UV = tan^2(eta/2), w = -ln tan(eta/2), and
+            # zeta^2 - c^2t^2 + sinh^2(1) = 2 zeta sinh(1) cos(eta) on the half space, out to the chi reached.
+            hi = self.reach(surface)[1]
+            chart, ell = key.split("/")[1], math.sinh(1)
+            if mark["view"] == "rest":
+                return (lambda X: 0.0), {"global": [0.0, hi], "outside": [math.asinh(1 / math.tan(hi))],
+                                         "null": [0.0, math.tan(hi / 2)],
+                                         "half_space": [ell / (1 / math.cos(hi) + s * math.tan(hi)) for s in (1, -1)]}[chart]
+            if chart == "global":
+                return (lambda X: math.acos(math.cos(t) * math.cos(X))), [0.0, math.atan(math.sin(t) * math.sinh(hi))]
+            if chart == "open_conformal":
+                return (lambda X: math.log(math.tan(t / 2))), [0.0, hi]
+            if chart == "null":
+                return (lambda X: math.hypot(math.tan(t / 2), X)), [0.0, math.tan(t / 2) * math.sinh(hi)]
+            if chart == "half_space":
+                far = [math.cos(t) - s * math.sin(t) * math.sinh(hi) for s in (1, -1)]
+                return (lambda X: math.sqrt(X * X + ell * ell - 2 * ell * X * math.cos(t))), [ell / f for f in far if f > 0]
+            return (lambda X: t), [0.0, hi]
         if key.startswith("gutowski_reall/"):
             # The moment t = 0 of the static chart at R_0 = L = 1: t = 0 along the same R on the static chart,
             # along the radius sqrt(R^2 - 1) of the Kahler base, and on the ingoing chart cu = r_*, drawn
@@ -6843,6 +6864,11 @@ class Slices(unittest.TestCase):
                         for X, T in points:
                             self.assertLess(abs(math.tan((T - X) / 2) + math.tan((T + X) / 2)
                                                 - 2 * kopczynski_trautman_eta(t)), 2e-3, f"{where} at {(X, T)}")
+                    elif metric_id == "ads_big_crunch":
+                        # The strip T = ct, X = psi: T = 0, and the moments cos(ct) = cos(eta) cos(psi) of the open universe.
+                        for X, T in points:
+                            want = 0.0 if mark["view"] == "rest" else math.acos(math.cos(t) * math.cos(X))
+                            self.assertLess(abs(T - want), 2e-4, f"{where} at {(X, T)}")
                     elif metric_id == "coleman_de_luccia":
                         # p, q = arctan(e^(eta -+ chi)) with eta = ln tan(c tau/2), so tan p tan q = tan^2(c tau/2).
                         for X, T in points:

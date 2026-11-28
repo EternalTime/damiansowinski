@@ -1,0 +1,17 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The moments of the open universe lie inside the light cone of the centre, which the chart outside it does not cover.",
+      "drawings": {
+        "ads_big_crunch/outside/radial": ["universe"]
+      }
+    },
+    {
+      "reason": "The moment t = 0 meets the inside of the light cone nowhere but at its vertex.",
+      "drawings": {
+        "ads_big_crunch/open/radial": ["rest"],
+        "ads_big_crunch/open_conformal/radial": ["rest"]
+      }
+    }
+  ]
+}
