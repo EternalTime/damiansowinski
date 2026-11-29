@@ -19377,5 +19377,8 @@ _ads_big_crunch_drawings.register_curvature(sys.modules[__name__])
 import black_hole_bound_states_drawings as _black_hole_bound_states_drawings
 _black_hole_bound_states_drawings.register_curvature(sys.modules[__name__])
 
+import critical_collapse_3d_drawings as _critical_collapse_3d_drawings
+_critical_collapse_3d_drawings.register_curvature(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())

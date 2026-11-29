@@ -3327,6 +3327,7 @@ class StacksAndMovies(unittest.TestCase):
               ("cosmic_string", "unroll"): "$\\Delta\\phi$", ("point_particle_2plus1", "unroll"): "$\\Delta\\phi$",
               ("milne", "hyperboloids"): "$ct$",
               ("coleman_de_luccia", "hyperboloids"): "$c\\tau$", ("ads_big_crunch", "universe"): "$\\eta$",
+              ("critical_collapse_3d", "moment"): "$ct$",
               ("einstein_rosen_waves", "pulse"): "$ct$", ("nariai", "universe"): "$ct$",
               ("twisting_cylindrical_waves", "pulse"): "$ct$",
               ("domain_wall", "moments"): "$kct$", ("kantowski_sachs", "dust"): "$\\eta$",
@@ -6003,6 +6004,29 @@ class Slices(unittest.TestCase):
         if key == "dimensionally_continued/conformal/radial":
             # The embedding is read in the static r, and the conformal chart's rho is arccos(r_+/r) at r_+ = 1.
             return (lambda X: 0.0), [math.acos(1 / r) for r in self.reach(surface)]
+        if key.startswith("critical_collapse_3d/"):
+            # The moment ct = t of Garfinkle's metric at n = 4, with s = -t, u = t - r, and v = s - r: level on the planes
+            # of u and r, of u and v, and of t and r; T = ln((1 - rho)/s) against 2 rho on the scaling chart, with
+            # rho = r/(s + r); T = ln((1 + x^8)/2s) against -x on Garfinkle and Gundlach's; and, with w = (s - r)^(1/8),
+            # X = (s + r - w)/2 on the plane of u and w, which grows with r.
+            hi, s = self.reach(surface)[1], -t
+            chart = key.split("/")[1]
+            if chart == "scaling":
+                return (lambda X: math.log((1 - X / 2) / s) + X / 2), [0.0, 2 * hi / (s + hi)]
+            if chart == "garfinkle_gundlach":
+                return (lambda X: math.log((1 + X ** 8) / (2 * s)) + X), [-1.0, -((s - hi) / (s + hi)) ** 0.125]
+            if chart == "regular_null":
+                def across(r):
+                    return (s + r - (s - r) ** 0.125) / 2
+
+                def up(X):
+                    lo, top = 0.0, hi
+                    for _ in range(80):
+                        mid = (lo + top) / 2
+                        lo, top = (mid, top) if across(mid) < X else (lo, mid)
+                    return -(s + lo + (s - lo) ** 0.125) / 2
+                return up, [across(0.0), across(hi)]
+            return (lambda X: t), [0.0, hi]
         if key.startswith("ads_big_crunch/"):
             # At z_0 = 1, the moment t = 0 is level on each chart that holds it, with z = arsinh(cot psi),
             # (V - U)/2 = tan(psi/2), and zeta = sinh(1)/(1/cos psi -+ tan psi) there, b = 1; and a moment of
@@ -6867,6 +6891,12 @@ class Slices(unittest.TestCase):
                         for X, T in points:
                             self.assertLess(abs(math.tan((T - X) / 2) + math.tan((T + X) / 2)
                                                 - 2 * kopczynski_trautman_eta(t)), 2e-3, f"{where} at {(X, T)}")
+                    elif metric_id == "critical_collapse_3d":
+                        # p, q = arctan(u), arctan(-y) with u = ct - r and y = -ct - r inside the light cone, so
+                        # tan p + tan q = 2ct on a moment.
+                        for X, T in points:
+                            tp, tq = math.tan((T - X) / 2), math.tan((T + X) / 2)
+                            self.assertLess(abs(tp + tq - 2 * t), 2e-3 * (1 + tp * tp), f"{where} at {(X, T)}")
                     elif metric_id == "ads_big_crunch":
                         # The strip T = ct, X = psi: T = 0, and the moments cos(ct) = cos(eta) cos(psi) of the open universe.
                         for X, T in points:

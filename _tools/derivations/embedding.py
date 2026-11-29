@@ -22942,6 +22942,9 @@ _black_hole_bound_states_drawings.register_embedding(sys.modules[__name__])
 import klebanov_strassler_drawings as _klebanov_strassler_drawings
 _klebanov_strassler_drawings.register_embedding(sys.modules[__name__])
 
+import critical_collapse_3d_drawings as _critical_collapse_3d_drawings
+_critical_collapse_3d_drawings.register_embedding(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())
 

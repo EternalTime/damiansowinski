@@ -1,0 +1,11 @@
+{
+  "hidden": [
+    {
+      "reason": "The null solution is another spacetime than the collapse that the embedding diagram shows.",
+      "drawings": [
+        "critical_collapse_3d/null_solution/plane",
+        "conformal critical_collapse_3d/null_solution"
+      ]
+    }
+  ]
+}
