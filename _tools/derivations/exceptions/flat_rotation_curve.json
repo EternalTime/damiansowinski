@@ -1,0 +1,126 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The eight halos embedded are eight spacetimes, each drawing marking the moment of its own.",
+      "drawings": {
+        "flat_rotation_curve/any_halo/radial": [
+          "scalar",
+          "fluid",
+          "flat",
+          "constant",
+          "closed",
+          "averaged",
+          "joined"
+        ],
+        "flat_rotation_curve/scalar_field/radial": [
+          "fluid",
+          "cluster",
+          "flat",
+          "constant",
+          "closed",
+          "averaged",
+          "joined"
+        ],
+        "flat_rotation_curve/proper_distance/radial": [
+          "fluid",
+          "cluster",
+          "flat",
+          "constant",
+          "closed",
+          "averaged",
+          "joined"
+        ],
+        "flat_rotation_curve/scalar_constant/radial": [
+          "scalar",
+          "fluid",
+          "cluster",
+          "flat",
+          "closed",
+          "averaged",
+          "joined"
+        ],
+        "flat_rotation_curve/perfect_fluid/radial": [
+          "scalar",
+          "cluster",
+          "flat",
+          "constant",
+          "closed",
+          "averaged",
+          "joined"
+        ],
+        "flat_rotation_curve/fluid_constant/radial": [
+          "scalar",
+          "fluid",
+          "cluster",
+          "flat",
+          "constant",
+          "averaged",
+          "joined"
+        ],
+        "flat_rotation_curve/conformal/radial": [
+          "scalar",
+          "cluster",
+          "flat",
+          "constant",
+          "closed",
+          "averaged",
+          "joined"
+        ],
+        "flat_rotation_curve/conformally_flat/radial": [
+          "scalar",
+          "fluid",
+          "cluster",
+          "constant",
+          "closed",
+          "averaged",
+          "joined"
+        ],
+        "flat_rotation_curve/averaged_pressure/radial": [
+          "scalar",
+          "fluid",
+          "cluster",
+          "flat",
+          "constant",
+          "closed",
+          "joined"
+        ],
+        "flat_rotation_curve/newtonian/radial": [
+          "scalar",
+          "fluid",
+          "cluster",
+          "flat",
+          "constant",
+          "closed",
+          "averaged"
+        ],
+        "conformal flat_rotation_curve/halo": [
+          "fluid",
+          "cluster",
+          "flat",
+          "constant",
+          "closed",
+          "averaged",
+          "joined"
+        ],
+        "conformal flat_rotation_curve/joined": [
+          "scalar",
+          "fluid",
+          "cluster",
+          "flat",
+          "constant",
+          "closed",
+          "averaged"
+        ],
+        "conformal flat_rotation_curve/closed": [
+          "scalar",
+          "fluid",
+          "cluster",
+          "flat",
+          "constant",
+          "averaged",
+          "joined"
+        ]
+      }
+    }
+  ]
+}

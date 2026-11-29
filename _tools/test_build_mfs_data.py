@@ -5862,6 +5862,9 @@ class Slices(unittest.TestCase):
         if key == "thick_walls/ads_slices/tz":
             # The embedding is cut at delta = 2, so its z is twice z/delta.
             return (lambda X: 0.0), [z / 2 for z in self.reach(surface)]
+        if key == "flat_rotation_curve/conformal/radial":
+            # rho = rho_0 (r/r_0)^{1 - v^2} of the circles the perfect fluid halo reaches in r, at v = 1/2.
+            return (lambda X: 0.0), [r ** 0.75 for r in self.reach(surface)]
         if key == "randall_sundrum/poincare/tz":
             # One side, from the wall at z = 1/k to z = e^{ky}/k of the farthest circle.
             return (lambda X: 0.0), [1.0, math.exp(self.reach(surface)[1])]
