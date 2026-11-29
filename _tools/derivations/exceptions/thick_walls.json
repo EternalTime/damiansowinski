@@ -1,0 +1,89 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The seven walls are seven spacetimes, each drawing marking the moment of its own.",
+      "drawings": {
+        "thick_walls/gremm/tr": [
+          "dewolfe",
+          "csaki",
+          "double_wall",
+          "bloch",
+          "ds_slices",
+          "ads_slices"
+        ],
+        "thick_walls/gremm_conformal/tz": [
+          "dewolfe",
+          "csaki",
+          "double_wall",
+          "bloch",
+          "ds_slices",
+          "ads_slices"
+        ],
+        "thick_walls/dewolfe/tr": [
+          "gremm",
+          "csaki",
+          "double_wall",
+          "bloch",
+          "ds_slices",
+          "ads_slices"
+        ],
+        "thick_walls/csaki/tz": [
+          "gremm",
+          "dewolfe",
+          "double_wall",
+          "bloch",
+          "ds_slices",
+          "ads_slices"
+        ],
+        "thick_walls/double_wall/tz": [
+          "gremm",
+          "dewolfe",
+          "csaki",
+          "bloch",
+          "ds_slices",
+          "ads_slices"
+        ],
+        "thick_walls/bloch/tr": [
+          "gremm",
+          "dewolfe",
+          "csaki",
+          "double_wall",
+          "ds_slices",
+          "ads_slices"
+        ],
+        "thick_walls/ds_slices/tz": [
+          "gremm",
+          "dewolfe",
+          "csaki",
+          "double_wall",
+          "bloch",
+          "ads_slices"
+        ],
+        "thick_walls/ads_slices/tz": [
+          "gremm",
+          "dewolfe",
+          "csaki",
+          "double_wall",
+          "bloch",
+          "ds_slices"
+        ],
+        "conformal thick_walls/gremm": [
+          "dewolfe",
+          "csaki",
+          "double_wall",
+          "bloch",
+          "ds_slices",
+          "ads_slices"
+        ],
+        "conformal thick_walls/ds_slices": [
+          "gremm",
+          "dewolfe",
+          "csaki",
+          "double_wall",
+          "bloch",
+          "ads_slices"
+        ]
+      }
+    }
+  ]
+}

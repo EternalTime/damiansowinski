@@ -5856,6 +5856,12 @@ class Slices(unittest.TestCase):
         if key == "klebanov_strassler/klebanov_tseytlin_u/tu":
             # The coordinate u = (3/5) ln^{5/3}(r/r_s) of the circles the embedding reaches in r, at L = r_s = 1.
             return (lambda X: 0.0), [0.6 * math.log(r) ** (5 / 3) for r in self.reach(surface)]
+        if key == "thick_walls/gremm/tr":
+            # The proper distance r = delta arsinh(z/delta) of the circles Gremm's wall reaches in z, at delta = 1.
+            return (lambda X: 0.0), [math.asinh(z) for z in self.reach(surface)]
+        if key == "thick_walls/ads_slices/tz":
+            # The embedding is cut at delta = 2, so its z is twice z/delta.
+            return (lambda X: 0.0), [z / 2 for z in self.reach(surface)]
         if key == "randall_sundrum/poincare/tz":
             # One side, from the wall at z = 1/k to z = e^{ky}/k of the farthest circle.
             return (lambda X: 0.0), [1.0, math.exp(self.reach(surface)[1])]
