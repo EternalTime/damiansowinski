@@ -99,7 +99,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "57fb69b78a316f03",
+    "version": "77fd74954837f9a4",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -1290,7 +1290,7 @@
       "stationary",
       "Einstein space"
     ],
-    "version": "724e3a36dc955d77",
+    "version": "588325fa528aeffd",
     "diagrams": "0a0c0f587fb3fbe7",
     "conformal": "7f1841b3402dea27",
     "embedding": "702bd806a5daf9e4",
@@ -1326,7 +1326,7 @@
       "five-dimensional",
       "idealized model"
     ],
-    "version": "fa3dac391caee2d5",
+    "version": "7e06969711d2ee68",
     "diagrams": "16913809b57177fb",
     "conformal": "ce3ca95a4083e894",
     "embedding": "bedfefcf30c45163",
@@ -2215,7 +2215,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "258ea5dc61779ca9",
+    "version": "7e6f2af9a2ff1716",
     "diagrams": "6bf71379e15c3216",
     "conformal": "d15796fbaa9c226b",
     "embedding": "a9a7607abfcfdaa7"
@@ -2421,7 +2421,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "806f16b3d4dbe7e1",
+    "version": "13439597a3ca57d9",
     "diagrams": "331d3ed0e92420c7",
     "conformal": "420755ae5fafd02e",
     "embedding": "cb5e3996e73277cc",
@@ -3638,7 +3638,7 @@
       "idealized model",
       "stationary"
     ],
-    "version": "fe2c77e9df396e5b",
+    "version": "de9f0cb0a57ba67a",
     "diagrams": "21ae710945117255",
     "conformal": "f1334ef47f0c5e7a",
     "embedding": "3b44c598022661e4",
@@ -3708,7 +3708,7 @@
       "stationary",
       "conformally flat"
     ],
-    "version": "4e4fda07969a6d02",
+    "version": "733ea5048008d5f7",
     "diagrams": "d06eb1ad90def94c",
     "conformal": "f1c3c868d9a562cf",
     "embedding": "8a5dcbc8852398b8",
@@ -4741,7 +4741,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "a2f16dbcf51da82b",
+    "version": "f6e2d7c9fc364d13",
     "diagrams": "40f73396333f824d",
     "conformal": "a8b689df2e308481",
     "embedding": "400c5460f3140ed9"
@@ -6755,7 +6755,7 @@
       "idealized model",
       "stationary"
     ],
-    "version": "6df8c2210a99364e",
+    "version": "0cc2d8a56eff77ea",
     "diagrams": "598394eb07802f5f",
     "conformal": "c88536bb72659ebe",
     "embedding": "69d23ef08a8a8c79"
@@ -8063,6 +8063,39 @@
     "curvature": "9092fb5bd432adc4"
   },
   {
+    "id": "thick_walls",
+    "name": "Thick Walls",
+    "tags": [
+      "domain wall",
+      "braneworld",
+      "brane",
+      "topological defect",
+      "soliton",
+      "scalar field",
+      "minimally coupled scalar field",
+      "anti-de Sitter",
+      "de Sitter",
+      "higher dimensions",
+      "five-dimensional",
+      "planar symmetry",
+      "reflection symmetry",
+      "static",
+      "stationary",
+      "conformally flat",
+      "horizon",
+      "quasinormal modes",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "4b7d04e070f2d3c7",
+    "diagrams": "d73246b5d9341646",
+    "conformal": "e318b3131146a327",
+    "embedding": "8fb0ba19fb8571c9",
+    "curvature": "7b071d395f316c08"
+  },
+  {
     "id": "string_bh_three_four_charges",
     "name": "Three and Four Charge Black Holes",
     "tags": [
@@ -8626,7 +8659,7 @@
       "spherically symmetric",
       "black hole pair creation"
     ],
-    "version": "6bca16d0bd4354eb",
+    "version": "d85c168ac6ef53ea",
     "diagrams": "89350711900d66d8",
     "conformal": "4d7dd21af4c45eda",
     "embedding": "93b27ed492458d6f"

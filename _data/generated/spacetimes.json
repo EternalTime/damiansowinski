@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 288,
+  "count": 289,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -1671,6 +1671,11 @@
           "id": "critical_collapse_3d",
           "kind": "family",
           "text": "A scalar field collapsing in anti-de Sitter space of three dimensions at the threshold of black hole formation. Near its centre it agrees with a solution in closed form that has no cosmological constant [pretorius2000, garfinkle2001]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Smooth walls of scalar field in five dimensions, with anti-de Sitter space far away on both sides and a massless graviton bound to the wall [gremm2000thick]."
         }
       ],
       "references": [
@@ -1748,7 +1753,8 @@
         "kumar2016probing",
         "klebanovstrassler2000",
         "pretorius2000",
-        "garfinkle2001"
+        "garfinkle2001",
+        "gremm2000thick"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -14425,6 +14431,11 @@
           "id": "rn_metric",
           "kind": "family",
           "text": "With a tidal charge from a fifth dimension in place of the electric charge, Reissner and Nordström's metric solves the equations induced on a wall with three dimensions of space [dadhich2000]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Smooth walls of scalar field one dimension up. Their limit of zero thickness is Randall and Sundrum's wall [dewolfe2000]."
         }
       ],
       "references": [
@@ -14440,7 +14451,8 @@
         "kudoh2003",
         "anber2008",
         "emparan2009plasma",
-        "hennigar2026solitons"
+        "hennigar2026solitons",
+        "dewolfe2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/brane_black_holes.json",
@@ -14763,6 +14775,11 @@
           "id": "dgp_wall",
           "kind": "family",
           "text": "A wall in flat space of five dimensions with a curvature term in its own action, whose Friedmann equation goes over to one with the square of the density as matter thins out on one of its two branches [deffayet2001cosmology]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Smooth walls of scalar field. Those with de Sitter slices expand at a constant Hubble rate, with a gap between the massless graviton and the massive ones [wang2002thick]."
         }
       ],
       "references": [
@@ -14782,7 +14799,8 @@
         "singh2006",
         "chamblin2001",
         "lukas1999cosmological",
-        "deffayet2001cosmology"
+        "deffayet2001cosmology",
+        "wang2002thick"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/brane_wall_universe.json",
@@ -25030,6 +25048,11 @@
           "id": "early_braneworlds",
           "kind": "family",
           "text": "Dvali, Gabadadze, and Porrati suggested that the curvature term of the wall could come from a kink of a scalar field across it, a wall of the kind on which these early models trap matter [dvali2000brane]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Walls whose warp factor falls off fast enough on both sides to bind a massless graviton, with no curvature term in the action of the wall [csaki2000thick]."
         }
       ],
       "references": [
@@ -25048,7 +25071,8 @@
         "fang2008challenges",
         "dai2026desi",
         "sahni2003braneworld",
-        "mishra2025desi"
+        "mishra2025desi",
+        "csaki2000thick"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/dgp_wall.json",
@@ -27221,6 +27245,11 @@
           "id": "dgp_wall",
           "kind": "family",
           "text": "A wall in flat space of five dimensions whose own curvature term makes gravity four dimensional at short distances, a term its authors suggested a kink of a scalar field across the wall could produce [dvali2000brane]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Walls of scalar field with their own gravity included. A massless chiral fermion is still trapped on the kink, and a massless graviton is bound to it as well [kehagias2001localized]."
         }
       ],
       "references": [
@@ -27239,7 +27268,8 @@
         "frere2001",
         "csaki2001",
         "lukas1999universe",
-        "dvali2000brane"
+        "dvali2000brane",
+        "kehagias2001localized"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/early_braneworlds.json",
@@ -42809,6 +42839,11 @@
           "id": "pre_big_bang",
           "kind": "family",
           "text": "Another beginning for the big bang from string theory, from an almost empty vacuum that then deflates faster than light [khoury2001ekpyrotic]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Single walls of scalar field in an infinite fifth dimension, with anti-de Sitter space far away on both sides [gremm2000thick]."
         }
       ],
       "references": [
@@ -42823,7 +42858,8 @@
         "chamblin1999dynamic",
         "lehners2007colliding",
         "reig2026dark",
-        "blumenhagen2026towards"
+        "blumenhagen2026towards",
+        "gremm2000thick"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/heterotic_m_theory_wall.json",
@@ -43536,6 +43572,11 @@
           "id": "klebanov_strassler",
           "kind": "family",
           "text": "A flow in ten dimensions whose gauge group shrinks step by step as the energy falls, until the theory confines. It ends at a smooth tip [klebanovstrassler2000]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Walls from the same equations of first order, with a warp factor that falls on both sides and a massless graviton bound between [dewolfe2000]."
         }
       ],
       "references": [
@@ -54421,6 +54462,11 @@
           "id": "boson_star",
           "kind": "family",
           "text": "Another ball of scalar field held together by its own gravity and known only as numbers [liebling2023]. There the field turns in phase about a regular centre; here a ghost field sits still across a throat [kodama1978preprint]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Flat walls of a scalar with positive kinetic energy, kinks with anti-de Sitter space of five dimensions on both sides [gremm2000thick]."
         }
       ],
       "references": [
@@ -54435,7 +54481,8 @@
         "dzhunushaliev2013",
         "bronnikov1973",
         "morris1988",
-        "liebling2023"
+        "liebling2023",
+        "gremm2000thick"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kodama_kink.json",
@@ -77126,6 +77173,11 @@
           "id": "klebanov_strassler",
           "kind": "family",
           "text": "A throat of string theory with a smooth end. Steven B. Giddings, Shamit Kachru, and Joseph Polchinski joined a finite length of it to a compact space in 2002, where two whole numbers of flux set the ratio of energies [giddings2002hierarchies]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "limit_source",
+          "text": "The wall made of a scalar field, with a thickness $\\delta$. In the limit $\\delta \\to 0$ it is Randall and Sundrum's, and a massless graviton is bound to it at any thickness [dewolfe2000, gremm2000thick]."
         }
       ],
       "references": [
@@ -77159,7 +77211,8 @@
         "lukas1999universe",
         "emparan2000branes",
         "dvali2000brane",
-        "giddings2002hierarchies"
+        "giddings2002hierarchies",
+        "gremm2000thick"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/randall_sundrum.json",
@@ -92053,6 +92106,754 @@
       ]
     },
     {
+      "id": "thick_walls",
+      "name": "Thick Domain Walls in Five Dimensions",
+      "short_name": "Thick Walls",
+      "description": "Smooth walls of scalar field in five dimensions that bind a massless graviton, the flat ones with anti-de Sitter space far away on both sides.",
+      "tags": [
+        "domain wall",
+        "braneworld",
+        "brane",
+        "topological defect",
+        "soliton",
+        "scalar field",
+        "minimally coupled scalar field",
+        "anti-de Sitter",
+        "de Sitter",
+        "higher dimensions",
+        "five-dimensional",
+        "planar symmetry",
+        "reflection symmetry",
+        "static",
+        "stationary",
+        "conformally flat",
+        "horizon",
+        "quasinormal modes",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+,+)",
+      "convention": "We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. Each metric solves $G_{\\mu\\nu} = \\kappa T_{\\mu\\nu}$ with $\\kappa = 8\\pi G_5/c^4$ and $G_5$ Newton's constant in five dimensions, and a scalar $\\phi$ with the potential $V$ has $T_{\\mu\\nu} = \\partial_\\mu\\phi\\,\\partial_\\nu\\phi - g_{\\mu\\nu}\\left(\\frac{1}{2}\\partial_\\alpha\\phi\\,\\partial^\\alpha\\phi + V\\right)$.",
+      "related": [
+        {
+          "id": "randall_sundrum",
+          "kind": "limit",
+          "text": "In the limit $\\delta \\to 0$, with the radius of the anti-de Sitter space fixed, a flat wall becomes Randall and Sundrum's, and the well that binds the graviton becomes a delta function [gremm2000thick, csaki2000thick]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "family",
+          "text": "Far from a flat wall, on both sides, the space is anti-de Sitter with one more dimension, out to the horizons of the Poincaré chart [gremm2000thick, gremm2000singular]."
+        },
+        {
+          "id": "holographic_rg_flow",
+          "kind": "family",
+          "text": "The same equations of first order for a scalar and a warp factor. Along a flow of the renormalisation group the warp factor grows toward a boundary on one side, and away from a wall it falls on both [dewolfe2000]."
+        },
+        {
+          "id": "domain_wall",
+          "kind": "family",
+          "text": "A wall of zero thickness between two flat regions, which accelerates as a bubble. Wang's de Sitter walls tend to its counterpart in five dimensions as their thickness goes to zero with the Hubble rate fixed [wang2002thick, melfo2003thick, castillofelisola2004]."
+        },
+        {
+          "id": "early_braneworlds",
+          "kind": "family",
+          "text": "Rubakov and Shaposhnikov's kink in flat space of five dimensions, which traps fermions. With the gravity of the scalar included, a fermion coupled to it still leaves a massless chiral state on the wall [kehagias2001localized]."
+        },
+        {
+          "id": "brane_wall_universe",
+          "kind": "family",
+          "text": "A wall of zero thickness that moves past a black hole in anti-de Sitter space, and those on it see a universe expand. Wang's de Sitter walls are smooth and expand at a constant Hubble rate [wang2002thick]."
+        },
+        {
+          "id": "heterotic_m_theory_wall",
+          "kind": "family",
+          "text": "A pair of flat walls at the ends of an interval. A thick wall is single, in an infinite fifth dimension with anti-de Sitter space far away on both sides [gremm2000thick]."
+        },
+        {
+          "id": "dgp_wall",
+          "kind": "family",
+          "text": "A wall in flat space of five dimensions, with a curvature term in its own action that makes gravity four dimensional near a mass. Around a thick wall the space is warped, and the warping binds the graviton [csaki2000thick]."
+        },
+        {
+          "id": "brane_black_holes",
+          "kind": "family",
+          "text": "Randall and Sundrum's wall of zero thickness one dimension down, with black holes on it in closed form. Roberto Emparan, Ruth Gregory, and Caroline Santos smoothed a wall with a black hole on it, with no cosmological constant, into a thick wall of scalar field [emparan2001thick]."
+        },
+        {
+          "id": "kodama_kink",
+          "kind": "family",
+          "text": "A kink of scalar field in four dimensions that holds a wormhole open with negative kinetic energy. The scalar of a thick wall has positive kinetic energy, and its kink separates two regions of anti-de Sitter space [gremm2000thick]."
+        }
+      ],
+      "references": [
+        "gremm2000thick",
+        "cvetic1992",
+        "randall1999b",
+        "gremm2000singular",
+        "dewolfe2000",
+        "csaki2000thick",
+        "kobayashi2002thick",
+        "wang2002thick",
+        "kehagias2001localized",
+        "melfo2003thick",
+        "castillofelisola2004",
+        "bazeia2004bloch",
+        "davies2008standard",
+        "tan2022sound",
+        "tan2025double",
+        "jia2026spectral",
+        "emparan2001thick"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/thick_walls.json",
+      "charts": [
+        {
+          "id": "gremm",
+          "name": "Gremm, Proper Distance",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "r \\in (-\\infty, \\infty)",
+            "r = 0 \\;\\text{(the middle of the wall)}",
+            "r \\to \\pm\\infty \\;\\text{(the two horizons)}",
+            "b > 0"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\delta",
+              "description": "Thickness of the wall, a length"
+            },
+            {
+              "symbol": "b",
+              "description": "Positive pure number; the radius of the anti-de Sitter space far from the wall is $\\delta/b$"
+            },
+            {
+              "symbol": "a = \\left(2\\cosh\\left(\\dfrac{r}{\\delta}\\right)\\right)^{-b}",
+              "description": "Warp factor, a pure number with $\\partial_ra = -bTa/\\delta$"
+            },
+            {
+              "symbol": "T = \\tanh\\left(\\dfrac{r}{\\delta}\\right)",
+              "description": "Hyperbolic tangent, a pure number from $-1$ far on one side of the wall to 1 far on the other, with $\\partial_rT = S/\\delta$"
+            },
+            {
+              "symbol": "S = \\dfrac{1}{\\cosh^2\\left(\\dfrac{r}{\\delta}\\right)}",
+              "description": "Square of the hyperbolic secant, a pure number, 1 in the middle of the wall and 0 far from it"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, r)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $r$ the proper distance from the middle of the wall, and take components in the chart $x^0 = ct$. The scalar is $\\phi = \\sqrt{6b}\\,\\arctan\\tanh(r/(2\\delta))$ in units with $\\kappa = 2$, and its potential is $V = \\frac{3b}{8\\delta^2}\\left(1 - 4b + (1 + 4b)\\cos\\left(\\sqrt{8/(3b)}\\,\\phi\\right)\\right)$ [gremm2000thick]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = a^2\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-a^2"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{4b\\left(5b\\,T^2 - 2S\\right)}{\\delta^2}",
+          "kretschmann": "K = \\dfrac{8b^2\\left(5b^2\\,T^4 - 4b\\,T^2\\,S + 2S^2\\right)}{\\delta^4}"
+        },
+        {
+          "id": "gremm_conformal",
+          "name": "Gremm, Conformally Flat",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "z = 0 \\;\\text{(the middle of the wall)}",
+            "z \\to \\pm\\infty \\;\\text{(the two horizons)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Thickness of the wall and radius of the anti-de Sitter space far from it, a length"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, z)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $z = L\\sinh(r/L)$ a length across it, where $r$ is the proper distance from its middle, and take components in the chart $x^0 = ct$. It is Gremm's wall for $b = 1$ with every coordinate halved, and its scalar is $\\phi = \\frac{\\sqrt{6}}{2}\\arctan(z/L)$ in units with $\\kappa = 2$, with the potential $V = \\frac{3}{8L^2}\\left(5\\cos\\left(\\sqrt{8/3}\\,\\phi\\right) - 3\\right)$ [gremm2000thick]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2 + dz^2}{1 + z^2/L^2}",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{L^2}{L^2 + z^2}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "\\dfrac{L^2}{L^2 + z^2}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "\\dfrac{L^2}{L^2 + z^2}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "\\dfrac{L^2}{L^2 + z^2}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{L^2}{L^2 + z^2}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{8L^2 - 20z^2}{L^2\\left(L^2 + z^2\\right)}",
+          "kretschmann": "K = \\dfrac{16L^4 - 32L^2\\,z^2 + 40z^4}{L^4\\left(L^2 + z^2\\right)^2}"
+        },
+        {
+          "id": "dewolfe",
+          "name": "DeWolfe, Freedman, Gubser, and Karch",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "r \\in (-\\infty, \\infty)",
+            "r = 0 \\;\\text{(the middle of the wall)}",
+            "r \\to \\pm\\infty \\;\\text{(the two horizons)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\delta",
+              "description": "Thickness of the wall, a length"
+            },
+            {
+              "symbol": "L",
+              "description": "Radius of the anti-de Sitter space far from the wall, a length"
+            },
+            {
+              "symbol": "a = e^{-\\frac{\\delta}{L}\\ln\\left(\\cosh\\left(\\frac{r}{\\delta}\\right)\\right) - \\frac{\\delta}{4L}\\tanh^2\\left(\\frac{r}{\\delta}\\right)}",
+              "description": "Warp factor, a pure number with $\\partial_ra = -ha$"
+            },
+            {
+              "symbol": "h = \\dfrac{1}{2L}\\tanh\\left(\\dfrac{r}{\\delta}\\right)\\left(3 - \\tanh^2\\left(\\dfrac{r}{\\delta}\\right)\\right)",
+              "description": "Inverse length $-\\partial_ra/a$, with $\\partial_rh = 3S^2/(2\\delta L)$"
+            },
+            {
+              "symbol": "S = \\dfrac{1}{\\cosh^2\\left(\\dfrac{r}{\\delta}\\right)}",
+              "description": "Square of the hyperbolic secant, a pure number, 1 in the middle of the wall and 0 far from it"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, r)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $r$ the proper distance from the middle of the wall, and take components in the chart $x^0 = ct$. The scalar is $\\phi = \\frac{3}{2}\\sqrt{\\delta/L}\\,\\tanh(r/\\delta)$ in units with $\\kappa = 2$, up to a constant, with the superpotential $W = \\frac{3}{\\sqrt{\\delta L}}\\left(\\phi - \\frac{4L}{27\\delta}\\phi^3\\right)$ and the potential $V = \\frac{1}{8}(dW/d\\phi)^2 - \\frac{1}{3}W^2$ [dewolfe2000]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = a^2\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-a^2"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{20\\delta\\,L\\,h^2 - 12S^2}{\\delta\\,L}",
+          "kretschmann": "K = \\dfrac{40\\delta^2\\,L^2\\,h^4 - 48\\delta\\,L\\,h^2\\,S^2 + 36S^4}{\\delta^2\\,L^2}"
+        },
+        {
+          "id": "csaki",
+          "name": "Csáki, Erlich, Hollowood, and Shirman",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "z = 0 \\;\\text{(the middle of the wall)}",
+            "z \\to \\pm\\infty \\;\\text{(the two horizons)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\delta",
+              "description": "Thickness of the wall, a length"
+            },
+            {
+              "symbol": "L",
+              "description": "Radius of the anti-de Sitter space far from the wall, a length"
+            },
+            {
+              "symbol": "U = 1 + \\dfrac{\\delta}{L}\\ln\\left(\\cosh\\left(\\dfrac{z}{\\delta}\\right)\\right)",
+              "description": "Inverse of the warp factor, a pure number with $\\partial_zU = T/L$"
+            },
+            {
+              "symbol": "T = \\tanh\\left(\\dfrac{z}{\\delta}\\right)",
+              "description": "Hyperbolic tangent, a pure number from $-1$ far on one side of the wall to 1 far on the other, with $\\partial_zT = S/\\delta$"
+            },
+            {
+              "symbol": "S = \\dfrac{1}{\\cosh^2\\left(\\dfrac{z}{\\delta}\\right)}",
+              "description": "Square of the hyperbolic secant, a pure number, 1 in the middle of the wall and 0 far from it"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, z)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $z$ a length across it with $dz = U\\,dr$, where $r$ is the proper distance, and take components in the chart $x^0 = ct$. The scalar has $(\\partial_z\\phi)^2 = 3S/(2\\delta LU)$ in units with $\\kappa = 2$, and at $z$ its potential is $V = 3US/(4\\delta L) - 3T^2/L^2$, with $\\delta = 1/\\mu$ and $L = 1/k$ in the notation of Csáki, Erlich, Hollowood, and Shirman [csaki2000thick]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2 + dz^2}{U^2}",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{1}{U^2}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "\\dfrac{1}{U^2}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "\\dfrac{1}{U^2}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "\\dfrac{1}{U^2}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{1}{U^2}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{20\\delta\\,T^2 - 8L\\,U\\,S}{\\delta\\,L^2}",
+          "kretschmann": "K = \\dfrac{40\\delta^2\\,T^4 - 32\\delta\\,L\\,U\\,T^2\\,S + 16L^2\\,U^2\\,S^2}{\\delta^2\\,L^4}"
+        },
+        {
+          "id": "double_wall",
+          "name": "Double Wall",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "z = 0 \\;\\text{(the middle of the wall)}",
+            "z \\to \\pm\\infty \\;\\text{(the two horizons)}",
+            "s = 1, 3, 5, \\ldots"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\delta",
+              "description": "Thickness of the wall, a length"
+            },
+            {
+              "symbol": "s",
+              "description": "Odd whole number; $s = 1$ is Gremm's wall with $b = 1$, and for larger $s$ the energy density has two peaks"
+            },
+            {
+              "symbol": "q = \\left(\\dfrac{z}{\\delta}\\right)^{2s - 2}",
+              "description": "Pure number with $\\partial_zq = (2s - 2)q/z$, and 1 at every $z$ for $s = 1$"
+            },
+            {
+              "symbol": "a = \\left(1 + \\dfrac{q\\,z^2}{\\delta^2}\\right)^{-1/(2s)}",
+              "description": "Warp factor, a pure number with $\\partial_za = -qza/(\\delta^2 + qz^2)$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, z)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $z$ a length across it with $dz = dr/a$, where $r$ is the proper distance, and take components in the chart $x^0 = ct$. The scalar is $\\phi = \\phi_0\\arctan\\left((z/\\delta)^s\\right)$ in units with $\\kappa = 2$, with $\\phi_0 = \\sqrt{3(2s - 1)/2}/s$, and its potential is $V = \\frac{3}{\\delta^2}\\left(\\sin^2(\\phi/\\phi_0)\\right)^{1 - 1/s}\\left(\\frac{2s + 3}{4}\\cos^2(\\phi/\\phi_0) - 1\\right)$; Melfo, Pantoja, and Skirzewski write both in units with $\\kappa = 1$ [melfo2003thick]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = a^2\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-a^2"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "a^2"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{4q\\left(4s\\,\\delta^2 - 2\\delta^2 - 5q\\,z^2\\right)}{a^2\\left(\\delta^2 + qz^2\\right)^2}",
+          "kretschmann": "K = \\dfrac{8q^2\\left(8s^2\\,\\delta^4 - 8s\\,\\delta^4 - 8s\\,\\delta^2\\,q\\,z^2 + 2\\delta^4 + 4\\delta^2\\,q\\,z^2 + 5q^2\\,z^4\\right)}{a^4\\left(\\delta^2 + qz^2\\right)^4}"
+        },
+        {
+          "id": "bloch",
+          "name": "Bloch Brane",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "r \\in (-\\infty, \\infty)",
+            "r = 0 \\;\\text{(the middle of the wall)}",
+            "r \\to \\pm\\infty \\;\\text{(the two horizons)}",
+            "0 < \\rho < \\dfrac{1}{2}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\delta",
+              "description": "Thickness of the wall, a length"
+            },
+            {
+              "symbol": "\\rho",
+              "description": "Coupling of the two scalars, a pure number; the radius of the anti-de Sitter space far from the wall is $9\\rho\\delta/2$"
+            },
+            {
+              "symbol": "a = e^{\\frac{1 - 3\\rho}{9\\rho}\\tanh^2\\left(\\frac{r}{\\delta}\\right) - \\frac{2}{9\\rho}\\ln\\left(\\cosh\\left(\\frac{r}{\\delta}\\right)\\right)}",
+              "description": "Warp factor, a pure number with $\\partial_ra = -ha$"
+            },
+            {
+              "symbol": "h = \\dfrac{2}{9\\rho\\,\\delta}\\tanh\\left(\\dfrac{r}{\\delta}\\right)\\left(3\\rho + \\left(1 - 3\\rho\\right)\\tanh^2\\left(\\dfrac{r}{\\delta}\\right)\\right)",
+              "description": "Inverse length $-\\partial_ra/a$, with $\\partial_rh = k$"
+            },
+            {
+              "symbol": "k = \\dfrac{2}{3\\rho\\,\\delta^2\\cosh^2\\left(\\dfrac{r}{\\delta}\\right)}\\left(1 - 2\\rho - \\dfrac{1 - 3\\rho}{\\cosh^2\\left(\\dfrac{r}{\\delta}\\right)}\\right)",
+              "description": "Inverse square of a length, $\\partial_rh$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, r)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $r$ the proper distance from the middle of the wall, and take components in the chart $x^0 = ct$. The two scalars are $\\phi = \\tanh(r/\\delta)$ and $\\chi = \\sqrt{1/\\rho - 2}\\,\\operatorname{sech}(r/\\delta)$ in units with $\\kappa = 2$, with the superpotential $W = \\frac{1}{\\rho\\delta}\\left(\\phi - \\frac{1}{3}\\phi^3 - \\rho\\phi\\chi^2\\right)$ and the potential $V = \\frac{1}{8}\\left((\\partial W/\\partial\\phi)^2 + (\\partial W/\\partial\\chi)^2\\right) - \\frac{1}{3}W^2$ [bazeia2004bloch]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = a^2\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-a^2"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = -\\left(20h^2 - 8k\\right)",
+          "kretschmann": "K = 40h^4 - 32h^2\\,k + 16k^2"
+        },
+        {
+          "id": "ds_slices",
+          "name": "De Sitter Slices",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "z = 0 \\;\\text{(the middle of the wall)}",
+            "z \\to \\pm\\infty \\;\\text{(the two horizons)}",
+            "0 < n < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\delta",
+              "description": "Thickness of the wall, a length"
+            },
+            {
+              "symbol": "n",
+              "description": "Pure number; the Hubble rate of the wall is $nc/\\delta$ by a clock in its middle"
+            },
+            {
+              "symbol": "a = \\left(\\cosh\\left(\\dfrac{z}{\\delta}\\right)\\right)^{-n}",
+              "description": "Warp factor, a pure number with $\\partial_za = -nTa/\\delta$"
+            },
+            {
+              "symbol": "T = \\tanh\\left(\\dfrac{z}{\\delta}\\right)",
+              "description": "Hyperbolic tangent, a pure number from $-1$ far on one side of the wall to 1 far on the other, with $\\partial_zT = (1 - T^2)/\\delta$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, z)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $z$ a length across it with $dz = dr/a$, where $r$ is the proper distance, and take components in the chart $x^0 = ct$. The slices of constant $z$ are de Sitter space in its flat slicing, the scalar is $\\phi = \\phi_0\\arcsin\\tanh(z/\\delta)$ in units with $\\kappa = 2$, with $\\phi_0 = \\sqrt{3n(1 - n)/2}$, and its potential is $V = \\frac{3n(1 + 3n)}{4\\delta^2}\\cos^{2(1 - n)}(\\phi/\\phi_0)$; Wang writes both in units with $\\kappa = 1$ [wang2002thick]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = a^2\\left(-c^2dt^2 + e^{2nct/\\delta}\\left(dx_1^2 + dx_2^2 + dx_3^2\\right) + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-a^2"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "a^2e^{2n\\,c\\,t/\\delta}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "a^2e^{2n\\,c\\,t/\\delta}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "a^2e^{2n\\,c\\,t/\\delta}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{4n\\left(3n + 2\\right)\\left(1 - T^2\\right)}{\\delta^2\\,a^2}",
+          "kretschmann": "K = \\dfrac{8n^2\\left(3n^2 + 2\\right)\\left(1 - T^2\\right)^2}{\\delta^4\\,a^4}"
+        },
+        {
+          "id": "ads_slices",
+          "name": "Anti-de Sitter Slices",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "z \\in \\left(-\\dfrac{\\pi\\delta}{2}, \\dfrac{\\pi\\delta}{2}\\right)",
+            "z = 0 \\;\\text{(the middle of the wall)}",
+            "z \\to \\pm\\dfrac{\\pi\\delta}{2} \\;\\text{(infinitely far from the wall)}",
+            "n > 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\delta",
+              "description": "Thickness of the wall, a length"
+            },
+            {
+              "symbol": "n",
+              "description": "Pure number; the slice in the middle of the wall is anti-de Sitter space of radius $\\delta/n$"
+            },
+            {
+              "symbol": "a = \\left(\\cos\\left(\\dfrac{z}{\\delta}\\right)\\right)^{-n}",
+              "description": "Warp factor, a pure number with $\\partial_za = nTa/\\delta$"
+            },
+            {
+              "symbol": "T = \\tan\\left(\\dfrac{z}{\\delta}\\right)",
+              "description": "Tangent, a pure number with $\\partial_zT = (1 + T^2)/\\delta$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, z)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $z$ a length across it with $dz = dr/a$, where $r$ is the proper distance, and take components in the chart $x^0 = ct$. The slices of constant $z$ are anti-de Sitter space in its Poincaré chart, the scalar is $\\phi = \\phi_0\\operatorname{arcsinh}\\tan(z/\\delta)$ in units with $\\kappa = 2$, with $\\phi_0 = \\sqrt{3n(n - 1)/2}$, and its potential is $V = -\\frac{3n(1 + 3n)}{4\\delta^2}\\cosh^{2(1 - n)}(\\phi/\\phi_0)$; Wang writes both in units with $\\kappa = 1$ [wang2002thick]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = a^2\\left(e^{2nx_3/\\delta}\\left(-c^2dt^2 + dx_1^2 + dx_2^2\\right) + dx_3^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-a^2e^{2n\\,x_3/\\delta}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "a^2e^{2n\\,x_3/\\delta}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "a^2e^{2n\\,x_3/\\delta}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "a^2"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{4n\\left(3n + 2\\right)\\left(1 + T^2\\right)}{\\delta^2\\,a^2}",
+          "kretschmann": "K = \\dfrac{8n^2\\left(3n^2 + 2\\right)\\left(1 + T^2\\right)^2}{\\delta^4\\,a^4}"
+        }
+      ]
+    },
+    {
       "id": "string_bh_three_four_charges",
       "name": "Black Holes of String Theory with Three and Four Charges",
       "short_name": "Three and Four Charge Black Holes",
@@ -98941,6 +99742,11 @@
           "id": "dgp_wall",
           "kind": "family",
           "text": "The same hyperboloid one dimension up, in flat space of five dimensions, with a curvature term in the wall's action. With tension alone the wall keeps two copies of its inside, and with no tension it can keep two copies of its outside and expand with no cosmological constant [deffayet2001cosmology, gregory2007perspective]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Smooth walls of scalar field in five dimensions. Those that expand as de Sitter space tend to the counterpart of Vilenkin's wall there as their thickness goes to zero [melfo2003thick, castillofelisola2004]."
         }
       ],
       "references": [
@@ -98969,7 +99775,9 @@
         "girardello1998",
         "lukas1999universe",
         "deffayet2001cosmology",
-        "gregory2007perspective"
+        "gregory2007perspective",
+        "melfo2003thick",
+        "castillofelisola2004"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/domain_wall.json",
