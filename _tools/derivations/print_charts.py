@@ -37963,5 +37963,9 @@ import black_hole_bound_states as _black_hole_bound_states
 _black_hole_bound_states.register(sys.modules[__name__])
 
 
+import thick_walls as _thick_walls
+_thick_walls.register(sys.modules[__name__])
+
+
 if __name__ == "__main__":
     main()

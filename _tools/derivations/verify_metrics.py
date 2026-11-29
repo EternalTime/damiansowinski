@@ -5649,5 +5649,10 @@ DIMENSIONS.update(_critical_collapse_3d.DIMENSIONS)
 HELD.update(_critical_collapse_3d.HELD)
 RATES.update(_critical_collapse_3d.RATES)
 
+import thick_walls as _thick_walls
+DIMENSIONS.update(_thick_walls.DIMENSIONS)
+HELD.update(_thick_walls.HELD)
+RATES.update(_thick_walls.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
