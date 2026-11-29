@@ -19589,5 +19589,8 @@ _klebanov_strassler_drawings.register_null(sys.modules[__name__])
 import critical_collapse_3d_drawings as _critical_collapse_3d_drawings
 _critical_collapse_3d_drawings.register_null(sys.modules[__name__])
 
+import sound_horizons_drawings as _sound_horizons_drawings
+_sound_horizons_drawings.register_null(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())

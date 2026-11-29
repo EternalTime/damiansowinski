@@ -5364,3 +5364,6 @@ _critical_collapse_3d_drawings.register_slices(sys.modules[__name__])
 
 import thick_walls_drawings as _thick_walls_drawings  # noqa: E402
 _thick_walls_drawings.register_slices(sys.modules[__name__])
+
+import sound_horizons_drawings as _sound_horizons_drawings  # noqa: E402
+_sound_horizons_drawings.register_slices(sys.modules[__name__])

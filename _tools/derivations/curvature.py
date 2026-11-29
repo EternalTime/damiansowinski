@@ -19383,5 +19383,8 @@ _critical_collapse_3d_drawings.register_curvature(sys.modules[__name__])
 import thick_walls_drawings as _thick_walls_drawings
 _thick_walls_drawings.register_curvature(sys.modules[__name__])
 
+import sound_horizons_drawings as _sound_horizons_drawings
+_sound_horizons_drawings.register_curvature(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())

@@ -1,0 +1,30 @@
+{
+  "hidden": [
+    {
+      "reason": "The sink, the condensate, the channel and the flat bottom are other flows than the ring and the tank that the embedding diagram shows.",
+      "drawings": [
+        "sound_horizons/sink/rise",
+        "sound_horizons/condensate/step",
+        "sound_horizons/channel/hollow",
+        "sound_horizons/flat_bottom/drain",
+        "conformal sound_horizons/sink",
+        "conformal sound_horizons/condensate",
+        "conformal sound_horizons/channel",
+        "conformal sound_horizons/flat_bottom"
+      ]
+    }
+  ],
+  "hidden_views": [
+    {
+      "reason": "The ring of condensate and the tank of water are two flows, and a drawing of one holds no moment of the other.",
+      "drawings": {
+        "sound_horizons/ring/ring": ["tank"],
+        "sound_horizons/ring_static/ring": ["tank"],
+        "conformal sound_horizons/ring": ["tank"],
+        "conformal sound_horizons/ring_static": ["tank"],
+        "sound_horizons/tank/drain": ["ring"],
+        "conformal sound_horizons/tank": ["ring"]
+      }
+    }
+  ]
+}

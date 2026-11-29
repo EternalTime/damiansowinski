@@ -6010,6 +6010,25 @@ class Slices(unittest.TestCase):
         if key == "dimensionally_continued/conformal/radial":
             # The embedding is read in the static r, and the conformal chart's rho is arccos(r_+/r) at r_+ = 1.
             return (lambda X: 0.0), [math.acos(1 / r) for r in self.reach(surface)]
+        if key.startswith("sound_horizons/ring"):
+            # The moment tau = 0 of the slow part of the ring, X = 1 + cos(theta)/2: level in the static time, and, with
+            # X/(X^3 - 1) = 2/(3 cos(theta)) - (X - 1)/(3(X^2 + X + 1)), the curve
+            # ct = -(2/3) artanh(sin(theta)) + int (X - 1)/(3(X^2 + X + 1)) dtheta in the time of the laboratory, which
+            # runs off at both horizons.
+            from scipy.integrate import quad
+
+            def part(q):
+                X_ = 1 + math.cos(q) / 2
+                return (X_ - 1) / (3 * (X_ * X_ + X_ + 1))
+
+            def up(X):
+                if key.split("/")[1] == "ring_static":
+                    return 0.0
+                s = math.sin(X)
+                if abs(X) >= math.pi / 2 or abs(s) >= 1:
+                    return -math.copysign(12.0, X)
+                return -2 / 3 * math.atanh(s) + quad(part, 0, X)[0]
+            return up, list(self.reach(surface))
         if key.startswith("critical_collapse_3d/"):
             # The moment ct = t of Garfinkle's metric at n = 4, with s = -t, u = t - r, and v = s - r: level on the planes
             # of u and r, of u and v, and of t and r; T = ln((1 - rho)/s) against 2 rho on the scaling chart, with
@@ -6897,6 +6916,53 @@ class Slices(unittest.TestCase):
                         for X, T in points:
                             self.assertLess(abs(math.tan((T - X) / 2) + math.tan((T + X) / 2)
                                                 - 2 * kopczynski_trautman_eta(t)), 2e-3, f"{where} at {(X, T)}")
+                    elif metric_id == "sound_horizons" and mark["view"] == "ring":
+                        # p = arctan(u/2) and q = -arctan e^(-kappa w), kappa = 3/4, with u the label of the sound that runs with
+                        # the flow and w of the sound that runs against it: tau = 0 is w = -u, ln(-tan q) = (3/2) tan p.
+                        for X, T in points:
+                            tp, tq = math.tan((T - X) / 2), math.tan((T + X) / 2)
+                            if -1e3 < tq < -1e-3:
+                                self.assertLess(abs(math.log(-tq) - 1.5 * tp), 2e-2, f"{where} at {(X, T)}")
+                    elif metric_id == "sound_horizons":
+                        # The tank's t = 0, gamma^2 = 1 + 1/(4r^6): tan q = e^(kappa(v + const)) with dv = dr/(c_s + w) there, and
+                        # ln|tan p tan q| changes by kappa int 2 c_s dr/(c_s^2 - w^2), zero at r = 0, along it, with
+                        # c_s = gamma^(-3/2) and w = 1/(gamma r).
+                        from scipy.integrate import quad
+                        g = lambda r: math.sqrt(1 + 0.25 / r ** 6)
+                        cs, w = (lambda r: g(r) ** -1.5), (lambda r: 1 / (g(r) * r))
+                        rh = bisect(lambda r: r * r - g(r), 0.5, 3)
+                        G = g(rh)
+                        kappa = (5 * G * G - 3) / (2 * G ** 3.5 * rh)
+                        inside = lambda r: kappa * quad(lambda x: 2 * cs(x) / (cs(x) ** 2 - w(x) ** 2), 1e-3, r)[0]
+                        first = {}
+                        for X, T in points:
+                            tp, tq = math.tan((T - X) / 2), math.tan((T + X) / 2)
+                            if not (1e-3 < tq < 1e3 and 2e-2 < abs(tp) < 1e3):
+                                continue
+                            if tp > 0:
+                                if not 0.4 < tp * tq < 0.97:
+                                    continue
+                                r = bisect(lambda x: inside(x) - math.log(tp * tq), 0.05, 0.97 * rh)
+                            else:
+                                # Outside the horizon r is read from tan q, once one point there has fixed the constant.
+                                if "in" not in first or tq < 1e-2:
+                                    continue
+                                r0, t0 = first["in"]
+                                r = bisect(lambda x: kappa * quad(lambda y: 1 / (cs(y) + w(y)), r0, x)[0] - math.log(tq / t0), rh, 9)
+                                if r < 1.4 * rh:
+                                    continue
+                                if "out" not in first:
+                                    first["out"] = (r, tp * tq)
+                                r1, m1 = first["out"]
+                                want = kappa * quad(lambda x: 2 * cs(x) / (cs(x) ** 2 - w(x) ** 2), r1, r)[0]
+                                self.assertLess(abs(math.log(tp * tq / m1) - want), 2e-2, f"{where} at {(X, T)}")
+                                continue
+                            if "in" not in first:
+                                first["in"] = (r, tq)
+                            r0, t0 = first["in"]
+                            want = kappa * quad(lambda x: 1 / (cs(x) + w(x)), r0, r)[0]
+                            self.assertLess(abs(math.log(tq / t0) - want), 2e-2, f"{where} at {(X, T)}")
+                        self.assertIn("in", first, where)
                     elif metric_id == "critical_collapse_3d":
                         # p, q = arctan(u), arctan(-y) with u = ct - r and y = -ct - r inside the light cone, so
                         # tan p + tan q = 2ct on a moment.
