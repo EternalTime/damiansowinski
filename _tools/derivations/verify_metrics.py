@@ -5659,5 +5659,10 @@ DIMENSIONS.update(_sound_horizons.DIMENSIONS)
 HELD.update(_sound_horizons.HELD)
 RATES.update(_sound_horizons.RATES)
 
+import flat_rotation_curve as _flat_rotation_curve
+DIMENSIONS.update(_flat_rotation_curve.DIMENSIONS)
+HELD.update(_flat_rotation_curve.HELD)
+RATES.update(_flat_rotation_curve.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())

@@ -37970,5 +37970,9 @@ import thick_walls as _thick_walls
 _thick_walls.register(sys.modules[__name__])
 
 
+import flat_rotation_curve as _flat_rotation_curve
+_flat_rotation_curve.register(sys.modules[__name__])
+
+
 if __name__ == "__main__":
     main()
