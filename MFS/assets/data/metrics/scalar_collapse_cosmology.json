@@ -83,6 +83,11 @@
       "id": "vaidya",
       "kind": "family",
       "text": "Wang, Wu, and Gao cut the contracting solution along a light ray and joined it to Vaidya's outgoing radiation, which leaves a black hole of finite mass [wang2019critical]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "family",
+      "text": "The same field in three dimensions, at the threshold of black hole formation. David Garfinkle found closed forms that look the same at every scale, and one of them agrees with the simulated collapse near its centre [garfinkle2001]."
     }
   ],
   "references": [
@@ -102,7 +107,8 @@
     "faraoni2012cousin",
     "kastor2017frozen",
     "wang2019critical",
-    "benachour2026"
+    "benachour2026",
+    "garfinkle2001"
   ],
   "coordinates": [
     {

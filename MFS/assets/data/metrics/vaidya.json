@@ -175,6 +175,11 @@
       "id": "rg_improved_black_hole",
       "kind": "generalisation",
       "text": "Vaidya's metric with a Newton's constant that weakens close to the centre, by a term with a number $\\tilde\\omega$. At $\\tilde\\omega = 0$ it is Vaidya's, and otherwise an evaporating hole keeps a cold remnant [bonanno2006]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "family",
+      "text": "A scalar field collapsing in three dimensions at the threshold of black hole formation. Outside the light cone of its singularity it was joined to a metric that depends on the retarded time alone [jalmuzna2015]."
     }
   ],
   "references": [
@@ -221,7 +226,8 @@
     "wang2019critical",
     "husain1996null",
     "wang1999generalized",
-    "bonanno2006"
+    "bonanno2006",
+    "jalmuzna2015"
   ],
   "coordinates": [
     {

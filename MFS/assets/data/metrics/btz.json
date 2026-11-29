@@ -201,6 +201,11 @@
       "id": "ads_big_crunch",
       "kind": "family",
       "text": "A big crunch of four dimensions. As its scalar field grows without limit, the correlators of its dual theory come to resemble those of this black hole [kumar2016quasinormal]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "family",
+      "text": "A scalar field collapsing in three dimensions, tuned to the threshold at which it makes this black hole [pretorius2000]."
     }
   ],
   "references": [
@@ -248,7 +253,8 @@
     "emparan2000branes2",
     "gutowski2004",
     "kamenshchik2000branes",
-    "kumar2016quasinormal"
+    "kumar2016quasinormal",
+    "pretorius2000"
   ],
   "coordinates": [
     {

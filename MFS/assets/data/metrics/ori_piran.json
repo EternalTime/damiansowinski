@@ -46,6 +46,11 @@
       "id": "oppenheimer_snyder",
       "kind": "family",
       "text": "A uniform ball of dust collapsing behind a horizon. Ori and Piran found their fluid balls \"quite different from the homogeneous Oppenheimer-Snyder dust collapse solution on which our intuition is so heavily based\" [oripiran1990]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "family",
+      "text": "A scalar field collapsing the same way at every scale in three dimensions [garfinkle2001]. A fluid there has no regular collapse of that kind [bourg2021]."
     }
   ],
   "references": [
@@ -71,7 +76,9 @@
     "li2026instability",
     "christodoulou1984",
     "papapetrou1985",
-    "brady1994"
+    "brady1994",
+    "garfinkle2001",
+    "bourg2021"
   ],
   "coordinates": [
     {

@@ -348,6 +348,11 @@
       "id": "dgp_wall",
       "kind": "family",
       "text": "A wall in flat space of five dimensions with a curvature term in its action, on which gravity is four dimensional below a crossover length. With no tension and no matter the wall can stay flat [dvali2000brane, gregory2007perspective]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "generalisation",
+      "text": "Self similar collapses of a scalar field in three dimensions, with a whole number $n$. At $n = 1/2$ the field is zero and the metric is flat [wu2026quantum]."
     }
   ],
   "references": [
@@ -442,7 +447,8 @@
     "visser1997",
     "chamseddine1997",
     "dvali2000brane",
-    "gregory2007perspective"
+    "gregory2007perspective",
+    "wu2026quantum"
   ],
   "coordinates": [
     {

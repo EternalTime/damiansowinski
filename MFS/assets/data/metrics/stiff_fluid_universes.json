@@ -38,6 +38,11 @@
       "id": "chaplygin_gas",
       "kind": "family",
       "text": "A universe of one gas that is a mixture of a cosmological constant and a stiff fluid late in its expansion, with the density of the stiff fluid falling as $1/a^6$ with the scale factor $a$ [kamenshchik2001alternative]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "family",
+      "text": "Self similar collapses of a massless scalar field in three dimensions, one for each whole number $n$. With $n = 1$ the metric is a Robertson-Walker universe [garfinkle2001]."
     }
   ],
   "references": [
@@ -49,7 +54,8 @@
     "belinskii1973",
     "andersson2001",
     "alekseev1995",
-    "kamenshchik2001alternative"
+    "kamenshchik2001alternative",
+    "garfinkle2001"
   ],
   "coordinates": [
     {

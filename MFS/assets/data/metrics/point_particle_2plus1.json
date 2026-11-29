@@ -92,6 +92,11 @@
       "id": "brane_black_holes",
       "kind": "family",
       "text": "A black hole of four dimensions on a wall in anti-de Sitter space, which far from the hole makes the wall a cone, as a point mass does in three dimensions [emparan2000branes]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "family",
+      "text": "A scalar field collapsing at the threshold of black hole formation. A point particle at its centre shifts the critical solution in time and leaves its shape unchanged [pretorius2000]."
     }
   ],
   "references": [
@@ -121,7 +126,8 @@
     "gott1986charged",
     "gibbonsgreenperry1996",
     "mann1993",
-    "emparan2000branes"
+    "emparan2000branes",
+    "pretorius2000"
   ],
   "coordinates": [
     {

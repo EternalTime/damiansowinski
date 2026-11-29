@@ -262,6 +262,11 @@
       "id": "klebanov_strassler",
       "kind": "family",
       "text": "A throat of ten dimensions that ends smoothly on a 3-sphere. Far up, it is anti-de Sitter space of five dimensions times a compact space, corrected by a logarithm [klebanovstrassler2000]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "family",
+      "text": "A scalar field collapsing in anti-de Sitter space of three dimensions at the threshold of black hole formation. Near its centre it agrees with a solution in closed form that has no cosmological constant [pretorius2000, garfinkle2001]."
     }
   ],
   "references": [
@@ -337,7 +342,9 @@
     "gutowski2004",
     "hertog2004crunch",
     "kumar2016probing",
-    "klebanovstrassler2000"
+    "klebanovstrassler2000",
+    "pretorius2000",
+    "garfinkle2001"
   ],
   "coordinates": [
     {

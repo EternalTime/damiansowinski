@@ -70,6 +70,11 @@
       "id": "scalar_collapse_cosmology",
       "kind": "family",
       "text": "Fisher's static solution multiplied by a factor that grows with time, a second exact solution with the massless scalar field that depends on both time and radius. It looks the same at every scale only where its central singularity is absent [husain1994exact, wang2019critical]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "family",
+      "text": "The same field collapsing in three dimensions. David Garfinkle found a self similar metric there for each whole number $n$, and $n = 4$ agrees with the simulated collapse inside the light cone of its singularity [garfinkle2001, jalmuzna2015]."
     }
   ],
   "references": [
@@ -93,7 +98,9 @@
     "evanscoleman1994",
     "durrer1992textures",
     "husain1994exact",
-    "wang2019critical"
+    "wang2019critical",
+    "garfinkle2001",
+    "jalmuzna2015"
   ],
   "coordinates": [
     {

@@ -91,6 +91,11 @@
       "id": "ads_big_crunch",
       "kind": "family",
       "text": "The collapse of an open universe filled by a scalar field, in which the singularity reaches the boundary of anti-de Sitter space [hertog2004crunch]."
+    },
+    {
+      "id": "critical_collapse_3d",
+      "kind": "family",
+      "text": "A massless scalar field in place of the dust, in three dimensions. At the threshold of black hole formation it agrees near its centre with a self similar metric that David Garfinkle found in closed form [garfinkle2001]."
     }
   ],
   "references": [
@@ -115,7 +120,8 @@
     "mann1997negative",
     "smith1998",
     "lemos1999",
-    "hertog2004crunch"
+    "hertog2004crunch",
+    "garfinkle2001"
   ],
   "coordinates": [
     {
