@@ -3226,6 +3226,22 @@ A homogeneous universe of charged dust in rigid rotation, held in a uniform magn
 - chart Cylindrical: coordinates $(t, r, \phi, z)$, $$ds^2 = -\left(c\,dt + \dfrac{\Omega r^2}{c}\,d\phi\right)^2 + dr^2 + r^2d\phi^2 + dz^2$$
 - chart Cartesian: coordinates $(t, x, y, z)$, $$ds^2 = -\left(c\,dt + \dfrac{\Omega}{c}\left(x\,dy - y\,dx\right)\right)^2 + dx^2 + dy^2 + dz^2$$
 
+### Sound Horizons
+
+The metrics that sound obeys in a flowing Bose-Einstein condensate, and that long waves obey on shallow flowing water. In a thin ring of condensate the flow passes the speed of sound twice, at a black hole horizon and at a white hole horizon, and water running to a drain passes the speed of its waves where it has grown shallow. They solve no field equation of gravity.
+
+- id: `sound_horizons`
+- tags: analogue gravity, acoustic metric, acoustic black hole, sound, fluid flow, black hole, white hole, horizon, Killing horizon, ergoregion, Hawking radiation, instability, laboratory experiment, no field equations, Painlevé-Gullstrand coordinates, stationary, static, two-dimensional, three-dimensional, four-dimensional, Lorentzian, idealized model
+- signature: (-,+,\ldots,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/sound_horizons.json
+- chart Ring: coordinates $(t, \theta)$, $$ds^2 = -\left(X - \dfrac{\beta^2}{X^2}\right)c^2dt^2 - \dfrac{2\beta R}{X}c\,dt\,d\theta + R^2d\theta^2$$
+- chart Ring, Static Time: coordinates $(\tau, \theta)$, $$ds^2 = -\dfrac{X^3 - \beta^2}{X^2}c^2d\tau^2 + \dfrac{R^2X^3}{X^3 - \beta^2}d\theta^2$$
+- chart Sink: coordinates $(t, x)$, $$ds^2 = -\left(s^2 - \dfrac{\beta^2}{s^4}\right)c^2dt^2 + \dfrac{2\beta}{s^2}c\,dt\,dx + dx^2$$
+- chart Condensate: coordinates $(t, x, y, z)$, $$ds^2 = \sqrt{X}\left(-\left(X - \dfrac{\beta^2}{X^2}\right)c^2dt^2 - \dfrac{2\beta}{X}c\,dt\,dx + dx^2 + dy^2 + dz^2\right)$$
+- chart Channel: coordinates $(t, x, y)$, $$ds^2 = \dfrac{h}{H}\left(-\left(\dfrac{h}{H} - \dfrac{\beta^2H^2}{h^2}\right)c^2dt^2 - \dfrac{2\beta H}{h}c\,dt\,dx + dx^2 + dy^2\right)$$
+- chart Tank of Constant Depth: coordinates $(t, r, \phi)$, $$ds^2 = -c^2dt^2 + \gamma\left(\gamma\,dr - \dfrac{A}{r}dt\right)^2 + \gamma\left(r\,d\phi - \dfrac{B}{r}dt\right)^2$$
+- chart Flat Bottom: coordinates $(t, h, \phi)$, $$ds^2 = \dfrac{h}{H}\left(-\dfrac{3h - 2H}{H}c^2dt^2 - \dfrac{AH\left(3h - 2H\right)}{h^2\left(H - h\right)}dt\,dh + \dfrac{A^2H^3\left(3h - 2H\right)^2}{8c^2h^4\left(H - h\right)^3}dh^2 + \dfrac{A^2H^3}{2c^2h^2\left(H - h\right)}d\phi^2\right)$$
+
 ### Spheroidal Stars
 
 Static fluid spheres with spheroidal and paraboloidal spatial geometries.

@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 289,
+  "count": 290,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -26936,6 +26936,11 @@
           "id": "unruh_acoustic_hole",
           "kind": "family",
           "text": "Unruh's own sonic black hole: a fluid falling straight into a point from every side, in three dimensions of space. With no swirl its ergosurface lies on its horizon [unruh1981, visser1998]."
+        },
+        {
+          "id": "sound_horizons",
+          "kind": "limit_source",
+          "text": "Water draining over a bottom shaped to hold its depth $H$ constant. As $H \\to 0$ at a fixed speed of the waves, its metric is the bathtub's [schutzhold2002]."
         }
       ],
       "references": [
@@ -42298,6 +42303,11 @@
           "id": "rg_improved_black_hole",
           "kind": "limit_source",
           "text": "Schwarzschild's metric with a running Newton's constant and a parameter $\\gamma$ in its cutoff. As $\\gamma \\to \\infty$ at fixed $\\gamma\\tilde\\omega$ it becomes Hayward's, with $2\\ell^2 = \\gamma\\tilde\\omega\\ell_P^2$ [bonanno2000]."
+        },
+        {
+          "id": "sound_horizons",
+          "kind": "family",
+          "text": "Long waves on shallow water. Over a drain spread evenly across the floor they obey the metric of a core like Hayward's [pomakov2026]."
         }
       ],
       "references": [
@@ -42328,7 +42338,8 @@
         "simpson2022eye",
         "brandenberger1993",
         "mkenyeleye2014",
-        "bonanno2000"
+        "bonanno2000",
+        "pomakov2026"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/hayward.json",
@@ -49933,6 +49944,11 @@
           "id": "rg_improved_black_hole",
           "kind": "generalisation",
           "text": "Kerr's hole with a Newton's constant that weakens close to the centre, by a term with a number $\\tilde\\omega$. At $\\tilde\\omega = 0$ the metric is Kerr's [reuter2011]."
+        },
+        {
+          "id": "sound_horizons",
+          "kind": "family",
+          "text": "Long waves on water that swirls to a drain. They have an ergosphere outside their horizon, and the drain and the swirl vary independently [schutzhold2002]."
         }
       ],
       "references": [
@@ -50015,7 +50031,8 @@
         "bini2009",
         "bicak1993kerr",
         "emparan2000branes2",
-        "reuter2011"
+        "reuter2011",
+        "schutzhold2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kerr.json",
@@ -63781,6 +63798,11 @@
           "id": "critical_collapse_3d",
           "kind": "generalisation",
           "text": "Self similar collapses of a scalar field in three dimensions, with a whole number $n$. At $n = 1/2$ the field is zero and the metric is flat [wu2026quantum]."
+        },
+        {
+          "id": "sound_horizons",
+          "kind": "generalisation",
+          "text": "Sound on a ring of condensate, with a current around it. At $b = 0$ the current is uniform and the metric is flat [garay2000]."
         }
       ],
       "references": [
@@ -63876,7 +63898,8 @@
         "chamseddine1997",
         "dvali2000brane",
         "gregory2007perspective",
-        "wu2026quantum"
+        "wu2026quantum",
+        "garay2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/minkowski.json",
@@ -78064,6 +78087,11 @@
           "id": "black_hole_bound_states",
           "kind": "generalisation",
           "text": "Several extremal charged holes of different charges, electric and magnetic, bound to one another at fixed distances. One of them alone, with its scalar fields constant, is the extremal Reissner-Nordström black hole [denef2000supergravity, ferrara1995]."
+        },
+        {
+          "id": "sound_horizons",
+          "kind": "family",
+          "text": "Sound on a ring of condensate, between a black hole horizon and a white hole horizon. Where short waves outrun long ones, two horizons amplify their radiation there and in a charged hole [corley1999]."
         }
       ],
       "references": [
@@ -78128,7 +78156,8 @@
         "dadhich2000",
         "bonanno2000",
         "denef2000supergravity",
-        "ferrara1995"
+        "ferrara1995",
+        "corley1999"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/rn_metric.json",
@@ -82077,6 +82106,11 @@
           "id": "rg_improved_black_hole",
           "kind": "generalisation",
           "text": "Schwarzschild's hole with a Newton's constant that weakens close to the centre, by a term with a number $\\tilde\\omega$. At $\\tilde\\omega = 0$ the metric is Schwarzschild's [bonanno2000]."
+        },
+        {
+          "id": "sound_horizons",
+          "kind": "family",
+          "text": "Sound in a condensate and long waves on water, in flows with horizons. The metric for water running straight to a drain is of Painlevé and Gullstrand's type, as a form of Schwarzschild's is [schutzhold2002]."
         }
       ],
       "references": [
@@ -82232,7 +82266,8 @@
         "clement2004",
         "kallosh1995white",
         "horowitz1997naked",
-        "bonanno2000"
+        "bonanno2000",
+        "schutzhold2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
@@ -86671,6 +86706,592 @@
           ],
           "ricci_scalar": "R = \\dfrac{2\\Omega^2}{c^2}",
           "kretschmann": "K = \\dfrac{44\\Omega^4}{c^4}"
+        }
+      ]
+    },
+    {
+      "id": "sound_horizons",
+      "name": "Sound Horizons",
+      "short_name": "Sound Horizons",
+      "description": "The metrics that sound obeys in a flowing Bose-Einstein condensate, and that long waves obey on shallow flowing water. In a thin ring of condensate the flow passes the speed of sound twice, at a black hole horizon and at a white hole horizon, and water running to a drain passes the speed of its waves where it has grown shallow. They solve no field equation of gravity.",
+      "tags": [
+        "analogue gravity",
+        "acoustic metric",
+        "acoustic black hole",
+        "sound",
+        "fluid flow",
+        "black hole",
+        "white hole",
+        "horizon",
+        "Killing horizon",
+        "ergoregion",
+        "Hawking radiation",
+        "instability",
+        "laboratory experiment",
+        "no field equations",
+        "Painlevé-Gullstrand coordinates",
+        "stationary",
+        "static",
+        "two-dimensional",
+        "three-dimensional",
+        "four-dimensional",
+        "Lorentzian",
+        "idealized model"
+      ],
+      "signature": "(-,+,\\ldots,+)",
+      "convention": "Each metric is the one that sound obeys in a stated flow of a condensate, or long waves in a stated flow of shallow water, and it solves no field equation of gravity; $c$ is the speed of those waves at a reference place of the flow, and it stands wherever the speed of light does in a spacetime of gravity. The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "unruh_acoustic_hole",
+          "kind": "family",
+          "text": "Unruh's fluid falls into a point from every side, with one speed of sound everywhere. In a condensate the speed of sound rises with the density, and on a ring the flow has a white hole horizon as well as a black hole horizon [garay2000]."
+        },
+        {
+          "id": "draining_bathtub",
+          "kind": "limit",
+          "text": "Water draining over a bottom shaped to hold its depth constant. As the depth $H \\to 0$ at a fixed speed of the waves, the bottom's slope drops out and the metric is the bathtub's [schutzhold2002]."
+        },
+        {
+          "id": "schwarzschild",
+          "kind": "family",
+          "text": "Water running straight to a drain has a metric of Painlevé and Gullstrand's type, and a change of its time brings it to a static form, as it does Schwarzschild's [schutzhold2002]."
+        },
+        {
+          "id": "kerr",
+          "kind": "family",
+          "text": "Water that swirls to a drain has an ergosphere outside its horizon, as Kerr's black hole has. Kerr's mass bounds the rotation of its horizon, and in a tank the drain and the swirl vary independently [schutzhold2002]."
+        },
+        {
+          "id": "rn_metric",
+          "kind": "family",
+          "text": "A charged black hole has an inner horizon inside its outer one, as the fast part of a ring lies between two horizons. Corley and Jacobson worked out their laser for flows that include the charged hole's [corley1999]."
+        },
+        {
+          "id": "hayward",
+          "kind": "family",
+          "text": "A regular black hole, with de Sitter space at its core. Water running to a drain spread evenly over the floor has the metric of such a core [pomakov2026]."
+        },
+        {
+          "id": "minkowski",
+          "kind": "special_case",
+          "text": "A uniform current in the ring, $b = 0$. Its metric is flat [garay2000]."
+        }
+      ],
+      "references": [
+        "barcelo2001",
+        "garay2000",
+        "garay2001",
+        "barcelo2006",
+        "schutzhold2002",
+        "corley1999",
+        "barcelo2004",
+        "jain2007",
+        "lahav2010",
+        "steinhauer2014",
+        "yatsuta2020",
+        "kolobov2021",
+        "rousseaux2008",
+        "weinfurtner2011",
+        "euve2020",
+        "richartz2015",
+        "pomakov2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/sound_horizons.json",
+      "charts": [
+        {
+          "id": "ring",
+          "name": "Ring",
+          "coordinates": [
+            "t",
+            "\\theta"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\theta \\in (-\\pi, \\pi]",
+            "b \\in [0, 1)",
+            "(1 - b)^{3/2} < \\beta < (1 + b)^{3/2}",
+            "X = \\beta^{2/3} \\;\\text{(the horizons)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\beta",
+              "description": "Velocity of the condensate at the mean density, in units of $c$; with $w$ quanta of flow it is $w\\sqrt{2\\pi(1 - b^2)/U}$, for the strength $U$ of the interaction between the atoms in the units of Garay and coauthors"
+            },
+            {
+              "symbol": "b",
+              "description": "Amplitude of the density's variation around the ring: $1 + b$ times its mean at $\\theta = 0$, and $1 - b$ times its mean at $\\theta = \\pi$"
+            },
+            {
+              "symbol": "R",
+              "description": "Radius of the ring"
+            },
+            {
+              "symbol": "X = 1 + b\\cos\\theta",
+              "description": "Density of the condensate, in units of its mean"
+            }
+          ],
+          "convention": "We use the coordinates $(t, \\theta)$ of Garay and coauthors' ring, with $t$ having dimensions of time; the density of the condensate is $X$ times its mean, sound moves past it at $c\\sqrt{X}$, and it flows at $\\beta c/X$ [garay2000]. The wave equation on a line leaves the conformal factor of the metric free, and the factor here is one, as Garay and coauthors have it [garay2000]. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\left(X - \\dfrac{\\beta^2}{X^2}\\right)c^2dt^2 - \\dfrac{2\\beta R}{X}c\\,dt\\,d\\theta + R^2d\\theta^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(X - \\dfrac{\\beta^2}{X^2}\\right)"
+            },
+            {
+              "indices": [
+                "t",
+                "\\theta"
+              ],
+              "value": "-\\dfrac{\\beta\\,R}{X}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "t"
+              ],
+              "value": "-\\dfrac{\\beta\\,R}{X}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "R^2"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{b\\left(2X\\left(X^3 + 2\\beta^2\\right)\\cos\\theta + b\\left(X^3 + 14\\beta^2\\right)\\sin^2\\theta\\right)}{2R^2X^5}",
+          "kretschmann": "K = \\dfrac{b^2\\left(2X\\left(X^3 + 2\\beta^2\\right)\\cos\\theta + b\\left(X^3 + 14\\beta^2\\right)\\sin^2\\theta\\right)^2}{4R^4X^{10}}"
+        },
+        {
+          "id": "ring_static",
+          "name": "Ring, Static Time",
+          "coordinates": [
+            "\\tau",
+            "\\theta"
+          ],
+          "domains": [
+            "\\tau \\in (-\\infty, \\infty)",
+            "\\theta \\in (-\\pi, \\pi]",
+            "X \\neq \\beta^{2/3}",
+            "b \\in [0, 1)",
+            "(1 - b)^{3/2} < \\beta < (1 + b)^{3/2}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\beta",
+              "description": "Velocity of the condensate at the mean density, in units of $c$; with $w$ quanta of flow it is $w\\sqrt{2\\pi(1 - b^2)/U}$, for the strength $U$ of the interaction between the atoms in the units of Garay and coauthors"
+            },
+            {
+              "symbol": "b",
+              "description": "Amplitude of the density's variation around the ring: $1 + b$ times its mean at $\\theta = 0$, and $1 - b$ times its mean at $\\theta = \\pi$"
+            },
+            {
+              "symbol": "R",
+              "description": "Radius of the ring"
+            },
+            {
+              "symbol": "X = 1 + b\\cos\\theta",
+              "description": "Density of the condensate, in units of its mean"
+            }
+          ],
+          "convention": "We use the time $\\tau$ of observers at rest on the ring, with $c\\,d\\tau = c\\,dt + \\beta RX\\,d\\theta/(X^3 - \\beta^2)$ for the time $t$ of the laboratory, so that the metric has no cross term and $\\tau$ is infinite at each horizon [barcelo2004]. The density of the condensate is $X$ times its mean, sound moves past it at $c\\sqrt{X}$, and it flows at $\\beta c/X$. We take components in the chart $x^0 = c\\tau$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{\\tau}$ means $d(c\\tau)/d\\lambda$.",
+          "line_element": "ds^2 = -\\dfrac{X^3 - \\beta^2}{X^2}c^2d\\tau^2 + \\dfrac{R^2X^3}{X^3 - \\beta^2}d\\theta^2",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-\\dfrac{X^3 - \\beta^2}{X^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{R^2\\,X^3}{X^3 - \\beta^2}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{b\\left(2X\\left(X^3 + 2\\beta^2\\right)\\cos\\theta + b\\left(X^3 + 14\\beta^2\\right)\\sin^2\\theta\\right)}{2R^2X^5}",
+          "kretschmann": "K = \\dfrac{b^2\\left(2X\\left(X^3 + 2\\beta^2\\right)\\cos\\theta + b\\left(X^3 + 14\\beta^2\\right)\\sin^2\\theta\\right)^2}{4R^4X^{10}}"
+        },
+        {
+          "id": "sink",
+          "name": "Sink",
+          "coordinates": [
+            "t",
+            "x"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (L, L + \\epsilon)",
+            "\\sigma > 1",
+            "1 < \\beta < \\sigma^3",
+            "s = \\beta^{1/3} \\;\\text{(the horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\beta",
+              "description": "Velocity of the condensate near the beam, in units of $c$"
+            },
+            {
+              "symbol": "\\sigma",
+              "description": "Speed of sound far from the beam, in units of $c$"
+            },
+            {
+              "symbol": "L",
+              "description": "Distance from the beam at which the speed of sound begins to rise"
+            },
+            {
+              "symbol": "\\epsilon",
+              "description": "Length over which the speed of sound rises from $c$ to $\\sigma c$"
+            },
+            {
+              "symbol": "s = 1 + \\dfrac{\\left(\\sigma - 1\\right)\\left(x - L\\right)}{\\epsilon}",
+              "description": "Speed of sound in the rise, in units of $c$"
+            }
+          ],
+          "convention": "We use the coordinates $(t, x)$ of one side of Garay and coauthors' long condensate, with $t$ having dimensions of time and $x$ the distance from the beam that removes the atoms [garay2001]; the conformal factor of the metric, free on a line, is one. Sound moves at $c$ within the distance $L$ of the beam, past a condensate that flows toward the beam at $\\beta c$, and from $x = L$ to $x = L + \\epsilon$ it moves at $cs$, past a condensate that flows at $\\beta c/s^2$ [garay2001]. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\left(s^2 - \\dfrac{\\beta^2}{s^4}\\right)c^2dt^2 + \\dfrac{2\\beta}{s^2}c\\,dt\\,dx + dx^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(s^2 - \\dfrac{\\beta^2}{s^4}\\right)"
+            },
+            {
+              "indices": [
+                "t",
+                "x"
+              ],
+              "value": "\\dfrac{\\beta}{s^2}"
+            },
+            {
+              "indices": [
+                "x",
+                "t"
+              ],
+              "value": "\\dfrac{\\beta}{s^2}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{24\\beta^2\\left(\\sigma - 1\\right)^2}{\\epsilon^2\\,s^8}",
+          "kretschmann": "K = \\dfrac{576\\beta^4\\left(\\sigma - 1\\right)^4}{\\epsilon^4\\,s^{16}}"
+        },
+        {
+          "id": "condensate",
+          "name": "Condensate",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "X > 0",
+            "X = \\beta^{2/3} \\;\\text{(the horizons)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\beta",
+              "description": "Velocity of the condensate where $X = 1$, in units of $c$"
+            },
+            {
+              "symbol": "X = X(x)",
+              "description": "Density of the condensate, in units of its value where sound moves at $c$"
+            }
+          ],
+          "convention": "We use the coordinates $(t, x, y, z)$ of the laboratory, with $t$ having dimensions of time, for a condensate whose density is $X$ times a reference density; sound moves past it at $c\\sqrt{X}$, and it flows along $x$ at $\\beta c/X$. The line element is Barceló, Liberati, and Visser's divided by a constant, so that the metric of space is $dx^2 + dy^2 + dz^2$ where $X = 1$ [barcelo2001]. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\sqrt{X}\\left(-\\left(X - \\dfrac{\\beta^2}{X^2}\\right)c^2dt^2 - \\dfrac{2\\beta}{X}c\\,dt\\,dx + dx^2 + dy^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{X^3 - \\beta^2}{X^{3/2}}"
+            },
+            {
+              "indices": [
+                "t",
+                "x"
+              ],
+              "value": "-\\dfrac{\\beta}{\\sqrt{X}}"
+            },
+            {
+              "indices": [
+                "x",
+                "t"
+              ],
+              "value": "-\\dfrac{\\beta}{\\sqrt{X}}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\sqrt{X}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\sqrt{X}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\sqrt{X}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{4X\\left(5X^3 + \\beta^2\\right)X'' - \\left(7X^3 + 17\\beta^2\\right)\\left(X'\\right)^2}{8X^{11/2}}",
+          "kretschmann": "K = \\dfrac{16X^2\\left(11X^6 + 14\\beta^2\\,X^3 + 11\\beta^4\\right)\\left(X''\\right)^2 - 16X\\left(13X^6 + 58\\beta^2\\,X^3 + 73\\beta^4\\right)\\left(X'\\right)^2\\,X'' + 3\\left(29X^6 + 126\\beta^2\\,X^3 + 661\\beta^4\\right)\\left(X'\\right)^4}{64X^{11}}"
+        },
+        {
+          "id": "channel",
+          "name": "Channel",
+          "coordinates": [
+            "t",
+            "x",
+            "y"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "h > 0",
+            "h = \\beta^{2/3}H \\;\\text{(the horizons)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\beta",
+              "description": "Velocity of the water where it is $H$ deep, in units of $c$"
+            },
+            {
+              "symbol": "H",
+              "description": "Depth at which long waves move at $c$"
+            },
+            {
+              "symbol": "h = h(x)",
+              "description": "Depth of the water"
+            }
+          ],
+          "convention": "We use the coordinates $(t, x, y)$ of the laboratory, with $t$ having dimensions of time, for long waves that move at $c\\sqrt{h/H}$ past water that flows along $x$ at $\\beta cH/h$, with $c = \\sqrt{gH}$ for the acceleration of gravity $g$. The line element is Schützhold and Unruh's divided by the constant $H/g$, for a flow in one direction over a bottom of gentle slope [schutzhold2002], as Euvé and coauthors have it [euve2020]. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{h}{H}\\left(-\\left(\\dfrac{h}{H} - \\dfrac{\\beta^2H^2}{h^2}\\right)c^2dt^2 - \\dfrac{2\\beta H}{h}c\\,dt\\,dx + dx^2 + dy^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{h^3 - \\beta^2\\,H^3}{H^2\\,h}"
+            },
+            {
+              "indices": [
+                "t",
+                "x"
+              ],
+              "value": "-\\beta"
+            },
+            {
+              "indices": [
+                "x",
+                "t"
+              ],
+              "value": "-\\beta"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{h}{H}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{h}{H}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{H\\left(6h^4\\,h'' - \\left(2h^3 + \\beta^2\\,H^3\\right)\\left(h'\\right)^2\\right)}{2h^6}",
+          "kretschmann": "K = \\dfrac{H^2\\left(4h^2\\left(5h^6 + 2\\beta^2\\,H^3\\,h^3 + 2\\beta^4\\,H^6\\right)\\left(h''\\right)^2 - 12h\\left(2h^6 + 3\\beta^2\\,H^3\\,h^3 + 4\\beta^4\\,H^6\\right)\\left(h'\\right)^2\\,h'' + 3\\left(4h^6 + 4\\beta^2\\,H^3\\,h^3 + 25\\beta^4\\,H^6\\right)\\left(h'\\right)^4\\right)}{4h^{12}}"
+        },
+        {
+          "id": "tank",
+          "name": "Tank of Constant Depth",
+          "coordinates": [
+            "t",
+            "r",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "c^2r^2 = A^2\\gamma \\;\\text{(the horizon)}",
+            "c^2r^2 = \\left(A^2 + B^2\\right)\\gamma \\;\\text{(the ergosurface)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "A",
+              "description": "Strength of the drain, a speed times a length: far away the water's radial velocity is $A/r$, inward for $A < 0$"
+            },
+            {
+              "symbol": "B",
+              "description": "Strength of the swirl, a speed times a length: the water's velocity around the drain is $B/r$"
+            },
+            {
+              "symbol": "H",
+              "description": "Depth of the water"
+            },
+            {
+              "symbol": "\\gamma = \\sqrt{1 + \\dfrac{\\left(A^2 + B^2\\right)^2H^2}{c^4r^6}}",
+              "description": "Length of a step along the bottom, down its slope, in units of its horizontal length"
+            }
+          ],
+          "convention": "We use the coordinates $(t, r, \\phi)$ of Schützhold and Unruh, with $t$ having dimensions of time and $r$ and $\\phi$ polar coordinates on the horizontal plane about the drain, over a bottom that lies $(A^2 + B^2)/(2gr^2)$ lower at $r$ than far away, for the acceleration of gravity $g$, so that the depth is $H$ at every $r$ [schutzhold2002]. With $c = \\sqrt{gH}$, waves move at $c/\\sqrt{\\gamma}$ along the bottom past water whose velocity is $A/r$ up the slope and $B/r$ around the drain, and the line element is Schützhold and Unruh's divided by the constant $H/g$ [schutzhold2002]. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -c^2dt^2 + \\gamma\\left(\\gamma\\,dr - \\dfrac{A}{r}dt\\right)^2 + \\gamma\\left(r\\,d\\phi - \\dfrac{B}{r}dt\\right)^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(1 - \\dfrac{\\left(A^2 + B^2\\right)\\gamma}{c^2\\,r^2}\\right)"
+            },
+            {
+              "indices": [
+                "t",
+                "r"
+              ],
+              "value": "-\\dfrac{A\\,\\gamma^2}{c\\,r}"
+            },
+            {
+              "indices": [
+                "r",
+                "t"
+              ],
+              "value": "-\\dfrac{A\\,\\gamma^2}{c\\,r}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{B\\,\\gamma}{c}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-\\dfrac{B\\,\\gamma}{c}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\gamma^3"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\gamma\\,r^2"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6c^2\\,r^2\\left(\\gamma^2 - 1\\right)\\left(\\gamma^2 - 9\\right) + A^2\\,\\gamma\\left(19\\gamma^4 + 66\\gamma^2 - 81\\right) + 4B^2\\,\\gamma^5}{2\\gamma^7\\,c^2\\,r^4}",
+          "kretschmann": "K = \\dfrac{36c^4\\,r^4\\left(\\gamma^2 - 1\\right)^2\\left(\\gamma^2 - 9\\right)^2 - 12A^2\\,\\gamma\\,c^2\\,r^2\\left(\\gamma^2 - 1\\right)\\left(\\gamma^2 - 9\\right)\\left(\\gamma^4 - 42\\gamma^2 + 45\\right) - 48B^2\\,\\gamma^5\\,c^2\\,r^2\\left(\\gamma^2 - 1\\right)\\left(\\gamma^2 - 9\\right) + A^4\\,\\gamma^2\\left(251\\gamma^8 + 996\\gamma^6 + 2682\\gamma^4 - 7884\\gamma^2 + 4131\\right) + 8A^2\\,B^2\\,\\gamma^6\\left(41\\gamma^4 + 102\\gamma^2 - 99\\right) + 176B^4\\,\\gamma^{10}}{4\\gamma^{14}\\,c^4\\,r^8}"
+        },
+        {
+          "id": "flat_bottom",
+          "name": "Flat Bottom",
+          "coordinates": [
+            "t",
+            "h",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "h \\in (2H/3, H)",
+            "\\phi \\in [0, 2\\pi)",
+            "h \\to 2H/3 \\;\\text{(the least distance from the drain, where the curvature is infinite)}",
+            "h \\to H \\;\\text{(infinitely far from the drain)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "A",
+              "description": "Strength of the drain, a speed times a length: far away the water's radial velocity is $A/r$ at the distance $r$ from the drain, inward for $A < 0$"
+            },
+            {
+              "symbol": "H",
+              "description": "Depth of the water far from the drain"
+            }
+          ],
+          "convention": "We use the time $t$ of the laboratory, with dimensions of time, the depth $h$ of water that runs straight to a drain over a flat bottom, and the angle $\\phi$ around the drain; water $h$ deep runs at $c\\sqrt{2(1 - h/H)}$, with $c = \\sqrt{gH}$ for the acceleration of gravity $g$, at the distance $|A|H/\\left(hc\\sqrt{2(1 - h/H)}\\right)$ from the drain, and that distance is least where the water runs at the speed of the waves [schutzhold2002]. The line element is Schützhold and Unruh's divided by the constant $H/g$ [schutzhold2002]. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{h}{H}\\left(-\\dfrac{3h - 2H}{H}c^2dt^2 - \\dfrac{AH\\left(3h - 2H\\right)}{h^2\\left(H - h\\right)}dt\\,dh + \\dfrac{A^2H^3\\left(3h - 2H\\right)^2}{8c^2h^4\\left(H - h\\right)^3}dh^2 + \\dfrac{A^2H^3}{2c^2h^2\\left(H - h\\right)}d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{h\\left(3h - 2H\\right)}{H^2}"
+            },
+            {
+              "indices": [
+                "t",
+                "h"
+              ],
+              "value": "-\\dfrac{A\\left(3h - 2H\\right)}{2c\\,h\\left(H - h\\right)}"
+            },
+            {
+              "indices": [
+                "h",
+                "t"
+              ],
+              "value": "-\\dfrac{A\\left(3h - 2H\\right)}{2c\\,h\\left(H - h\\right)}"
+            },
+            {
+              "indices": [
+                "h",
+                "h"
+              ],
+              "value": "\\dfrac{A^2\\,H^2\\left(3h - 2H\\right)^2}{8c^2\\,h^3\\left(H - h\\right)^3}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{A^2\\,H^2}{2c^2\\,h\\left(H - h\\right)}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{8c^2\\left(18h^3 - 27H\\,h^2 + 15H^2\\,h - 2H^3\\right)\\left(H - h\\right)^2}{A^2\\,H^2\\left(3h - 2H\\right)^3}",
+          "kretschmann": "K = \\dfrac{64c^4\\left(1620h^6 - 4644H\\,h^5 + 5463H^2\\,h^4 - 3294H^3\\,h^3 + 1047H^4\\,h^2 - 164H^5\\,h + 12H^6\\right)\\left(H - h\\right)^4}{A^4\\,H^4\\left(3h - 2H\\right)^6}"
         }
       ]
     },
@@ -97404,6 +98025,11 @@
           "id": "minkowski",
           "kind": "special_case",
           "text": "The fluid with no flow, $r_0 = 0$: flat spacetime with the speed of sound for its $c$ [visser1998]."
+        },
+        {
+          "id": "sound_horizons",
+          "kind": "family",
+          "text": "Sound in a condensate, where the speed of sound rises with the density. On a ring of condensate the flow has a white hole horizon as well as a black hole horizon [garay2000]."
         }
       ],
       "references": [
@@ -97415,7 +98041,8 @@
         "steinhauer2016",
         "munozdenova2019",
         "natario2002",
-        "alcubierre1994"
+        "alcubierre1994",
+        "garay2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/unruh_acoustic_hole.json",
