@@ -68,6 +68,11 @@
       "id": "early_braneworlds",
       "kind": "family",
       "text": "Dvali, Gabadadze, and Porrati suggested that the curvature term of the wall could come from a kink of a scalar field across it, a wall of the kind on which these early models trap matter [dvali2000brane]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Walls whose warp factor falls off fast enough on both sides to bind a massless graviton, with no curvature term in the action of the wall [csaki2000thick]."
     }
   ],
   "references": [
@@ -86,7 +91,8 @@
     "fang2008challenges",
     "dai2026desi",
     "sahni2003braneworld",
-    "mishra2025desi"
+    "mishra2025desi",
+    "csaki2000thick"
   ],
   "coordinates": [
     {

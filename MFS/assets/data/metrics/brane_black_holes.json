@@ -95,6 +95,11 @@
       "id": "rn_metric",
       "kind": "family",
       "text": "With a tidal charge from a fifth dimension in place of the electric charge, Reissner and Nordström's metric solves the equations induced on a wall with three dimensions of space [dadhich2000]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Smooth walls of scalar field one dimension up. Their limit of zero thickness is Randall and Sundrum's wall [dewolfe2000]."
     }
   ],
   "references": [
@@ -110,7 +115,8 @@
     "kudoh2003",
     "anber2008",
     "emparan2009plasma",
-    "hennigar2026solitons"
+    "hennigar2026solitons",
+    "dewolfe2000"
   ],
   "coordinates": [
     {

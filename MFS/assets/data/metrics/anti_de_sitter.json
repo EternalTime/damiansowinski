@@ -267,6 +267,11 @@
       "id": "critical_collapse_3d",
       "kind": "family",
       "text": "A scalar field collapsing in anti-de Sitter space of three dimensions at the threshold of black hole formation. Near its centre it agrees with a solution in closed form that has no cosmological constant [pretorius2000, garfinkle2001]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Smooth walls of scalar field in five dimensions, with anti-de Sitter space far away on both sides and a massless graviton bound to the wall [gremm2000thick]."
     }
   ],
   "references": [
@@ -344,7 +349,8 @@
     "kumar2016probing",
     "klebanovstrassler2000",
     "pretorius2000",
-    "garfinkle2001"
+    "garfinkle2001",
+    "gremm2000thick"
   ],
   "coordinates": [
     {

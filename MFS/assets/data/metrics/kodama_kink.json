@@ -54,6 +54,11 @@
       "id": "boson_star",
       "kind": "family",
       "text": "Another ball of scalar field held together by its own gravity and known only as numbers [liebling2023]. There the field turns in phase about a regular centre; here a ghost field sits still across a throat [kodama1978preprint]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Flat walls of a scalar with positive kinetic energy, kinks with anti-de Sitter space of five dimensions on both sides [gremm2000thick]."
     }
   ],
   "references": [
@@ -68,7 +73,8 @@
     "dzhunushaliev2013",
     "bronnikov1973",
     "morris1988",
-    "liebling2023"
+    "liebling2023",
+    "gremm2000thick"
   ],
   "coordinates": [
     {

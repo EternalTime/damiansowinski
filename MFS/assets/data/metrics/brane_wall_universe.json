@@ -88,6 +88,11 @@
       "id": "dgp_wall",
       "kind": "family",
       "text": "A wall in flat space of five dimensions with a curvature term in its own action, whose Friedmann equation goes over to one with the square of the density as matter thins out on one of its two branches [deffayet2001cosmology]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Smooth walls of scalar field. Those with de Sitter slices expand at a constant Hubble rate, with a gap between the massless graviton and the massive ones [wang2002thick]."
     }
   ],
   "references": [
@@ -107,7 +112,8 @@
     "singh2006",
     "chamblin2001",
     "lukas1999cosmological",
-    "deffayet2001cosmology"
+    "deffayet2001cosmology",
+    "wang2002thick"
   ],
   "coordinates": [
     {

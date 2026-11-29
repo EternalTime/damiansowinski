@@ -50,6 +50,11 @@
       "id": "dgp_wall",
       "kind": "family",
       "text": "A wall in flat space of five dimensions whose own curvature term makes gravity four dimensional at short distances, a term its authors suggested a kink of a scalar field across the wall could produce [dvali2000brane]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Walls of scalar field with their own gravity included. A massless chiral fermion is still trapped on the kink, and a massless graviton is bound to it as well [kehagias2001localized]."
     }
   ],
   "references": [
@@ -68,7 +73,8 @@
     "frere2001",
     "csaki2001",
     "lukas1999universe",
-    "dvali2000brane"
+    "dvali2000brane",
+    "kehagias2001localized"
   ],
   "coordinates": [
     {

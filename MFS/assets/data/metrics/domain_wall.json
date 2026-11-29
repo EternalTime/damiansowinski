@@ -85,6 +85,11 @@
       "id": "dgp_wall",
       "kind": "family",
       "text": "The same hyperboloid one dimension up, in flat space of five dimensions, with a curvature term in the wall's action. With tension alone the wall keeps two copies of its inside, and with no tension it can keep two copies of its outside and expand with no cosmological constant [deffayet2001cosmology, gregory2007perspective]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Smooth walls of scalar field in five dimensions. Those that expand as de Sitter space tend to the counterpart of Vilenkin's wall there as their thickness goes to zero [melfo2003thick, castillofelisola2004]."
     }
   ],
   "references": [
@@ -113,7 +118,9 @@
     "girardello1998",
     "lukas1999universe",
     "deffayet2001cosmology",
-    "gregory2007perspective"
+    "gregory2007perspective",
+    "melfo2003thick",
+    "castillofelisola2004"
   ],
   "coordinates": [
     {

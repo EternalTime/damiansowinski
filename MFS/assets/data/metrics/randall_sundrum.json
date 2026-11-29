@@ -120,6 +120,11 @@
       "id": "klebanov_strassler",
       "kind": "family",
       "text": "A throat of string theory with a smooth end. Steven B. Giddings, Shamit Kachru, and Joseph Polchinski joined a finite length of it to a compact space in 2002, where two whole numbers of flux set the ratio of energies [giddings2002hierarchies]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "limit_source",
+      "text": "The wall made of a scalar field, with a thickness $\\delta$. In the limit $\\delta \\to 0$ it is Randall and Sundrum's, and a massless graviton is bound to it at any thickness [dewolfe2000, gremm2000thick]."
     }
   ],
   "references": [
@@ -153,7 +158,8 @@
     "lukas1999universe",
     "emparan2000branes",
     "dvali2000brane",
-    "giddings2002hierarchies"
+    "giddings2002hierarchies",
+    "gremm2000thick"
   ],
   "coordinates": [
     {

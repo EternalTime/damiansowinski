@@ -62,6 +62,11 @@
       "id": "klebanov_strassler",
       "kind": "family",
       "text": "A flow in ten dimensions whose gauge group shrinks step by step as the energy falls, until the theory confines. It ends at a smooth tip [klebanovstrassler2000]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Walls from the same equations of first order, with a warp factor that falls on both sides and a massless graviton bound between [dewolfe2000]."
     }
   ],
   "references": [

@@ -59,6 +59,11 @@
       "id": "pre_big_bang",
       "kind": "family",
       "text": "Another beginning for the big bang from string theory, from an almost empty vacuum that then deflates faster than light [khoury2001ekpyrotic]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Single walls of scalar field in an infinite fifth dimension, with anti-de Sitter space far away on both sides [gremm2000thick]."
     }
   ],
   "references": [
@@ -73,7 +78,8 @@
     "chamblin1999dynamic",
     "lehners2007colliding",
     "reig2026dark",
-    "blumenhagen2026towards"
+    "blumenhagen2026towards",
+    "gremm2000thick"
   ],
   "coordinates": [
     {
