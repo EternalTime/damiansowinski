@@ -5644,5 +5644,10 @@ DIMENSIONS.update(_black_hole_bound_states.DIMENSIONS)
 HELD.update(_black_hole_bound_states.HELD)
 RATES.update(_black_hole_bound_states.RATES)
 
+import critical_collapse_3d as _critical_collapse_3d
+DIMENSIONS.update(_critical_collapse_3d.DIMENSIONS)
+HELD.update(_critical_collapse_3d.HELD)
+RATES.update(_critical_collapse_3d.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())

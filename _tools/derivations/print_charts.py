@@ -23,7 +23,7 @@ jackiw_teitelboim_black_hole, eternal_traversable_wormhole, unruh_acoustic_hole,
 poincare_dodecahedral, black_to_white_hole, big_rip, kerr_scalar_hair, bubbling_ads, lqc_bounce, limiting_curvature,
 maximally_supersymmetric_plane_wave, kodama_kink, bardeen_perturbations, holographic_superconductor, eye_of_the_storm,
 buchdahl_sphere, ozsvath_dust, kerr_disc_source, cahen_wallach, stu_black_holes, heterotic_m_theory_wall, dgp_wall,
-chaplygin_gas, rg_improved_black_hole and klebanov_strassler, and Godel's cylindrical chart.
+chaplygin_gas, rg_improved_black_hole, klebanov_strassler and critical_collapse_3d, and Godel's cylindrical chart.
 
     .venv.noindex/bin/python _tools/derivations/print_charts.py [--metric <id>]... [--budget <seconds>]
     .venv.noindex/bin/python _tools/derivations/verify_metrics.py --system <id>/<system>
@@ -37954,6 +37954,9 @@ _klebanov_strassler.register(sys.modules[__name__])
 
 import ads_big_crunch as _ads_big_crunch
 _ads_big_crunch.register(sys.modules[__name__])
+
+import critical_collapse_3d as _critical_collapse_3d
+_critical_collapse_3d.register(sys.modules[__name__])
 
 
 import black_hole_bound_states as _black_hole_bound_states

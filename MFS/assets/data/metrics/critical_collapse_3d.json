@@ -1,0 +1,5413 @@
+{
+  "id": "critical_collapse_3d",
+  "name": "Critical Collapse in Three Dimensions",
+  "short_name": "Garfinkle Critical Collapse",
+  "description": "A massless scalar field collapsing in three spacetime dimensions, tuned to the threshold of black hole formation. Frans Pretorius and Matthew W. Choptuik simulated it in 2000, and near its centre it agrees with a self similar metric of David Garfinkle, who found a family of them in closed form in 2001, one for each whole number $n$, with $n = 4$ in agreement.",
+  "tags": [
+    "scalar field",
+    "massless scalar field",
+    "minimally coupled scalar field",
+    "Einstein-scalar",
+    "circularly symmetric",
+    "time-dependent",
+    "self-similar",
+    "gravitational collapse",
+    "critical collapse",
+    "critical phenomena",
+    "numerical relativity",
+    "apparent horizon",
+    "trapped surface",
+    "naked singularity",
+    "spacelike singularity",
+    "null singularity",
+    "curvature singularity",
+    "cosmic censorship",
+    "instability",
+    "double null coordinates",
+    "2+1 dimensional gravity",
+    "lower-dimensional gravity",
+    "three-dimensional",
+    "exact solution",
+    "Lorentzian",
+    "Einstein equations",
+    "idealized model"
+  ],
+  "signature": "(-,+,+)",
+  "convention": "The scalar field $\\varphi$ is scaled so that Einstein's equations, with the cosmological constant zero, read $R_{\\mu\\nu} = 4\\pi\\,\\partial_\\mu\\varphi\\,\\partial_\\nu\\varphi$. The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+  "history": "In three spacetime dimensions regular matter collapses to a black hole only when the cosmological constant $\\Lambda$ is negative [jalmuzna2015]. A cosmological constant fixes a length, and gravity with a massless scalar field then has no solution that looks the same at every scale [pretorius2000, hirschmann2004]. Matthew W. Choptuik had found such a solution in four dimensions in 1993 [choptuik1993]: a pulse of the field tuned to the threshold of collapse repeats its own shape on ever smaller scales, and just above the threshold it makes a black hole of any mass, however small [jalmuzna2015]. The black hole that Máximo Bañados, Claudio Teitelboim, and Jorge Zanelli found in three dimensions in 1992 has a positive mass $M$, a pure number, and anti-de Sitter space has $M = -1$ [banados1992]; regular matter with $-1 < M < 0$ makes no black hole [jalmuzna2015].¶Frans Pretorius and Choptuik collapsed the field numerically in anti-de Sitter space of three dimensions in 2000, from four kinds of initial data [pretorius2000]. The field reaches infinity in a finite time and comes back, so they looked for the threshold of a black hole at the first implosion [pretorius2000]. Near the threshold, and close to the centre, the derivatives of the field became functions of $r/(-t)$ alone, with $2\\pi r$ the length of a circle and $t < 0$ the proper time at the centre, which increases to zero [pretorius2000]. The largest curvature below the threshold grew as $(a_* - a)^{-2\\gamma}$, with $a$ the amplitude of the field at the start, $a_*$ its value at the threshold, and $\\gamma = 1.2 \\pm 0.05$ [pretorius2000]. A point particle at the centre shifted the critical solution in time and left its shape unchanged [pretorius2000]. Viqar Husain and Michel Olivier collapsed the field in null coordinates and found in 2001 that the radius of the apparent horizon grows as the power 0.81 of the excess amplitude [husainolivier2001].¶David Garfinkle set $\\Lambda = 0$ in 2001 and found self similar solutions in closed form [garfinkle2001]. With $u$ equal to $t$ at the centre and constant along each outgoing light ray, and $u = -\\ell e^{-T}$ with $\\ell$ a length, the field is $\\beta T$ plus a function of $r/(-u)$, and a regular centre leaves the constant $\\beta$ free [garfinkle2001]. In a coordinate $x$ of Garfinkle and Carsten Gundlach, the metric is $$ds^2 = \\ell^2e^{-2T}\\left[\\left(\\frac{1 + x^n}{2}\\right)^{4 - 2/n}\\left(2n\\,dx - x\\,dT\\right)dT + \\frac{\\left(1 - x^{2n}\\right)^2}{4}\\,d\\theta^2\\right],$$ with the centre at $x = 1$, the past light cone of the singularity at $x = 0$, and a Ricci scalar proportional to $e^{2T}$ [garfinklegundlach2002]. It is smooth across that light cone for every whole number $n \\geq 1$, and then $\\beta^2 = (2n - 1)/(8\\pi n)$ in units where Einstein's equations read $R_{\\mu\\nu} = 4\\pi\\,\\partial_\\mu\\varphi\\,\\partial_\\nu\\varphi$ for the field $\\varphi$ [garfinkle2001]. For $n = 1$ the metric is a Robertson-Walker universe, and Garfinkle found that $n = 4$ agrees with the simulation of Pretorius and Choptuik inside the light cone, in the field and in the metric [garfinkle2001].¶Beyond the light cone, at $x < 0$, every circle around the centre is trapped, and the light cone is an apparent horizon [garfinkle2001, garfinklegundlach2002]. A solution on the threshold of black hole formation has no trapped circle, so Garfinkle expected the collapse to follow this metric inside the light cone alone [garfinkle2001]. Gérard Clément and Alessandro Fabbri described the continuation in 2001: at $x = -1$ the circles shrink to zero again, along a spacelike line where the curvature is infinite for odd $n$ and finite for even $n$ [clementfabbri2001]. As limits of Garfinkle's solutions they obtained $ds^2 = -dU\\,dV + \\ell^2\\left(-U/\\ell\\right)^{2p}d\\theta^2$, at $p = 1/2$ in 2001 [clementfabbri2001] and at every $p$ between 0 and 1 in 2002 [clementfabbri2002], with four local Killing vectors and every curvature scalar zero. Eric W. Hirschmann, Anzhong Wang, and Yumei Wu classified all the self similar solutions in 2004, and showed that in these limits the tidal force on a falling observer is infinite at $U = 0$ [hirschmann2004].¶A critical solution has one growing perturbation, and $\\gamma$ is the inverse of its rate of growth in $T$ [garfinklegundlach2002]. Garfinkle and Gundlach found in 2002 that Garfinkle's metric has $n - 1$ growing perturbations: one for $n = 2$, with $\\gamma = 4/3$, and three for $n = 4$, the fastest with $\\gamma = 8/7$ [garfinklegundlach2002]. Hirschmann, Wang, and Wu required that nothing come out across the light cone, and were left with one for $n = 4$, with $\\gamma = 4$ [hirschmann2004]. Marco Cavaglià, Clément, and Fabbri added $\\Lambda$ to first order in 2004; the perturbations stayed the same, and the apparent horizon moved off the light cone and became spacelike [cavaglia2004]. Joanna Jałmużna, Gundlach, and Tadeusz Chmaj simulated the collapse again in 2015, found agreement with $n = 4$ over eight factors of $e$ in scale inside the light cone, and measured $\\gamma = 1.23(4)$ [jalmuzna2015]. Outside it the radius and the field appeared to depend on $u$ alone, so they joined Garfinkle's metric at the light cone to a metric of that kind, which is Clément and Fabbri's with $p = 8/15$ [jalmuzna2015, clementfabbri2002], and conjectured that with $\\Lambda$ the critical solution is analytic and the fastest perturbation alone grows [jalmuzna2015].¶Clément and Fabbri proposed in 2015 a critical solution without a centre, from a family with $\\Lambda < 0$ that behaves as Garfinkle's metric with $n = 1$ near its singularity [clementfabbri2015]. Jałmużna and Gundlach gave the field angular momentum in 2017, and the exponents then depended on the kind of initial data [jalmuzna2017]. Patrick Bourg and Gundlach collapsed a fluid whose pressure is $\\kappa$ times its energy density in 2021, and the critical solution is a static star for $\\kappa$ below about 0.42 and, above 0.43, a star that shrinks slowly through static states [bourg2021]; with rotation its spin grows relative to its mass as it shrinks [bourg2021rotating]. Marija Tomašević and Chih-Hung Wu computed the vacuum polarisation of the circularly symmetric waves of the field on Garfinkle's metrics in 2026, and found that it grows toward the singularity, lowers the threshold, and leaves the smallest black hole with a mass above zero [tomasevicwu2026]. Wu found the same year that it makes trapped circles outside the light cone too, in the metric that Jałmużna, Gundlach, and Chmaj joined there [wu2026quantum]. Serban Cicortas proved in 2026, for $\\Lambda < 0$ and circular symmetry, that the field forms no singularity when $M < 0$, and that generic initial data form no naked singularity [cicortas2026].",
+  "related": [
+    {
+      "id": "roberts",
+      "kind": "family",
+      "text": "A self similar collapse of the same field in four dimensions, with a number $p$ for its strength. In three dimensions the number is a whole one, $n$, and $n = 4$ agrees with the simulated collapse inside the light cone of its singularity [garfinkle2001, jalmuzna2015]."
+    },
+    {
+      "id": "btz",
+      "kind": "family",
+      "text": "The black hole of three dimensions. Above the threshold the field collapses to one, and outside its horizon nothing of the field is left [pretorius2000]."
+    },
+    {
+      "id": "anti_de_sitter",
+      "kind": "family",
+      "text": "The space in which the field collapses. Its boundary sends the field back toward the centre, and close to the threshold its cosmological constant is negligible there [pretorius2000, garfinkle2001]."
+    },
+    {
+      "id": "ads_dust_collapse",
+      "kind": "family",
+      "text": "Dust collapsing in the same three dimensions. A thin ring of it has a threshold of its own, with the exponent $1/2$ [pretorius2000]."
+    },
+    {
+      "id": "point_particle_2plus1",
+      "kind": "family",
+      "text": "A point particle placed at the centre shifts the critical solution in time and leaves its shape unchanged, up to 0.9975 of the largest mass a particle can have [pretorius2000]."
+    },
+    {
+      "id": "scalar_collapse_cosmology",
+      "kind": "family",
+      "text": "An exact solution for the same field in four dimensions. Viqar Husain, Erik A. Martinez, and Darío Núñez looked for one from which Choptuik's law for the mass of the black hole could be read [husain1994exact]."
+    },
+    {
+      "id": "ori_piran",
+      "kind": "family",
+      "text": "A fluid collapsing the same way at every scale in four dimensions. In three no such fluid is regular at both its centre and its light cone, and the fluid at the threshold is a star, static or slowly shrinking [bourg2021]."
+    },
+    {
+      "id": "stiff_fluid_universes",
+      "kind": "family",
+      "text": "Universes of a massless scalar field. The collapse with $n = 1$ is a Robertson-Walker universe of three dimensions [garfinkle2001]."
+    },
+    {
+      "id": "vaidya",
+      "kind": "family",
+      "text": "Outgoing radiation, with a metric that depends on the retarded time alone. The metric that Jałmużna, Gundlach, and Chmaj joined to the outside of the light cone does so too, and they called it Vaidya-like [jalmuzna2015]."
+    },
+    {
+      "id": "minkowski",
+      "kind": "special_case",
+      "text": "At $n = 1/2$ the field is zero and the metric is flat space of three dimensions [wu2026quantum]."
+    }
+  ],
+  "references": [
+    "jalmuzna2015",
+    "pretorius2000",
+    "hirschmann2004",
+    "choptuik1993",
+    "banados1992",
+    "husainolivier2001",
+    "garfinkle2001",
+    "garfinklegundlach2002",
+    "clementfabbri2001",
+    "clementfabbri2002",
+    "cavaglia2004",
+    "clementfabbri2015",
+    "jalmuzna2017",
+    "bourg2021",
+    "bourg2021rotating",
+    "tomasevicwu2026",
+    "wu2026quantum",
+    "cicortas2026",
+    "husain1994exact"
+  ],
+  "coordinates": [
+    {
+      "id": "garfinkle",
+      "name": "Garfinkle",
+      "coords": [
+        "u",
+        "r",
+        "\\theta"
+      ],
+      "domains": [
+        "u \\in (-\\infty, 0)",
+        "r \\in [0, -u/2)",
+        "\\theta \\in [0, 2\\pi)",
+        "r = 0 \\;\\text{(the centre)}",
+        "r = -u/2 \\;\\text{(the light cone, an apparent horizon)}",
+        "u = 0 \\;\\text{(the singularity)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "n",
+          "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+        },
+        {
+          "symbol": "q = \\sqrt{1 + \\dfrac{2r}{u}}",
+          "description": "Pure number, 1 at the centre and 0 on the light cone"
+        },
+        {
+          "symbol": "f = \\left(\\dfrac{\\left(1 + q\\right)^2}{4q}\\right)^{2 - 1/n}",
+          "description": "Garfinkle's metric function, a pure number equal to 1 at the centre"
+        }
+      ],
+      "convention": "We use Garfinkle's coordinates $(u, r, \\theta)$, both $u$ and $r$ lengths, with $u$ constant along each outgoing light ray and equal to $c$ times the proper time at the centre, and $2\\pi r$ the length of a circle [garfinkle2001]. The field is $\\varphi = -\\beta\\left(\\ln(-u/\\ell) + 2\\ln((1 + q)/2)\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$ and $\\ell$ any length. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = -f\\,du^2 - 2f\\,du\\,dr + r^2d\\theta^2",
+      "metric_components": [
+        {
+          "indices": [
+            "u",
+            "u"
+          ],
+          "value": "-f"
+        },
+        {
+          "indices": [
+            "u",
+            "r"
+          ],
+          "value": "-f"
+        },
+        {
+          "indices": [
+            "r",
+            "u"
+          ],
+          "value": "-f"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "r^2"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "u",
+            "r"
+          ],
+          "value": "-\\dfrac{1}{f}"
+        },
+        {
+          "indices": [
+            "r",
+            "u"
+          ],
+          "value": "-\\dfrac{1}{f}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "\\dfrac{1}{f}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{1}{r^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{2n\\,u\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r}{f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r}{f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)\\left(1 + q^2\\right)}{4n\\,u\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{2n\\,u\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{2n\\,u\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{n\\,u\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2\\,f}{4n\\,u\\,q^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)f}{2n\\,u\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "r",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)f}{2n\\,u\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)f}{n\\,u\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)f}{2n\\,u\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-r"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "r"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "r"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "u",
+                  "r"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "r",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u",
+                  "u",
+                  "r"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u",
+                  "r",
+                  "u"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "u",
+                  "r"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r",
+                  "u"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{2n\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{2n\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,u\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{r\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,u\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 + q^2\\right)}{2n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 + q^2\\right)}{2n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "r",
+                  "u",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)f}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "r",
+                  "r",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)f}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u",
+                  "u",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)f}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u",
+                  "r",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)f}{n\\,u^2\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2\\left(1 + q^2\\right)}{8n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2\\left(1 + q^2\\right)}{8n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2\\left(1 + q^2\\right)}{8n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2\\left(1 + q^2\\right)}{8n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{2n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{2n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{2n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{2n\\,q^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,u^2\\,q^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "r"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)f}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "r"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{2n\\,u^2\\,q^2\\left(1 + q\\right)f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{2n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = -\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q\\left(1 + q\\right)^2\\,f}",
+      "kretschmann": "K = \\dfrac{12\\left(2n - 1\\right)^2}{n^2\\,u^4\\,q^2\\left(1 + q\\right)^4\\,f^2}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 + q^2\\right)}{2n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "r"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q\\,f}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "r"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{2n\\,u^2\\,q^2\\left(1 + q\\right)f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,q\\left(1 + q\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "r"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 + q^2\\right)}{2n\\,u^2\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,u^2\\,r^2\\,q\\left(1 + q\\right)^2\\,f}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{u} + \\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{2n\\,u\\left(1 + q\\right)}\\dot{u}^2 + \\dfrac{r}{f}\\dot{\\theta}^2 = 0",
+        "\\ddot{r} - \\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)\\left(1 + q^2\\right)}{4n\\,u\\,q^2\\left(1 + q\\right)}\\dot{u}^2 - \\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{n\\,u\\,q^2\\left(1 + q\\right)}\\dot{u}\\dot{r} - \\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{n\\,u\\,q^2\\left(1 + q\\right)}\\dot{r}^2 - \\dfrac{r}{f}\\dot{\\theta}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2}{r}\\dot{r}\\dot{\\theta} = 0"
+      ]
+    },
+    {
+      "id": "scaling",
+      "name": "Scaling",
+      "coords": [
+        "T",
+        "\\rho",
+        "\\theta"
+      ],
+      "domains": [
+        "T \\in (-\\infty, \\infty)",
+        "\\rho \\in [0, 1/2)",
+        "\\theta \\in [0, 2\\pi)",
+        "\\rho = 0 \\;\\text{(the centre)}",
+        "\\rho = 1/2 \\;\\text{(the light cone, an apparent horizon)}",
+        "T \\to \\infty \\;\\text{(the singularity)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "n",
+          "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+        },
+        {
+          "symbol": "\\ell",
+          "description": "Any length, the unit in which $u$ is measured"
+        },
+        {
+          "symbol": "q = \\sqrt{1 - 2\\rho}",
+          "description": "Pure number, 1 at the centre and 0 on the light cone"
+        },
+        {
+          "symbol": "f = \\left(\\dfrac{\\left(1 + q\\right)^2}{4q}\\right)^{2 - 1/n}",
+          "description": "Garfinkle's metric function, a pure number equal to 1 at the centre"
+        }
+      ],
+      "convention": "We use Garfinkle's coordinates $(T, \\rho, \\theta)$, both $T$ and $\\rho$ pure numbers, with $u = -\\ell e^{-T}$ for the retarded null coordinate $u$, $\\rho = -r/u$, and $2\\pi r$ the length of a circle; his $R$ is $\\rho$ [garfinkle2001]. The field is $\\varphi = \\beta\\left(T - 2\\ln((1 + q)/2)\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = \\ell^2e^{-2T}\\left(-\\left(1 - 2\\rho\\right)f\\,dT^2 - 2f\\,dT\\,d\\rho + \\rho^2d\\theta^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "T",
+            "T"
+          ],
+          "value": "-\\ell^2\\,q^2\\,f\\,e^{-2T}"
+        },
+        {
+          "indices": [
+            "T",
+            "\\rho"
+          ],
+          "value": "-\\ell^2\\,f\\,e^{-2T}"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "T"
+          ],
+          "value": "-\\ell^2\\,f\\,e^{-2T}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\ell^2\\,\\rho^2e^{-2T}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "T",
+            "\\rho"
+          ],
+          "value": "-\\dfrac{e^{2T}}{\\ell^2\\,f}"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "T"
+          ],
+          "value": "-\\dfrac{e^{2T}}{\\ell^2\\,f}"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "\\dfrac{q^2e^{2T}}{\\ell^2\\,f}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{e^{2T}}{\\ell^2\\,\\rho^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "T"
+                ],
+                "value": "-\\dfrac{4n - 1 + q}{2n\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\rho}{f}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{q^2\\left(2n - 1\\right)\\left(1 - q\\right)}{2n\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{1 + 4n\\,q - q}{2n\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "T"
+                ],
+                "value": "-\\dfrac{1 + 4n\\,q - q}{2n\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{n\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\rho\\left(1 + q^2\\right)}{2f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-1"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-1"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{\\rho}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{1}{\\rho}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "T"
+                ],
+                "value": "\\ell^2\\,q^2\\,f\\,e^{-2T}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(1 + 4n\\,q - q\\right)f\\,e^{-2T}}{2n\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\rho",
+                  "T"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(1 + 4n\\,q - q\\right)f\\,e^{-2T}}{2n\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)f\\,e^{-2T}}{n\\,q^2\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\ell^2\\,\\rho^2e^{-2T}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\ell^2\\,\\rho^2e^{-2T}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-\\ell^2\\,\\rho^2e^{-2T}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(4n - 1 + q\\right)f\\,e^{-2T}}{2n\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\ell^2\\,\\rho\\,e^{-2T}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\ell^2\\,\\rho\\,e^{-2T}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\ell^2\\,\\rho\\,e^{-2T}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "T",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "\\rho",
+                  "T"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "T",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "\\rho",
+                  "T"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{2n\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{2n\\,q^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T",
+                  "T",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{q\\left(2n - 1\\right)}{n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T",
+                  "\\rho",
+                  "T"
+                ],
+                "value": "\\dfrac{q\\left(2n - 1\\right)}{n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\rho\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{\\rho\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 + q^2\\right)}{2n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 + q^2\\right)}{2n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)}{n\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,q^2\\left(1 + q\\right)^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "\\rho",
+                  "T",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)f\\,e^{-2T}}{n\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\rho",
+                  "\\rho",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)f\\,e^{-2T}}{n\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T",
+                  "T",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)f\\,e^{-2T}}{n\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T",
+                  "\\rho",
+                  "T"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)f\\,e^{-2T}}{n\\,q\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2\\left(1 + q^2\\right)e^{-2T}}{8n}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2\\left(1 + q^2\\right)e^{-2T}}{8n}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2\\left(1 + q^2\\right)e^{-2T}}{8n}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2\\left(1 + q^2\\right)e^{-2T}}{8n}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{4n}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{4n}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{4n}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{4n}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{4n}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{4n}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{4n}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{4n}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{2n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{2n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{2n\\,q^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{-2T}}{2n\\,q^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{2n - 1}{2n}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,q\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,q\\left(1 + q\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,q^2\\left(1 + q\\right)^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\,q\\left(1 + q\\right)f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\,q^2\\left(1 + q\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)e^{2T}}{2n\\,\\ell^2\\left(1 + q\\right)f}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)e^{2T}}{n\\,\\ell^2\\,q\\left(1 + q\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)e^{4T}}{n\\,\\ell^4\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)e^{4T}}{n\\,\\ell^4\\,q\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)e^{4T}}{n\\,\\ell^4\\,q\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2e^{4T}}{2n\\,\\ell^4\\left(1 + q\\right)^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = -\\dfrac{2\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\,q\\left(1 + q\\right)^2\\,f}",
+      "kretschmann": "K = \\dfrac{12\\left(2n - 1\\right)^2e^{4T}}{n^2\\,\\ell^4\\,q^2\\left(1 + q\\right)^4\\,f^2}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 + q^2\\right)}{2n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,q^2\\left(1 + q\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)^2}{4n\\,q\\,f}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\left(1 + q\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\left(1 + q\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\,q^2\\left(1 + q\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)e^{2T}}{2n\\,\\ell^2\\left(1 + q\\right)f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\,q\\left(1 + q\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)e^{4T}}{n\\,\\ell^4\\,q^2\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)e^{4T}}{n\\,\\ell^4\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)e^{4T}}{n\\,\\ell^4\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 + q^2\\right)e^{4T}}{2n\\,\\ell^4\\left(1 + q\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)e^{4T}}{n\\,\\ell^4\\,\\rho^2\\,q\\left(1 + q\\right)^2\\,f}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{T} - \\dfrac{4n - 1 + q}{2n\\left(1 + q\\right)}\\dot{T}^2 + \\dfrac{\\rho}{f}\\dot{\\theta}^2 = 0",
+        "\\ddot{\\rho} + \\dfrac{q^2\\left(2n - 1\\right)\\left(1 - q\\right)}{2n\\left(1 + q\\right)}\\dot{T}^2 - \\dfrac{1 + 4n\\,q - q}{n\\left(1 + q\\right)}\\dot{T}\\dot{\\rho} + \\dfrac{\\left(2n - 1\\right)\\left(1 - q\\right)}{n\\,q^2\\left(1 + q\\right)}\\dot{\\rho}^2 - \\dfrac{\\rho\\left(1 + q^2\\right)}{2f}\\dot{\\theta}^2 = 0",
+        "\\ddot{\\theta} - 2\\dot{T}\\dot{\\theta} + \\dfrac{2}{\\rho}\\dot{\\rho}\\dot{\\theta} = 0"
+      ]
+    },
+    {
+      "id": "double_null",
+      "name": "Double Null",
+      "coords": [
+        "u",
+        "v",
+        "\\theta"
+      ],
+      "domains": [
+        "u \\in (-\\infty, 0)",
+        "v \\in (0, -u]",
+        "\\theta \\in [0, 2\\pi)",
+        "v = -u \\;\\text{(the centre)}",
+        "v = 0 \\;\\text{(the light cone, an apparent horizon)}",
+        "u = 0 \\;\\text{(the singularity)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "n",
+          "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+        },
+        {
+          "symbol": "\\sigma = \\sqrt{-u}",
+          "description": "Square root of the null coordinate $-u$, with dimensions of the square root of a length"
+        },
+        {
+          "symbol": "\\tau = \\sqrt{v}",
+          "description": "Square root of the null coordinate $v$, with dimensions of the square root of a length"
+        },
+        {
+          "symbol": "f = \\left(\\dfrac{\\left(\\sigma + \\tau\\right)^2}{4\\sigma\\tau}\\right)^{2 - 1/n}",
+          "description": "Garfinkle's metric function, a pure number equal to 1 at the centre"
+        }
+      ],
+      "convention": "We use Garfinkle's null coordinates $(u, v, \\theta)$, both $u$ and $v$ lengths, with $v$ decreasing toward the future along each outgoing light ray and circles of length $-\\pi(u + v)$ [garfinkle2001]. The field is $\\varphi = -2\\beta\\ln\\left((\\sigma + \\tau)/(2\\sqrt{\\ell})\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$ and $\\ell$ any length. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = f\\,du\\,dv + \\dfrac{\\left(u + v\\right)^2}{4}d\\theta^2",
+      "metric_components": [
+        {
+          "indices": [
+            "u",
+            "v"
+          ],
+          "value": "\\dfrac{f}{2}"
+        },
+        {
+          "indices": [
+            "v",
+            "u"
+          ],
+          "value": "\\dfrac{f}{2}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{\\left(u + v\\right)^2}{4}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "u",
+            "v"
+          ],
+          "value": "\\dfrac{2}{f}"
+        },
+        {
+          "indices": [
+            "v",
+            "u"
+          ],
+          "value": "\\dfrac{2}{f}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{4}{\\left(u + v\\right)^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,u\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{u + v}{2f}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{u + v}{2f}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "v",
+                  "v"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,v\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{u + v}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "v",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{u + v}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{1}{u + v}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "v"
+                ],
+                "value": "\\dfrac{1}{u + v}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "v",
+                  "v"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)f}{4n\\,v\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{u + v}{4}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{u + v}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{u + v}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "v",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{u + v}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{u + v}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "v"
+                ],
+                "value": "\\dfrac{u + v}{4}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)f}{4n\\,u\\left(\\sigma + \\tau\\right)}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "u",
+                  "v"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "v",
+                  "u"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "v",
+                  "u",
+                  "v"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "v",
+                  "v",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "v",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,v\\,f}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta",
+                  "v"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,v\\,f}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,u\\,f}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,u\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,u\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,u\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "v",
+                  "v",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,v\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "v",
+                  "\\theta",
+                  "v"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,v\\left(\\sigma + \\tau\\right)^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "v",
+                  "u",
+                  "v"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)f}{4n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "v",
+                  "v",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)f}{4n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "u",
+                  "u",
+                  "v"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)f}{4n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "u",
+                  "v",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)f}{4n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{8n\\,u}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{8n\\,u}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{8n\\,u}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{8n\\,u}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "\\theta",
+                  "v",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{8n\\,v}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "\\theta",
+                  "\\theta",
+                  "v"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{8n\\,v}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "v",
+                  "v",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{8n\\,v}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "v",
+                  "\\theta",
+                  "v"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{8n\\,v}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,u\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "v"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "v"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,v\\left(\\sigma + \\tau\\right)^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "v"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "v"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,v\\left(\\sigma + \\tau\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u\\left(\\sigma + \\tau\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,v\\left(\\sigma + \\tau\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "v"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "u"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "v"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)}{n\\,u\\left(\\sigma + \\tau\\right)^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = -\\dfrac{2\\left(2n - 1\\right)}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f}",
+      "kretschmann": "K = -\\dfrac{12\\left(2n - 1\\right)^2}{n^2\\,u\\,v\\left(\\sigma + \\tau\\right)^4\\,f^2}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,u\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "v"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,v\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma\\,\\tau\\,f}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "v"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,v\\left(\\sigma + \\tau\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,u\\left(\\sigma + \\tau\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{2\\left(2n - 1\\right)}{n\\,v\\left(\\sigma + \\tau\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "v",
+                  "v"
+                ],
+                "value": "-\\dfrac{2\\left(2n - 1\\right)}{n\\,u\\left(\\sigma + \\tau\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{4\\left(2n - 1\\right)}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\left(u + v\\right)^2\\,f}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{u} + \\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,u\\left(\\sigma + \\tau\\right)}\\dot{u}^2 - \\dfrac{u + v}{2f}\\dot{\\theta}^2 = 0",
+        "\\ddot{v} - \\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,v\\left(\\sigma + \\tau\\right)}\\dot{v}^2 - \\dfrac{u + v}{2f}\\dot{\\theta}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2}{u + v}\\dot{u}\\dot{\\theta} + \\dfrac{2}{u + v}\\dot{v}\\dot{\\theta} = 0"
+      ]
+    },
+    {
+      "id": "regular_null",
+      "name": "Regular Null",
+      "coords": [
+        "u",
+        "w",
+        "\\theta"
+      ],
+      "domains": [
+        "u \\in (-\\infty, 0)",
+        "w \\in (-\\sigma^{1/n}, \\sigma^{1/n}]",
+        "\\theta \\in [0, 2\\pi)",
+        "w = \\sigma^{1/n} \\;\\text{(the centre)}",
+        "w = 0 \\;\\text{(the light cone, an apparent horizon)}",
+        "w = -\\sigma^{1/n} \\;\\text{(circles of no length)}",
+        "u = 0 \\;\\text{(the singularity)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "n",
+          "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+        },
+        {
+          "symbol": "\\ell",
+          "description": "Any length, the unit in which $u$ is measured"
+        },
+        {
+          "symbol": "\\sigma = \\sqrt{-\\dfrac{u}{\\ell}}",
+          "description": "Square root of the null coordinate $-u$ over $\\ell$, a pure number"
+        },
+        {
+          "symbol": "f = \\left(\\dfrac{\\left(\\sigma + w^n\\right)^2}{4\\sigma}\\right)^{2 - 1/n}",
+          "description": "Metric function regular on the light cone, a pure number equal to $\\sigma^{2 - 1/n}$ at the centre"
+        }
+      ],
+      "convention": "We use Garfinkle's null coordinates $(u, w, \\theta)$, with $u$ a length, $w$ a pure number, $v = \\ell w^{2n}$ for his null coordinate $v$ inside the light cone, and circles of length $-\\pi(u + \\ell w^{2n})$ [garfinkle2001]. The field is $\\varphi = -2\\beta\\ln\\left((\\sigma + w^n)/2\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = 2n\\ell f\\,du\\,dw + \\dfrac{\\left(u + \\ell w^{2n}\\right)^2}{4}d\\theta^2",
+      "metric_components": [
+        {
+          "indices": [
+            "u",
+            "w"
+          ],
+          "value": "n\\,\\ell\\,f"
+        },
+        {
+          "indices": [
+            "w",
+            "u"
+          ],
+          "value": "n\\,\\ell\\,f"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{\\left(u + \\ell w^{2n}\\right)^2}{4}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "u",
+            "w"
+          ],
+          "value": "\\dfrac{1}{n\\,\\ell\\,f}"
+        },
+        {
+          "indices": [
+            "w",
+            "u"
+          ],
+          "value": "\\dfrac{1}{n\\,\\ell\\,f}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{4}{\\left(u + \\ell w^{2n}\\right)^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)}{2n\\,u\\left(\\sigma + w^n\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{w^{2n - 1}\\left(u + \\ell w^{2n}\\right)}{2f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "w"
+                ],
+                "value": "\\dfrac{2w^{n - 1}\\left(2n - 1\\right)}{\\sigma + w^n}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{u + \\ell w^{2n}}{4n\\,\\ell\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{u + \\ell w^{2n}}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{1}{u + \\ell w^{2n}}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "w",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2n\\,\\ell\\,w^{2n - 1}}{u + \\ell w^{2n}}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "w"
+                ],
+                "value": "\\dfrac{2n\\,\\ell\\,w^{2n - 1}}{u + \\ell w^{2n}}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "w",
+                  "w"
+                ],
+                "value": "\\dfrac{2n\\,\\ell\\,w^{n - 1}\\left(2n - 1\\right)f}{\\sigma + w^n}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{u + \\ell w^{2n}}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{u + \\ell w^{2n}}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{u + \\ell w^{2n}}{4}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{\\ell\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)f}{2u\\left(\\sigma + w^n\\right)}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{n\\,\\ell\\,w^{2n - 1}\\left(u + \\ell w^{2n}\\right)}{2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "w",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{n\\,\\ell\\,w^{2n - 1}\\left(u + \\ell w^{2n}\\right)}{2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "w"
+                ],
+                "value": "\\dfrac{n\\,\\ell\\,w^{2n - 1}\\left(u + \\ell w^{2n}\\right)}{2}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "u",
+                  "w"
+                ],
+                "value": "-\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{\\ell\\,\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "w",
+                  "u"
+                ],
+                "value": "\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{\\ell\\,\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "u",
+                  "w"
+                ],
+                "value": "\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{\\ell\\,\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "w",
+                  "u"
+                ],
+                "value": "-\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{\\ell\\,\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "w",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell\\,w^{2n - 2}\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{2f}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\ell\\,w^{2n - 2}\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{2f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{8n^2\\,u\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{8n^2\\,u\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,\\ell\\,u\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,\\ell\\,u\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "w",
+                  "w",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2n\\,w^{2n - 2}\\left(2n - 1\\right)}{\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "w",
+                  "\\theta",
+                  "w"
+                ],
+                "value": "\\dfrac{2n\\,w^{2n - 2}\\left(2n - 1\\right)}{\\left(\\sigma + w^n\\right)^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "w",
+                  "u",
+                  "w"
+                ],
+                "value": "\\dfrac{n\\,w^{n - 1}\\left(2n - 1\\right)f}{\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "w",
+                  "w",
+                  "u"
+                ],
+                "value": "-\\dfrac{n\\,w^{n - 1}\\left(2n - 1\\right)f}{\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "u",
+                  "u",
+                  "w"
+                ],
+                "value": "-\\dfrac{n\\,w^{n - 1}\\left(2n - 1\\right)f}{\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "u",
+                  "w",
+                  "u"
+                ],
+                "value": "\\dfrac{n\\,w^{n - 1}\\left(2n - 1\\right)f}{\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{8n\\,u}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "\\theta",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "\\dfrac{\\ell\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{8n\\,u}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "u",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{8n\\,u}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "u",
+                  "\\theta",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\ell\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{8n\\,u}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\theta",
+                  "w",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{n\\,\\ell^2\\,w^{2n - 2}\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\theta",
+                  "\\theta",
+                  "w"
+                ],
+                "value": "-\\dfrac{n\\,\\ell^2\\,w^{2n - 2}\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "w",
+                  "w",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{n\\,\\ell^2\\,w^{2n - 2}\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "w",
+                  "\\theta",
+                  "w"
+                ],
+                "value": "\\dfrac{n\\,\\ell^2\\,w^{2n - 2}\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,\\ell\\,u\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "w"
+                ],
+                "value": "-\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{\\ell\\,\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "u"
+                ],
+                "value": "-\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{\\ell\\,\\sigma\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "\\dfrac{2n\\,w^{2n - 2}\\left(2n - 1\\right)}{\\left(\\sigma + w^n\\right)^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{n\\,\\ell^2\\,\\sigma\\left(\\sigma + w^n\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{n\\,\\ell^2\\,\\sigma\\left(\\sigma + w^n\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "w"
+                ],
+                "value": "\\dfrac{2w^{2n - 2}\\left(2n - 1\\right)}{\\ell\\left(\\sigma + w^n\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n^2\\,\\ell^2\\,u\\left(\\sigma + w^n\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{2w^{2n - 2}\\left(2n - 1\\right)}{n\\,\\ell^2\\left(\\sigma + w^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "w"
+                ],
+                "value": "-\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{n^2\\,\\ell^3\\,\\sigma\\left(\\sigma + w^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "u"
+                ],
+                "value": "-\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{n^2\\,\\ell^3\\,\\sigma\\left(\\sigma + w^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n^3\\,\\ell^3\\,u\\left(\\sigma + w^n\\right)^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = -\\dfrac{2w^{n - 1}\\left(2n - 1\\right)}{n\\,\\ell^2\\,\\sigma\\left(\\sigma + w^n\\right)^2\\,f}",
+      "kretschmann": "K = -\\dfrac{12w^{2n - 2}\\left(2n - 1\\right)^2}{n^2\\,\\ell^3\\,u\\left(\\sigma + w^n\\right)^4\\,f^2}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,\\ell\\,u\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "\\dfrac{2n\\,w^{2n - 2}\\left(2n - 1\\right)}{\\left(\\sigma + w^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{w^{n - 1}\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)^2}{4n\\,\\sigma\\,f}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "w"
+                ],
+                "value": "\\dfrac{2w^{2n - 2}\\left(2n - 1\\right)}{\\ell\\left(\\sigma + w^n\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "u"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n^2\\,\\ell^2\\,u\\left(\\sigma + w^n\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{w^{n - 1}\\left(2n - 1\\right)}{n\\,\\ell^2\\,\\sigma\\left(\\sigma + w^n\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{2w^{2n - 2}\\left(2n - 1\\right)}{n\\,\\ell^2\\left(\\sigma + w^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n^3\\,\\ell^3\\,u\\left(\\sigma + w^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{4w^{n - 1}\\left(2n - 1\\right)}{n\\,\\ell^2\\,\\sigma\\left(\\sigma + w^n\\right)^2\\left(u + \\ell w^{2n}\\right)^2\\,f}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{u} + \\dfrac{\\left(2n - 1\\right)\\left(\\sigma - w^n\\right)}{2n\\,u\\left(\\sigma + w^n\\right)}\\dot{u}^2 - \\dfrac{w^{2n - 1}\\left(u + \\ell w^{2n}\\right)}{2f}\\dot{\\theta}^2 = 0",
+        "\\ddot{w} + \\dfrac{2w^{n - 1}\\left(2n - 1\\right)}{\\sigma + w^n}\\dot{w}^2 - \\dfrac{u + \\ell w^{2n}}{4n\\,\\ell\\,f}\\dot{\\theta}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2}{u + \\ell w^{2n}}\\dot{u}\\dot{\\theta} + \\dfrac{4n\\,\\ell\\,w^{2n - 1}}{u + \\ell w^{2n}}\\dot{w}\\dot{\\theta} = 0"
+      ]
+    },
+    {
+      "id": "garfinkle_gundlach",
+      "name": "Garfinkle-Gundlach",
+      "coords": [
+        "T",
+        "x",
+        "\\theta"
+      ],
+      "domains": [
+        "T \\in (-\\infty, \\infty)",
+        "x \\in (-1, 1]",
+        "\\theta \\in [0, 2\\pi)",
+        "x = 1 \\;\\text{(the centre)}",
+        "x = 0 \\;\\text{(the light cone, an apparent horizon)}",
+        "x = -1 \\;\\text{(circles of no length)}",
+        "T \\to \\infty \\;\\text{(the singularity)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "n",
+          "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+        },
+        {
+          "symbol": "\\ell",
+          "description": "Any length, the unit in which $u$ is measured"
+        },
+        {
+          "symbol": "f = \\left(\\dfrac{1 + x^n}{2}\\right)^{4 - 2/n}",
+          "description": "Metric function regular on the light cone, a pure number equal to 1 at the centre"
+        }
+      ],
+      "convention": "We use the coordinates $(T, x, \\theta)$ of Garfinkle and Gundlach, both $T$ and $x$ pure numbers, with $u = -\\ell e^{-T}$ for the retarded null coordinate $u$ and circles of length $\\pi\\ell e^{-T}(1 - x^{2n})$ [garfinklegundlach2002]. The field is $\\varphi = \\beta\\left(T - 2\\ln((1 + x^n)/2)\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = \\ell^2e^{-2T}\\left(f\\left(2n\\,dx - x\\,dT\\right)dT + \\dfrac{\\left(1 - x^{2n}\\right)^2}{4}d\\theta^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "T",
+            "T"
+          ],
+          "value": "-\\ell^2\\,x\\,f\\,e^{-2T}"
+        },
+        {
+          "indices": [
+            "T",
+            "x"
+          ],
+          "value": "n\\,\\ell^2\\,f\\,e^{-2T}"
+        },
+        {
+          "indices": [
+            "x",
+            "T"
+          ],
+          "value": "n\\,\\ell^2\\,f\\,e^{-2T}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{\\ell^2\\left(1 - x^{2n}\\right)^2e^{-2T}}{4}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "T",
+            "x"
+          ],
+          "value": "\\dfrac{e^{2T}}{n\\,\\ell^2\\,f}"
+        },
+        {
+          "indices": [
+            "x",
+            "T"
+          ],
+          "value": "\\dfrac{e^{2T}}{n\\,\\ell^2\\,f}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "\\dfrac{x\\,e^{2T}}{n^2\\,\\ell^2\\,f}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{4e^{2T}}{\\ell^2\\left(1 - x^{2n}\\right)^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "T"
+                ],
+                "value": "-\\dfrac{4n - 1 + x^n}{2n\\left(1 + x^n\\right)}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{x^{2n - 1}\\left(1 - x^{2n}\\right)}{2f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T",
+                  "T"
+                ],
+                "value": "-\\dfrac{x\\left(2n - 1\\right)\\left(1 - x^n\\right)}{2n^2\\left(1 + x^n\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T",
+                  "x"
+                ],
+                "value": "-\\dfrac{1 + 4n\\,x^n - x^n}{2n\\left(1 + x^n\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "T"
+                ],
+                "value": "-\\dfrac{1 + 4n\\,x^n - x^n}{2n\\left(1 + x^n\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{2x^{n - 1}\\left(2n - 1\\right)}{1 + x^n}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(1 + x^{2n}\\right)\\left(1 - x^{2n}\\right)}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-1"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-1"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2n\\,x^{2n - 1}}{1 - x^{2n}}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "-\\dfrac{2n\\,x^{2n - 1}}{1 - x^{2n}}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "T"
+                ],
+                "value": "\\ell^2\\,x\\,f\\,e^{-2T}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(1 + 4n\\,x^n - x^n\\right)f\\,e^{-2T}}{2\\left(1 + x^n\\right)}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "x",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(1 + 4n\\,x^n - x^n\\right)f\\,e^{-2T}}{2\\left(1 + x^n\\right)}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{2n\\,\\ell^2\\,x^{n - 1}\\left(2n - 1\\right)f\\,e^{-2T}}{1 + x^n}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(1 - x^{2n}\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(1 - x^{2n}\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(1 - x^{2n}\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(4n - 1 + x^n\\right)f\\,e^{-2T}}{2\\left(1 + x^n\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{n\\,\\ell^2\\,x^{2n - 1}\\left(1 - x^{2n}\\right)e^{-2T}}{2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{n\\,\\ell^2\\,x^{2n - 1}\\left(1 - x^{2n}\\right)e^{-2T}}{2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "-\\dfrac{n\\,\\ell^2\\,x^{2n - 1}\\left(1 - x^{2n}\\right)e^{-2T}}{2}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "T",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^{n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "T",
+                  "x",
+                  "T"
+                ],
+                "value": "\\dfrac{x^{n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "T",
+                  "x"
+                ],
+                "value": "\\dfrac{x^{n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "x",
+                  "T"
+                ],
+                "value": "-\\dfrac{x^{n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2}{4n\\,f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{x^{2n - 2}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2}{2f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^{2n - 2}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2}{2f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T",
+                  "T",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^n\\left(2n - 1\\right)}{n\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T",
+                  "x",
+                  "T"
+                ],
+                "value": "\\dfrac{x^n\\left(2n - 1\\right)}{n\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - x^n\\right)^2\\left(1 - x^{2n}\\right)}{8n^2\\,f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 - x^n\\right)^2\\left(1 - x^{2n}\\right)}{8n^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(1 + x^{2n}\\right)}{2n\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 + x^{2n}\\right)}{2n\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{x^{2n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^{2n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{x^{2n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-\\dfrac{x^{2n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2n\\,x^{2n - 2}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "\\dfrac{2n\\,x^{2n - 2}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "x",
+                  "T",
+                  "x"
+                ],
+                "value": "\\dfrac{n\\,\\ell^2\\,x^{n - 1}\\left(2n - 1\\right)f\\,e^{-2T}}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "x",
+                  "x",
+                  "T"
+                ],
+                "value": "-\\dfrac{n\\,\\ell^2\\,x^{n - 1}\\left(2n - 1\\right)f\\,e^{-2T}}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T",
+                  "T",
+                  "x"
+                ],
+                "value": "-\\dfrac{n\\,\\ell^2\\,x^{n - 1}\\left(2n - 1\\right)f\\,e^{-2T}}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T",
+                  "x",
+                  "T"
+                ],
+                "value": "\\dfrac{n\\,\\ell^2\\,x^{n - 1}\\left(2n - 1\\right)f\\,e^{-2T}}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - x^n\\right)^2\\left(1 + x^{2n}\\right)e^{-2T}}{8n}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - x^n\\right)^2\\left(1 + x^{2n}\\right)e^{-2T}}{8n}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - x^n\\right)^2\\left(1 + x^{2n}\\right)e^{-2T}}{8n}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2n - 1\\right)\\left(1 - x^n\\right)^2\\left(1 + x^{2n}\\right)e^{-2T}}{8n}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "\\theta",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "\\dfrac{\\ell^2\\,x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "\\dfrac{\\ell^2\\,x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\,x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "T",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "T",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\,x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "\\theta",
+                  "T"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,x^{2n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{n\\,\\ell^2\\,x^{2n - 2}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\theta",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "-\\dfrac{n\\,\\ell^2\\,x^{2n - 2}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "x",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{n\\,\\ell^2\\,x^{2n - 2}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "x",
+                  "\\theta",
+                  "x"
+                ],
+                "value": "\\dfrac{n\\,\\ell^2\\,x^{2n - 2}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{-2T}}{2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{2n - 1}{2n}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^{n - 1}\\left(2n - 1\\right)}{1 + x^n}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T"
+                ],
+                "value": "-\\dfrac{x^{n - 1}\\left(2n - 1\\right)}{1 + x^n}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{2n\\,x^{2n - 2}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "-\\dfrac{x^{n - 1}\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\left(1 + x^n\\right)f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "x"
+                ],
+                "value": "\\dfrac{2x^{2n - 2}\\left(2n - 1\\right)e^{2T}}{\\ell^2\\left(1 + x^n\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - x^n\\right)e^{2T}}{2n^2\\,\\ell^2\\left(1 + x^n\\right)f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^{n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)e^{2T}}{n\\,\\ell^2\\left(1 + x^n\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{2x^{2n - 2}\\left(2n - 1\\right)e^{4T}}{n\\,\\ell^4\\left(1 + x^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^{n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)e^{4T}}{n^2\\,\\ell^4\\left(1 + x^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T"
+                ],
+                "value": "-\\dfrac{x^{n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)e^{4T}}{n^2\\,\\ell^4\\left(1 + x^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - x^n\\right)^2e^{4T}}{2n^3\\,\\ell^4\\left(1 + x^n\\right)^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = -\\dfrac{2x^{n - 1}\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\left(1 + x^n\\right)^2\\,f}",
+      "kretschmann": "K = \\dfrac{12x^{2n - 2}\\left(2n - 1\\right)^2e^{4T}}{n^2\\,\\ell^4\\left(1 + x^n\\right)^4\\,f^2}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 + x^{2n}\\right)}{2n\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^{2n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T"
+                ],
+                "value": "-\\dfrac{x^{2n - 1}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{2n\\,x^{2n - 2}\\left(2n - 1\\right)}{\\left(1 + x^n\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{x^{n - 1}\\left(2n - 1\\right)\\left(1 - x^n\\right)^2}{4n\\,f}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "-\\dfrac{x^{2n - 1}\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\left(1 + x^n\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{x^{2n - 1}\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\left(1 + x^n\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "x"
+                ],
+                "value": "\\dfrac{2x^{2n - 2}\\left(2n - 1\\right)e^{2T}}{\\ell^2\\left(1 + x^n\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 - x^n\\right)e^{2T}}{2n^2\\,\\ell^2\\left(1 + x^n\\right)f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{x^{n - 1}\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\left(1 + x^n\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "T",
+                  "T"
+                ],
+                "value": "\\dfrac{2x^{2n - 2}\\left(2n - 1\\right)e^{4T}}{n\\,\\ell^4\\left(1 + x^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "T",
+                  "x"
+                ],
+                "value": "\\dfrac{x^{2n - 1}\\left(2n - 1\\right)e^{4T}}{n^2\\,\\ell^4\\left(1 + x^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "T"
+                ],
+                "value": "\\dfrac{x^{2n - 1}\\left(2n - 1\\right)e^{4T}}{n^2\\,\\ell^4\\left(1 + x^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(1 + x^{2n}\\right)e^{4T}}{2n^3\\,\\ell^4\\left(1 + x^n\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{4x^{n - 1}\\left(2n - 1\\right)e^{4T}}{n\\,\\ell^4\\left(1 + x^n\\right)^2\\left(1 - x^{2n}\\right)^2\\,f}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{T} - \\dfrac{4n - 1 + x^n}{2n\\left(1 + x^n\\right)}\\dot{T}^2 + \\dfrac{x^{2n - 1}\\left(1 - x^{2n}\\right)}{2f}\\dot{\\theta}^2 = 0",
+        "\\ddot{x} - \\dfrac{x\\left(2n - 1\\right)\\left(1 - x^n\\right)}{2n^2\\left(1 + x^n\\right)}\\dot{T}^2 - \\dfrac{1 + 4n\\,x^n - x^n}{n\\left(1 + x^n\\right)}\\dot{T}\\dot{x} + \\dfrac{2x^{n - 1}\\left(2n - 1\\right)}{1 + x^n}\\dot{x}^2 + \\dfrac{\\left(1 + x^{2n}\\right)\\left(1 - x^{2n}\\right)}{4n\\,f}\\dot{\\theta}^2 = 0",
+        "\\ddot{\\theta} - 2\\dot{T}\\dot{\\theta} - \\dfrac{4n\\,x^{2n - 1}}{1 - x^{2n}}\\dot{x}\\dot{\\theta} = 0"
+      ]
+    },
+    {
+      "id": "time_radius",
+      "name": "Time and Radius",
+      "coords": [
+        "t",
+        "r",
+        "\\theta"
+      ],
+      "domains": [
+        "t \\in (-\\infty, 0)",
+        "r \\in [0, -ct)",
+        "\\theta \\in [0, 2\\pi)",
+        "r = 0 \\;\\text{(the centre)}",
+        "r = -ct \\;\\text{(the light cone, an apparent horizon)}",
+        "t = 0,\\; r = 0 \\;\\text{(the singularity)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "n",
+          "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+        },
+        {
+          "symbol": "\\sigma = \\sqrt{r - ct}",
+          "description": "Square root of the null coordinate $r - ct$, with dimensions of the square root of a length"
+        },
+        {
+          "symbol": "\\tau = \\sqrt{-ct - r}",
+          "description": "Square root of the null coordinate $-ct - r$, with dimensions of the square root of a length"
+        },
+        {
+          "symbol": "f = \\left(\\dfrac{\\left(\\sigma + \\tau\\right)^2}{4\\sigma\\tau}\\right)^{2 - 1/n}",
+          "description": "Garfinkle's metric function, a pure number equal to 1 at the centre"
+        }
+      ],
+      "convention": "We use coordinates $(t, r, \\theta)$, with $t$ having dimensions of time, $2\\pi r$ the length of a circle, and $u = ct - r$ and $v = -ct - r$ for Garfinkle's null coordinates $u$ and $v$ [garfinklegundlach2002]. The field is $\\varphi = -2\\beta\\ln\\left((\\sigma + \\tau)/(2\\sqrt{\\ell})\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$ and $\\ell$ any length. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+      "line_element": "ds^2 = f\\left(-c^2dt^2 + dr^2\\right) + r^2d\\theta^2",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-f"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "f"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "r^2"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{1}{f}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "\\dfrac{1}{f}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{1}{r^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r}{f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\,f}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\,f}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\,f}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\,f}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)f}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)f}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)f}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)f}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-r"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "r"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "r"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{2n - 1}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)f}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)f}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)f}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)f}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2\\left(\\sigma^2 + \\tau^2\\right)}{8n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{r\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,\\sigma^2\\,\\tau^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{2n - 1}{2n\\,\\sigma^2\\,\\tau^2\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2n - 1}{2n\\,\\sigma^2\\,\\tau^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = -\\dfrac{2\\left(2n - 1\\right)}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f}",
+      "kretschmann": "K = \\dfrac{12\\left(2n - 1\\right)^2}{n^2\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^4\\,f^2}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma\\,\\tau\\,f}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\left(2n - 1\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2n - 1}{n\\,r^2\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} + \\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}\\dot{t}^2 + \\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)}{2n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}\\dot{t}\\dot{r} + \\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{4n\\,\\sigma^2\\,\\tau^2}\\dot{r}^2 = 0",
+        "\\ddot{r} + \\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}\\dot{t}^2 + \\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)^2}{2n\\,\\sigma^2\\,\\tau^2}\\dot{t}\\dot{r} + \\dfrac{\\left(2n - 1\\right)\\left(\\sigma - \\tau\\right)\\left(\\sigma^2 + \\tau^2\\right)}{4n\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)}\\dot{r}^2 - \\dfrac{r}{f}\\dot{\\theta}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2}{r}\\dot{r}\\dot{\\theta} = 0"
+      ]
+    },
+    {
+      "id": "null_solution",
+      "name": "Clément-Fabbri",
+      "coords": [
+        "U",
+        "V",
+        "\\theta"
+      ],
+      "domains": [
+        "U \\in (-\\infty, 0)",
+        "V \\in (-\\infty, \\infty)",
+        "\\theta \\in [0, 2\\pi)",
+        "p \\in (0, 1)",
+        "U = 0 \\;\\text{(the singularity)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "p",
+          "description": "Exponent of the circles, a pure number with $0 < p < 1$"
+        },
+        {
+          "symbol": "\\ell",
+          "description": "Any length, the unit in which $U$ is measured"
+        },
+        {
+          "symbol": "h = \\left(-\\dfrac{U}{\\ell}\\right)^p",
+          "description": "Length of a circle over $2\\pi\\ell$, a pure number, with $\\partial_Uh = ph/U$"
+        }
+      ],
+      "convention": "We use the null coordinates $(U, V, \\theta)$ of Clément and Fabbri, both $U$ and $V$ lengths, with $U$ constant along each outgoing light ray and circles of length $2\\pi\\ell h$ [clementfabbri2001, clementfabbri2002]. The field is $\\varphi = \\sqrt{p(1 - p)/(4\\pi)}\\,\\ln(-U/\\ell)$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = -dU\\,dV + \\ell^2h^2d\\theta^2",
+      "metric_components": [
+        {
+          "indices": [
+            "U",
+            "V"
+          ],
+          "value": "-\\dfrac{1}{2}"
+        },
+        {
+          "indices": [
+            "V",
+            "U"
+          ],
+          "value": "-\\dfrac{1}{2}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\ell^2\\,h^2"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "U",
+            "V"
+          ],
+          "value": "-2"
+        },
+        {
+          "indices": [
+            "V",
+            "U"
+          ],
+          "value": "-2"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{1}{\\ell^2\\,h^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "V",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2\\ell^2\\,p\\,h^2}{U}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "U",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{p}{U}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "U"
+                ],
+                "value": "\\dfrac{p}{U}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "U",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,p\\,h^2}{U}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "U",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\,p\\,h^2}{U}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "U"
+                ],
+                "value": "\\dfrac{\\ell^2\\,p\\,h^2}{U}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "V",
+                  "\\theta",
+                  "U",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2\\ell^2\\,p\\,h^2\\left(1 - p\\right)}{U^2}"
+              },
+              {
+                "indices": [
+                  "V",
+                  "\\theta",
+                  "\\theta",
+                  "U"
+                ],
+                "value": "\\dfrac{2\\ell^2\\,p\\,h^2\\left(1 - p\\right)}{U^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "U",
+                  "U",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{p\\left(1 - p\\right)}{U^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "U",
+                  "\\theta",
+                  "U"
+                ],
+                "value": "\\dfrac{p\\left(1 - p\\right)}{U^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "U",
+                  "\\theta",
+                  "U",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ell^2\\,p\\,h^2\\left(1 - p\\right)}{U^2}"
+              },
+              {
+                "indices": [
+                  "U",
+                  "\\theta",
+                  "\\theta",
+                  "U"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,p\\,h^2\\left(1 - p\\right)}{U^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "U",
+                  "U",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,p\\,h^2\\left(1 - p\\right)}{U^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "U",
+                  "\\theta",
+                  "U"
+                ],
+                "value": "\\dfrac{\\ell^2\\,p\\,h^2\\left(1 - p\\right)}{U^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "U",
+                  "U"
+                ],
+                "value": "\\dfrac{p\\left(1 - p\\right)}{U^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "V",
+                  "U"
+                ],
+                "value": "-\\dfrac{2p\\left(1 - p\\right)}{U^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "V",
+                  "V"
+                ],
+                "value": "\\dfrac{4p\\left(1 - p\\right)}{U^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = 0",
+      "kretschmann": "K = 0",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "U",
+                  "U"
+                ],
+                "value": "\\dfrac{p\\left(1 - p\\right)}{U^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "V",
+                  "U"
+                ],
+                "value": "-\\dfrac{2p\\left(1 - p\\right)}{U^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "V",
+                  "V"
+                ],
+                "value": "\\dfrac{4p\\left(1 - p\\right)}{U^2}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{U} = 0",
+        "\\ddot{V} + \\dfrac{2\\ell^2\\,p\\,h^2}{U}\\dot{\\theta}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2p}{U}\\dot{U}\\dot{\\theta} = 0"
+      ]
+    }
+  ]
+}
