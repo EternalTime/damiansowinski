@@ -538,7 +538,7 @@
       "homogeneous",
       "product spacetime"
     ],
-    "version": "12edaf0db62beeae",
+    "version": "890be6c509be0eed",
     "diagrams": "7b995662594f7524",
     "conformal": "d58ee6f7393843e4",
     "embedding": "4b36293b1a64925a"
@@ -628,6 +628,45 @@
     "diagrams": "bf402edf362bfa5e",
     "conformal": "1634e5cc998338f9",
     "embedding": "c88dabd552d50013"
+  },
+  {
+    "id": "black_hole_bound_states",
+    "name": "Black Hole Bound States",
+    "tags": [
+      "black hole",
+      "charged black hole",
+      "multiple black holes",
+      "extremal",
+      "supersymmetric",
+      "supergravity",
+      "string theory",
+      "electric charge",
+      "magnetic charge",
+      "dyon",
+      "scalar field",
+      "gauge field",
+      "angular momentum",
+      "mass",
+      "axisymmetric",
+      "harmonic function",
+      "frame dragging",
+      "horizon",
+      "event horizon",
+      "black hole entropy",
+      "throat",
+      "asymptotically flat",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model",
+      "stationary",
+      "four-dimensional"
+    ],
+    "version": "2dbd5cc1bbdfd557",
+    "diagrams": "75776459bbc8f845",
+    "conformal": "8545c910fddb733b",
+    "embedding": "71c1502a82b87aac",
+    "curvature": "8dcb121d8e10550b"
   },
   {
     "id": "black_to_white_hole",
@@ -775,7 +814,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "b61a99f4c251f81c",
+    "version": "83bd84c3b6b56720",
     "diagrams": "e06db6cd616f0ae4",
     "conformal": "3b2693a7a9691132",
     "embedding": "7d07c7f54d0959fc",
@@ -2325,7 +2364,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "29019ee93bb9e495",
+    "version": "f380b60ff06111af",
     "diagrams": "e80c22fa8faff2b6",
     "conformal": "a17a7bab1947ec70",
     "embedding": "7ebe08e359710241"
@@ -3902,7 +3941,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "3fdfcdcc6ded1b49",
+    "version": "e0f01784c8c874c6",
     "diagrams": "23593684842e4900",
     "conformal": "82c544ce8dcb28c0",
     "embedding": "6a27809442290a10"
@@ -4052,7 +4091,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "1cf48a3ae7938be1",
+    "version": "d2d54e4b70430719",
     "diagrams": "e9244cb74392e23f",
     "conformal": "f602e8960e9f39f9",
     "embedding": "dfb086757c0677ec"
@@ -4207,7 +4246,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "1c8156485a958262",
+    "version": "ed069a197a3e215e",
     "diagrams": "aa8f329620c5927d",
     "conformal": "52493b5ac50704d6",
     "embedding": "c4aa8198bba8d575",
@@ -5153,7 +5192,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "d13d9fe1cd30bcb8",
+    "version": "7dd4fc671f3c2053",
     "diagrams": "c6edded6cce52897",
     "conformal": "334186f800f59252",
     "embedding": "b9bf3c95064c40a7",
@@ -6741,7 +6780,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "c1c270a76a5e4674",
+    "version": "4657a245f19147c2",
     "diagrams": "4565bff8ba921a42",
     "conformal": "40fb815a0f8a324b",
     "embedding": "1f6d4a7541295881",
@@ -7736,7 +7775,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "27200dcbdc58e9e1",
+    "version": "858e7481fd2bf434",
     "diagrams": "d1309cfdf25404cb",
     "conformal": "62e456dd903bca12",
     "embedding": "4810c28815ff0761",
@@ -8024,7 +8063,7 @@
       "idealized model",
       "dyon"
     ],
-    "version": "337bc730ed94b408",
+    "version": "eb34a08ca65cd938",
     "diagrams": "3ed264d5e1cddbce",
     "conformal": "0d346a206bbd9515",
     "embedding": "1154c266ff9d9f93"

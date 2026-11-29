@@ -463,6 +463,18 @@ A flat Friedmann universe filled with phantom energy, whose pressure is more neg
 - chart Comoving Spherical: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -c^2dt^2 + a^2\left(dr^2 + r^2d\theta^2 + r^2\sin^2\theta\,d\phi^2\right)$$
 - chart Conformal: coordinates $(\eta, r, \theta, \phi)$, $$ds^2 = a^2\left(-d\eta^2 + dr^2 + r^2d\theta^2 + r^2\sin^2\theta\,d\phi^2\right)$$
 
+### Black Hole Bound States
+
+Extremal black holes at rest whose charges are of different kinds, some electric and some magnetic, bound at distances that the charges and the scalar fields far away fix. Frederik Denef found them in 2000, Brandon Bates and Denef gave them in closed form, and their field has angular momentum with every hole at rest.
+
+- id: `black_hole_bound_states`
+- tags: black hole, charged black hole, multiple black holes, extremal, supersymmetric, supergravity, string theory, electric charge, magnetic charge, dyon, scalar field, gauge field, angular momentum, mass, axisymmetric, harmonic function, frame dragging, horizon, event horizon, black hole entropy, throat, asymptotically flat, exact solution, Lorentzian, Einstein equations, idealized model, stationary, four-dimensional
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/black_hole_bound_states.json
+- chart Cylindrical: coordinates $(t, \rho, \phi, z)$, $$ds^2 = -\dfrac{\left(c\,dt + \omega\,d\phi\right)^2}{\Sigma} + \Sigma\left(d\rho^2 + \rho^2d\phi^2 + dz^2\right)$$
+- chart Spherical, about the Midpoint: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\dfrac{\left(c\,dt + \omega\,d\phi\right)^2}{\Sigma} + \Sigma\left(dr^2 + r^2d\theta^2 + r^2\sin^2\theta\,d\phi^2\right)$$
+- chart Single Hole: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\dfrac{c^2dt^2}{\sqrt{H_u\,H_p^3}} + \sqrt{H_u\,H_p^3}\left(dr^2 + r^2d\theta^2 + r^2\sin^2\theta\,d\phi^2\right)$$
+
 ### Black Hole Fireworks, the Tunnelling of a Black Hole into a White Hole
 
 A shell of light falls in, makes a black hole, and after a long time comes back out of a white hole, in one spacetime with no event horizon and no singularity. Outside a finite region around the bounce the metric is an exact solution of Einstein's equations, flat inside the shell and Schwarzschild's outside it, glued to its own time reverse. Hal Haggard and Carlo Rovelli built it in 2014, and Carlos Barceló, Raúl Carballo-Rubio, and Luis Garay proposed a bounce of the same shape with a short wait.
