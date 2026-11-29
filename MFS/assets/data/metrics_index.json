@@ -99,7 +99,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "d2a514034208858b",
+    "version": "57fb69b78a316f03",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -182,7 +182,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "2b129d2fec8a77f7",
+    "version": "b29845a889726b86",
     "diagrams": "f4b2d462348b867c",
     "conformal": "768966e355af7bfe",
     "embedding": "00b4bcab2bbac7ab",
@@ -344,7 +344,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "42ac11ca7c9cf8fb",
+    "version": "184f09b027c006c5",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -2975,6 +2975,44 @@
     "embedding": "36a4b8cf07813dbb"
   },
   {
+    "id": "critical_collapse_3d",
+    "name": "Garfinkle Critical Collapse",
+    "tags": [
+      "scalar field",
+      "massless scalar field",
+      "minimally coupled scalar field",
+      "Einstein-scalar",
+      "circularly symmetric",
+      "time-dependent",
+      "self-similar",
+      "gravitational collapse",
+      "critical collapse",
+      "critical phenomena",
+      "numerical relativity",
+      "apparent horizon",
+      "trapped surface",
+      "naked singularity",
+      "spacelike singularity",
+      "null singularity",
+      "curvature singularity",
+      "cosmic censorship",
+      "instability",
+      "double null coordinates",
+      "2+1 dimensional gravity",
+      "lower-dimensional gravity",
+      "three-dimensional",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "5da517b1da87a19d",
+    "diagrams": "7f85966e68f2ae38",
+    "conformal": "56c150ad73acc49f",
+    "embedding": "a0ad36c21d93b706",
+    "curvature": "82840eee2b6a2411"
+  },
+  {
     "id": "string_wave",
     "name": "Garfinkle-Vachaspati",
     "tags": [
@@ -3854,7 +3892,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "2dc13ef41d51628b",
+    "version": "70c7080fc1d61af6",
     "diagrams": "845c45a0ae2add32",
     "conformal": "a4e046fca9777c43",
     "embedding": "468c9bbd405a517b",
@@ -5557,7 +5595,7 @@
       "spherically symmetric",
       "Einstein equations"
     ],
-    "version": "4775e644e389944b",
+    "version": "a26f9b909c512246",
     "diagrams": "8682a860d329f091",
     "conformal": "9da752365c77270b",
     "embedding": "32a5018b0ec61d91"
@@ -6203,7 +6241,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "ea90bd5717d2e170",
+    "version": "5239333e646f27d7",
     "diagrams": "ec9b72e6af3c3217",
     "embedding": "9a304f49d36440a1",
     "curvature": "8e1d493c97612476"
@@ -6536,7 +6574,7 @@
       "conformally flat",
       "tachyon"
     ],
-    "version": "dfd1eb1550641814",
+    "version": "1ff089ac2cd7f655",
     "diagrams": "31e9dff1390f00d4",
     "conformal": "e4928f85ed18ab72",
     "embedding": "c40545f1ea0c929c"
@@ -6936,7 +6974,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "9f22c13400eb1ff8",
+    "version": "633597d97e9baed3",
     "diagrams": "ef50bbbb10b2fcf3",
     "conformal": "7870256e2aa08cb4",
     "embedding": "c4852dac6f3f346e",
@@ -7677,7 +7715,7 @@
       "time-dependent",
       "stiff fluid"
     ],
-    "version": "9dd0eeae222ac248",
+    "version": "2b32bef41886c1bf",
     "diagrams": "9a09c4b51f310826",
     "conformal": "6e7c7e70e1ad204e",
     "embedding": "7b7bf4c26da13330",
@@ -8433,7 +8471,7 @@
       "cosmic censorship",
       "Birkhoff theorem"
     ],
-    "version": "a2e4802ee78fab9b",
+    "version": "fbee12acfde9dcfe",
     "diagrams": "87052dae566b6395",
     "conformal": "d81c68a5362e7d21",
     "embedding": "dc1a255a7631d404",

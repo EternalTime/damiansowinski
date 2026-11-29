@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 287,
+  "count": 288,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -1666,6 +1666,11 @@
           "id": "klebanov_strassler",
           "kind": "family",
           "text": "A throat of ten dimensions that ends smoothly on a 3-sphere. Far up, it is anti-de Sitter space of five dimensions times a compact space, corrected by a logarithm [klebanovstrassler2000]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "family",
+          "text": "A scalar field collapsing in anti-de Sitter space of three dimensions at the threshold of black hole formation. Near its centre it agrees with a solution in closed form that has no cosmological constant [pretorius2000, garfinkle2001]."
         }
       ],
       "references": [
@@ -1741,7 +1746,9 @@
         "gutowski2004",
         "hertog2004crunch",
         "kumar2016probing",
-        "klebanovstrassler2000"
+        "klebanovstrassler2000",
+        "pretorius2000",
+        "garfinkle2001"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -2568,6 +2575,11 @@
           "id": "ads_big_crunch",
           "kind": "family",
           "text": "The collapse of an open universe filled by a scalar field, in which the singularity reaches the boundary of anti-de Sitter space [hertog2004crunch]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "family",
+          "text": "A massless scalar field in place of the dust, in three dimensions. At the threshold of black hole formation it agrees near its centre with a self similar metric that David Garfinkle found in closed form [garfinkle2001]."
         }
       ],
       "references": [
@@ -2592,7 +2604,8 @@
         "mann1997negative",
         "smith1998",
         "lemos1999",
-        "hertog2004crunch"
+        "hertog2004crunch",
+        "garfinkle2001"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ads_dust_collapse.json",
@@ -4634,6 +4647,11 @@
           "id": "ads_big_crunch",
           "kind": "family",
           "text": "A big crunch of four dimensions. As its scalar field grows without limit, the correlators of its dual theory come to resemble those of this black hole [kumar2016quasinormal]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "family",
+          "text": "A scalar field collapsing in three dimensions, tuned to the threshold at which it makes this black hole [pretorius2000]."
         }
       ],
       "references": [
@@ -4681,7 +4699,8 @@
         "emparan2000branes2",
         "gutowski2004",
         "kamenshchik2000branes",
-        "kumar2016quasinormal"
+        "kumar2016quasinormal",
+        "pretorius2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/btz.json",
@@ -34887,6 +34906,564 @@
       ]
     },
     {
+      "id": "critical_collapse_3d",
+      "name": "Critical Collapse in Three Dimensions",
+      "short_name": "Garfinkle Critical Collapse",
+      "description": "A massless scalar field collapsing in three spacetime dimensions, tuned to the threshold of black hole formation. Frans Pretorius and Matthew W. Choptuik simulated it in 2000, and near its centre it agrees with a self similar metric of David Garfinkle, who found a family of them in closed form in 2001, one for each whole number $n$, with $n = 4$ in agreement.",
+      "tags": [
+        "scalar field",
+        "massless scalar field",
+        "minimally coupled scalar field",
+        "Einstein-scalar",
+        "circularly symmetric",
+        "time-dependent",
+        "self-similar",
+        "gravitational collapse",
+        "critical collapse",
+        "critical phenomena",
+        "numerical relativity",
+        "apparent horizon",
+        "trapped surface",
+        "naked singularity",
+        "spacelike singularity",
+        "null singularity",
+        "curvature singularity",
+        "cosmic censorship",
+        "instability",
+        "double null coordinates",
+        "2+1 dimensional gravity",
+        "lower-dimensional gravity",
+        "three-dimensional",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,+)",
+      "convention": "The scalar field $\\varphi$ is scaled so that Einstein's equations, with the cosmological constant zero, read $R_{\\mu\\nu} = 4\\pi\\,\\partial_\\mu\\varphi\\,\\partial_\\nu\\varphi$. The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "roberts",
+          "kind": "family",
+          "text": "A self similar collapse of the same field in four dimensions, with a number $p$ for its strength. In three dimensions the number is a whole one, $n$, and $n = 4$ agrees with the simulated collapse inside the light cone of its singularity [garfinkle2001, jalmuzna2015]."
+        },
+        {
+          "id": "btz",
+          "kind": "family",
+          "text": "The black hole of three dimensions. Above the threshold the field collapses to one, and outside its horizon nothing of the field is left [pretorius2000]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "family",
+          "text": "The space in which the field collapses. Its boundary sends the field back toward the centre, and close to the threshold its cosmological constant is negligible there [pretorius2000, garfinkle2001]."
+        },
+        {
+          "id": "ads_dust_collapse",
+          "kind": "family",
+          "text": "Dust collapsing in the same three dimensions. A thin ring of it has a threshold of its own, with the exponent $1/2$ [pretorius2000]."
+        },
+        {
+          "id": "point_particle_2plus1",
+          "kind": "family",
+          "text": "A point particle placed at the centre shifts the critical solution in time and leaves its shape unchanged, up to 0.9975 of the largest mass a particle can have [pretorius2000]."
+        },
+        {
+          "id": "scalar_collapse_cosmology",
+          "kind": "family",
+          "text": "An exact solution for the same field in four dimensions. Viqar Husain, Erik A. Martinez, and Darío Núñez looked for one from which Choptuik's law for the mass of the black hole could be read [husain1994exact]."
+        },
+        {
+          "id": "ori_piran",
+          "kind": "family",
+          "text": "A fluid collapsing the same way at every scale in four dimensions. In three no such fluid is regular at both its centre and its light cone, and the fluid at the threshold is a star, static or slowly shrinking [bourg2021]."
+        },
+        {
+          "id": "stiff_fluid_universes",
+          "kind": "family",
+          "text": "Universes of a massless scalar field. The collapse with $n = 1$ is a Robertson-Walker universe of three dimensions [garfinkle2001]."
+        },
+        {
+          "id": "vaidya",
+          "kind": "family",
+          "text": "Outgoing radiation, with a metric that depends on the retarded time alone. The metric that Jałmużna, Gundlach, and Chmaj joined to the outside of the light cone does so too, and they called it Vaidya-like [jalmuzna2015]."
+        },
+        {
+          "id": "minkowski",
+          "kind": "special_case",
+          "text": "At $n = 1/2$ the field is zero and the metric is flat space of three dimensions [wu2026quantum]."
+        }
+      ],
+      "references": [
+        "jalmuzna2015",
+        "pretorius2000",
+        "hirschmann2004",
+        "choptuik1993",
+        "banados1992",
+        "husainolivier2001",
+        "garfinkle2001",
+        "garfinklegundlach2002",
+        "clementfabbri2001",
+        "clementfabbri2002",
+        "cavaglia2004",
+        "clementfabbri2015",
+        "jalmuzna2017",
+        "bourg2021",
+        "bourg2021rotating",
+        "tomasevicwu2026",
+        "wu2026quantum",
+        "cicortas2026",
+        "husain1994exact"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/critical_collapse_3d.json",
+      "charts": [
+        {
+          "id": "garfinkle",
+          "name": "Garfinkle",
+          "coordinates": [
+            "u",
+            "r",
+            "\\theta"
+          ],
+          "domains": [
+            "u \\in (-\\infty, 0)",
+            "r \\in [0, -u/2)",
+            "\\theta \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(the centre)}",
+            "r = -u/2 \\;\\text{(the light cone, an apparent horizon)}",
+            "u = 0 \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "n",
+              "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+            },
+            {
+              "symbol": "q = \\sqrt{1 + \\dfrac{2r}{u}}",
+              "description": "Pure number, 1 at the centre and 0 on the light cone"
+            },
+            {
+              "symbol": "f = \\left(\\dfrac{\\left(1 + q\\right)^2}{4q}\\right)^{2 - 1/n}",
+              "description": "Garfinkle's metric function, a pure number equal to 1 at the centre"
+            }
+          ],
+          "convention": "We use Garfinkle's coordinates $(u, r, \\theta)$, both $u$ and $r$ lengths, with $u$ constant along each outgoing light ray and equal to $c$ times the proper time at the centre, and $2\\pi r$ the length of a circle [garfinkle2001]. The field is $\\varphi = -\\beta\\left(\\ln(-u/\\ell) + 2\\ln((1 + q)/2)\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$ and $\\ell$ any length. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -f\\,du^2 - 2f\\,du\\,dr + r^2d\\theta^2",
+          "metric_components": [
+            {
+              "indices": [
+                "u",
+                "u"
+              ],
+              "value": "-f"
+            },
+            {
+              "indices": [
+                "u",
+                "r"
+              ],
+              "value": "-f"
+            },
+            {
+              "indices": [
+                "r",
+                "u"
+              ],
+              "value": "-f"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2\\left(2n - 1\\right)}{n\\,u^2\\,q\\left(1 + q\\right)^2\\,f}",
+          "kretschmann": "K = \\dfrac{12\\left(2n - 1\\right)^2}{n^2\\,u^4\\,q^2\\left(1 + q\\right)^4\\,f^2}"
+        },
+        {
+          "id": "scaling",
+          "name": "Scaling",
+          "coordinates": [
+            "T",
+            "\\rho",
+            "\\theta"
+          ],
+          "domains": [
+            "T \\in (-\\infty, \\infty)",
+            "\\rho \\in [0, 1/2)",
+            "\\theta \\in [0, 2\\pi)",
+            "\\rho = 0 \\;\\text{(the centre)}",
+            "\\rho = 1/2 \\;\\text{(the light cone, an apparent horizon)}",
+            "T \\to \\infty \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "n",
+              "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "Any length, the unit in which $u$ is measured"
+            },
+            {
+              "symbol": "q = \\sqrt{1 - 2\\rho}",
+              "description": "Pure number, 1 at the centre and 0 on the light cone"
+            },
+            {
+              "symbol": "f = \\left(\\dfrac{\\left(1 + q\\right)^2}{4q}\\right)^{2 - 1/n}",
+              "description": "Garfinkle's metric function, a pure number equal to 1 at the centre"
+            }
+          ],
+          "convention": "We use Garfinkle's coordinates $(T, \\rho, \\theta)$, both $T$ and $\\rho$ pure numbers, with $u = -\\ell e^{-T}$ for the retarded null coordinate $u$, $\\rho = -r/u$, and $2\\pi r$ the length of a circle; his $R$ is $\\rho$ [garfinkle2001]. The field is $\\varphi = \\beta\\left(T - 2\\ln((1 + q)/2)\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = \\ell^2e^{-2T}\\left(-\\left(1 - 2\\rho\\right)f\\,dT^2 - 2f\\,dT\\,d\\rho + \\rho^2d\\theta^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "T",
+                "T"
+              ],
+              "value": "-\\ell^2\\,q^2\\,f\\,e^{-2T}"
+            },
+            {
+              "indices": [
+                "T",
+                "\\rho"
+              ],
+              "value": "-\\ell^2\\,f\\,e^{-2T}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "T"
+              ],
+              "value": "-\\ell^2\\,f\\,e^{-2T}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\ell^2\\,\\rho^2e^{-2T}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\,q\\left(1 + q\\right)^2\\,f}",
+          "kretschmann": "K = \\dfrac{12\\left(2n - 1\\right)^2e^{4T}}{n^2\\,\\ell^4\\,q^2\\left(1 + q\\right)^4\\,f^2}"
+        },
+        {
+          "id": "double_null",
+          "name": "Double Null",
+          "coordinates": [
+            "u",
+            "v",
+            "\\theta"
+          ],
+          "domains": [
+            "u \\in (-\\infty, 0)",
+            "v \\in (0, -u]",
+            "\\theta \\in [0, 2\\pi)",
+            "v = -u \\;\\text{(the centre)}",
+            "v = 0 \\;\\text{(the light cone, an apparent horizon)}",
+            "u = 0 \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "n",
+              "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+            },
+            {
+              "symbol": "\\sigma = \\sqrt{-u}",
+              "description": "Square root of the null coordinate $-u$, with dimensions of the square root of a length"
+            },
+            {
+              "symbol": "\\tau = \\sqrt{v}",
+              "description": "Square root of the null coordinate $v$, with dimensions of the square root of a length"
+            },
+            {
+              "symbol": "f = \\left(\\dfrac{\\left(\\sigma + \\tau\\right)^2}{4\\sigma\\tau}\\right)^{2 - 1/n}",
+              "description": "Garfinkle's metric function, a pure number equal to 1 at the centre"
+            }
+          ],
+          "convention": "We use Garfinkle's null coordinates $(u, v, \\theta)$, both $u$ and $v$ lengths, with $v$ decreasing toward the future along each outgoing light ray and circles of length $-\\pi(u + v)$ [garfinkle2001]. The field is $\\varphi = -2\\beta\\ln\\left((\\sigma + \\tau)/(2\\sqrt{\\ell})\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$ and $\\ell$ any length. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = f\\,du\\,dv + \\dfrac{\\left(u + v\\right)^2}{4}d\\theta^2",
+          "metric_components": [
+            {
+              "indices": [
+                "u",
+                "v"
+              ],
+              "value": "\\dfrac{f}{2}"
+            },
+            {
+              "indices": [
+                "v",
+                "u"
+              ],
+              "value": "\\dfrac{f}{2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\left(u + v\\right)^2}{4}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2\\left(2n - 1\\right)}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f}",
+          "kretschmann": "K = -\\dfrac{12\\left(2n - 1\\right)^2}{n^2\\,u\\,v\\left(\\sigma + \\tau\\right)^4\\,f^2}"
+        },
+        {
+          "id": "regular_null",
+          "name": "Regular Null",
+          "coordinates": [
+            "u",
+            "w",
+            "\\theta"
+          ],
+          "domains": [
+            "u \\in (-\\infty, 0)",
+            "w \\in (-\\sigma^{1/n}, \\sigma^{1/n}]",
+            "\\theta \\in [0, 2\\pi)",
+            "w = \\sigma^{1/n} \\;\\text{(the centre)}",
+            "w = 0 \\;\\text{(the light cone, an apparent horizon)}",
+            "w = -\\sigma^{1/n} \\;\\text{(circles of no length)}",
+            "u = 0 \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "n",
+              "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "Any length, the unit in which $u$ is measured"
+            },
+            {
+              "symbol": "\\sigma = \\sqrt{-\\dfrac{u}{\\ell}}",
+              "description": "Square root of the null coordinate $-u$ over $\\ell$, a pure number"
+            },
+            {
+              "symbol": "f = \\left(\\dfrac{\\left(\\sigma + w^n\\right)^2}{4\\sigma}\\right)^{2 - 1/n}",
+              "description": "Metric function regular on the light cone, a pure number equal to $\\sigma^{2 - 1/n}$ at the centre"
+            }
+          ],
+          "convention": "We use Garfinkle's null coordinates $(u, w, \\theta)$, with $u$ a length, $w$ a pure number, $v = \\ell w^{2n}$ for his null coordinate $v$ inside the light cone, and circles of length $-\\pi(u + \\ell w^{2n})$ [garfinkle2001]. The field is $\\varphi = -2\\beta\\ln\\left((\\sigma + w^n)/2\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = 2n\\ell f\\,du\\,dw + \\dfrac{\\left(u + \\ell w^{2n}\\right)^2}{4}d\\theta^2",
+          "metric_components": [
+            {
+              "indices": [
+                "u",
+                "w"
+              ],
+              "value": "n\\,\\ell\\,f"
+            },
+            {
+              "indices": [
+                "w",
+                "u"
+              ],
+              "value": "n\\,\\ell\\,f"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\left(u + \\ell w^{2n}\\right)^2}{4}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2w^{n - 1}\\left(2n - 1\\right)}{n\\,\\ell^2\\,\\sigma\\left(\\sigma + w^n\\right)^2\\,f}",
+          "kretschmann": "K = -\\dfrac{12w^{2n - 2}\\left(2n - 1\\right)^2}{n^2\\,\\ell^3\\,u\\left(\\sigma + w^n\\right)^4\\,f^2}"
+        },
+        {
+          "id": "garfinkle_gundlach",
+          "name": "Garfinkle-Gundlach",
+          "coordinates": [
+            "T",
+            "x",
+            "\\theta"
+          ],
+          "domains": [
+            "T \\in (-\\infty, \\infty)",
+            "x \\in (-1, 1]",
+            "\\theta \\in [0, 2\\pi)",
+            "x = 1 \\;\\text{(the centre)}",
+            "x = 0 \\;\\text{(the light cone, an apparent horizon)}",
+            "x = -1 \\;\\text{(circles of no length)}",
+            "T \\to \\infty \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "n",
+              "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "Any length, the unit in which $u$ is measured"
+            },
+            {
+              "symbol": "f = \\left(\\dfrac{1 + x^n}{2}\\right)^{4 - 2/n}",
+              "description": "Metric function regular on the light cone, a pure number equal to 1 at the centre"
+            }
+          ],
+          "convention": "We use the coordinates $(T, x, \\theta)$ of Garfinkle and Gundlach, both $T$ and $x$ pure numbers, with $u = -\\ell e^{-T}$ for the retarded null coordinate $u$ and circles of length $\\pi\\ell e^{-T}(1 - x^{2n})$ [garfinklegundlach2002]. The field is $\\varphi = \\beta\\left(T - 2\\ln((1 + x^n)/2)\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = \\ell^2e^{-2T}\\left(f\\left(2n\\,dx - x\\,dT\\right)dT + \\dfrac{\\left(1 - x^{2n}\\right)^2}{4}d\\theta^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "T",
+                "T"
+              ],
+              "value": "-\\ell^2\\,x\\,f\\,e^{-2T}"
+            },
+            {
+              "indices": [
+                "T",
+                "x"
+              ],
+              "value": "n\\,\\ell^2\\,f\\,e^{-2T}"
+            },
+            {
+              "indices": [
+                "x",
+                "T"
+              ],
+              "value": "n\\,\\ell^2\\,f\\,e^{-2T}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\ell^2\\left(1 - x^{2n}\\right)^2e^{-2T}}{4}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2x^{n - 1}\\left(2n - 1\\right)e^{2T}}{n\\,\\ell^2\\left(1 + x^n\\right)^2\\,f}",
+          "kretschmann": "K = \\dfrac{12x^{2n - 2}\\left(2n - 1\\right)^2e^{4T}}{n^2\\,\\ell^4\\left(1 + x^n\\right)^4\\,f^2}"
+        },
+        {
+          "id": "time_radius",
+          "name": "Time and Radius",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta"
+          ],
+          "domains": [
+            "t \\in (-\\infty, 0)",
+            "r \\in [0, -ct)",
+            "\\theta \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(the centre)}",
+            "r = -ct \\;\\text{(the light cone, an apparent horizon)}",
+            "t = 0,\\; r = 0 \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "n",
+              "description": "Whole number, $n \\geq 1$, that labels Garfinkle's metrics"
+            },
+            {
+              "symbol": "\\sigma = \\sqrt{r - ct}",
+              "description": "Square root of the null coordinate $r - ct$, with dimensions of the square root of a length"
+            },
+            {
+              "symbol": "\\tau = \\sqrt{-ct - r}",
+              "description": "Square root of the null coordinate $-ct - r$, with dimensions of the square root of a length"
+            },
+            {
+              "symbol": "f = \\left(\\dfrac{\\left(\\sigma + \\tau\\right)^2}{4\\sigma\\tau}\\right)^{2 - 1/n}",
+              "description": "Garfinkle's metric function, a pure number equal to 1 at the centre"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta)$, with $t$ having dimensions of time, $2\\pi r$ the length of a circle, and $u = ct - r$ and $v = -ct - r$ for Garfinkle's null coordinates $u$ and $v$ [garfinklegundlach2002]. The field is $\\varphi = -2\\beta\\ln\\left((\\sigma + \\tau)/(2\\sqrt{\\ell})\\right)$, with $\\beta^2 = (2n - 1)/(8\\pi n)$ and $\\ell$ any length. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = f\\left(-c^2dt^2 + dr^2\\right) + r^2d\\theta^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-f"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "f"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2\\left(2n - 1\\right)}{n\\,\\sigma\\,\\tau\\left(\\sigma + \\tau\\right)^2\\,f}",
+          "kretschmann": "K = \\dfrac{12\\left(2n - 1\\right)^2}{n^2\\,\\sigma^2\\,\\tau^2\\left(\\sigma + \\tau\\right)^4\\,f^2}"
+        },
+        {
+          "id": "null_solution",
+          "name": "Clément-Fabbri",
+          "coordinates": [
+            "U",
+            "V",
+            "\\theta"
+          ],
+          "domains": [
+            "U \\in (-\\infty, 0)",
+            "V \\in (-\\infty, \\infty)",
+            "\\theta \\in [0, 2\\pi)",
+            "p \\in (0, 1)",
+            "U = 0 \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "p",
+              "description": "Exponent of the circles, a pure number with $0 < p < 1$"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "Any length, the unit in which $U$ is measured"
+            },
+            {
+              "symbol": "h = \\left(-\\dfrac{U}{\\ell}\\right)^p",
+              "description": "Length of a circle over $2\\pi\\ell$, a pure number, with $\\partial_Uh = ph/U$"
+            }
+          ],
+          "convention": "We use the null coordinates $(U, V, \\theta)$ of Clément and Fabbri, both $U$ and $V$ lengths, with $U$ constant along each outgoing light ray and circles of length $2\\pi\\ell h$ [clementfabbri2001, clementfabbri2002]. The field is $\\varphi = \\sqrt{p(1 - p)/(4\\pi)}\\,\\ln(-U/\\ell)$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -dU\\,dV + \\ell^2h^2d\\theta^2",
+          "metric_components": [
+            {
+              "indices": [
+                "U",
+                "V"
+              ],
+              "value": "-\\dfrac{1}{2}"
+            },
+            {
+              "indices": [
+                "V",
+                "U"
+              ],
+              "value": "-\\dfrac{1}{2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\ell^2\\,h^2"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = 0"
+        }
+      ]
+    },
+    {
       "id": "string_wave",
       "name": "Garfinkle-Vachaspati Travelling Wave on a Cosmic String",
       "short_name": "Garfinkle-Vachaspati",
@@ -44680,6 +45257,11 @@
           "id": "vaidya",
           "kind": "family",
           "text": "Wang, Wu, and Gao cut the contracting solution along a light ray and joined it to Vaidya's outgoing radiation, which leaves a black hole of finite mass [wang2019critical]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "family",
+          "text": "The same field in three dimensions, at the threshold of black hole formation. David Garfinkle found closed forms that look the same at every scale, and one of them agrees with the simulated collapse near its centre [garfinkle2001]."
         }
       ],
       "references": [
@@ -44699,7 +45281,8 @@
         "faraoni2012cousin",
         "kastor2017frozen",
         "wang2019critical",
-        "benachour2026"
+        "benachour2026",
+        "garfinkle2001"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/scalar_collapse_cosmology.json",
@@ -63146,6 +63729,11 @@
           "id": "dgp_wall",
           "kind": "family",
           "text": "A wall in flat space of five dimensions with a curvature term in its action, on which gravity is four dimensional below a crossover length. With no tension and no matter the wall can stay flat [dvali2000brane, gregory2007perspective]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "generalisation",
+          "text": "Self similar collapses of a scalar field in three dimensions, with a whole number $n$. At $n = 1/2$ the field is zero and the metric is flat [wu2026quantum]."
         }
       ],
       "references": [
@@ -63240,7 +63828,8 @@
         "visser1997",
         "chamseddine1997",
         "dvali2000brane",
-        "gregory2007perspective"
+        "gregory2007perspective",
+        "wu2026quantum"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/minkowski.json",
@@ -70664,6 +71253,11 @@
           "id": "oppenheimer_snyder",
           "kind": "family",
           "text": "A uniform ball of dust collapsing behind a horizon. Ori and Piran found their fluid balls \"quite different from the homogeneous Oppenheimer-Snyder dust collapse solution on which our intuition is so heavily based\" [oripiran1990]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "family",
+          "text": "A scalar field collapsing the same way at every scale in three dimensions [garfinkle2001]. A fluid there has no regular collapse of that kind [bourg2021]."
         }
       ],
       "references": [
@@ -70689,7 +71283,9 @@
         "li2026instability",
         "christodoulou1984",
         "papapetrou1985",
-        "brady1994"
+        "brady1994",
+        "garfinkle2001",
+        "bourg2021"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ori_piran.json",
@@ -74309,6 +74905,11 @@
           "id": "brane_black_holes",
           "kind": "family",
           "text": "A black hole of four dimensions on a wall in anti-de Sitter space, which far from the hole makes the wall a cone, as a point mass does in three dimensions [emparan2000branes]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "family",
+          "text": "A scalar field collapsing at the threshold of black hole formation. A point particle at its centre shifts the critical solution in time and leaves its shape unchanged [pretorius2000]."
         }
       ],
       "references": [
@@ -74338,7 +74939,8 @@
         "gott1986charged",
         "gibbonsgreenperry1996",
         "mann1993",
-        "emparan2000branes"
+        "emparan2000branes",
+        "pretorius2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/point_particle_2plus1.json",
@@ -78581,6 +79183,11 @@
           "id": "scalar_collapse_cosmology",
           "kind": "family",
           "text": "Fisher's static solution multiplied by a factor that grows with time, a second exact solution with the massless scalar field that depends on both time and radius. It looks the same at every scale only where its central singularity is absent [husain1994exact, wang2019critical]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "family",
+          "text": "The same field collapsing in three dimensions. David Garfinkle found a self similar metric there for each whole number $n$, and $n = 4$ agrees with the simulated collapse inside the light cone of its singularity [garfinkle2001, jalmuzna2015]."
         }
       ],
       "references": [
@@ -78604,7 +79211,9 @@
         "evanscoleman1994",
         "durrer1992textures",
         "husain1994exact",
-        "wang2019critical"
+        "wang2019critical",
+        "garfinkle2001",
+        "jalmuzna2015"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/roberts.json",
@@ -87677,6 +88286,11 @@
           "id": "chaplygin_gas",
           "kind": "family",
           "text": "A universe of one gas that is a mixture of a cosmological constant and a stiff fluid late in its expansion, with the density of the stiff fluid falling as $1/a^6$ with the scale factor $a$ [kamenshchik2001alternative]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "family",
+          "text": "Self similar collapses of a massless scalar field in three dimensions, one for each whole number $n$. With $n = 1$ the metric is a Robertson-Walker universe [garfinkle2001]."
         }
       ],
       "references": [
@@ -87688,7 +88302,8 @@
         "belinskii1973",
         "andersson2001",
         "alekseev1995",
-        "kamenshchik2001alternative"
+        "kamenshchik2001alternative",
+        "garfinkle2001"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/stiff_fluid_universes.json",
@@ -96309,6 +96924,11 @@
           "id": "rg_improved_black_hole",
           "kind": "generalisation",
           "text": "Vaidya's metric with a Newton's constant that weakens close to the centre, by a term with a number $\\tilde\\omega$. At $\\tilde\\omega = 0$ it is Vaidya's, and otherwise an evaporating hole keeps a cold remnant [bonanno2006]."
+        },
+        {
+          "id": "critical_collapse_3d",
+          "kind": "family",
+          "text": "A scalar field collapsing in three dimensions at the threshold of black hole formation. Outside the light cone of its singularity it was joined to a metric that depends on the retarded time alone [jalmuzna2015]."
         }
       ],
       "references": [
@@ -96355,7 +96975,8 @@
         "wang2019critical",
         "husain1996null",
         "wang1999generalized",
-        "bonanno2006"
+        "bonanno2006",
+        "jalmuzna2015"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/vaidya.json",

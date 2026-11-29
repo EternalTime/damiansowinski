@@ -1385,6 +1385,22 @@ The Friedmann-Lemaître-Robertson-Walker metric describing a homogeneous, isotro
 - chart Comoving Spherical: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -c^2 dt^2 + a^2\left(\dfrac{dr^2}{1-kr^2} + r^2 d\theta^2 + r^2\sin^2\theta\, d\phi^2\right)$$
 - chart Conformal Time Spherical: coordinates $(\eta, r, \theta, \phi)$, $$ds^2 = a^2\left(-d\eta^2 + \dfrac{dr^2}{1-kr^2} + r^2 d\theta^2 + r^2\sin^2\theta\, d\phi^2\right)$$
 
+### Critical Collapse in Three Dimensions
+
+A massless scalar field collapsing in three spacetime dimensions, tuned to the threshold of black hole formation. Frans Pretorius and Matthew W. Choptuik simulated it in 2000, and near its centre it agrees with a self similar metric of David Garfinkle, who found a family of them in closed form in 2001, one for each whole number $n$, with $n = 4$ in agreement.
+
+- id: `critical_collapse_3d`
+- tags: scalar field, massless scalar field, minimally coupled scalar field, Einstein-scalar, circularly symmetric, time-dependent, self-similar, gravitational collapse, critical collapse, critical phenomena, numerical relativity, apparent horizon, trapped surface, naked singularity, spacelike singularity, null singularity, curvature singularity, cosmic censorship, instability, double null coordinates, 2+1 dimensional gravity, lower-dimensional gravity, three-dimensional, exact solution, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/critical_collapse_3d.json
+- chart Garfinkle: coordinates $(u, r, \theta)$, $$ds^2 = -f\,du^2 - 2f\,du\,dr + r^2d\theta^2$$
+- chart Scaling: coordinates $(T, \rho, \theta)$, $$ds^2 = \ell^2e^{-2T}\left(-\left(1 - 2\rho\right)f\,dT^2 - 2f\,dT\,d\rho + \rho^2d\theta^2\right)$$
+- chart Double Null: coordinates $(u, v, \theta)$, $$ds^2 = f\,du\,dv + \dfrac{\left(u + v\right)^2}{4}d\theta^2$$
+- chart Regular Null: coordinates $(u, w, \theta)$, $$ds^2 = 2n\ell f\,du\,dw + \dfrac{\left(u + \ell w^{2n}\right)^2}{4}d\theta^2$$
+- chart Garfinkle-Gundlach: coordinates $(T, x, \theta)$, $$ds^2 = \ell^2e^{-2T}\left(f\left(2n\,dx - x\,dT\right)dT + \dfrac{\left(1 - x^{2n}\right)^2}{4}d\theta^2\right)$$
+- chart Time and Radius: coordinates $(t, r, \theta)$, $$ds^2 = f\left(-c^2dt^2 + dr^2\right) + r^2d\theta^2$$
+- chart Clément-Fabbri: coordinates $(U, V, \theta)$, $$ds^2 = -dU\,dV + \ell^2h^2d\theta^2$$
+
 ### Garfinkle-Vachaspati Travelling Wave on a Cosmic String
 
 A straight cosmic string carrying a wave of arbitrary shape that runs along it at the speed of light, together with the exact gravitational field of the wave. The geometry is a pp-wave whose transverse plane is the string's cone, curved wherever the wave passes while every scalar built from its curvature vanishes.
