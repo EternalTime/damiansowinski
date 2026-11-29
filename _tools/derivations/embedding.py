@@ -22942,6 +22942,9 @@ _black_hole_bound_states_drawings.register_embedding(sys.modules[__name__])
 import thick_walls_drawings as _thick_walls_drawings
 _thick_walls_drawings.register_embedding(sys.modules[__name__])
 
+import flat_rotation_curve_drawings as _flat_rotation_curve_drawings
+_flat_rotation_curve_drawings.register_embedding(sys.modules[__name__])
+
 import klebanov_strassler_drawings as _klebanov_strassler_drawings
 _klebanov_strassler_drawings.register_embedding(sys.modules[__name__])
 

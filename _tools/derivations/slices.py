@@ -5367,3 +5367,6 @@ _thick_walls_drawings.register_slices(sys.modules[__name__])
 
 import sound_horizons_drawings as _sound_horizons_drawings  # noqa: E402
 _sound_horizons_drawings.register_slices(sys.modules[__name__])
+
+import flat_rotation_curve_drawings as _flat_rotation_curve_drawings  # noqa: E402
+_flat_rotation_curve_drawings.register_slices(sys.modules[__name__])
