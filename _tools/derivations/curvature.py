@@ -19374,6 +19374,8 @@ _klebanov_strassler_drawings.register_curvature(sys.modules[__name__])
 
 import ads_big_crunch_drawings as _ads_big_crunch_drawings
 _ads_big_crunch_drawings.register_curvature(sys.modules[__name__])
+import black_hole_bound_states_drawings as _black_hole_bound_states_drawings
+_black_hole_bound_states_drawings.register_curvature(sys.modules[__name__])
 
 if __name__ == "__main__":
     sys.exit(main())

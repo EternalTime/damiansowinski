@@ -5355,3 +5355,6 @@ _ads_big_crunch_drawings.register_slices(sys.modules[__name__])
 
 import klebanov_strassler_drawings as _klebanov_strassler_drawings
 _klebanov_strassler_drawings.register_slices(sys.modules[__name__])
+
+import black_hole_bound_states_drawings as _black_hole_bound_states_drawings  # noqa: E402
+_black_hole_bound_states_drawings.register_slices(sys.modules[__name__])

@@ -19577,6 +19577,8 @@ _rg_improved_black_hole_drawings.register_null(sys.modules[__name__])
 
 import ads_big_crunch_drawings as _ads_big_crunch_drawings
 _ads_big_crunch_drawings.register_null(sys.modules[__name__])
+import black_hole_bound_states_drawings as _black_hole_bound_states_drawings
+_black_hole_bound_states_drawings.register_null(sys.modules[__name__])
 
 import klebanov_strassler_drawings as _klebanov_strassler_drawings
 _klebanov_strassler_drawings.register_null(sys.modules[__name__])
