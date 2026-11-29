@@ -1,0 +1,19 @@
+{
+  "hidden": [
+    {
+      "reason": "The planes midway between the holes meet no point of the axis beyond a hole.",
+      "drawings": ["conformal black_hole_bound_states/beyond"]
+    }
+  ],
+  "hidden_views": [
+    {
+      "reason": "The pair of the axis, the pair whose exchange is a symmetry, and one hole alone are three spacetimes, each drawing marking the moment of its own.",
+      "drawings": {
+        "black_hole_bound_states/cylindrical/axis": ["midplane", "one_hole"],
+        "black_hole_bound_states/spherical/midplane": ["two_holes", "one_hole"],
+        "black_hole_bound_states/single_hole/radial": ["two_holes", "midplane"],
+        "conformal black_hole_bound_states/between": ["midplane", "one_hole"]
+      }
+    }
+  ]
+}
