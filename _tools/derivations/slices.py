@@ -5361,3 +5361,6 @@ _black_hole_bound_states_drawings.register_slices(sys.modules[__name__])
 
 import critical_collapse_3d_drawings as _critical_collapse_3d_drawings  # noqa: E402
 _critical_collapse_3d_drawings.register_slices(sys.modules[__name__])
+
+import thick_walls_drawings as _thick_walls_drawings  # noqa: E402
+_thick_walls_drawings.register_slices(sys.modules[__name__])
