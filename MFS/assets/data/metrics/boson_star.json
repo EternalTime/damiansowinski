@@ -88,6 +88,11 @@
       "id": "kodama_kink",
       "kind": "family",
       "text": "A ghost scalar field held still across a wormhole throat, its two vacua on the two sides, and also known only as numbers [kodama1978preprint]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "family",
+      "text": "A halo of a static real scalar field with a negative energy density, around which every circular orbit has one speed [matos2000spherical]."
     }
   ],
   "references": [
@@ -120,7 +125,8 @@
     "misner1960",
     "brill1959",
     "herdeiro2014",
-    "kodama1978preprint"
+    "kodama1978preprint",
+    "matos2000spherical"
   ],
   "coordinates": [
     {

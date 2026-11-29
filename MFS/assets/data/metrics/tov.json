@@ -98,6 +98,11 @@
       "id": "kramer_fluid",
       "kind": "family",
       "text": "A bounded perfect fluid in rigid rotation. Its energy density exceeds the magnitude of its negative pressure throughout the interior [chinea1999kramer]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "family",
+      "text": "Halos whose circular orbits share one speed. The halo of perfect fluid is isothermal, its pressure a fixed fraction of its density [matos2002geometric, dadhich1997isothermal]."
     }
   ],
   "references": [
@@ -139,7 +144,9 @@
     "bowers1974",
     "buchdahl1964",
     "delgaty1998",
-    "chinea1999kramer"
+    "chinea1999kramer",
+    "matos2002geometric",
+    "dadhich1997isothermal"
   ],
   "coordinates": [
     {

@@ -99,6 +99,11 @@
       "id": "conformal_scalar_wormholes",
       "kind": "conformal",
       "text": "With this metric multiplied by a conformal factor that solves a linear equation in the scalar field, the scalar field is massless and coupled to the curvature with the strength $1/6$, and at $\\gamma = 1/2$ the solutions are traversable wormholes [barcelo1999]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "family",
+      "text": "A static scalar field with a negative exponential potential, around which every circular orbit has one speed [matos2000spherical]."
     }
   ],
   "references": [
@@ -134,7 +139,8 @@
     "banerjee1998",
     "kramer1971projective",
     "husain1994exact",
-    "barcelo1999"
+    "barcelo1999",
+    "matos2000spherical"
   ],
   "coordinates": [
     {

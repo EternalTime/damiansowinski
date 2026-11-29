@@ -88,6 +88,11 @@
       "id": "rotation_halts",
       "kind": "family",
       "text": "The cylindrical shell also combines oppositely directed particle motions into tangential stress. Cylindrical symmetry permits gravitational waves to couple to its motion; spherical vacuum regions have no such radiative freedom [gleiser2012radiative]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "family",
+      "text": "Static spacetimes whose circular orbits share one speed, whatever their matter. With no pressure along the radius the matter is the cluster with one speed [bohmerharko2007]."
     }
   ],
   "references": [

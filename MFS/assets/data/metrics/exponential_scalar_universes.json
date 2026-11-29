@@ -37,7 +37,8 @@
     "emparan_garriga2003",
     "agrawal_obied_steinhardt_vafa2018",
     "akrami_alestas_nesseris2025",
-    "gorini2005stability"
+    "gorini2005stability",
+    "matos2000spherical"
   ],
   "related": [
     {
@@ -54,6 +55,11 @@
       "id": "chaplygin_gas",
       "kind": "family",
       "text": "A flat universe of one gas, or of a scalar field whose potential is $\\frac{1}{2}\\sqrt{A}\\left(\\cosh 3\\psi + 1/\\cosh 3\\psi\\right)$ in units with $8\\pi G/3 = c = 1$. At early times the potential is an exponential of slope $\\lambda = \\sqrt{3}$ [gorini2005stability]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "family",
+      "text": "A static halo of a scalar field with an exponential potential of the opposite sign, negative [matos2000spherical]."
     }
   ],
   "coordinates": [

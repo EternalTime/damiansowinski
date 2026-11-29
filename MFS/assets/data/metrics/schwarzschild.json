@@ -584,6 +584,11 @@
       "id": "sound_horizons",
       "kind": "family",
       "text": "Sound in a condensate and long waves on water, in flows with horizons. The metric for water running straight to a drain is of Painlevé and Gullstrand's type, as a form of Schwarzschild's is [schutzhold2002]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "composite",
+      "text": "A halo whose circular orbits share one speed, ended at a radius with Schwarzschild's metric outside [nucamendi2001alternative]."
     }
   ],
   "references": [
@@ -740,7 +745,8 @@
     "kallosh1995white",
     "horowitz1997naked",
     "bonanno2000",
-    "schutzhold2002"
+    "schutzhold2002",
+    "nucamendi2001alternative"
   ],
   "coordinates": [
     {

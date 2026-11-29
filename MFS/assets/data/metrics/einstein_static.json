@@ -120,6 +120,11 @@
       "id": "chaplygin_gas",
       "kind": "family",
       "text": "A universe of one gas with a negative pressure. A closed one can stand still at one radius with no cosmological constant [kamenshchik2001alternative]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "generalisation",
+      "text": "A static perfect fluid whose circular orbits share the speed $v$. With $v = 0$ it is Einstein's universe [rahaman2010perfect]."
     }
   ],
   "references": [
@@ -152,7 +157,8 @@
     "gibbons1994ym",
     "griffiths2010linettian",
     "antoniadis1988cosmology",
-    "kamenshchik2001alternative"
+    "kamenshchik2001alternative",
+    "rahaman2010perfect"
   ],
   "coordinates": [
     {

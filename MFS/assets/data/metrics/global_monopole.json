@@ -69,6 +69,11 @@
       "id": "chamseddine_volkov_monopole",
       "kind": "family",
       "text": "A monopole of a Yang-Mills field and a dilaton with no Higgs field, whose spheres far from the centre have more area than in flat space at the same distance. In Schwarzschild coordinates, with $g_{rr} = 1/N$, its function $N$ grows as $\\ln r$ [chamseddine1997]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "conformal",
+      "text": "The monopole's metric times a power of the radius, with one speed for every circular orbit [dadhich1997isothermal]. Space there has a surplus of solid angle when the source is the scalar field of Matos, Guzmán, and Núñez [matos2000spherical]."
     }
   ],
   "references": [
@@ -91,7 +96,9 @@
     "vafa1996ftheory",
     "durrer1992textures",
     "wang1999generalized",
-    "chamseddine1997"
+    "chamseddine1997",
+    "dadhich1997isothermal",
+    "matos2000spherical"
   ],
   "coordinates": [
     {

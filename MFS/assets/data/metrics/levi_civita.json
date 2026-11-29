@@ -114,6 +114,11 @@
       "id": "rotation_halts",
       "kind": "composite",
       "text": "A cylindrical shell of counterrotating particles supplies a matter source for this static exterior at equilibrium. Motion of the shell couples to cylindrical gravitational waves [gleiser2012radiative]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "family",
+      "text": "Spherical halos whose circular orbits share one speed, as the orbits about the line of mass do [matos2002geometric]."
     }
   ],
   "references": [
@@ -155,7 +160,8 @@
     "zofka2008",
     "dasilva2000",
     "campsemparan2010",
-    "gleiser2012radiative"
+    "gleiser2012radiative",
+    "matos2002geometric"
   ],
   "coordinates": [
     {

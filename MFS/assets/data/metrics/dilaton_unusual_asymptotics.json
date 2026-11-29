@@ -88,6 +88,11 @@
       "id": "lifshitz_spacetime",
       "kind": "family",
       "text": "A spacetime in which time and space scale by different powers. The planar relatives of these holes, near their extreme charge, are conformal to Lifshitz spacetimes and descend from Lifshitz black branes of more dimensions [gouteraux2011]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "special_case",
+      "text": "The spacetime with $b = 1/a$ at zero mass and charge, where every circular orbit has the speed $a$. It is the scalar field halo of Matos, Guzmán, and Núñez [lim2019rotation, matos2000spherical]."
     }
   ],
   "references": [
@@ -105,7 +110,9 @@
     "cai2004",
     "charmousis2009liouville",
     "gouteraux2011",
-    "li2024"
+    "li2024",
+    "lim2019rotation",
+    "matos2000spherical"
   ],
   "coordinates": [
     {

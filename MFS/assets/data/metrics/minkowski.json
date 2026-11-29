@@ -358,6 +358,11 @@
       "id": "sound_horizons",
       "kind": "generalisation",
       "text": "Sound on a ring of condensate, with a current around it. At $b = 0$ the current is uniform and the metric is flat [garay2000]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "generalisation",
+      "text": "Static halos whose circular orbits share one speed $v$. With $v = 0$ the scalar field halo is flat [matos2000spherical]."
     }
   ],
   "references": [
@@ -454,7 +459,8 @@
     "dvali2000brane",
     "gregory2007perspective",
     "wu2026quantum",
-    "garay2000"
+    "garay2000",
+    "matos2000spherical"
   ],
   "coordinates": [
     {

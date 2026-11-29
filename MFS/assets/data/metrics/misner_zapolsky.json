@@ -60,6 +60,11 @@
       "id": "bowers_liang",
       "kind": "family",
       "text": "A star of uniform density with unequal pressures, from 1974. Krsna Dev and Marcelo Gleiser took it up in 2002 before they gave the $1/r^2$ sphere unequal pressures of its own [bowers1974, dev2002]."
+    },
+    {
+      "id": "flat_rotation_curve",
+      "kind": "generalisation",
+      "text": "Halos whose circular orbits share one speed $v$. A perfect fluid with $v^2 = 1/2$ is this sphere of radiation [matos2002geometric]."
     }
   ],
   "references": [
@@ -75,7 +80,8 @@
     "schwarzschild1916b",
     "buchdahl1959",
     "oppenheimersnyder1939",
-    "bowers1974"
+    "bowers1974",
+    "matos2002geometric"
   ],
   "coordinates": [
     {
