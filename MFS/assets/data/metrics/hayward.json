@@ -120,6 +120,11 @@
       "id": "rg_improved_black_hole",
       "kind": "limit_source",
       "text": "Schwarzschild's metric with a running Newton's constant and a parameter $\\gamma$ in its cutoff. As $\\gamma \\to \\infty$ at fixed $\\gamma\\tilde\\omega$ it becomes Hayward's, with $2\\ell^2 = \\gamma\\tilde\\omega\\ell_P^2$ [bonanno2000]."
+    },
+    {
+      "id": "sound_horizons",
+      "kind": "family",
+      "text": "Long waves on shallow water. Over a drain spread evenly across the floor they obey the metric of a core like Hayward's [pomakov2026]."
     }
   ],
   "references": [
@@ -150,7 +155,8 @@
     "simpson2022eye",
     "brandenberger1993",
     "mkenyeleye2014",
-    "bonanno2000"
+    "bonanno2000",
+    "pomakov2026"
   ],
   "coordinates": [
     {

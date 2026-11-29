@@ -244,11 +244,11 @@ class Drawings(unittest.TestCase):
 
 class Relations(unittest.TestCase):
     def test_each_relation_is_answered_with_the_kind_that_goes_with_it(self):
-        answers = {"family": "family", "special_case": "generalisation"}
+        answers = {"family": "family", "special_case": "generalisation", "limit_source": "limit"}
         own = load("metrics")["related"]
         self.assertEqual([r["id"] for r in own],
                          ["kerr", "btz", "schwarzschild", "natario", "spinning_string", "minkowski",
-                          "unruh_acoustic_hole"])
+                          "unruh_acoustic_hole", "sound_horizons"])
         for relation in own:
             other = load("metrics", relation["id"])
             (back,) = [r for r in other["related"] if r["id"] == "draining_bathtub"]

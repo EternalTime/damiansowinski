@@ -263,6 +263,11 @@
       "id": "black_hole_bound_states",
       "kind": "generalisation",
       "text": "Several extremal charged holes of different charges, electric and magnetic, bound to one another at fixed distances. One of them alone, with its scalar fields constant, is the extremal Reissner-Nordström black hole [denef2000supergravity, ferrara1995]."
+    },
+    {
+      "id": "sound_horizons",
+      "kind": "family",
+      "text": "Sound on a ring of condensate, between a black hole horizon and a white hole horizon. Where short waves outrun long ones, two horizons amplify their radiation there and in a charged hole [corley1999]."
     }
   ],
   "references": [
@@ -327,7 +332,8 @@
     "dadhich2000",
     "bonanno2000",
     "denef2000supergravity",
-    "ferrara1995"
+    "ferrara1995",
+    "corley1999"
   ],
   "coordinates": [
     {

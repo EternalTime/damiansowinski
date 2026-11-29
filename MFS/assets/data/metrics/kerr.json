@@ -281,6 +281,11 @@
       "id": "rg_improved_black_hole",
       "kind": "generalisation",
       "text": "Kerr's hole with a Newton's constant that weakens close to the centre, by a term with a number $\\tilde\\omega$. At $\\tilde\\omega = 0$ the metric is Kerr's [reuter2011]."
+    },
+    {
+      "id": "sound_horizons",
+      "kind": "family",
+      "text": "Long waves on water that swirls to a drain. They have an ergosphere outside their horizon, and the drain and the swirl vary independently [schutzhold2002]."
     }
   ],
   "references": [
@@ -363,7 +368,8 @@
     "bini2009",
     "bicak1993kerr",
     "emparan2000branes2",
-    "reuter2011"
+    "reuter2011",
+    "schutzhold2002"
   ],
   "coordinates": [
     {

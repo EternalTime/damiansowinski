@@ -52,6 +52,11 @@
       "id": "minkowski",
       "kind": "special_case",
       "text": "The fluid with no flow, $r_0 = 0$: flat spacetime with the speed of sound for its $c$ [visser1998]."
+    },
+    {
+      "id": "sound_horizons",
+      "kind": "family",
+      "text": "Sound in a condensate, where the speed of sound rises with the density. On a ring of condensate the flow has a white hole horizon as well as a black hole horizon [garay2000]."
     }
   ],
   "references": [
@@ -63,7 +68,8 @@
     "steinhauer2016",
     "munozdenova2019",
     "natario2002",
-    "alcubierre1994"
+    "alcubierre1994",
+    "garay2000"
   ],
   "coordinates": [
     {

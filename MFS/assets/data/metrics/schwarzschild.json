@@ -579,6 +579,11 @@
       "id": "rg_improved_black_hole",
       "kind": "generalisation",
       "text": "Schwarzschild's hole with a Newton's constant that weakens close to the centre, by a term with a number $\\tilde\\omega$. At $\\tilde\\omega = 0$ the metric is Schwarzschild's [bonanno2000]."
+    },
+    {
+      "id": "sound_horizons",
+      "kind": "family",
+      "text": "Sound in a condensate and long waves on water, in flows with horizons. The metric for water running straight to a drain is of Painlevé and Gullstrand's type, as a form of Schwarzschild's is [schutzhold2002]."
     }
   ],
   "references": [
@@ -734,7 +739,8 @@
     "clement2004",
     "kallosh1995white",
     "horowitz1997naked",
-    "bonanno2000"
+    "bonanno2000",
+    "schutzhold2002"
   ],
   "coordinates": [
     {

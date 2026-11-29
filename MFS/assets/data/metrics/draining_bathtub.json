@@ -68,6 +68,11 @@
       "id": "unruh_acoustic_hole",
       "kind": "family",
       "text": "Unruh's own sonic black hole: a fluid falling straight into a point from every side, in three dimensions of space. With no swirl its ergosurface lies on its horizon [unruh1981, visser1998]."
+    },
+    {
+      "id": "sound_horizons",
+      "kind": "limit_source",
+      "text": "Water draining over a bottom shaped to hold its depth $H$ constant. As $H \\to 0$ at a fixed speed of the waves, its metric is the bathtub's [schutzhold2002]."
     }
   ],
   "references": [

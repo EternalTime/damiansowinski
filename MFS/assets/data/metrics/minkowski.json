@@ -353,6 +353,11 @@
       "id": "critical_collapse_3d",
       "kind": "generalisation",
       "text": "Self similar collapses of a scalar field in three dimensions, with a whole number $n$. At $n = 1/2$ the field is zero and the metric is flat [wu2026quantum]."
+    },
+    {
+      "id": "sound_horizons",
+      "kind": "generalisation",
+      "text": "Sound on a ring of condensate, with a current around it. At $b = 0$ the current is uniform and the metric is flat [garay2000]."
     }
   ],
   "references": [
@@ -448,7 +453,8 @@
     "chamseddine1997",
     "dvali2000brane",
     "gregory2007perspective",
-    "wu2026quantum"
+    "wu2026quantum",
+    "garay2000"
   ],
   "coordinates": [
     {

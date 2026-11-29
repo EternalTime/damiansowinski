@@ -198,7 +198,8 @@ class Relations(unittest.TestCase):
     def test_each_relation_is_answered_with_the_kind_that_goes_with_it(self):
         answers = {"family": "family", "special_case": "generalisation"}
         own = load("metrics")["related"]
-        self.assertEqual([r["id"] for r in own], ["draining_bathtub", "schwarzschild", "natario", "alcubierre", "minkowski"])
+        self.assertEqual([r["id"] for r in own], ["draining_bathtub", "schwarzschild", "natario", "alcubierre", "minkowski",
+                                                 "sound_horizons"])
         for relation in own:
             other = load("metrics", relation["id"])
             (back,) = [r for r in other["related"] if r["id"] == ID]
@@ -209,7 +210,7 @@ class Relations(unittest.TestCase):
         history = metric["history"]
         cited = [key for key in metric["references"] if f"[{key}" in history or f", {key}" in history]
         self.assertEqual(cited, metric["references"][:len(cited)])
-        self.assertEqual(metric["references"][len(cited):], ["natario2002", "alcubierre1994"])
+        self.assertEqual(metric["references"][len(cited):], ["natario2002", "alcubierre1994", "garay2000"])
 
     def test_the_numbers_quoted_are_unruhs_and_steinhauers(self):
         """Unruh's estimate, 3e-7 K at c = 300 m/s and R = 1 mm, against T = (hbar/2 pi k) c/R; and
