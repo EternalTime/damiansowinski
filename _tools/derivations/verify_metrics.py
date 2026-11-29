@@ -5654,5 +5654,10 @@ DIMENSIONS.update(_thick_walls.DIMENSIONS)
 HELD.update(_thick_walls.HELD)
 RATES.update(_thick_walls.RATES)
 
+import sound_horizons as _sound_horizons
+DIMENSIONS.update(_sound_horizons.DIMENSIONS)
+HELD.update(_sound_horizons.HELD)
+RATES.update(_sound_horizons.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
