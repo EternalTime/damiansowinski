@@ -1149,7 +1149,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "ea88dc236a683aa8",
+    "version": "cd09c34b52df5e9c",
     "diagrams": "d8f5e35c3b0e6fe2",
     "conformal": "7b86209f53558e97",
     "embedding": "c3dc5db3068ad454",
@@ -1688,7 +1688,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "e4943a6c5f852568",
+    "version": "1737c42190c308ff",
     "diagrams": "df11da85380600f7",
     "conformal": "02e9acf08c937e3c",
     "embedding": "64f2a4be7194ce59",
@@ -2477,7 +2477,7 @@
       "idealized model",
       "gravitational redshift"
     ],
-    "version": "b55e4ccbfcfa2c85",
+    "version": "4c3c42c39cfff540",
     "diagrams": "dd0f4a73eb933b73",
     "conformal": "7807b351c1311ade",
     "embedding": "ab81073436048cb9",
@@ -2505,7 +2505,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "2e7c17a27b0c08c9",
+    "version": "7df56ff7bbdbdf18",
     "diagrams": "9afed8951c5aec50",
     "conformal": "c7734072db0d7622",
     "embedding": "07b92b646e316b86"
@@ -2811,7 +2811,7 @@
       "inflation",
       "perfect fluid"
     ],
-    "version": "1e97556f3643b318",
+    "version": "5fe8513d13c4eeec",
     "diagrams": "4a085f9e9a39bfec",
     "conformal": "b7616465a3c1a404",
     "embedding": "0c3ef648fdb55f49",
@@ -2913,11 +2913,48 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "755ab268b2294121",
+    "version": "c647630ec1646065",
     "diagrams": "3ae6a5324e2f9841",
     "conformal": "0ad248166c7cdb8f",
     "embedding": "702d68d9fe0d4f1d",
     "curvature": "0f94112712e7110b"
+  },
+  {
+    "id": "flat_rotation_curve",
+    "name": "Flat Rotation Curve",
+    "tags": [
+      "dark matter",
+      "circular orbits",
+      "gravitational lensing",
+      "gravitational redshift",
+      "scalar field",
+      "minimally coupled scalar field",
+      "Einstein-scalar",
+      "dilaton",
+      "perfect fluid",
+      "anisotropic pressure",
+      "equation of state",
+      "energy conditions",
+      "not asymptotically flat",
+      "curvature singularity",
+      "naked singularity",
+      "timelike singularity",
+      "no horizon",
+      "matched solution",
+      "static",
+      "stationary",
+      "spherically symmetric",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "2e04d28fc012d64b",
+    "diagrams": "a777729aa50c103f",
+    "conformal": "9569888d4fccbeb1",
+    "embedding": "ffb8166f5940db20",
+    "curvature": "a5dbedd971c7606d"
   },
   {
     "id": "freund_rubin",
@@ -3152,7 +3189,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "3b5d1b26d7db207a",
+    "version": "f8c7d03756acbe20",
     "diagrams": "fa2f1e08173abce4",
     "conformal": "f6e3d96167454df0",
     "embedding": "0715fc5083d2df7a",
@@ -4976,7 +5013,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "22fa303a48ca2b60",
+    "version": "9fa8bdb9a807a347",
     "diagrams": "32400e2bb95be485",
     "conformal": "5451827f049d2595",
     "embedding": "232b53e716678841",
@@ -5595,7 +5632,7 @@
       "spherically symmetric",
       "Einstein equations"
     ],
-    "version": "973f2c35fca3ad7f",
+    "version": "eba4506340abffdd",
     "diagrams": "8682a860d329f091",
     "conformal": "9da752365c77270b",
     "embedding": "32a5018b0ec61d91"
@@ -5687,7 +5724,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "b2b87b238896f918",
+    "version": "14c94dc0fe8cbbe1",
     "diagrams": "a87bd27a826a9634",
     "conformal": "3630d0220a58fdd2",
     "embedding": "95f309219715885a"
@@ -7226,7 +7263,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "91ca0442ff974d24",
+    "version": "ac94e7c9776528d3",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -8336,7 +8373,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "a70eec1316a6f00b",
+    "version": "a27d266905a2a7c6",
     "diagrams": "b8a9287744afbad1",
     "conformal": "f4c269030698315c",
     "embedding": "c64f1f900fa70a89",

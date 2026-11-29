@@ -1360,6 +1360,25 @@ The static, spherically symmetric spacetime of a mass that also carries a massle
 - chart Isotropic: coordinates $(t, \rho, \theta, \phi)$, $$ds^2 = -h^{2\gamma}c^2dt^2 + \left(1 + \dfrac{b}{4\rho}\right)^4h^{2(1-\gamma)}\left(d\rho^2 + \rho^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
 - chart Harmonic: coordinates $(t, u, \theta, \phi)$, $$ds^2 = -e^{-2mu}c^2dt^2 + \dfrac{k^2e^{2mu}}{\sinh^2(ku)}\left(\dfrac{k^2du^2}{\sinh^2(ku)} + d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 
+### Halos of a Flat Rotation Curve
+
+Static, spherically symmetric spacetimes whose circular orbits share one speed $v$ at every radius, so that $g_{tt} \propto -r^{2v^2}$ and no member is asymptotically flat. Tonatiuh Matos, Francisco Siddhartha Guzmán, and Darío Núñez found one in 2000 whose source is a scalar field with a negative exponential potential, and the sources of others are a perfect fluid, a cluster of circling particles, and a fluid with unequal pressures.
+
+- id: `flat_rotation_curve`
+- tags: dark matter, circular orbits, gravitational lensing, gravitational redshift, scalar field, minimally coupled scalar field, Einstein-scalar, dilaton, perfect fluid, anisotropic pressure, equation of state, energy conditions, not asymptotically flat, curvature singularity, naked singularity, timelike singularity, no horizon, matched solution, static, stationary, spherically symmetric, exact solution, Lorentzian, Einstein equations, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/flat_rotation_curve.json
+- chart Any Mass Function: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -N^2c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{2m}{r}} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Scalar Field: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -N^2c^2dt^2 + \left(1 - v^4\right)dr^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Scalar Field, Proper Distance: coordinates $(t, \ell, \theta, \phi)$, $$ds^2 = -N^2c^2dt^2 + d\ell^2 + \dfrac{\ell^2}{1 - v^4}\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Scalar Field with a Constant: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -N^2c^2dt^2 + \dfrac{1 - v^4}{1 + q}\,dr^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Perfect Fluid: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -N^2c^2dt^2 + \left(1 + 2v^2 - v^4\right)dr^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Perfect Fluid with a Constant: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -N^2c^2dt^2 + \dfrac{dr^2}{Z} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Conformal to the Global Monopole: coordinates $(t, \rho, \theta, \phi)$, $$ds^2 = \Omega^2\left(-c^2dt^2 + k^2d\rho^2 + \rho^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+- chart Conformally Flat: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -N^2c^2dt^2 + \left(1 - v^2\right)^2dr^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Averaged Pressure: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -N^2c^2dt^2 + \dfrac{dr^2}{Z} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Newtonian Halo of Finite Radius: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - 2v^2\right)N^2c^2dt^2 + \dfrac{dr^2}{1 - 2v^2} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+
 ### Freund-Rubin Compactification
 
 Anti-de Sitter space of four dimensions times a 7-sphere of twice its radius, a solution of supergravity in eleven dimensions. A field with four indices fills the four large dimensions evenly, and Peter Freund and Mark Rubin found in 1980 that it splits the eleven into four and seven of its own accord. In 1993 Gary Gibbons and Paul Townsend found it again down the throat of the membrane, and Juan Maldacena conjectured that the throat is dual to a conformal field theory.

@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 290,
+  "count": 291,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -13395,6 +13395,11 @@
           "id": "kodama_kink",
           "kind": "family",
           "text": "A ghost scalar field held still across a wormhole throat, its two vacua on the two sides, and also known only as numbers [kodama1978preprint]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "family",
+          "text": "A halo of a static real scalar field with a negative energy density, around which every circular orbit has one speed [matos2000spherical]."
         }
       ],
       "references": [
@@ -13427,7 +13432,8 @@
         "misner1960",
         "brill1959",
         "herdeiro2014",
-        "kodama1978preprint"
+        "kodama1978preprint",
+        "matos2000spherical"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/boson_star.json",
@@ -18788,6 +18794,11 @@
           "id": "lifshitz_spacetime",
           "kind": "family",
           "text": "A spacetime in which time and space scale by different powers. The planar relatives of these holes, near their extreme charge, are conformal to Lifshitz spacetimes and descend from Lifshitz black branes of more dimensions [gouteraux2011]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "special_case",
+          "text": "The spacetime with $b = 1/a$ at zero mass and charge, where every circular orbit has the speed $a$. It is the scalar field halo of Matos, Guzmán, and Núñez [lim2019rotation, matos2000spherical]."
         }
       ],
       "references": [
@@ -18805,7 +18816,9 @@
         "cai2004",
         "charmousis2009liouville",
         "gouteraux2011",
-        "li2024"
+        "li2024",
+        "lim2019rotation",
+        "matos2000spherical"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/dilaton_unusual_asymptotics.json",
@@ -28592,6 +28605,11 @@
           "id": "rotation_halts",
           "kind": "family",
           "text": "The cylindrical shell also combines oppositely directed particle motions into tangential stress. Cylindrical symmetry permits gravitational waves to couple to its motion; spherical vacuum regions have no such radiative freedom [gleiser2012radiative]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "family",
+          "text": "Static spacetimes whose circular orbits share one speed, whatever their matter. With no pressure along the radius the matter is the cluster with one speed [bohmerharko2007]."
         }
       ],
       "references": [
@@ -29054,6 +29072,11 @@
           "id": "chaplygin_gas",
           "kind": "family",
           "text": "A universe of one gas with a negative pressure. A closed one can stand still at one radius with no cosmological constant [kamenshchik2001alternative]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "generalisation",
+          "text": "A static perfect fluid whose circular orbits share the speed $v$. With $v = 0$ it is Einstein's universe [rahaman2010perfect]."
         }
       ],
       "references": [
@@ -29086,7 +29109,8 @@
         "gibbons1994ym",
         "griffiths2010linettian",
         "antoniadis1988cosmology",
-        "kamenshchik2001alternative"
+        "kamenshchik2001alternative",
+        "rahaman2010perfect"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/einstein_static.json",
@@ -32561,6 +32585,11 @@
           "id": "chaplygin_gas",
           "kind": "family",
           "text": "A flat universe of one gas, or of a scalar field whose potential is $\\frac{1}{2}\\sqrt{A}\\left(\\cosh 3\\psi + 1/\\cosh 3\\psi\\right)$ in units with $8\\pi G/3 = c = 1$. At early times the potential is an exponential of slope $\\lambda = \\sqrt{3}$ [gorini2005stability]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "family",
+          "text": "A static halo of a scalar field with an exponential potential of the opposite sign, negative [matos2000spherical]."
         }
       ],
       "references": [
@@ -32576,7 +32605,8 @@
         "emparan_garriga2003",
         "agrawal_obied_steinhardt_vafa2018",
         "akrami_alestas_nesseris2025",
-        "gorini2005stability"
+        "gorini2005stability",
+        "matos2000spherical"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/exponential_scalar_universes.json",
@@ -33431,6 +33461,11 @@
           "id": "conformal_scalar_wormholes",
           "kind": "conformal",
           "text": "With this metric multiplied by a conformal factor that solves a linear equation in the scalar field, the scalar field is massless and coupled to the curvature with the strength $1/6$, and at $\\gamma = 1/2$ the solutions are traversable wormholes [barcelo1999]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "family",
+          "text": "A static scalar field with a negative exponential potential, around which every circular orbit has one speed [matos2000spherical]."
         }
       ],
       "references": [
@@ -33466,7 +33501,8 @@
         "banerjee1998",
         "kramer1971projective",
         "husain1994exact",
-        "barcelo1999"
+        "barcelo1999",
+        "matos2000spherical"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/fisher_jnw.json",
@@ -33727,6 +33763,833 @@
           ],
           "ricci_scalar": "R = \\dfrac{2\\left(k + m\\right)\\left(k - m\\right)e^{-2m\\,u}\\sinh^4\\left(k\\,u\\right)}{k^4}",
           "kretschmann": "K = \\dfrac{4e^{-4mu}\\sinh^6(ku)\\left(\\left(3k^4 + 14k^2m^2 + 7m^4\\right)\\sinh^2(ku) - 8km\\left(k^2 + 2m^2\\right)\\sinh(ku)\\cosh(ku) + 12k^2m^2\\right)}{k^8}"
+        }
+      ]
+    },
+    {
+      "id": "flat_rotation_curve",
+      "name": "Halos of a Flat Rotation Curve",
+      "short_name": "Flat Rotation Curve",
+      "description": "Static, spherically symmetric spacetimes whose circular orbits share one speed $v$ at every radius, so that $g_{tt} \\propto -r^{2v^2}$ and no member is asymptotically flat. Tonatiuh Matos, Francisco Siddhartha Guzmán, and Darío Núñez found one in 2000 whose source is a scalar field with a negative exponential potential, and the sources of others are a perfect fluid, a cluster of circling particles, and a fluid with unequal pressures.",
+      "tags": [
+        "dark matter",
+        "circular orbits",
+        "gravitational lensing",
+        "gravitational redshift",
+        "scalar field",
+        "minimally coupled scalar field",
+        "Einstein-scalar",
+        "dilaton",
+        "perfect fluid",
+        "anisotropic pressure",
+        "equation of state",
+        "energy conditions",
+        "not asymptotically flat",
+        "curvature singularity",
+        "naked singularity",
+        "timelike singularity",
+        "no horizon",
+        "matched solution",
+        "static",
+        "stationary",
+        "spherically symmetric",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "We keep factors of $c$ and $G$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "global_monopole",
+          "kind": "conformal",
+          "text": "With $g_{rr}$ constant the metric is Barriola and Vilenkin's times a power of the radius, so light travels the same paths in both [dadhich1997isothermal]."
+        },
+        {
+          "id": "einstein_cluster",
+          "kind": "family",
+          "text": "The halo with no pressure along the radius is Einstein's cluster with one speed for all its particles [bohmerharko2007]."
+        },
+        {
+          "id": "dilaton_unusual_asymptotics",
+          "kind": "generalisation",
+          "text": "A black hole with a dilaton and an exponential potential. At zero mass and charge it is the halo of the scalar field, and the coupling of the dilaton is the speed $v$ [lim2019rotation]."
+        },
+        {
+          "id": "levi_civita",
+          "kind": "family",
+          "text": "The vacuum around an infinite line of mass, whose circular orbits share one speed with no halo [matos2002geometric]."
+        },
+        {
+          "id": "tov",
+          "kind": "family",
+          "text": "The perfect fluid halo is a star of infinite size, with a pressure of $v^2/(2 - v^2)$ times the density everywhere [matos2002geometric]."
+        },
+        {
+          "id": "misner_zapolsky",
+          "kind": "special_case",
+          "text": "The perfect fluid halo with $v^2 = 1/2$, whose pressure is a third of its density, as the pressure of light is [matos2002geometric]."
+        },
+        {
+          "id": "einstein_static",
+          "kind": "special_case",
+          "text": "The perfect fluid halo with $v = 0$, its constant of integration the curvature of space [rahaman2010perfect]."
+        },
+        {
+          "id": "minkowski",
+          "kind": "special_case",
+          "text": "The scalar field halo with $v = 0$, its potential and its surplus of solid angle both zero [matos2000spherical]."
+        },
+        {
+          "id": "schwarzschild",
+          "kind": "piece",
+          "text": "The metric outside a halo that ends at a radius, with the mass of the halo [nucamendi2001alternative]."
+        },
+        {
+          "id": "boson_star",
+          "kind": "family",
+          "text": "A ball of complex scalar field that turns in phase, with a conserved charge that a static real field lacks [dieztejedor2013nogo]."
+        },
+        {
+          "id": "exponential_scalar_universes",
+          "kind": "family",
+          "text": "Expanding universes whose scalar field has an exponential potential of the opposite sign, positive [matos2000spherical]."
+        },
+        {
+          "id": "fisher_jnw",
+          "kind": "family",
+          "text": "A static scalar field with no potential, where the halo's field has a negative one [matos2000spherical]."
+        }
+      ],
+      "references": [
+        "matos2000spherical",
+        "rubin1980rotational",
+        "nucamendi2001alternative",
+        "guzman2000scalar",
+        "barriola1989",
+        "nandi2009remarks",
+        "lim2019rotation",
+        "chan1995",
+        "dieztejedor2013nogo",
+        "matos2002geometric",
+        "rahaman2010perfect",
+        "dadhich1997isothermal",
+        "tolman1939",
+        "saslaw1996isothermal",
+        "bohmerharko2007",
+        "bharadwaj2003modeling",
+        "lake2004galactic",
+        "faber2006combining",
+        "su2009comments",
+        "sengupta2026exact",
+        "roberts2004galactic",
+        "mak2004rotation",
+        "bohmer2008dark",
+        "mistele2024indefinitely"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/flat_rotation_curve.json",
+      "charts": [
+        {
+          "id": "any_halo",
+          "name": "Any Mass Function",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "2m < r",
+            "0 < v < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Any length; $t$ is the proper time of a clock at rest at $r = r_0$"
+            },
+            {
+              "symbol": "m = m(r)",
+              "description": "Mass function, a length: $m = GM(r)/c^2$ with $M(r)$ the mass inside the sphere of radius $r$"
+            },
+            {
+              "symbol": "N = \\left(\\dfrac{r}{r_0}\\right)^{v^2}",
+              "description": "Rate of a clock at rest against $t$, a pure number with $\\partial_rN = v^2N/r$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. The density is $\\rho = c^2\\partial_rm/(4\\pi Gr^2)$, and the pressure along the radius is $P_r = c^4(v^2r - (1 + 2v^2)m)/(4\\pi Gr^3)$ [nucamendi2001alternative]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -N^2c^2dt^2 + \\dfrac{dr^2}{1 - \\dfrac{2m}{r}} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-N^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r}{r - 2m}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2\\left(\\left(2 + v^2\\right)r\\,\\partial_r m - v^2\\left(1 + v^2\\right)r + v^2\\left(1 + 2v^2\\right)m\\right)}{r^3}",
+          "kretschmann": "K = \\dfrac{4v^4\\left(r\\,\\partial_r m + \\left(1 - v^2\\right)r - \\left(3 - 2v^2\\right)m\\right)^2 + 8v^4\\left(r - 2m\\right)^2 + 8\\left(r\\,\\partial_r m - m\\right)^2 + 16m^2}{r^6}"
+        },
+        {
+          "id": "scalar_field",
+          "name": "Scalar Field",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(the singular centre)}",
+            "0 < v < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Any length; $t$ is the proper time of a clock at rest at $r = r_0$"
+            },
+            {
+              "symbol": "N = \\left(\\dfrac{r}{r_0}\\right)^{v^2}",
+              "description": "Rate of a clock at rest against $t$, a pure number with $\\partial_rN = v^2N/r$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. In units with $c = 1$ the scalar is $\\Phi = v\\ln(r/r_0)/\\sqrt{4\\pi G}$, and its potential is $V = -v^2/(8\\pi G(1 - v^2)r^2)$ [matos2000spherical]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -N^2c^2dt^2 + \\left(1 - v^4\\right)dr^2 + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-N^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1 - v^4"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2v^2\\left(1 + 2v^2\\right)}{r^2\\left(1 - v^4\\right)}",
+          "kretschmann": "K = \\dfrac{4v^4\\left(3 - 2v^2 + 2v^4\\right)}{r^4\\left(1 - v^4\\right)^2}"
+        },
+        {
+          "id": "proper_distance",
+          "name": "Scalar Field, Proper Distance",
+          "coordinates": [
+            "t",
+            "\\ell",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\ell \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\ell = 0 \\;\\text{(the singular centre)}",
+            "0 < v < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "\\ell_0",
+              "description": "Any length; $t$ is the proper time of a clock at rest at $\\ell = \\ell_0$"
+            },
+            {
+              "symbol": "N = \\left(\\dfrac{\\ell}{\\ell_0}\\right)^{v^2}",
+              "description": "Rate of a clock at rest against $t$, a pure number with $\\partial_\\ell N = v^2N/\\ell$"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\ell, \\theta, \\phi)$, with $t$ having dimensions of time and $\\ell$ the proper distance from the centre, and take components in the chart $x^0 = ct$. The areal radius is $r = \\ell/\\sqrt{1 - v^4}$. In units with $c = 1$ the scalar is $\\Phi = v\\ln(\\ell/\\ell_0)/\\sqrt{4\\pi G}$, and its potential is $V = -v^2(1 + v^2)/(8\\pi G\\ell^2)$ [matos2000spherical]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -N^2c^2dt^2 + d\\ell^2 + \\dfrac{\\ell^2}{1 - v^4}\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-N^2"
+            },
+            {
+              "indices": [
+                "\\ell",
+                "\\ell"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\ell^2}{1 - v^4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\ell^2\\sin^2\\theta}{1 - v^4}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2v^2\\left(1 + 2v^2\\right)}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{4v^4\\left(3 - 2v^2 + 2v^4\\right)}{\\ell^4}"
+        },
+        {
+          "id": "scalar_constant",
+          "name": "Scalar Field with a Constant",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "q > -1",
+            "0 < v < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Any length; $t$ is the proper time of a clock at rest at $r = r_0$"
+            },
+            {
+              "symbol": "C",
+              "description": "Constant of integration, a pure number; $C = 0$ is the halo whose scalar is a logarithm"
+            },
+            {
+              "symbol": "N = \\left(\\dfrac{r}{r_0}\\right)^{v^2}",
+              "description": "Rate of a clock at rest against $t$, a pure number with $\\partial_rN = v^2N/r$"
+            },
+            {
+              "symbol": "q = \\left(1 - v^4\\right)C\\left(\\dfrac{r_0}{r}\\right)^{2 + 2v^2}",
+              "description": "A pure number that falls with the radius, $\\partial_rq = -2(1 + v^2)q/r$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. In units with $c = 1$ the potential at $r$ is $V = -v^2/(8\\pi G(1 - v^2)r^2)$ for every $C$ [matos2000spherical], and the scalar has $(\\partial_r\\Phi)^2 = (v^2 + (1 + 2v^2)q)/(4\\pi Gr^2(1 + q))$. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -N^2c^2dt^2 + \\dfrac{1 - v^4}{1 + q}\\,dr^2 + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-N^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{1 - v^4}{1 + q}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2\\left(1 + 2v^2\\right)\\left(q - v^2\\right)}{r^2\\left(1 - v^4\\right)}",
+          "kretschmann": "K = \\dfrac{4v^4\\left(1 - v^2 + 2q\\right)^2 + 8v^4\\left(1 + q\\right)^2 + 8\\left(1 + v^2\\right)^2q^2 + 4\\left(v^4 + q\\right)^2}{r^4\\left(1 - v^4\\right)^2}"
+        },
+        {
+          "id": "perfect_fluid",
+          "name": "Perfect Fluid",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(the singular centre)}",
+            "0 < v < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Any length; $t$ is the proper time of a clock at rest at $r = r_0$"
+            },
+            {
+              "symbol": "N = \\left(\\dfrac{r}{r_0}\\right)^{v^2}",
+              "description": "Rate of a clock at rest against $t$, a pure number with $\\partial_rN = v^2N/r$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. The density is $\\rho = c^2v^2(2 - v^2)/(8\\pi G(1 + 2v^2 - v^4)r^2)$, and the pressure is $P = v^2\\rho c^2/(2 - v^2)$ [nucamendi2001alternative, matos2002geometric]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -N^2c^2dt^2 + \\left(1 + 2v^2 - v^4\\right)dr^2 + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-N^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1 + 2v^2 - v^4"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2v^2\\left(1 - 2v^2\\right)}{r^2\\left(1 + 2v^2 - v^4\\right)}",
+          "kretschmann": "K = \\dfrac{4v^4\\left(7 - 6v^2 + 2v^4\\right)}{r^4\\left(1 + 2v^2 - v^4\\right)^2}"
+        },
+        {
+          "id": "fluid_constant",
+          "name": "Perfect Fluid with a Constant",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "Z > 0",
+            "r = 0 \\;\\text{(the singular centre)}",
+            "0 < v < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Any length; $t$ is the proper time of a clock at rest at $r = r_0$"
+            },
+            {
+              "symbol": "L",
+              "description": "Length that sets the constant of integration; $L \\to \\infty$ is the isothermal fluid"
+            },
+            {
+              "symbol": "N = \\left(\\dfrac{r}{r_0}\\right)^{v^2}",
+              "description": "Rate of a clock at rest against $t$, a pure number with $\\partial_rN = v^2N/r$"
+            },
+            {
+              "symbol": "Z = \\dfrac{1}{1 + 2v^2 - v^4} - \\left(\\dfrac{r}{L}\\right)^{2\\left(1 + 2v^2 - v^4\\right)/\\left(1 + v^2\\right)}",
+              "description": "Inverse of $g_{rr}$, a pure number with $\\partial_rZ = 2((1 + 2v^2 - v^4)Z - 1)/((1 + v^2)r)$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. The pressure is $P = c^4((1 + 2v^2)Z - 1)/(8\\pi Gr^2)$, zero where $Z = 1/(1 + 2v^2)$ [matos2002geometric]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -N^2c^2dt^2 + \\dfrac{dr^2}{Z} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-N^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{1}{Z}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2\\left(3 + 2v^2 - \\left(3 + v^2\\right)\\left(1 + 2v^2\\right)Z\\right)}{r^2\\left(1 + v^2\\right)}",
+          "kretschmann": "K = \\dfrac{4v^4\\left(1 - 2v^2Z\\right)^2 + 8\\left(\\left(1 + 2v^2 - v^4\\right)Z - 1\\right)^2}{r^4\\left(1 + v^2\\right)^2} + \\dfrac{8v^4Z^2 + 4\\left(1 - Z\\right)^2}{r^4}"
+        },
+        {
+          "id": "conformal",
+          "name": "Conformal to the Global Monopole",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\rho = 0 \\;\\text{(the singular centre)}",
+            "0 < v < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "k",
+              "description": "Pure number; the monopole's deficit of solid angle is $4\\pi(1 - 1/k^2)$"
+            },
+            {
+              "symbol": "\\rho_0",
+              "description": "Any length; $t$ is the proper time of a clock at rest at $\\rho = \\rho_0$"
+            },
+            {
+              "symbol": "\\Omega = \\left(\\dfrac{\\rho}{\\rho_0}\\right)^{v^2/\\left(1 - v^2\\right)}",
+              "description": "Conformal factor, a pure number with $\\partial_\\rho\\Omega = v^2\\Omega/((1 - v^2)\\rho)$"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\rho, \\theta, \\phi)$, with $t$ having dimensions of time and $\\rho$ a radius, and take components in the chart $x^0 = ct$. The areal radius is $r = \\Omega\\rho$, and $g_{rr}$ is $k^2(1 - v^2)^2$. The perfect fluid has $k^2 = (1 + 2v^2 - v^4)/(1 - v^2)^2$ [dadhich1997isothermal]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\Omega^2\\left(-c^2dt^2 + k^2d\\rho^2 + \\rho^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\Omega^2"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "k^2\\,\\Omega^2"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\Omega^2\\,\\rho^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\Omega^2\\,\\rho^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2\\left(k^2\\left(1 - v^2\\right)^2 - 1 - v^2 - v^4\\right)}{k^2\\,\\Omega^2\\,\\rho^2\\left(1 - v^2\\right)^2}",
+          "kretschmann": "K = \\dfrac{4\\left(\\left(k^2\\left(1 - v^2\\right)^2 - 1\\right)^2 + v^4\\left(3 - 2v^2 + v^4\\right)\\right)}{k^4\\,\\Omega^4\\,\\rho^4\\left(1 - v^2\\right)^4}"
+        },
+        {
+          "id": "conformally_flat",
+          "name": "Conformally Flat",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(the singular centre)}",
+            "0 < v < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Any length; $t$ is the proper time of a clock at rest at $r = r_0$"
+            },
+            {
+              "symbol": "N = \\left(\\dfrac{r}{r_0}\\right)^{v^2}",
+              "description": "Rate of a clock at rest against $t$, a pure number with $\\partial_rN = v^2N/r$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. The density is $\\rho = -c^2v^2(2 - v^2)/(8\\pi G(1 - v^2)^2r^2)$, and the metric is $N^2$ times the flat metric with the radius $r/N$ [roberts2004galactic]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -N^2c^2dt^2 + \\left(1 - v^2\\right)^2dr^2 + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-N^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\left(1 - v^2\\right)^2"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6v^2}{r^2\\left(1 - v^2\\right)^2}",
+          "kretschmann": "K = \\dfrac{4v^4\\left(7 - 6v^2 + 2v^4\\right)}{r^4\\left(1 - v^2\\right)^4}"
+        },
+        {
+          "id": "averaged_pressure",
+          "name": "Averaged Pressure",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "Z > 0",
+            "w > -\\dfrac{1}{3}",
+            "0 < v < 1"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "w",
+              "description": "Pressure averaged over the three directions, divided by the energy density, a pure number"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Any length; $t$ is the proper time of a clock at rest at $r = r_0$"
+            },
+            {
+              "symbol": "r_c",
+              "description": "Length that sets the constant of integration; $r_c = 0$ is the halo with $g_{rr}$ constant"
+            },
+            {
+              "symbol": "N = \\left(\\dfrac{r}{r_0}\\right)^{v^2}",
+              "description": "Rate of a clock at rest against $t$, a pure number with $\\partial_rN = v^2N/r$"
+            },
+            {
+              "symbol": "Z = \\dfrac{1 + 3w}{1 + 3w + 2v^2 + 2v^4} - \\left(\\dfrac{r_c}{r}\\right)^{\\left(1 + 3w + 2v^2 + 2v^4\\right)/\\left(1 + 3w + v^2\\right)}",
+              "description": "Inverse of $g_{rr}$, a pure number with $\\partial_rZ = (1 + 3w - (1 + 3w + 2v^2 + 2v^4)Z)/((1 + 3w + v^2)r)$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. The pressures along and across the radius have $P_r + 2P_\\theta = 3w\\rho c^2$ with the density $\\rho$ [sengupta2026exact]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -N^2c^2dt^2 + \\dfrac{dr^2}{Z} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-N^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{1}{Z}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{v^2\\left(1 - 3w\\right)\\left(1 + \\left(1 + 2v^2\\right)Z\\right)}{r^2\\left(1 + 3w + v^2\\right)}",
+          "kretschmann": "K = \\dfrac{v^4\\left(\\left(3 + 9w + 2v^2 - 6wv^2\\right)Z - 1 - 3w\\right)^2 + 2\\left(1 + 3w - \\left(1 + 3w + 2v^2 + 2v^4\\right)Z\\right)^2}{r^4\\left(1 + 3w + v^2\\right)^2} + \\dfrac{8v^4Z^2 + 4\\left(1 - Z\\right)^2}{r^4}"
+        },
+        {
+          "id": "newtonian",
+          "name": "Newtonian Halo of Finite Radius",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, r_b]",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(the singular centre)}",
+            "r = r_b \\;\\text{(the edge, with Schwarzschild's metric outside)}",
+            "0 < v^2 < \\dfrac{1}{2}"
+          ],
+          "parameters": [
+            {
+              "symbol": "v",
+              "description": "Speed of the circular orbits as a fraction of the speed of light, a pure number"
+            },
+            {
+              "symbol": "r_b",
+              "description": "Radius where the halo ends"
+            },
+            {
+              "symbol": "N = \\left(\\dfrac{r}{r_b}\\right)^{v^2}",
+              "description": "Rate of a clock at rest over its rate at $r = r_b$, a pure number with $\\partial_rN = v^2N/r$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. The density is $\\rho = c^2v^2/(4\\pi Gr^2)$, and at $r = r_b$ the metric joins Schwarzschild's with $r_s = 2v^2r_b$, its first derivatives with a jump [nucamendi2001alternative]. A dot in the geodesic equations is a derivative with respect to an affine parameter $\\lambda$, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\left(1 - 2v^2\\right)N^2c^2dt^2 + \\dfrac{dr^2}{1 - 2v^2} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-N^2\\left(1 - 2v^2\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{1}{1 - 2v^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2v^2\\left(1 + v^2 + 2v^4\\right)}{r^2}",
+          "kretschmann": "K = \\dfrac{4v^4\\left(7 - 14v^2 + 21v^4 - 12v^6 + 4v^8\\right)}{r^4}"
         }
       ]
     },
@@ -36791,6 +37654,11 @@
           "id": "chamseddine_volkov_monopole",
           "kind": "family",
           "text": "A monopole of a Yang-Mills field and a dilaton with no Higgs field, whose spheres far from the centre have more area than in flat space at the same distance. In Schwarzschild coordinates, with $g_{rr} = 1/N$, its function $N$ grows as $\\ln r$ [chamseddine1997]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "conformal",
+          "text": "The monopole's metric times a power of the radius, with one speed for every circular orbit [dadhich1997isothermal]. Space there has a surplus of solid angle when the source is the scalar field of Matos, Guzmán, and Núñez [matos2000spherical]."
         }
       ],
       "references": [
@@ -36813,7 +37681,9 @@
         "vafa1996ftheory",
         "durrer1992textures",
         "wang1999generalized",
-        "chamseddine1997"
+        "chamseddine1997",
+        "dadhich1997isothermal",
+        "matos2000spherical"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/global_monopole.json",
@@ -57082,6 +57952,11 @@
           "id": "rotation_halts",
           "kind": "composite",
           "text": "A cylindrical shell of counterrotating particles supplies a matter source for this static exterior at equilibrium. Motion of the shell couples to cylindrical gravitational waves [gleiser2012radiative]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "family",
+          "text": "Spherical halos whose circular orbits share one speed, as the orbits about the line of mass do [matos2002geometric]."
         }
       ],
       "references": [
@@ -57123,7 +57998,8 @@
         "zofka2008",
         "dasilva2000",
         "campsemparan2010",
-        "gleiser2012radiative"
+        "gleiser2012radiative",
+        "matos2002geometric"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/levi_civita.json",
@@ -63803,6 +64679,11 @@
           "id": "sound_horizons",
           "kind": "generalisation",
           "text": "Sound on a ring of condensate, with a current around it. At $b = 0$ the current is uniform and the metric is flat [garay2000]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "generalisation",
+          "text": "Static halos whose circular orbits share one speed $v$. With $v = 0$ the scalar field halo is flat [matos2000spherical]."
         }
       ],
       "references": [
@@ -63899,7 +64780,8 @@
         "dvali2000brane",
         "gregory2007perspective",
         "wu2026quantum",
-        "garay2000"
+        "garay2000",
+        "matos2000spherical"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/minkowski.json",
@@ -64939,6 +65821,11 @@
           "id": "bowers_liang",
           "kind": "family",
           "text": "A star of uniform density with unequal pressures, from 1974. Krsna Dev and Marcelo Gleiser took it up in 2002 before they gave the $1/r^2$ sphere unequal pressures of its own [bowers1974, dev2002]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "generalisation",
+          "text": "Halos whose circular orbits share one speed $v$. A perfect fluid with $v^2 = 1/2$ is this sphere of radiation [matos2002geometric]."
         }
       ],
       "references": [
@@ -64954,7 +65841,8 @@
         "schwarzschild1916b",
         "buchdahl1959",
         "oppenheimersnyder1939",
-        "bowers1974"
+        "bowers1974",
+        "matos2002geometric"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/misner_zapolsky.json",
@@ -82111,6 +82999,11 @@
           "id": "sound_horizons",
           "kind": "family",
           "text": "Sound in a condensate and long waves on water, in flows with horizons. The metric for water running straight to a drain is of Painlevé and Gullstrand's type, as a form of Schwarzschild's is [schutzhold2002]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "composite",
+          "text": "A halo whose circular orbits share one speed, ended at a radius with Schwarzschild's metric outside [nucamendi2001alternative]."
         }
       ],
       "references": [
@@ -82267,7 +83160,8 @@
         "kallosh1995white",
         "horowitz1997naked",
         "bonanno2000",
-        "schutzhold2002"
+        "schutzhold2002",
+        "nucamendi2001alternative"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
@@ -95998,6 +96892,11 @@
           "id": "kramer_fluid",
           "kind": "family",
           "text": "A bounded perfect fluid in rigid rotation. Its energy density exceeds the magnitude of its negative pressure throughout the interior [chinea1999kramer]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "family",
+          "text": "Halos whose circular orbits share one speed. The halo of perfect fluid is isothermal, its pressure a fixed fraction of its density [matos2002geometric, dadhich1997isothermal]."
         }
       ],
       "references": [
@@ -96039,7 +96938,9 @@
         "bowers1974",
         "buchdahl1964",
         "delgaty1998",
-        "chinea1999kramer"
+        "chinea1999kramer",
+        "matos2002geometric",
+        "dadhich1997isothermal"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/tov.json",
