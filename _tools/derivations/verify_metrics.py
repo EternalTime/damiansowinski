@@ -5182,7 +5182,14 @@ def scalar_parts(published):
 
 
 def off_support(expression, x):
-    """The expression where the coordinate x is not zero: every delta of x set to zero."""
+    """The expression where the coordinate x is not zero: every delta of x set to zero, and a
+    Piecewise that singles out x = 0 taken on its other branches. The Kretschmann scalar of a wall
+    whose two sides differ holds one, since its square of the Riemann tensor multiplies the delta
+    by sgn(x), which sympy settles only at x = 0."""
+    at_zero = sp.Eq(x, 0)
+    expression = expression.replace(
+        lambda e: isinstance(e, sp.Piecewise) and any(condition == at_zero for _, condition in e.args),
+        lambda e: sp.Piecewise(*[(value, condition) for value, condition in e.args if condition != at_zero]))
     return expression.replace(lambda e: isinstance(e, sp.DiracDelta) and e.args[0].has(x), lambda e: sp.Integer(0))
 
 
