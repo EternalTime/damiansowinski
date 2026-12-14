@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 291,
+  "count": 292,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -27268,6 +27268,11 @@
           "id": "thick_walls",
           "kind": "family",
           "text": "Walls of scalar field with their own gravity included. A massless chiral fermion is still trapped on the kink, and a massless graviton is bound to it as well [kehagias2001localized]."
+        },
+        {
+          "id": "self_tuning_walls",
+          "kind": "family",
+          "text": "A wall in five dimensions on which the vacuum energy of the Standard Model curves the fifth dimension and leaves the four on the wall flat. Nima Arkani-Hamed, Savas Dimopoulos, Nemanja Kaloper, and Raman Sundrum traced that idea to the walls of the 1980s [arkanihamed2000small]."
         }
       ],
       "references": [
@@ -27287,7 +27292,8 @@
         "csaki2001",
         "lukas1999universe",
         "dvali2000brane",
-        "kehagias2001localized"
+        "kehagias2001localized",
+        "arkanihamed2000small"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/early_braneworlds.json",
@@ -35580,6 +35586,11 @@
           "id": "ads_big_crunch",
           "kind": "composite",
           "text": "Anti-de Sitter space far away, and inside a light cone an open Friedmann universe that collapses with a rolling scalar field [hertog2004crunch]."
+        },
+        {
+          "id": "self_tuning_walls",
+          "kind": "family",
+          "text": "A flat wall in five dimensions with a massless scalar on both sides. Across the fifth dimension its equations are those of a flat Friedmann universe of four space dimensions filled with a massless scalar, with the distance from the wall as time, and Nima Arkani-Hamed and coauthors likened each singularity to a big crunch [arkanihamed2000small]."
         }
       ],
       "references": [
@@ -35672,7 +35683,8 @@
         "hawking1998open",
         "deffayet2001cosmology",
         "kamenshchik2001alternative",
-        "hertog2004crunch"
+        "hertog2004crunch",
+        "arkanihamed2000small"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/frw.json",
@@ -43725,6 +43737,11 @@
           "id": "thick_walls",
           "kind": "family",
           "text": "Single walls of scalar field in an infinite fifth dimension, with anti-de Sitter space far away on both sides [gremm2000thick]."
+        },
+        {
+          "id": "self_tuning_walls",
+          "kind": "family",
+          "text": "Single walls that stay flat for any tension, with a massless scalar in the bulk that diverges at a naked singularity a finite distance away on each side [arkanihamed2000small, kachru2000selftuning]."
         }
       ],
       "references": [
@@ -43740,7 +43757,9 @@
         "lehners2007colliding",
         "reig2026dark",
         "blumenhagen2026towards",
-        "gremm2000thick"
+        "gremm2000thick",
+        "arkanihamed2000small",
+        "kachru2000selftuning"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/heterotic_m_theory_wall.json",
@@ -44458,6 +44477,11 @@
           "id": "thick_walls",
           "kind": "family",
           "text": "Walls from the same equations of first order, with a warp factor that falls on both sides and a massless graviton bound between [dewolfe2000]."
+        },
+        {
+          "id": "self_tuning_walls",
+          "kind": "family",
+          "text": "A flat wall with a free massless scalar beside it, whose fifth dimension ends at a naked singularity on each side. Steven S. Gubser allowed a curvature singularity only when it is the limit of regular black holes at finite temperature, and these walls fail that test, since a horizon forces a free scalar to be constant [gubser2000]."
         }
       ],
       "references": [
@@ -59909,6 +59933,11 @@
           "id": "chamseddine_volkov_monopole",
           "kind": "family",
           "text": "A monopole of gauged supergravity whose lift to ten dimensions is the geometry of fivebranes wrapped on a 2-sphere. Far from the centre the dilaton of that lift is linear in the radial coordinate, with a logarithmic correction [maldacena2001]."
+        },
+        {
+          "id": "self_tuning_walls",
+          "kind": "family",
+          "text": "A flat wall in five dimensions whose scalar may be the dilaton of string theory, strongly coupled at one naked singularity and weakly at the other. Shamit Kachru, Michael Schulz, and Eva Silverstein noted that a wall might have a linear dilaton along it, with a geometry that is not Poincaré invariant [kachru2000selftuning]."
         }
       ],
       "references": [
@@ -59923,7 +59952,8 @@
         "giddings1992",
         "gasperini1993prebigbang",
         "clement2003",
-        "maldacena2001"
+        "maldacena2001",
+        "kachru2000selftuning"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/linear_dilaton.json",
@@ -78089,6 +78119,11 @@
           "id": "thick_walls",
           "kind": "limit_source",
           "text": "The wall made of a scalar field, with a thickness $\\delta$. In the limit $\\delta \\to 0$ it is Randall and Sundrum's, and a massless graviton is bound to it at any thickness [dewolfe2000, gremm2000thick]."
+        },
+        {
+          "id": "self_tuning_walls",
+          "kind": "limit_source",
+          "text": "A flat wall for any tension, with a massless scalar in the bulk that diverges at a naked singularity a finite distance away on each side. With a negative cosmological constant in the bulk its warp factor is Randall and Sundrum's cut off at the singularity, and Randall and Sundrum's wall is its limit as the singularity recedes to infinity [kanti2000static, csaki2000general]."
         }
       ],
       "references": [
@@ -78123,7 +78158,9 @@
         "emparan2000branes",
         "dvali2000brane",
         "giddings2002hierarchies",
-        "gremm2000thick"
+        "gremm2000thick",
+        "kanti2000static",
+        "csaki2000general"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/randall_sundrum.json",
@@ -84667,6 +84704,479 @@
           ],
           "ricci_scalar": "R = 0",
           "kretschmann": "K = \\dfrac{240r_h^6}{r^{10}}"
+        }
+      ]
+    },
+    {
+      "id": "self_tuning_walls",
+      "name": "Self Tuning Walls",
+      "short_name": "Self Tuning Walls",
+      "description": "Walls in five dimensions that stay flat for any tension, with a massless scalar field that diverges at a naked singularity a finite distance away on each side.",
+      "tags": [
+        "domain wall",
+        "braneworld",
+        "brane",
+        "scalar field",
+        "massless scalar field",
+        "minimally coupled scalar field",
+        "dilaton",
+        "dilaton gravity",
+        "string theory",
+        "cosmological constant",
+        "anti-de Sitter",
+        "higher dimensions",
+        "five-dimensional",
+        "planar symmetry",
+        "reflection symmetry",
+        "conformally flat",
+        "static",
+        "stationary",
+        "time-dependent",
+        "naked singularity",
+        "curvature singularity",
+        "timelike singularity",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+,+)",
+      "convention": "We keep factors of $c$ explicit, the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$, and $\\delta$ is the Dirac delta. Each metric solves $G_{\\mu\\nu} = \\kappa T_{\\mu\\nu}$ in units with $\\kappa = 8\\pi G_5/c^4 = 2$, where $G_5$ is Newton's constant in five dimensions, for a canonical scalar $\\phi$ with the potential $V$, $T_{\\mu\\nu} = \\partial_\\mu\\phi\\,\\partial_\\nu\\phi - g_{\\mu\\nu}\\left(\\frac{1}{2}\\partial_\\alpha\\phi\\,\\partial^\\alpha\\phi + V\\right)$, and a wall of tension $\\sigma(\\phi)$.",
+      "related": [
+        {
+          "id": "randall_sundrum",
+          "kind": "limit",
+          "text": "Randall and Sundrum's wall in anti-de Sitter space, its tension tuned to the cosmological constant. With a negative cosmological constant in the bulk a self tuning wall has their warp factor cut off at a singularity, and their wall is its limit as the singularity recedes to infinity [kanti2000static, csaki2000general]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Smooth walls of scalar field with anti-de Sitter space far away on both sides. Kehagias and Tamvakis made such a wall self tuning, with a width set by the vacuum energy on it and the warp factor of Gremm's wall [kehagias2002selftuning, gremm2000thick]."
+        },
+        {
+          "id": "holographic_rg_flow",
+          "kind": "family",
+          "text": "Walls of scalar field with a potential in anti-de Sitter space, which end at curvature singularities. Gubser judged such singularities by whether black holes at finite temperature approach them, and the free scalar of a self tuning wall forbids a horizon [gubser2000]."
+        },
+        {
+          "id": "heterotic_m_theory_wall",
+          "kind": "family",
+          "text": "A pair of flat walls at the ends of an interval. A self tuning wall is single, its scalar free, and its fifth dimension ends at a singularity on each side [kachru2000selftuning]."
+        },
+        {
+          "id": "frw",
+          "kind": "family",
+          "text": "The flat universes of Friedmann, Lemaître, Robertson, and Walker. With four dimensions of space and a massless scalar their equations are those across the fifth dimension of a self tuning wall, its singularity a big crunch [arkanihamed2000small]."
+        },
+        {
+          "id": "early_braneworlds",
+          "kind": "family",
+          "text": "Walls in higher dimensions on which matter is trapped, from the 1980s. Arkani-Hamed and coauthors traced to them the idea that vacuum energy curves extra dimensions, and realized it with one extra dimension and a massless scalar [arkanihamed2000small]."
+        },
+        {
+          "id": "linear_dilaton",
+          "kind": "family",
+          "text": "A dilaton that grows along a flat direction, the vacuum of string theory with a cosmological constant at tree level. Kachru, Schulz, and Silverstein noted that a wall might have such a profile along it, and with it a geometry that is not Poincaré invariant [kachru2000selftuning]."
+        }
+      ],
+      "references": [
+        "arkanihamed2000small",
+        "kachru2000selftuning",
+        "kachru2000bounds",
+        "forste2000comment",
+        "youm2000bulk",
+        "gubser2000",
+        "kanti2000static",
+        "csaki2000general",
+        "low2000naked",
+        "horowitz2000selftuning",
+        "binetruy2000dynamical",
+        "forste2000cosmological",
+        "kehagias2002selftuning",
+        "gremm2000thick",
+        "kim2001randall",
+        "cline2002nogo",
+        "binetruy2002avoidance",
+        "lacombe2022selftuning",
+        "seitz2022"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/self_tuning_walls.json",
+      "charts": [
+        {
+          "id": "proper",
+          "name": "Arkani-Hamed, Dimopoulos, Kaloper, and Sundrum, Proper Distance",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "y"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "y \\in (-\\ell, \\ell)",
+            "y = 0 \\;\\text{(the wall)}",
+            "y = \\pm\\ell \\;\\text{(the naked singularities)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\ell",
+              "description": "Proper distance from the wall to each naked singularity, a length"
+            },
+            {
+              "symbol": "f = 1 - \\dfrac{|y|}{\\ell}",
+              "description": "Pure number, 1 on the wall and 0 at the singularities, with $\\partial_yf = -\\mathrm{sgn}(y)/\\ell$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, y)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $y$ the proper distance from the wall, with $\\mathrm{sgn}(y)$ its sign, and take components in the chart $x^0 = ct$. The scalar is $\\phi = \\phi_0 - \\frac{\\sqrt{6}}{4}\\ln f$ with $V = 0$, where $\\phi_0$ is its value on the wall, and the tension is $\\sigma = \\frac{3}{4\\ell}e^{\\sqrt{8/3}\\,(\\phi - \\phi_0)}$ [arkanihamed2000small]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ is the derivative of $ct$.",
+          "line_element": "ds^2 = f^{1/2}\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2\\right) + dy^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\sqrt{f}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "\\sqrt{f}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "\\sqrt{f}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "\\sqrt{f}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{3}{4\\ell^2\\,f^2} + \\dfrac{4\\delta(y)}{\\ell\\,f}",
+          "kretschmann": "K = \\dfrac{21}{32\\ell^4\\,f^4} \\;\\text{for}\\; y \\neq 0"
+        },
+        {
+          "id": "conformal",
+          "name": "Binétruy, Cline, and Grojean, Conformally Flat",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "z \\in (-z_s, z_s)",
+            "z = 0 \\;\\text{(the wall)}",
+            "z = \\pm z_s \\;\\text{(the naked singularities)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "z_s",
+              "description": "Coordinate distance from the wall to each naked singularity, a length"
+            },
+            {
+              "symbol": "u = 1 - \\dfrac{|z|}{z_s}",
+              "description": "Pure number, 1 on the wall and 0 at the singularities, with $\\partial_zu = -\\mathrm{sgn}(z)/z_s$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, z)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $z$ a length across it, with $\\mathrm{sgn}(z)$ its sign and $dy = u^{1/3}dz$ for the proper distance $y$ from the wall, and take components in the chart $x^0 = ct$. The scalar is $\\phi = \\phi_0 - \\sqrt{2/3}\\,\\ln u$ with $V = 0$, and the tension is $\\sigma = \\frac{1}{z_s}e^{\\sqrt{8/3}\\,(\\phi - \\phi_0)}$, with $\\ell = 3z_s/4$ the proper distance from the wall to each singularity [binetruy2000dynamical]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ is the derivative of $ct$.",
+          "line_element": "ds^2 = u^{2/3}\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-u^{2/3}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "u^{2/3}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "u^{2/3}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "u^{2/3}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "u^{2/3}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{4}{3z_s^2\\,u^{8/3}} + \\dfrac{16\\delta(z)}{3z_s\\,u^{5/3}}",
+          "kretschmann": "K = \\dfrac{56}{27z_s^4\\,u^{16/3}} \\;\\text{for}\\; z \\neq 0"
+        },
+        {
+          "id": "two_sided",
+          "name": "Kachru, Schulz, and Silverstein, Two Distances",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "y"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "y \\in (-\\ell_2, \\ell_1)",
+            "y = 0 \\;\\text{(the wall)}",
+            "y = -\\ell_2, \\; y = \\ell_1 \\;\\text{(the naked singularities)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\ell_1",
+              "description": "Proper distance from the wall to the naked singularity on the side $y > 0$, a length"
+            },
+            {
+              "symbol": "\\ell_2",
+              "description": "Proper distance from the wall to the naked singularity on the side $y < 0$, a length"
+            },
+            {
+              "symbol": "f = 1 - \\dfrac{|y| + y}{2\\ell_1} - \\dfrac{|y| - y}{2\\ell_2}",
+              "description": "Pure number, 1 on the wall and 0 at the singularities, with $f = 1 - k|y|$"
+            },
+            {
+              "symbol": "k = \\dfrac{1 + \\mathrm{sgn}(y)}{2\\ell_1} + \\dfrac{1 - \\mathrm{sgn}(y)}{2\\ell_2}",
+              "description": "Inverse length, $1/\\ell_1$ on the side $y > 0$ and $1/\\ell_2$ on the side $y < 0$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, y)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $y$ the proper distance from the wall, with $\\mathrm{sgn}(y)$ its sign, and take components in the chart $x^0 = ct$. The scalar is $\\phi = \\phi_0 - \\frac{\\sqrt{6}}{4}\\,\\mathrm{sgn}(y)\\ln f$ with $V = 0$, where $\\phi_0$ is its value on the wall, and there the tension is $\\sigma = \\frac{3}{8}\\left(\\frac{1}{\\ell_1} + \\frac{1}{\\ell_2}\\right)$ with $d\\ln\\sigma/d\\phi = \\frac{2\\sqrt{6}}{3}\\,\\frac{\\ell_2 - \\ell_1}{\\ell_2 + \\ell_1}$ [kachru2000selftuning]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ is the derivative of $ct$.",
+          "line_element": "ds^2 = f^{1/2}\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2\\right) + dy^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\sqrt{f}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "\\sqrt{f}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "\\sqrt{f}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "\\sqrt{f}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{3k^2}{4f^2} + \\dfrac{2\\left(\\ell_1 + \\ell_2\\right)\\delta(y)}{\\ell_1\\,\\ell_2\\,f}",
+          "kretschmann": "K = \\dfrac{21k^4}{32f^4} \\;\\text{for}\\; y \\neq 0"
+        },
+        {
+          "id": "moving",
+          "name": "Binétruy, Cline, and Grojean, Moving Singularities",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "u > 0",
+            "z = 0 \\;\\text{(the wall)}",
+            "u = 0 \\;\\text{(the naked singularities)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "z_s",
+              "description": "Coordinate distance from the wall to each naked singularity at $t = 0$, a length"
+            },
+            {
+              "symbol": "\\gamma",
+              "description": "Inverse time, the rate at which $u$ falls on the wall"
+            },
+            {
+              "symbol": "u = 1 - \\dfrac{|z|}{z_s} - \\gamma t",
+              "description": "Pure number, 0 at the singularities, with $\\partial_zu = -\\mathrm{sgn}(z)/z_s$ and $\\partial_tu = -\\gamma$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, z)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $z$ a length across it, with $\\mathrm{sgn}(z)$ its sign, and take components in the chart $x^0 = ct$. The scalar is $\\phi = \\phi_0 - \\sqrt{2/3}\\,\\ln u$ with $V = 0$, and the tension is $\\sigma = \\frac{1}{z_s}e^{\\sqrt{8/3}\\,(\\phi - \\phi_0)}$ [binetruy2000dynamical]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ is the derivative of $ct$.",
+          "line_element": "ds^2 = u^{2/3}\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-u^{2/3}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "u^{2/3}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "u^{2/3}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "u^{2/3}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "u^{2/3}"
+            }
+          ],
+          "ricci_scalar": "R = -\\left(\\dfrac{4\\left(z_s\\,\\gamma + c\\right)\\left(z_s\\,\\gamma - c\\right)}{3z_s^2\\,u^{8/3}\\,c^2} - \\dfrac{16\\delta(z)}{3z_s\\,u^{5/3}}\\right)",
+          "kretschmann": "K = \\dfrac{56\\left(z_s\\,\\gamma + c\\right)^2\\left(z_s\\,\\gamma - c\\right)^2}{27z_s^4\\,u^{16/3}\\,c^4} \\;\\text{for}\\; z \\neq 0"
+        },
+        {
+          "id": "negative_cosmological_constant",
+          "name": "Kanti, Olive, and Pospelov, Negative Cosmological Constant",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "y"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "y \\in (-\\ell, \\ell)",
+            "y = 0 \\;\\text{(the wall)}",
+            "y = \\pm\\ell \\;\\text{(the naked singularities)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\ell",
+              "description": "Proper distance from the wall to each naked singularity, a length"
+            },
+            {
+              "symbol": "\\omega",
+              "description": "Inverse length set by the potential, $\\omega^2 = -16V/3$"
+            },
+            {
+              "symbol": "F = \\dfrac{\\sinh\\left(\\omega\\left(\\ell - |y|\\right)\\right)}{\\sinh\\left(\\omega\\ell\\right)}",
+              "description": "Pure number, 1 on the wall and 0 at the singularities"
+            },
+            {
+              "symbol": "C = \\coth\\left(\\omega\\left(\\ell - |y|\\right)\\right)",
+              "description": "Pure number, $\\coth(\\omega\\ell)$ on the wall, with $\\partial_yF = -\\omega\\,\\mathrm{sgn}(y)\\,CF$ and $\\partial_yC = \\omega\\,\\mathrm{sgn}(y)\\left(C^2 - 1\\right)$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, y)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $y$ the proper distance from the wall, with $\\mathrm{sgn}(y)$ its sign, and take components in the chart $x^0 = ct$. The scalar is $\\phi = \\phi_0 - \\frac{\\sqrt{6}}{4}\\ln\\left(\\tanh\\left(\\omega\\left(\\ell - |y|\\right)/2\\right)/\\tanh\\left(\\omega\\ell/2\\right)\\right)$ with the constant potential $V = -3\\omega^2/16$, and on the wall the tension is $\\sigma = \\frac{3\\omega}{4}\\coth(\\omega\\ell)$ with $d\\ln\\sigma/d\\phi = \\sqrt{8/3}/\\cosh(\\omega\\ell)$ [kanti2000static]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ is the derivative of $ct$.",
+          "line_element": "ds^2 = F^{1/2}\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dx_3^2\\right) + dy^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\sqrt{F}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "\\sqrt{F}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "\\sqrt{F}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "\\sqrt{F}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{\\omega^2\\left(3C^2 - 8\\right)}{4} + 4\\omega\\,C\\,\\delta(y)",
+          "kretschmann": "K = \\dfrac{\\omega^4\\left(21C^4 - 48C^2 + 32\\right)}{32} \\;\\text{for}\\; y \\neq 0"
         }
       ]
     },
@@ -93701,6 +94211,11 @@
           "id": "kodama_kink",
           "kind": "family",
           "text": "A kink of scalar field in four dimensions that holds a wormhole open with negative kinetic energy. The scalar of a thick wall has positive kinetic energy, and its kink separates two regions of anti-de Sitter space [gremm2000thick]."
+        },
+        {
+          "id": "self_tuning_walls",
+          "kind": "family",
+          "text": "Walls of zero thickness that stay flat for any tension, with a massless scalar that diverges at a naked singularity on each side. Alexandros Kehagias and Kyriakos Tamvakis made a thick wall self tuning, its width set by the vacuum energy on it and its warp factor Gremm's [kehagias2002selftuning, gremm2000thick]."
         }
       ],
       "references": [
@@ -93720,7 +94235,8 @@
         "tan2022sound",
         "tan2025double",
         "jia2026spectral",
-        "emparan2001thick"
+        "emparan2001thick",
+        "kehagias2002selftuning"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/thick_walls.json",

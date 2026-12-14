@@ -1,5 +1,5 @@
 {
-  "version": "c2daeb12933592b5",
+  "version": "ef7551b7a1d43188",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -54855,6 +54855,274 @@
         "url": "https://doi.org/10.3847/2041-8213/ad54b0",
         "eprint": "2406.09685",
         "archiveprefix": "arXiv"
+      }
+    },
+    "arkanihamed2000small": {
+      "type": "article",
+      "fields": {
+        "title": "A small cosmological constant from a large extra dimension",
+        "author": "Arkani-Hamed, Nima and Dimopoulos, Savas and Kaloper, Nemanja and Sundrum, Raman",
+        "journal": "Physics Letters B",
+        "volume": "480",
+        "number": "1-2",
+        "pages": "193--199",
+        "year": "2000",
+        "doi": "10.1016/S0370-2693(00)00359-2",
+        "eprint": "hep-th/0001197",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(00)00359-2"
+      }
+    },
+    "kachru2000selftuning": {
+      "type": "article",
+      "fields": {
+        "title": "Self-tuning flat domain walls in {5D} gravity and string theory",
+        "author": "Kachru, Shamit and Schulz, Michael and Silverstein, Eva",
+        "journal": "Physical Review D",
+        "volume": "62",
+        "number": "4",
+        "pages": "045021",
+        "year": "2000",
+        "doi": "10.1103/PhysRevD.62.045021",
+        "eprint": "hep-th/0001206",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.62.045021"
+      }
+    },
+    "kachru2000bounds": {
+      "type": "article",
+      "fields": {
+        "title": "Bounds on curved domain walls in {5D} gravity",
+        "author": "Kachru, Shamit and Schulz, Michael and Silverstein, Eva",
+        "journal": "Physical Review D",
+        "volume": "62",
+        "number": "8",
+        "pages": "085003",
+        "year": "2000",
+        "doi": "10.1103/PhysRevD.62.085003",
+        "eprint": "hep-th/0002121",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.62.085003"
+      }
+    },
+    "forste2000comment": {
+      "type": "article",
+      "fields": {
+        "title": "A comment on self-tuning and vanishing cosmological constant in the brane world",
+        "author": "F\\\"orste, Stefan and Lalak, Zygmunt and Lavignac, St\\'ephane and Nilles, Hans Peter",
+        "journal": "Physics Letters B",
+        "volume": "481",
+        "number": "2-4",
+        "pages": "360--364",
+        "year": "2000",
+        "doi": "10.1016/S0370-2693(00)00468-8",
+        "eprint": "hep-th/0002164",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(00)00468-8"
+      }
+    },
+    "youm2000bulk": {
+      "type": "article",
+      "fields": {
+        "title": "Bulk fields in dilatonic and self-tuning flat domain walls",
+        "author": "Youm, Donam",
+        "journal": "Nuclear Physics B",
+        "volume": "589",
+        "number": "1-2",
+        "pages": "315--336",
+        "year": "2000",
+        "doi": "10.1016/S0550-3213(00)00531-9",
+        "eprint": "hep-th/0002147",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0550-3213(00)00531-9"
+      }
+    },
+    "kanti2000static": {
+      "type": "article",
+      "fields": {
+        "title": "Static solutions for brane models with a bulk scalar field",
+        "author": "Kanti, Panagiota and Olive, Keith A. and Pospelov, Maxim",
+        "journal": "Physics Letters B",
+        "volume": "481",
+        "number": "2-4",
+        "pages": "386--396",
+        "year": "2000",
+        "doi": "10.1016/S0370-2693(00)00465-2",
+        "eprint": "hep-ph/0002229",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(00)00465-2"
+      }
+    },
+    "csaki2000general": {
+      "type": "article",
+      "fields": {
+        "title": "General properties of the self-tuning domain wall approach to the cosmological constant problem",
+        "author": "Cs\\'aki, Csaba and Erlich, Joshua and Grojean, Christophe and Hollowood, Timothy J.",
+        "journal": "Nuclear Physics B",
+        "volume": "584",
+        "number": "1-2",
+        "pages": "359--386",
+        "year": "2000",
+        "doi": "10.1016/S0550-3213(00)00390-4",
+        "eprint": "hep-th/0004133",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0550-3213(00)00390-4"
+      }
+    },
+    "low2000naked": {
+      "type": "article",
+      "fields": {
+        "title": "Naked singularity and {Gauss-Bonnet} term in brane world scenarios",
+        "author": "Low, Ian and Zee, A.",
+        "journal": "Nuclear Physics B",
+        "volume": "585",
+        "number": "1-2",
+        "pages": "395--404",
+        "year": "2000",
+        "doi": "10.1016/S0550-3213(00)00352-7",
+        "eprint": "hep-th/0004124",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0550-3213(00)00352-7"
+      }
+    },
+    "horowitz2000selftuning": {
+      "type": "article",
+      "fields": {
+        "title": "Self-tuning in an outgoing brane wave model",
+        "author": "Horowitz, Gary T. and Low, Ian and Zee, A.",
+        "journal": "Physical Review D",
+        "volume": "62",
+        "number": "8",
+        "pages": "086005",
+        "year": "2000",
+        "doi": "10.1103/PhysRevD.62.086005",
+        "eprint": "hep-th/0004206",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.62.086005"
+      }
+    },
+    "binetruy2000dynamical": {
+      "type": "article",
+      "fields": {
+        "title": "Dynamical instability of brane solutions with a self-tuning cosmological constant",
+        "author": "Bin\\'etruy, P. and Cline, J. M. and Grojean, C.",
+        "journal": "Physics Letters B",
+        "volume": "489",
+        "number": "3-4",
+        "pages": "403--410",
+        "year": "2000",
+        "doi": "10.1016/S0370-2693(00)00932-1",
+        "eprint": "hep-th/0007029",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(00)00932-1"
+      }
+    },
+    "forste2000cosmological": {
+      "type": "article",
+      "fields": {
+        "title": "The cosmological constant problem from a brane-world perspective",
+        "author": "F\\\"orste, Stefan and Lalak, Zygmunt and Lavignac, St\\'ephane and Nilles, Hans Peter",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2000",
+        "number": "09",
+        "pages": "034",
+        "year": "2000",
+        "doi": "10.1088/1126-6708/2000/09/034",
+        "eprint": "hep-th/0006139",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2000/09/034"
+      }
+    },
+    "kehagias2002selftuning": {
+      "type": "article",
+      "fields": {
+        "title": "A self-tuning solution of the cosmological constant problem",
+        "author": "Kehagias, A. and Tamvakis, K.",
+        "journal": "Modern Physics Letters A",
+        "volume": "17",
+        "number": "27",
+        "pages": "1767--1774",
+        "year": "2002",
+        "doi": "10.1142/S0217732302008186",
+        "eprint": "hep-th/0011006",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1142/S0217732302008186"
+      }
+    },
+    "kim2001randall": {
+      "type": "article",
+      "fields": {
+        "title": "{Randall-Sundrum} model for self-tuning the cosmological constant",
+        "author": "Kim, Jihn E. and Kyae, Bumseok and Lee, Hyun Min",
+        "journal": "Physical Review Letters",
+        "volume": "86",
+        "number": "19",
+        "pages": "4223--4226",
+        "year": "2001",
+        "doi": "10.1103/PhysRevLett.86.4223",
+        "eprint": "hep-th/0011118",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.86.4223"
+      }
+    },
+    "cline2002nogo": {
+      "type": "article",
+      "fields": {
+        "title": "No-go theorem for horizon-shielded self-tuning singularities",
+        "author": "Cline, James M. and Firouzjahi, Hassan",
+        "journal": "Physical Review D",
+        "volume": "65",
+        "number": "4",
+        "pages": "043501",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.65.043501",
+        "eprint": "hep-th/0107198",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.65.043501"
+      }
+    },
+    "binetruy2002avoidance": {
+      "type": "article",
+      "fields": {
+        "title": "Avoidance of naked singularities in dilatonic brane world scenarios with a {Gauss-Bonnet} term",
+        "author": "Bin\\'etruy, Pierre and Charmousis, Christos and Davis, Stephen and Dufaux, Jean-Fran\\c{c}ois",
+        "journal": "Physics Letters B",
+        "volume": "544",
+        "number": "1-2",
+        "pages": "183--191",
+        "year": "2002",
+        "doi": "10.1016/S0370-2693(02)02477-2",
+        "eprint": "hep-th/0206089",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(02)02477-2"
+      }
+    },
+    "lacombe2022selftuning": {
+      "type": "article",
+      "fields": {
+        "title": "Self-tuning of the cosmological constant in brane-worlds with $P(X,\\phi)$",
+        "author": "Lacombe, Osmin and Mukohyama, Shinji",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2022",
+        "number": "10",
+        "pages": "014",
+        "year": "2022",
+        "doi": "10.1088/1475-7516/2022/10/014",
+        "eprint": "2203.16322",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2022/10/014"
+      }
+    },
+    "seitz2022": {
+      "type": "misc",
+      "fields": {
+        "title": "De {Sitter} and {Minkowski} solutions in 4+1 brane-world models",
+        "author": "Seitz, Josef",
+        "year": "2022",
+        "eprint": "2211.13616",
+        "archiveprefix": "arXiv",
+        "primaryclass": "gr-qc",
+        "url": "https://arxiv.org/abs/2211.13616"
       }
     }
   }

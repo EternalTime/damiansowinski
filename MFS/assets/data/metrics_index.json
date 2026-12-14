@@ -2421,7 +2421,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "13439597a3ca57d9",
+    "version": "0e7f3254fa497a25",
     "diagrams": "331d3ed0e92420c7",
     "conformal": "420755ae5fafd02e",
     "embedding": "cb5e3996e73277cc",
@@ -3006,7 +3006,7 @@
       "conformally flat",
       "spherically symmetric"
     ],
-    "version": "f6250cb24b4fa331",
+    "version": "f241e93e189a660a",
     "diagrams": "8ba167a0fd9be7b3",
     "conformal": "8eae1f29962efe8c",
     "embedding": "36a4b8cf07813dbb"
@@ -3675,7 +3675,7 @@
       "idealized model",
       "stationary"
     ],
-    "version": "de9f0cb0a57ba67a",
+    "version": "a7a91ae0082dc8c1",
     "diagrams": "21ae710945117255",
     "conformal": "f1334ef47f0c5e7a",
     "embedding": "3b44c598022661e4",
@@ -3745,7 +3745,7 @@
       "stationary",
       "conformally flat"
     ],
-    "version": "733ea5048008d5f7",
+    "version": "31808bfabb6649a1",
     "diagrams": "d06eb1ad90def94c",
     "conformal": "f1c3c868d9a562cf",
     "embedding": "8a5dcbc8852398b8",
@@ -5155,7 +5155,7 @@
       "dilaton",
       "string theory"
     ],
-    "version": "25194a562f3e473a",
+    "version": "8e4ee99e350b9eab",
     "diagrams": "14c81f9c0259c57a",
     "conformal": "23cbeee934fdf617",
     "embedding": "d5e6eb2461829666",
@@ -6792,7 +6792,7 @@
       "idealized model",
       "stationary"
     ],
-    "version": "0cc2d8a56eff77ea",
+    "version": "081cb31738838ed1",
     "diagrams": "598394eb07802f5f",
     "conformal": "c88536bb72659ebe",
     "embedding": "69d23ef08a8a8c79"
@@ -7396,6 +7396,43 @@
     "diagrams": "5e6f09418e784399",
     "conformal": "94cab2e957646c35",
     "embedding": "68458b3281a24534"
+  },
+  {
+    "id": "self_tuning_walls",
+    "name": "Self Tuning Walls",
+    "tags": [
+      "domain wall",
+      "braneworld",
+      "brane",
+      "scalar field",
+      "massless scalar field",
+      "minimally coupled scalar field",
+      "dilaton",
+      "dilaton gravity",
+      "string theory",
+      "cosmological constant",
+      "anti-de Sitter",
+      "higher dimensions",
+      "five-dimensional",
+      "planar symmetry",
+      "reflection symmetry",
+      "conformally flat",
+      "static",
+      "stationary",
+      "time-dependent",
+      "naked singularity",
+      "curvature singularity",
+      "timelike singularity",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "719cfd3033972dd8",
+    "diagrams": "26b6cae75e025121",
+    "conformal": "b6c843c2ecae3294",
+    "embedding": "74bb59bcd4ffd832",
+    "curvature": "3eb6ff8cd975cbd4"
   },
   {
     "id": "semiclosed_world",
@@ -8159,7 +8196,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "4b7d04e070f2d3c7",
+    "version": "95055bdb34eba883",
     "diagrams": "d73246b5d9341646",
     "conformal": "e318b3131146a327",
     "embedding": "8fb0ba19fb8571c9",
