@@ -5865,6 +5865,9 @@ class Slices(unittest.TestCase):
         if key == "flat_rotation_curve/conformal/radial":
             # rho = rho_0 (r/r_0)^{1 - v^2} of the circles the perfect fluid halo reaches in r, at v = 1/2.
             return (lambda X: 0.0), [r ** 0.75 for r in self.reach(surface)]
+        if key == "rotating_neutron_star_exterior/weyl/equator":
+            # rho = k sqrt(x^2 - 1) of the equatorial circles the embedding reaches in x, at k^2 = 1167/6800.
+            return (lambda X: 0.0), [math.sqrt(1167 / 6800 * (x * x - 1)) for x in self.reach(surface)]
         if key == "randall_sundrum/poincare/tz":
             # One side, from the wall at z = 1/k to z = e^{ky}/k of the farthest circle.
             return (lambda X: 0.0), [1.0, math.exp(self.reach(surface)[1])]
