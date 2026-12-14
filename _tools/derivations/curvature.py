@@ -19388,6 +19388,8 @@ _sound_horizons_drawings.register_curvature(sys.modules[__name__])
 
 import flat_rotation_curve_drawings as _flat_rotation_curve_drawings
 _flat_rotation_curve_drawings.register_curvature(sys.modules[__name__])
+import rotating_neutron_star_exterior_drawings as _rotating_neutron_star_exterior_drawings
+_rotating_neutron_star_exterior_drawings.register_curvature(sys.modules[__name__])
 
 import self_tuning_walls_drawings as _self_tuning_walls_drawings
 _self_tuning_walls_drawings.register_curvature(sys.modules[__name__])
