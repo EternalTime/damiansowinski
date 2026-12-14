@@ -961,6 +961,46 @@
   "killing": [],
   "sphere": null
  },
+ "alvi_binary/corotating": {
+  "stamp": "22bf27d7c2b47d78",
+  "relations": {},
+  "orders": [
+   {
+    "m": 2
+   },
+   2,
+   "t"
+  ],
+  "dimension": 4,
+  "ricci_flat": false,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [
+   {
+    "coord": "t",
+    "timelike": true,
+    "hypersurface_orthogonal": false,
+    "translation": true
+   }
+  ],
+  "sphere": null
+ },
+ "alvi_binary/inner": {
+  "stamp": "724ccec78e6f2aaa",
+  "relations": {},
+  "orders": [
+   {
+    "m_2": 1
+   },
+   1
+  ],
+  "dimension": 4,
+  "ricci_flat": false,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [],
+  "sphere": null
+ },
  "anti_de_sitter/poincare": {
   "stamp": "9f76b8f4a8602d38",
   "relations": {},

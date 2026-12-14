@@ -210,7 +210,10 @@ DEFAULT_BUDGET_SECONDS = 120
 # toroidal chart of Bach and Weyl's ring writes psi with the radical sqrt(cosh(zeta) - cos(sigma))
 # and e^(zeta/2) beside both elliptic integrals, and its Kretschmann scalar took 100 to 130 seconds
 # on 2 October 2026, as the machine was loaded.
-SYSTEM_BUDGET_SECONDS = {("bach_weyl_ring", "toroidal"): 480}
+SYSTEM_BUDGET_SECONDS = {("bach_weyl_ring", "toroidal"): 480,
+                         # Alvi's near zone: its Riemann and Weyl tensors in r_1 and r_2 are compared
+                         # by the zero test of SQUARED, a step past the default for each field.
+                         ("alvi_binary", "corotating"): 900}
 
 LENGTH = sp.Symbol("L", positive=True)
 TIME = sp.Symbol("T", positive=True)
@@ -2626,6 +2629,14 @@ DIMENSIONS = {
     ("mclenaghan_tariq_tupper", "original"): {"u": "L", "r": "L", "y": "L", "z": "L", "a": "L"},
     ("mclenaghan_tariq_tupper", "exponential"): {"t": "T", "r": "L", "y": "L", "z": "L", "a": "L"},
     ("mclenaghan_tariq_tupper", "upper_half_plane"): {"t": "T", "x": "L", "y": "L", "\\phi": "1", "a": "L"},
+    # Alvi's binary: each mass is the length GM/c^2 and the separation b a length; the rate Omega at
+    # which the tide turns and the angular velocity omega of the orbit are inverse times, and the
+    # reduced mass mu and the distances r_1 and r_2 from the holes are lengths; the phase chi of the
+    # tide and the fraction X_1 of the mass in hole 1 are pure numbers.
+    ("alvi_binary", "inner"): {"T": "T", "R": "L", "\\theta": "1", "\\phi": "1", "m_1": "L", "m_2": "L", "b": "L",
+                               "m": "L", "\\Omega": "1/T", "\\chi": "1"},
+    ("alvi_binary", "corotating"): {"t": "T", "x": "L", "y": "L", "z": "L", "m_1": "L", "m_2": "L", "b": "L",
+                                    "m": "L", "X_1": "1", "\\mu": "L", "\\omega": "1/T", "r_1": "L", "r_2": "L"},
 }
 
 # What a field carries when every coordinate is a length; the indices supply the rest.
@@ -2809,6 +2820,12 @@ ORDERS = {
     ("bardeen_perturbations", "longitudinal"): ({"Phi": 1, "Psi": 1}, 1, None),
     ("bardeen_perturbations", "longitudinal_curved"): ({"Phi": 1, "Psi": 1}, 1, None),
     ("bardeen_perturbations", "synchronous"): ({"psi": 1, "E": 1}, 1, None),
+    # Alvi's binary. The inner zone of hole 1 is kept through first order in the companion's mass,
+    # which sets the strength m_2/b^3 of the tide; the near zone counts v/c as first order, each
+    # mass over a distance as second, with g_tt known through the fourth, g_ti the third and g_ij
+    # the second, and has no slow time, since its metric does not depend on t.
+    ("alvi_binary", "inner"): ({"m_2": 1}, 1),
+    ("alvi_binary", "corotating"): ({"m": 2}, 2, "t"),
 }
 
 # The defined names a system holds as functions of the coordinates while its tensors are built.
@@ -2933,6 +2950,9 @@ HELD = {
     ("linet_tian", "cylindrical"): ("P",),
     ("linet_tian", "gleiser"): ("Y",),
     ("linet_tian", "sarioglu_tekin"): ("h",),
+    # Alvi's near zone: the distances r_1 and r_2 from the two holes, roots of the coordinates,
+    # whose slopes are (x - x_A)/r_A, y/r_A and z/r_A, so every value is rational in them.
+    ("alvi_binary", "corotating"): ("r_1", "r_2"),
 }
 
 # The first derivatives of held names along the coordinates they vary with, written in the names
@@ -3110,7 +3130,17 @@ RATES = {
     **{("linet_tian", chart): {"P": {"\\rho": "1 + \\dfrac{3\\Lambda P^2}{4}"}} for chart in ("toroidal", "cylindrical")},
     ("linet_tian", "sarioglu_tekin"): {"h": {"r": "\\dfrac{3\\left(1 - h\\right)}{r}"}},
     ("linet_tian", "gleiser"): {"Y": {"y": "\\left(1 + \\Lambda Y\\right)^2"}},
+    # Alvi's near zone: hole 1 at x = m_2 b/m and hole 2 at x = -m_1 b/m on the x axis.
+    ("alvi_binary", "corotating"): {
+        "r_1": {"x": "\\dfrac{x - m_2\\,b/m}{r_1}", "y": "\\dfrac{y}{r_1}", "z": "\\dfrac{z}{r_1}"},
+        "r_2": {"x": "\\dfrac{x + m_1\\,b/m}{r_2}", "y": "\\dfrac{y}{r_2}", "z": "\\dfrac{z}{r_2}"},
+    },
 }
+
+# Systems whose held names with rates are square roots of their definitions' radicands, whose values
+# are tested for zero with each power of a root above the first written by its square; see
+# Reader.vanishes_by_squares.
+SQUARED = {("alvi_binary", "corotating")}
 
 
 # The non-rotating conformal Schwarzschild family, in geometrized length coordinates.
@@ -4102,7 +4132,7 @@ class Reader:
     """
 
     def __init__(self, coords, parameters, time_coords=frozenset(), relations=None, kept=None, held=(),
-                 rates=None, pulse=False):
+                 rates=None, pulse=False, squares=False):
         self.coords = list(coords)
         # A system in IMPULSES reads its delta as a smooth pulse, which surface() takes to its limit.
         self.pulse = pulse
@@ -4214,6 +4244,16 @@ class Reader:
                 if norm(written) != 0:
                     raise LatexError(f"the declared derivative of {plain!r} along {name!r} is not its definition's")
                 self.rates[function][self.symbol[name]] = rate
+        # A system in SQUARED holds names that are square roots of their definitions' radicands, as
+        # Alvi's distances r_1 and r_2 are: a value is zero when its numerator, with every power of
+        # such a name above the first written by its square, is zero, which the rates alone cannot see.
+        self.squares = {}
+        if squares:
+            for function in self.rates:
+                root = self.held[function].subs(self.held).doit()
+                if not (root.is_Pow and root.exp == sp.Rational(1, 2)):
+                    raise LatexError(f"{function} is in SQUARED and its definition is no square root")
+                self.squares[function] = root.base
         self.relations = {}
         for name, value in (relations or {}).items():
             if name not in self.parameters:
@@ -4258,7 +4298,10 @@ class Reader:
         the order the system keeps."""
         expression = expression.subs(self.relations)
         if self.rates:
-            return norm(self.by_rates(expression))
+            # A system kept to an order whose held names have rates, as Alvi's near zone is, is cut too.
+            written = norm(self.by_rates(expression))
+            written = self.truncated(written) if self.order else written
+            return sp.Integer(0) if self.squares and self.vanishes_by_squares(written) else written
         expression = expression.subs(self.held).doit() if self.held else expression
         expression = on_the_shock(expression) if self.pulse else expression
         return self.truncated(expression) if self.order else expression
@@ -4275,6 +4318,22 @@ class Reader:
         for atom in expression.atoms(sp.Derivative) | (expression.atoms(sp.core.function.AppliedUndef) & held):
             out[atom] = norm(atom.subs(self.held).doit())
         return expression.xreplace(out)
+
+    def vanishes_by_squares(self, expression):
+        """Whether the expression is zero once every power of a held root above the first is
+        written by its square: its numerator, a polynomial in the roots, is reduced to one of the
+        first degree in each, a normal form, since the radicands are no squares."""
+        numerator = sp.expand(sp.fraction(sp.together(sp.sympify(expression)))[0])
+        if numerator == 0:
+            return True
+        names = list(self.squares)
+        reduced = sp.Integer(0)
+        for powers, coefficient in sp.Poly(numerator, *names).terms():
+            term = coefficient
+            for name, k in zip(names, powers):
+                term *= name ** (k % 2) * self.squares[name] ** (k // 2)
+            reduced += term
+        return norm(sp.expand(reduced)) == 0
 
     def by_rates(self, expression):
         """The expression with every derivative of a held name written by the declared first
@@ -5063,8 +5122,13 @@ class PostNewtonian:
 
 def geometry_of(g, symbols, seconds, reader):
     """The Geometry of a system as its Reader keeps it: whole, to an order, or post-Newtonian."""
-    geometry = Geometry(g, symbols, seconds, reader if reader.order else None,
-                        (lambda e: norm(reader.by_rates(e))) if reader.rates else None)
+    if reader.rates and reader.order:
+        # Held names with rates in a system kept to an order: each product is written by the
+        # rates and cut, so no tensor carries a derivative of a name or a term past the order.
+        settle = lambda e: reader.truncated(norm(reader.by_rates(e)))
+    else:
+        settle = (lambda e: norm(reader.by_rates(e))) if reader.rates else None
+    geometry = Geometry(g, symbols, seconds, reader if reader.order else None, settle)
     return PostNewtonian(geometry, reader) if reader.slow else geometry
 
 
@@ -5280,7 +5344,7 @@ def check_system(report, metric_id, entry, seconds, dimensions_only=False):
     try:
         reader = Reader(coords, parameters, declaration, relations, ORDERS.get((metric_id, entry["id"])),
                         HELD.get((metric_id, entry["id"]), ()), RATES.get((metric_id, entry["id"])),
-                        (metric_id, entry["id"]) in IMPULSES)
+                        (metric_id, entry["id"]) in IMPULSES, (metric_id, entry["id"]) in SQUARED)
     except LatexError as error:
         report.skip(where, f"parameters unreadable: {error}")
         return
