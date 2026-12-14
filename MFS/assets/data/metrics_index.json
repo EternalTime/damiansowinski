@@ -76,6 +76,33 @@
     "curvature": "9581800601ad3c97"
   },
   {
+    "id": "alvi_binary",
+    "name": "Alvi's Binary",
+    "tags": [
+      "approximate solution",
+      "post-Newtonian",
+      "black hole",
+      "multiple black holes",
+      "apparent horizon",
+      "gravitational wave",
+      "numerical relativity",
+      "initial data",
+      "black hole collision",
+      "stationary",
+      "harmonic coordinates",
+      "isotropic coordinates",
+      "gravitomagnetism",
+      "asymptotically flat",
+      "Lorentzian",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "a47aa25c8521c673",
+    "diagrams": "03b4d37242fc72f6",
+    "embedding": "83473dca237838ea",
+    "curvature": "998f9db482c35a84"
+  },
+  {
     "id": "anti_de_sitter",
     "name": "Anti-de Sitter",
     "tags": [
@@ -1213,7 +1240,7 @@
       "numerical relativity",
       "Einstein equations"
     ],
-    "version": "c61ea7c33c730df8",
+    "version": "f564bf7d78cc788e",
     "embedding": "e7aaa8a310bc863a",
     "curvature": "45d1178e85583f8b"
   },
@@ -2328,7 +2355,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "f1360c74b972ab31",
+    "version": "498ca42980acc086",
     "diagrams": "3293440e9059a970",
     "conformal": "49c40202992137c1",
     "embedding": "abd0088bc14b36b5",
@@ -2580,7 +2607,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "f0e0661aa22468cf",
+    "version": "2f799fe47990d9b6",
     "diagrams": "7c0ed7cc7e087f7f",
     "embedding": "fff7a814e65cff6e",
     "curvature": "cbad1f48551b27a9"
@@ -5267,7 +5294,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "7dd4fc671f3c2053",
+    "version": "b78a5ebae01a7d8d",
     "diagrams": "c6edded6cce52897",
     "conformal": "334186f800f59252",
     "embedding": "b9bf3c95064c40a7",
@@ -5693,7 +5720,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "4fa7c3baae8dc971",
+    "version": "8911c49e2229b94a",
     "embedding": "0c96027fa617beeb",
     "curvature": "680446e324dac4e2"
   },
@@ -7294,7 +7321,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "ac94e7c9776528d3",
+    "version": "2598deeeed1e1d6c",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",

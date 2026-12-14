@@ -249,6 +249,17 @@ A warp bubble metric that contracts space ahead of a ship and expands it behind,
 - full data: https://damiansowinski.com/MFS/assets/data/metrics/alcubierre.json
 - chart Cartesian: coordinates $(t, x, y, z)$, $$ds^2 = -c^2dt^2 + \left(dx - v_s f\,c\,dt\right)^2 + dy^2 + dz^2$$
 
+### Alvi's Binary Black Hole Metric
+
+Two black holes that do not spin, far apart on a circular orbit, in an approximate solution of Einstein's equations that Kashif Alvi built in 2000. A post-Newtonian field between the holes is joined to a Schwarzschild hole distorted by the companion's tide around each, in coordinates that turn with the binary.
+
+- id: `alvi_binary`
+- tags: approximate solution, post-Newtonian, black hole, multiple black holes, apparent horizon, gravitational wave, numerical relativity, initial data, black hole collision, stationary, harmonic coordinates, isotropic coordinates, gravitomagnetism, asymptotically flat, Lorentzian, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/alvi_binary.json
+- chart Inner zone of hole 1 (isotropic): coordinates $(T, R, \theta, \phi)$, $$ds^2 = -\left(\dfrac{1 - \dfrac{m_1}{2R}}{1 + \dfrac{m_1}{2R}}\right)^2c^2dT^2 + \left(1 + \dfrac{m_1}{2R}\right)^4\left(dR^2 + R^2d\theta^2 + R^2\sin^2\theta\,d\phi^2\right) - \dfrac{4m_2}{b^3}\sqrt{\dfrac{m}{b}}\left(1 - \dfrac{m_1}{2R}\right)^2\left(1 + \dfrac{m_1}{2R}\right)^4R^3c\,dT\left(\cos\theta\sin\chi\,d\theta + \sin\theta\cos\left(2\theta\right)\cos\chi\,d\phi\right) + \dfrac{m_2\,R^2}{b^3}\left(3\sin^2\theta\cos^2\chi - 1\right)\left(\left(1 - \dfrac{m_1}{2R}\right)^4c^2dT^2 + \left(1 - \dfrac{m_1}{2R}\right)^2\left(1 + \dfrac{m_1}{2R}\right)^6dR^2 + \left(1 + \dfrac{m_1}{2R}\right)^4\left(\left(1 + \dfrac{m_1}{2R}\right)^4 - \dfrac{2m_1^2}{R^2}\right)R^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+- chart Near zone (corotating): coordinates $(t, x, y, z)$, $$ds^2 = -\left(1 - \dfrac{2m_1}{r_1} - \dfrac{2m_2}{r_2} + 2\left(\dfrac{m_1}{r_1} + \dfrac{m_2}{r_2}\right)^2 - \dfrac{3\mu}{b}\left(\dfrac{m_2}{r_1} + \dfrac{m_1}{r_2}\right) + \dfrac{\mu\,y^2}{b}\left(\dfrac{m_2}{r_1^3} + \dfrac{m_1}{r_2^3}\right) + \dfrac{2\mu\,m}{b}\left(\dfrac{1}{r_1} + \dfrac{1}{r_2}\right) + \dfrac{7\mu\,m\,x}{b^2}\left(\dfrac{1}{r_1} - \dfrac{1}{r_2}\right) - \dfrac{\omega^2}{c^2}\left(1 + \dfrac{2m_1}{r_1} + \dfrac{2m_2}{r_2}\right)\left(x^2 + y^2\right)\right)c^2dt^2 + 2\omega\left(1 + \dfrac{2m_1}{r_1} + \dfrac{2m_2}{r_2}\right)\left(x\,dy - y\,dx\right)dt - 8\mu\sqrt{\dfrac{m}{b}}\left(\dfrac{1}{r_1} - \dfrac{1}{r_2}\right)c\,dt\,dy + \left(1 + \dfrac{2m_1}{r_1} + \dfrac{2m_2}{r_2}\right)\left(dx^2 + dy^2 + dz^2\right)$$
+
 ### Anti-de Sitter
 
 The maximally symmetric vacuum solution with constant negative curvature, arising from a negative cosmological constant. Its conformal boundary underpins the AdS/CFT correspondence in theoretical physics.

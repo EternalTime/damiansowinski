@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 293,
+  "count": 294,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -1400,6 +1400,311 @@
           ],
           "ricci_scalar": "R = 2 v_s\\,\\partial_t\\partial_x f + 2 v_s'\\,\\partial_x f + 2 v_s^2\\,\\left(\\partial_x f\\right)^2 + \\dfrac{1}{2}v_s^2\\,\\left(\\partial_y f\\right)^2 + \\dfrac{1}{2}v_s^2\\,\\left(\\partial_z f\\right)^2 + 2 v_s^2\\,f\\,\\partial_x^2 f",
           "kretschmann": "K = 4\\left(v_s\\,\\partial_t\\partial_x f + v_s'\\,\\partial_x f + v_s^2\\left(\\partial_x f\\right)^2 + v_s^2 f\\,\\partial_x^2 f\\right)^2 + 2\\left(v_s\\,\\partial_t\\partial_y f + v_s'\\,\\partial_y f + v_s^2 f\\,\\partial_x\\partial_y f + 2v_s^2\\,\\partial_x f\\,\\partial_y f\\right)^2 + 2\\left(v_s\\,\\partial_t\\partial_z f + v_s'\\,\\partial_z f + v_s^2 f\\,\\partial_x\\partial_z f + 2v_s^2\\,\\partial_x f\\,\\partial_z f\\right)^2 - 2v_s^2\\left(\\left(\\partial_y f\\right)^2 + \\left(\\partial_z f\\right)^2\\right)\\left(v_s\\,\\partial_t\\partial_x f + v_s'\\,\\partial_x f + v_s^2\\left(\\partial_x f\\right)^2 + v_s^2 f\\,\\partial_x^2 f\\right) + \\dfrac{11}{4}v_s^4\\left(\\left(\\partial_y f\\right)^2 + \\left(\\partial_z f\\right)^2\\right)^2 - 2v_s^2\\left(\\left(\\partial_x\\partial_y f\\right)^2 + \\left(\\partial_x\\partial_z f\\right)^2 + \\left(\\partial_y^2 f\\right)^2 + \\left(\\partial_z^2 f\\right)^2 + 2\\left(\\partial_y\\partial_z f\\right)^2\\right)"
+        }
+      ]
+    },
+    {
+      "id": "alvi_binary",
+      "name": "Alvi's Binary Black Hole Metric",
+      "short_name": "Alvi's Binary",
+      "description": "Two black holes that do not spin, far apart on a circular orbit, in an approximate solution of Einstein's equations that Kashif Alvi built in 2000. A post-Newtonian field between the holes is joined to a Schwarzschild hole distorted by the companion's tide around each, in coordinates that turn with the binary.",
+      "tags": [
+        "approximate solution",
+        "post-Newtonian",
+        "black hole",
+        "multiple black holes",
+        "apparent horizon",
+        "gravitational wave",
+        "numerical relativity",
+        "initial data",
+        "black hole collision",
+        "stationary",
+        "harmonic coordinates",
+        "isotropic coordinates",
+        "gravitomagnetism",
+        "asymptotically flat",
+        "Lorentzian",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "We keep factors of $c$ explicit and write the mass $M_1$ of hole 1 and the mass $M_2$ of hole 2 as the lengths $m_1 = GM_1/c^2$ and $m_2 = GM_2/c^2$, with $m = m_1 + m_2$ the total mass, $\\mu = m_1m_2/m$ the reduced mass, $b$ the separation of the holes, and $\\omega = c\\sqrt{m/b^3}$ the angular velocity of the orbit. The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "eih_many_bodies",
+          "kind": "piece",
+          "text": "The field between the holes. Written for two bodies on a circular orbit, in coordinates that turn with the orbit, it is the near zone here [alvi2000]."
+        },
+        {
+          "id": "schwarzschild",
+          "kind": "piece",
+          "text": "Each hole of the pair. Inside its inner zone the metric is Schwarzschild's in isotropic coordinates plus the companion's tide [alvi2000]."
+        },
+        {
+          "id": "distorted_schwarzschild",
+          "kind": "family",
+          "text": "Another Schwarzschild hole in a tidal field, there static and exact. Here the tide turns with the companion, has a magnetic part, and enters to first order in its strength [alvi2000]."
+        },
+        {
+          "id": "misner_brill_lindquist",
+          "kind": "family",
+          "text": "Two black holes at one moment, exact initial data with nothing moving. Here the holes orbit, in an approximate metric of the whole spacetime [alvi2000]."
+        },
+        {
+          "id": "bowen_york",
+          "kind": "family",
+          "text": "Initial data for moving black holes, solved on one slice. Alvi proposed taking initial data for two orbiting holes from an approximate metric of the whole spacetime [alvi2000]."
+        },
+        {
+          "id": "majumdar_papapetrou",
+          "kind": "family",
+          "text": "Black holes in equilibrium, each with a charge equal to its mass, in an exact solution. Here two holes without charge orbit, in an approximate one [alvi2000]."
+        }
+      ],
+      "references": [
+        "alvi2000",
+        "taylorpoisson2008",
+        "alvi2001",
+        "alvi2003",
+        "poisson2005",
+        "yunes2006matched",
+        "yunes2006improved",
+        "johnsonmcdaniel2009",
+        "pretorius2005",
+        "campanelli2006",
+        "baker2006",
+        "gallouin2012",
+        "mundim2014",
+        "ireland2016",
+        "combi2021",
+        "tarrant2022",
+        "combi2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/alvi_binary.json",
+      "charts": [
+        {
+          "id": "inner",
+          "name": "Inner zone of hole 1 (isotropic)",
+          "coordinates": [
+            "T",
+            "R",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "T \\in (-\\infty, \\infty)",
+            "R \\in (m_1/2, \\sqrt{m_1b})",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "R = m_1/2 \\;\\text{(the horizon of hole 1)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "m_1",
+              "description": "Mass of hole 1 as a length; hole 2's inner zone is this chart with $m_1$ and $m_2$ exchanged and $\\phi$ turned by $\\pi$"
+            },
+            {
+              "symbol": "m_2",
+              "description": "Mass of hole 2 as a length; its tide on hole 1 has the strength $m_2/b^3$"
+            },
+            {
+              "symbol": "b",
+              "description": "Separation of the holes, a length, with $b \\gg m$"
+            },
+            {
+              "symbol": "m",
+              "description": "Total mass as a length, $m = m_1 + m_2$, so that $\\sqrt{m/b}$ is the speed of one hole relative to the other over $c$"
+            },
+            {
+              "symbol": "\\Omega",
+              "description": "Rate at which the tide turns about hole 1, $\\Omega = \\omega(1 - \\mu/b)$, measured in a local inertial frame at rest with the hole"
+            },
+            {
+              "symbol": "\\chi = \\phi - \\Omega T",
+              "description": "Phase of the tide, the angle about hole 1 measured from the line through the two holes, which turns at the rate $\\Omega$"
+            }
+          ],
+          "convention": "We use Alvi's isotropic coordinates $(T, R, \\theta, \\phi)$ about hole 1, with $T$ having dimensions of time, and take components in the chart $x^0 = cT$. Every tensor is kept through first order in $m_2$, with $m$ and $\\Omega$ held fixed, and the metric solves Einstein's vacuum equations to that order for a tide at rest, $\\Omega = 0$, and for the turning tide once the time derivatives of the tide, which bring in factors of $m_1\\Omega/c$, are left out.",
+          "line_element": "ds^2 = -\\left(\\dfrac{1 - \\dfrac{m_1}{2R}}{1 + \\dfrac{m_1}{2R}}\\right)^2c^2dT^2 + \\left(1 + \\dfrac{m_1}{2R}\\right)^4\\left(dR^2 + R^2d\\theta^2 + R^2\\sin^2\\theta\\,d\\phi^2\\right) - \\dfrac{4m_2}{b^3}\\sqrt{\\dfrac{m}{b}}\\left(1 - \\dfrac{m_1}{2R}\\right)^2\\left(1 + \\dfrac{m_1}{2R}\\right)^4R^3c\\,dT\\left(\\cos\\theta\\sin\\chi\\,d\\theta + \\sin\\theta\\cos\\left(2\\theta\\right)\\cos\\chi\\,d\\phi\\right) + \\dfrac{m_2\\,R^2}{b^3}\\left(3\\sin^2\\theta\\cos^2\\chi - 1\\right)\\left(\\left(1 - \\dfrac{m_1}{2R}\\right)^4c^2dT^2 + \\left(1 - \\dfrac{m_1}{2R}\\right)^2\\left(1 + \\dfrac{m_1}{2R}\\right)^6dR^2 + \\left(1 + \\dfrac{m_1}{2R}\\right)^4\\left(\\left(1 + \\dfrac{m_1}{2R}\\right)^4 - \\dfrac{2m_1^2}{R^2}\\right)R^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "T",
+                "T"
+              ],
+              "value": "-\\dfrac{\\left(2R - m_1\\right)^2\\left(16b^3\\,R^2 + 48m_2\\,R^4\\sin^2\\chi\\sin^2\\theta - 48m_2\\,R^4\\sin^2\\theta + 16m_2\\,R^4 - 24m_2\\,R^2\\,m_1^2\\sin^2\\chi\\sin^2\\theta + 24m_2\\,R^2\\,m_1^2\\sin^2\\theta - 8m_2\\,R^2\\,m_1^2 + 3m_2\\,m_1^4\\sin^2\\chi\\sin^2\\theta - 3m_2\\,m_1^4\\sin^2\\theta + m_2\\,m_1^4\\right)}{16b^3\\,R^2\\left(2R + m_1\\right)^2}"
+            },
+            {
+              "indices": [
+                "T",
+                "\\theta"
+              ],
+              "value": "-\\dfrac{m_2\\,\\sqrt{m}\\left(2R + m_1\\right)^4\\left(2R - m_1\\right)^2\\sin\\chi\\cos\\theta}{32b^{7/2}\\,R^3}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "T"
+              ],
+              "value": "-\\dfrac{m_2\\,\\sqrt{m}\\left(2R + m_1\\right)^4\\left(2R - m_1\\right)^2\\sin\\chi\\cos\\theta}{32b^{7/2}\\,R^3}"
+            },
+            {
+              "indices": [
+                "T",
+                "\\phi"
+              ],
+              "value": "\\dfrac{m_2\\,\\sqrt{m}\\left(2R + m_1\\right)^4\\left(2R - m_1\\right)^2\\left(2\\sin^2\\theta - 1\\right)\\cos\\chi\\sin\\theta}{32b^{7/2}\\,R^3}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "T"
+              ],
+              "value": "\\dfrac{m_2\\,\\sqrt{m}\\left(2R + m_1\\right)^4\\left(2R - m_1\\right)^2\\left(2\\sin^2\\theta - 1\\right)\\cos\\chi\\sin\\theta}{32b^{7/2}\\,R^3}"
+            },
+            {
+              "indices": [
+                "R",
+                "R"
+              ],
+              "value": "\\dfrac{\\left(2R + m_1\\right)^4\\left(16b^3\\,R^2 - 48m_2\\,R^4\\sin^2\\chi\\sin^2\\theta + 48m_2\\,R^4\\sin^2\\theta - 16m_2\\,R^4 + 24m_2\\,R^2\\,m_1^2\\sin^2\\chi\\sin^2\\theta - 24m_2\\,R^2\\,m_1^2\\sin^2\\theta + 8m_2\\,R^2\\,m_1^2 - 3m_2\\,m_1^4\\sin^2\\chi\\sin^2\\theta + 3m_2\\,m_1^4\\sin^2\\theta - m_2\\,m_1^4\\right)}{256b^3\\,R^6}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\left(2R + m_1\\right)^4\\left(16b^3\\,R^2 - 48m_2\\,R^4\\sin^2\\chi\\sin^2\\theta + 48m_2\\,R^4\\sin^2\\theta - 16m_2\\,R^4 - 96m_2\\,R^3\\,m_1\\sin^2\\chi\\sin^2\\theta + 96m_2\\,R^3\\,m_1\\sin^2\\theta - 32m_2\\,R^3\\,m_1 + 24m_2\\,R^2\\,m_1^2\\sin^2\\chi\\sin^2\\theta - 24m_2\\,R^2\\,m_1^2\\sin^2\\theta + 8m_2\\,R^2\\,m_1^2 - 24m_2\\,R\\,m_1^3\\sin^2\\chi\\sin^2\\theta + 24m_2\\,R\\,m_1^3\\sin^2\\theta - 8m_2\\,R\\,m_1^3 - 3m_2\\,m_1^4\\sin^2\\chi\\sin^2\\theta + 3m_2\\,m_1^4\\sin^2\\theta - m_2\\,m_1^4\\right)}{256b^3\\,R^4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\left(2R + m_1\\right)^4\\left(16b^3\\,R^2 - 48m_2\\,R^4\\sin^2\\chi\\sin^2\\theta + 48m_2\\,R^4\\sin^2\\theta - 16m_2\\,R^4 - 96m_2\\,R^3\\,m_1\\sin^2\\chi\\sin^2\\theta + 96m_2\\,R^3\\,m_1\\sin^2\\theta - 32m_2\\,R^3\\,m_1 + 24m_2\\,R^2\\,m_1^2\\sin^2\\chi\\sin^2\\theta - 24m_2\\,R^2\\,m_1^2\\sin^2\\theta + 8m_2\\,R^2\\,m_1^2 - 24m_2\\,R\\,m_1^3\\sin^2\\chi\\sin^2\\theta + 24m_2\\,R\\,m_1^3\\sin^2\\theta - 8m_2\\,R\\,m_1^3 - 3m_2\\,m_1^4\\sin^2\\chi\\sin^2\\theta + 3m_2\\,m_1^4\\sin^2\\theta - m_2\\,m_1^4\\right)\\sin^2\\theta}{256b^3\\,R^4}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{3m_2\\,\\Omega^2\\left(2R + m_1\\right)^2\\left(2\\sin^2\\chi - 1\\right)\\left(48R^4 + 64R^3\\,m_1 - 24R^2\\,m_1^2 + 16R\\,m_1^3 + 3m_1^4\\right)\\sin^2\\theta}{8b^3\\,R^2\\,c^2\\left(2R - m_1\\right)^2}",
+          "kretschmann": "K = \\dfrac{1536R^2\\,m_1\\left(512b^3\\,R^6\\,m_1\\,c^2 - 512b^3\\,R^5\\,m_1^2\\,c^2 + 128b^3\\,R^4\\,m_1^3\\,c^2 - 2048m_2\\,R^{10}\\,m_1\\,\\Omega^2\\sin^2\\chi\\sin^2\\theta + 1024m_2\\,R^{10}\\,m_1\\,\\Omega^2\\sin^2\\theta - 8192m_2\\,R^9\\,m_1^2\\,\\Omega^2\\sin^2\\chi\\sin^2\\theta + 4096m_2\\,R^9\\,m_1^2\\,\\Omega^2\\sin^2\\theta - 1536m_2\\,R^9\\,c^2\\sin^2\\chi\\sin^2\\theta + 1536m_2\\,R^9\\,c^2\\sin^2\\theta - 512m_2\\,R^9\\,c^2 - 14848m_2\\,R^8\\,m_1^3\\,\\Omega^2\\sin^2\\chi\\sin^2\\theta + 7424m_2\\,R^8\\,m_1^3\\,\\Omega^2\\sin^2\\theta - 3072m_2\\,R^8\\,m_1\\,c^2\\sin^2\\chi\\sin^2\\theta + 3072m_2\\,R^8\\,m_1\\,c^2\\sin^2\\theta - 1024m_2\\,R^8\\,m_1\\,c^2 - 16384m_2\\,R^7\\,m_1^4\\,\\Omega^2\\sin^2\\chi\\sin^2\\theta + 8192m_2\\,R^7\\,m_1^4\\,\\Omega^2\\sin^2\\theta - 1536m_2\\,R^7\\,m_1^2\\,c^2\\sin^2\\chi\\sin^2\\theta + 1536m_2\\,R^7\\,m_1^2\\,c^2\\sin^2\\theta - 512m_2\\,R^7\\,m_1^2\\,c^2 - 12544m_2\\,R^6\\,m_1^5\\,\\Omega^2\\sin^2\\chi\\sin^2\\theta + 6272m_2\\,R^6\\,m_1^5\\,\\Omega^2\\sin^2\\theta + 768m_2\\,R^6\\,m_1^3\\,c^2\\sin^2\\chi\\sin^2\\theta - 768m_2\\,R^6\\,m_1^3\\,c^2\\sin^2\\theta + 256m_2\\,R^6\\,m_1^3\\,c^2 - 7168m_2\\,R^5\\,m_1^6\\,\\Omega^2\\sin^2\\chi\\sin^2\\theta + 3584m_2\\,R^5\\,m_1^6\\,\\Omega^2\\sin^2\\theta + 960m_2\\,R^5\\,m_1^4\\,c^2\\sin^2\\chi\\sin^2\\theta - 960m_2\\,R^5\\,m_1^4\\,c^2\\sin^2\\theta + 320m_2\\,R^5\\,m_1^4\\,c^2 - 3136m_2\\,R^4\\,m_1^7\\,\\Omega^2\\sin^2\\chi\\sin^2\\theta + 1568m_2\\,R^4\\,m_1^7\\,\\Omega^2\\sin^2\\theta + 192m_2\\,R^4\\,m_1^5\\,c^2\\sin^2\\chi\\sin^2\\theta - 192m_2\\,R^4\\,m_1^5\\,c^2\\sin^2\\theta + 64m_2\\,R^4\\,m_1^5\\,c^2 - 1024m_2\\,R^3\\,m_1^8\\,\\Omega^2\\sin^2\\chi\\sin^2\\theta + 512m_2\\,R^3\\,m_1^8\\,\\Omega^2\\sin^2\\theta - 96m_2\\,R^3\\,m_1^6\\,c^2\\sin^2\\chi\\sin^2\\theta + 96m_2\\,R^3\\,m_1^6\\,c^2\\sin^2\\theta - 32m_2\\,R^3\\,m_1^6\\,c^2 - 232m_2\\,R^2\\,m_1^9\\,\\Omega^2\\sin^2\\chi\\sin^2\\theta + 116m_2\\,R^2\\,m_1^9\\,\\Omega^2\\sin^2\\theta - 48m_2\\,R^2\\,m_1^7\\,c^2\\sin^2\\chi\\sin^2\\theta + 48m_2\\,R^2\\,m_1^7\\,c^2\\sin^2\\theta - 16m_2\\,R^2\\,m_1^7\\,c^2 - 32m_2\\,R\\,m_1^{10}\\Omega^2\\sin^2\\chi\\sin^2\\theta + 16m_2\\,R\\,m_1^{10}\\Omega^2\\sin^2\\theta - 6m_2\\,R\\,m_1^8\\,c^2\\sin^2\\chi\\sin^2\\theta + 6m_2\\,R\\,m_1^8\\,c^2\\sin^2\\theta - 2m_2\\,R\\,m_1^8\\,c^2 - 2m_2\\,m_1^{11}\\Omega^2\\sin^2\\chi\\sin^2\\theta + m_2\\,m_1^{11}\\Omega^2\\sin^2\\theta\\right)}{b^3\\,c^2\\left(2R + m_1\\right)^{12}\\left(2R - m_1\\right)^2}"
+        },
+        {
+          "id": "corotating",
+          "name": "Near zone (corotating)",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "r_1 > \\sqrt{m_1b},\\; r_2 > \\sqrt{m_2b} \\;\\text{(outside the inner zones)}",
+            "\\sqrt{x^2 + y^2 + z^2} < c/(2\\omega) \\;\\text{(inside the radiation zone)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "m",
+              "description": "Total mass as a length, $m = m_1 + m_2$"
+            },
+            {
+              "symbol": "b",
+              "description": "Separation of the holes, a length, with $b \\gg m$"
+            },
+            {
+              "symbol": "X_1",
+              "description": "Fraction of the total mass in hole 1, $X_1 = m_1/m$, between 0 and 1"
+            },
+            {
+              "symbol": "m_1 = X_1\\,m",
+              "description": "Mass of hole 1 as a length"
+            },
+            {
+              "symbol": "m_2 = \\left(1 - X_1\\right)m",
+              "description": "Mass of hole 2 as a length"
+            },
+            {
+              "symbol": "\\mu = \\dfrac{m_1\\,m_2}{m}",
+              "description": "Reduced mass as a length"
+            },
+            {
+              "symbol": "\\omega = c\\sqrt{\\dfrac{m}{b^3}}",
+              "description": "Angular velocity of the orbit, Kepler's for the two masses"
+            },
+            {
+              "symbol": "r_1 = \\sqrt{\\left(x - \\dfrac{m_2\\,b}{m}\\right)^2 + y^2 + z^2}",
+              "description": "Distance from hole 1, which lies on the $x$ axis at $x = m_2b/m$"
+            },
+            {
+              "symbol": "r_2 = \\sqrt{\\left(x + \\dfrac{m_1\\,b}{m}\\right)^2 + y^2 + z^2}",
+              "description": "Distance from hole 2, which lies on the $x$ axis at $x = -m_1b/m$"
+            }
+          ],
+          "convention": "We use Alvi's corotating coordinates $(t, x, y, z)$, which turn with the orbit about the $z$ axis, with $t$ having dimensions of time, and take components in the chart $x^0 = ct$. We count $v/c$ as first order, so $m_1/r_1$ and $m_2/r_2$ are of second order and $\\omega x/c$ of first, and the metric, $g_{tt}$ through the fourth order, $g_{ti}$ through the third, and $g_{ij}$ through the second, solves Einstein's vacuum equations between the holes to those orders. A component of the connection, the Riemann tensor, or the Ricci tensor is kept through the fourth order with two time indices or more, the third with one, and the second with none, the Einstein tensor, the Weyl tensor, and the Ricci scalar through the second, or the third with an odd number of time indices, and the Kretschmann scalar through the fourth.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2m_1}{r_1} - \\dfrac{2m_2}{r_2} + 2\\left(\\dfrac{m_1}{r_1} + \\dfrac{m_2}{r_2}\\right)^2 - \\dfrac{3\\mu}{b}\\left(\\dfrac{m_2}{r_1} + \\dfrac{m_1}{r_2}\\right) + \\dfrac{\\mu\\,y^2}{b}\\left(\\dfrac{m_2}{r_1^3} + \\dfrac{m_1}{r_2^3}\\right) + \\dfrac{2\\mu\\,m}{b}\\left(\\dfrac{1}{r_1} + \\dfrac{1}{r_2}\\right) + \\dfrac{7\\mu\\,m\\,x}{b^2}\\left(\\dfrac{1}{r_1} - \\dfrac{1}{r_2}\\right) - \\dfrac{\\omega^2}{c^2}\\left(1 + \\dfrac{2m_1}{r_1} + \\dfrac{2m_2}{r_2}\\right)\\left(x^2 + y^2\\right)\\right)c^2dt^2 + 2\\omega\\left(1 + \\dfrac{2m_1}{r_1} + \\dfrac{2m_2}{r_2}\\right)\\left(x\\,dy - y\\,dx\\right)dt - 8\\mu\\sqrt{\\dfrac{m}{b}}\\left(\\dfrac{1}{r_1} - \\dfrac{1}{r_2}\\right)c\\,dt\\,dy + \\left(1 + \\dfrac{2m_1}{r_1} + \\dfrac{2m_2}{r_2}\\right)\\left(dx^2 + dy^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "\\dfrac{x^2\\,m}{b^3} + \\dfrac{y^2\\,m}{b^3} - 1 + \\dfrac{2x^2\\,m^2\\left(1 - X_1\\right)}{r_2\\,b^3} + \\dfrac{7x\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_2\\,b^2} + \\dfrac{2y^2\\,m^2\\left(1 - X_1\\right)}{r_2\\,b^3} - \\dfrac{X_1\\,m^2\\left(1 - X_1\\right)\\left(2 - 3X_1\\right)}{r_2\\,b} + \\dfrac{2m\\left(1 - X_1\\right)}{r_2} - \\dfrac{2m^2\\left(1 - X_1\\right)^2}{r_2^2} - \\dfrac{y^2\\,X_1^2\\,m^2\\left(1 - X_1\\right)}{r_2^3\\,b} + \\dfrac{2x^2\\,X_1\\,m^2}{r_1\\,b^3} - \\dfrac{7x\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1\\,b^2} + \\dfrac{2y^2\\,X_1\\,m^2}{r_1\\,b^3} + \\dfrac{X_1\\,m^2\\left(1 - X_1\\right)\\left(1 - 3X_1\\right)}{r_1\\,b} + \\dfrac{2X_1\\,m}{r_1} - \\dfrac{4X_1\\,m^2\\left(1 - X_1\\right)}{r_1\\,r_2} - \\dfrac{2X_1^2\\,m^2}{r_1^2} - \\dfrac{y^2\\,X_1\\,m^2\\left(1 - X_1\\right)^2}{r_1^3\\,b}"
+            },
+            {
+              "indices": [
+                "t",
+                "x"
+              ],
+              "value": "-\\left(\\dfrac{y\\,\\omega}{c} + \\dfrac{2y\\,m\\,\\omega\\left(1 - X_1\\right)}{r_2\\,c} + \\dfrac{2y\\,X_1\\,m\\,\\omega}{r_1\\,c}\\right)"
+            },
+            {
+              "indices": [
+                "x",
+                "t"
+              ],
+              "value": "-\\left(\\dfrac{y\\,\\omega}{c} + \\dfrac{2y\\,m\\,\\omega\\left(1 - X_1\\right)}{r_2\\,c} + \\dfrac{2y\\,X_1\\,m\\,\\omega}{r_1\\,c}\\right)"
+            },
+            {
+              "indices": [
+                "t",
+                "y"
+              ],
+              "value": "\\dfrac{x\\,\\omega}{c} + \\dfrac{2x\\,m\\,\\omega\\left(1 - X_1\\right)}{r_2\\,c} + \\dfrac{4X_1\\,b\\,m\\,\\omega\\left(1 - X_1\\right)}{r_2\\,c} + \\dfrac{2x\\,X_1\\,m\\,\\omega}{r_1\\,c} - \\dfrac{4X_1\\,b\\,m\\,\\omega\\left(1 - X_1\\right)}{r_1\\,c}"
+            },
+            {
+              "indices": [
+                "y",
+                "t"
+              ],
+              "value": "\\dfrac{x\\,\\omega}{c} + \\dfrac{2x\\,m\\,\\omega\\left(1 - X_1\\right)}{r_2\\,c} + \\dfrac{4X_1\\,b\\,m\\,\\omega\\left(1 - X_1\\right)}{r_2\\,c} + \\dfrac{2x\\,X_1\\,m\\,\\omega}{r_1\\,c} - \\dfrac{4X_1\\,b\\,m\\,\\omega\\left(1 - X_1\\right)}{r_1\\,c}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "1 + \\dfrac{2m\\left(1 - X_1\\right)}{r_2} + \\dfrac{2X_1\\,m}{r_1}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "1 + \\dfrac{2m\\left(1 - X_1\\right)}{r_2} + \\dfrac{2X_1\\,m}{r_1}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "1 + \\dfrac{2m\\left(1 - X_1\\right)}{r_2} + \\dfrac{2X_1\\,m}{r_1}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{60m^2\\left(1 - X_1\\right)^2}{r_2^6} - \\dfrac{120x^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^8} - \\dfrac{240x\\,X_1\\,b\\,m^2\\left(1 - X_1\\right)^2}{r_2^8} - \\dfrac{120y^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^8} - \\dfrac{120z^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^8} - \\dfrac{120X_1^2\\,b^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^8} + \\dfrac{108x^4\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{432x^3\\,X_1\\,b\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{216x^2\\,y^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{216x^2\\,z^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{648x^2\\,X_1^2\\,b^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{432x\\,y^2\\,X_1\\,b\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{432x\\,z^2\\,X_1\\,b\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{432x\\,X_1^3\\,b^3\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{108y^4\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{216y^2\\,z^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{216y^2\\,X_1^2\\,b^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{108z^4\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{216z^2\\,X_1^2\\,b^2\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{108X_1^4\\,b^4\\,m^2\\left(1 - X_1\\right)^2}{r_2^{10}} + \\dfrac{120X_1\\,m^2\\left(1 - X_1\\right)}{r_1^3\\,r_2^3} - \\dfrac{120x^2\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^3\\,r_2^5} - \\dfrac{240x\\,X_1^2\\,b\\,m^2\\left(1 - X_1\\right)}{r_1^3\\,r_2^5} - \\dfrac{120y^2\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^3\\,r_2^5} - \\dfrac{120z^2\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^3\\,r_2^5} - \\dfrac{120X_1^3\\,b^2\\,m^2\\left(1 - X_1\\right)}{r_1^3\\,r_2^5} - \\dfrac{120x^2\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^5\\,r_2^3} + \\dfrac{240x\\,X_1\\,b\\,m^2\\left(1 - X_1\\right)^2}{r_1^5\\,r_2^3} - \\dfrac{120y^2\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^5\\,r_2^3} - \\dfrac{120z^2\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^5\\,r_2^3} - \\dfrac{120X_1\\,b^2\\,m^2\\left(1 - X_1\\right)^3}{r_1^5\\,r_2^3} + \\dfrac{216x^4\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^5\\,r_2^5} - \\dfrac{432x^3\\,X_1\\,b\\,m^2\\left(1 - X_1\\right)\\left(1 - 2X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{432x^2\\,y^2\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{432x^2\\,z^2\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{216x^2\\,X_1\\,b^2\\,m^2\\left(1 - X_1\\right)\\left(6X_1^2 + 1 - 6X_1\\right)}{r_1^5\\,r_2^5} - \\dfrac{432x\\,y^2\\,X_1\\,b\\,m^2\\left(1 - X_1\\right)\\left(1 - 2X_1\\right)}{r_1^5\\,r_2^5} - \\dfrac{432x\\,z^2\\,X_1\\,b\\,m^2\\left(1 - X_1\\right)\\left(1 - 2X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{432x\\,X_1^2\\,b^3\\,m^2\\left(1 - X_1\\right)^2\\left(1 - 2X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{216y^4\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{432y^2\\,z^2\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{72y^2\\,X_1\\,b^2\\,m^2\\left(1 - X_1\\right)\\left(6X_1^2 + 1 - 6X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{216z^4\\,X_1\\,m^2\\left(1 - X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{72z^2\\,X_1\\,b^2\\,m^2\\left(1 - X_1\\right)\\left(6X_1^2 + 1 - 6X_1\\right)}{r_1^5\\,r_2^5} + \\dfrac{216X_1^3\\,b^4\\,m^2\\left(1 - X_1\\right)^3}{r_1^5\\,r_2^5} + \\dfrac{60X_1^2\\,m^2}{r_1^6} - \\dfrac{120x^2\\,X_1^2\\,m^2}{r_1^8} + \\dfrac{240x\\,X_1^2\\,b\\,m^2\\left(1 - X_1\\right)}{r_1^8} - \\dfrac{120y^2\\,X_1^2\\,m^2}{r_1^8} - \\dfrac{120z^2\\,X_1^2\\,m^2}{r_1^8} - \\dfrac{120X_1^2\\,b^2\\,m^2\\left(1 - X_1\\right)^2}{r_1^8} + \\dfrac{108x^4\\,X_1^2\\,m^2}{r_1^{10}} - \\dfrac{432x^3\\,X_1^2\\,b\\,m^2\\left(1 - X_1\\right)}{r_1^{10}} + \\dfrac{216x^2\\,y^2\\,X_1^2\\,m^2}{r_1^{10}} + \\dfrac{216x^2\\,z^2\\,X_1^2\\,m^2}{r_1^{10}} + \\dfrac{648x^2\\,X_1^2\\,b^2\\,m^2\\left(1 - X_1\\right)^2}{r_1^{10}} - \\dfrac{432x\\,y^2\\,X_1^2\\,b\\,m^2\\left(1 - X_1\\right)}{r_1^{10}} - \\dfrac{432x\\,z^2\\,X_1^2\\,b\\,m^2\\left(1 - X_1\\right)}{r_1^{10}} - \\dfrac{432x\\,X_1^2\\,b^3\\,m^2\\left(1 - X_1\\right)^3}{r_1^{10}} + \\dfrac{108y^4\\,X_1^2\\,m^2}{r_1^{10}} + \\dfrac{216y^2\\,z^2\\,X_1^2\\,m^2}{r_1^{10}} + \\dfrac{216y^2\\,X_1^2\\,b^2\\,m^2\\left(1 - X_1\\right)^2}{r_1^{10}} + \\dfrac{108z^4\\,X_1^2\\,m^2}{r_1^{10}} + \\dfrac{216z^2\\,X_1^2\\,b^2\\,m^2\\left(1 - X_1\\right)^2}{r_1^{10}} + \\dfrac{108X_1^2\\,b^4\\,m^2\\left(1 - X_1\\right)^4}{r_1^{10}}"
         }
       ]
     },
@@ -14024,6 +14329,11 @@
           "id": "kerr",
           "kind": "family",
           "text": "A spinning hole carries an initial distortion whose evolution emits gravitational radiation as the hole approaches Kerr [gleiser1998by]."
+        },
+        {
+          "id": "alvi_binary",
+          "kind": "family",
+          "text": "Two black holes in orbit, in an approximate metric of the whole spacetime from which Kashif Alvi proposed taking initial data [alvi2000]."
         }
       ],
       "references": [
@@ -14040,7 +14350,8 @@
         "baker2006",
         "hannam2007",
         "hannam2009",
-        "immerman2009"
+        "immerman2009",
+        "alvi2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bowen_york.json",
@@ -26445,6 +26756,11 @@
           "id": "scalar_field_black_hole",
           "kind": "family",
           "text": "Schwarzschild's rod of Weyl's class with a growing dipole of a massless scalar field laid over it. Its horizon stays regular too, and its surroundings never flatten out [herdeiro2025]."
+        },
+        {
+          "id": "alvi_binary",
+          "kind": "family",
+          "text": "A hole whose tide comes from a companion black hole on a circular orbit. The tide turns with the companion and has a magnetic part, to first order in its strength [alvi2000]."
         }
       ],
       "references": [
@@ -26461,7 +26777,8 @@
         "binnington2009",
         "abdolrahimi2015",
         "bicak2000",
-        "herdeiro2025"
+        "herdeiro2025",
+        "alvi2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/distorted_schwarzschild.json",
@@ -29958,6 +30275,11 @@
           "id": "majumdar_papapetrou",
           "kind": "family",
           "text": "The other field of many bodies. There each body carries a charge equal to its mass, and all of them remain at rest; here nothing holds the bodies apart, so they orbit."
+        },
+        {
+          "id": "alvi_binary",
+          "kind": "composite",
+          "text": "Two of the bodies made black holes on a circular orbit, with this field between them and a tidally distorted hole around each [alvi2000]."
         }
       ],
       "references": [
@@ -61180,6 +61502,11 @@
           "id": "black_hole_bound_states",
           "kind": "generalisation",
           "text": "Extremal holes with charges of different kinds. Frederik Denef found in 2000 that their distances are fixed, and that their field has angular momentum though every hole is at rest [denef2000supergravity]."
+        },
+        {
+          "id": "alvi_binary",
+          "kind": "family",
+          "text": "Two black holes without charge that orbit each other, in an approximate solution that Kashif Alvi built [alvi2000]."
         }
       ],
       "references": [
@@ -61225,7 +61552,8 @@
         "myers1987compact",
         "schein1996",
         "ray2025",
-        "denef2000supergravity"
+        "denef2000supergravity",
+        "alvi2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/majumdar_papapetrou.json",
@@ -65539,6 +65867,11 @@
           "id": "charged_shell_wormhole",
           "kind": "family",
           "text": "A static wormhole whose outside potential is found by the same inversion images, two charged spheres joined through a Reissner-Nordström black hole [schein1996]."
+        },
+        {
+          "id": "alvi_binary",
+          "kind": "family",
+          "text": "Two black holes in orbit, in an approximate metric of the whole spacetime that Kashif Alvi built as a source of initial data [alvi2000]."
         }
       ],
       "references": [
@@ -65573,7 +65906,8 @@
         "friedman1993",
         "brill1959",
         "brill1996",
-        "schein1996"
+        "schein1996",
+        "alvi2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/misner_brill_lindquist.json",
@@ -83468,6 +83802,11 @@
           "id": "flat_rotation_curve",
           "kind": "composite",
           "text": "A halo whose circular orbits share one speed, ended at a radius with Schwarzschild's metric outside [nucamendi2001alternative]."
+        },
+        {
+          "id": "alvi_binary",
+          "kind": "composite",
+          "text": "Two of these holes on a circular orbit, each distorted by the other's tide and joined to a post-Newtonian field between them [alvi2000]."
         }
       ],
       "references": [
@@ -83625,7 +83964,8 @@
         "horowitz1997naked",
         "bonanno2000",
         "schutzhold2002",
-        "nucamendi2001alternative"
+        "nucamendi2001alternative",
+        "alvi2000"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
