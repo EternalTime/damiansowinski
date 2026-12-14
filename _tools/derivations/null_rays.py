@@ -1857,6 +1857,16 @@ EIH_BINARY_INPUT = ("Two bodies of equal mass, $m = GM/c^2$ each, on a circular 
                     "$\\Omega^2 = (2Gm/d^3)(1 - 11m/2d)$, so $\\Omega = 0.0135\\,c/m$ and each moves at $0.135\\,c$; at "
                     "$t = 0$ they are on the $x$ axis.")
 
+# Alvi's binary, declared once for every drawing of it: two holes of equal mass, m_1 = m_2, the unit
+# of length, b = 40 m_1 apart, so m = 2 m_1, mu = m_1/2, omega = c sqrt(m/b^3) = c/(40 sqrt(20) m_1)
+# = 0.00559 c/m_1, and the tide turns about each hole at Omega = omega(1 - mu/b) = (79/80) omega.
+ALVI_OMEGA = 1 / (40 * 20 ** 0.5)
+ALVI_INNER = {"m_1": 1, "m_2": 1, "b": 40, "m": 2, "Omega": ALVI_OMEGA * 79 / 80}
+ALVI_NEAR = {"m": 2, "X_1": 0.5, "b": 40}
+ALVI_INPUT = ("Two holes of equal mass, $m_1 = m_2$, a distance $b = 40\\,m_1$ apart on a circular orbit, so that "
+              "$m = 2\\,m_1$, $\\omega = c\\sqrt{m/b^3} = 0.00559\\,c/m_1$, and the tide turns about each hole at "
+              "$\\Omega = \\omega(1 - \\mu/b) = 0.00552\\,c/m_1$.")
+
 # Two of Kastor and Traschen's holes, each of mass parameter m, the unit, at z = +-2m, falling
 # together at H = -3c/(32m), and one hole alone at H = -3c/(16m), the lukewarm hole; slices.py
 # holds the rates and the last ray of each plane to reach infinity, the event horizon there.
@@ -4444,6 +4454,14 @@ DIAGRAMS = [
     Diagram("eih_many_bodies", "standard", "axis", "the axis of the orbit", ("t", "z"), (-30, 30, -30, 30),
             "$z/m$", "$ct/m$", {}, {"x": "0", "y": "0"}, families=SIDEWAYS,
             functions=EIH_BINARY, input=EIH_BINARY_INPUT),
+    # Alvi's binary of two equal holes b = 40 m_1 apart: the inner zone of hole 1 on its equator through
+    # the companion, phi = 0, from the horizon R = m_1/2 to sqrt(m_1 b) = 6.32 m_1, where the inner zone
+    # ends; and the near zone on the axis of the orbit, which a half turn about it maps onto itself,
+    # out to z = 80 m_1, inside the radiation zone at c/(2 omega) = 89.4 m_1.
+    Diagram("alvi_binary", "inner", "equator", "$T$ and $R$ on the equator", ("T", "R"), (0.5, 6.5, -3, 3),
+            "$R/m_1$", "$cT/m_1$", ALVI_INNER, EQUATOR, tau="T", input=ALVI_INPUT),
+    Diagram("alvi_binary", "corotating", "axis", "the axis of the orbit", ("t", "z"), (-80, 80, -80, 80),
+            "$z/m_1$", "$ct/m_1$", ALVI_NEAR, {"x": "0", "y": "0"}, families=SIDEWAYS, input=ALVI_INPUT),
     # The perturbed Friedmann universe through the centre of its one well, in each of its three charts,
     # from the big bang of its dust at eta = 0 to eta = 3L.
     Diagram("bardeen_perturbations", "longitudinal", "well", "through the well", ("\\eta", "x"), (-1.5, 1.5, 0, 3),
@@ -10157,6 +10175,18 @@ CAPTIONS = {
         "The cones are narrowest at $z = 0$, midway between the bodies, where $U = 1/5$ and light moves at "
         "$0.70\\,c$ in $t$, and they open toward $45°$ along the axis. On the axis $\\partial_t^2\\chi$ vanishes, so this plane is the same in both charts. The bodies circle in the plane "
         "$z = 0$, ten $m$ from the axis on either side.",
+    ],
+    ("alvi_binary", "inner", "equator"): [
+        "The plane of $T$ and $R$ on the equator of hole 1 ($\\theta = \\pi/2$, $\\phi = 0$), from its horizon "
+        "$R = m_1/2$ to the edge of its inner zone at $6.32\\,m_1$; its curves are null in the plane, and the tide "
+        "deflects light out of it.",
+        "At the edge the tide changes $g_{TT}$ by about $0.1$ percent.",
+    ],
+    ("alvi_binary", "corotating", "axis"): [
+        "The plane of $t$ and $z$ on the axis of the orbit ($x = y = 0$) of two equal holes, which light launched "
+        "along it never leaves, since a half turn about it exchanges the two equal holes.",
+        "The cones are narrowest midway between the holes and open toward $45°$ along the axis; the radiation zone "
+        "begins at $c/(2\\omega) = 89.4\\,m_1$.",
     ],
     ("bardeen_perturbations", "longitudinal", "well"): [
         "The plane of $\\eta$ and $x$ through the centre of the well ($y = z = 0$), which light launched along "

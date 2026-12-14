@@ -3314,6 +3314,9 @@ FLAT = {
         "eih_many_bodies", lambda m: across(0.0, *m.reach("harmonic", "y")), view_id="midplane"),
     ("eih_many_bodies", "standard", "axis"): lambda: one(
         "eih_many_bodies", lambda m: across(0.0, *m.reach("harmonic", "y")), view_id="midplane"),
+    ("alvi_binary", "inner", "equator"): lambda: [],
+    ("alvi_binary", "corotating", "axis"): lambda: one(
+        "alvi_binary", lambda m: across(0.0, *m.reach("corotating", "y")), view_id="midplane"),
     ("israel_wilson_perjes", "cylindrical", "midplane"): lambda: one(
         "israel_wilson_perjes", lambda m: along(0.0, *m.reach("cylindrical", "\\rho")), view_id="two_sources"),
     ("israel_wilson_perjes", "spheroidal", "axis"): lambda: one(

@@ -186,11 +186,14 @@ class Slice:
                grow faster than the distance out to them climbs at dZ/dx = sqrt((drho/dx)^2 -
                g_xx), as the hyperbolic plane does on its hyperboloid;
     rewrite    a form to write g_phiphi and g_xx - (drho/dx)^2 in before they are evaluated, where
-               sympy's own loses digits, as half_angles() for the Mixmaster great sphere.
+               sympy's own loses digits, as half_angles() for the Mixmaster great sphere;
+    write_held a turned slice of a chart that holds names, as Alvi's near zone holds r_1 and r_2:
+               they are written out before the metric is placed, since at the image their
+               arguments are no longer the chart's coordinates.
     """
 
     def __init__(self, sources, metric_id, system_id, x, phi, fixed, params=None, functions=None, numeric=None,
-                 along=None, swept=None, turn=None, space="flat", rewrite=None):
+                 along=None, swept=None, turn=None, space="flat", rewrite=None, write_held=False):
         _, entry, reader = nr.load(metric_id, system_id)
         sources.note(metric_id, system_id, FIELDS)
         self.metric_id, self.system_id, self.coordinate = metric_id, system_id, x
@@ -246,6 +249,8 @@ class Slice:
             # The metric at the image first, and only then contracted with the tangents, whose
             # components are already functions of x and phi.
             def placed(e):
+                if write_held:
+                    e = e.subs({name: value for name, value in R.held.items() if name not in funcs}).doit()
                 for fn, rep in funcs.items():
                     e = e.subs(fn, rep).doit()
                 return e.subs(subs).subs(dict(zip(coords, at)), simultaneous=True)
@@ -9592,6 +9597,38 @@ def eih_many_bodies(ck, src):
                  input=nr.EIH_BINARY_INPUT)]
 
 
+def alvi_binary(ck, src):
+    """One moment, t = 0, of the binary the spacetime diagrams declare: two holes of mass m_1 = 1 at
+    x = +-20 m_1 in Alvi's corotating near zone. The plane x = 0 midway between them has the metric
+    (1 + 2m_1/r_1 + 2m_2/r_2)(dy^2 + dz^2) with r_1 = r_2 = sqrt(s^2 + 400) at the distance s from
+    the line through the holes, so turned about that line it is a surface of revolution with
+    rho = s sqrt(1 + 4/sqrt(s^2 + 400)), flat where it crosses that line, drawn out to s = 80 m_1,
+    inside the radiation zone at c/(2 omega) = 89.4 m_1; the inner zones end 6.32 m_1 from each hole,
+    off this plane."""
+    sl = Slice(src, "alvi_binary", "corotating", "y", None, {"t": 0, "x": 0}, dict(nr.ALVI_NEAR), turn="z",
+               write_held=True)
+    top = 80.0
+    size = 2 * float(sl.rho_at(top))
+    radii = (20.0, 40.0, 60.0)
+    plane = Piece("midplane", "sheet", sl, 0.0, top, 0.0, 1,
+                  (("axis", "the line through the two holes, midway between them"),
+                   ("edge", "the surface runs on to the radiation zone, $c/(2\\omega) = 89.4\\,m_1$")),
+                  [(r, "r", None) for r in radii] + [(top, "r", None)], size)
+    ck.isometry("Alvi's binary, the midplane of two equal holes", plane)
+    ck.radius("Alvi's binary, the midplane, rho = s sqrt(1 + 4m_1/sqrt(s^2 + 400 m_1^2))", plane,
+              lambda r: r * np.sqrt(1 + 4 / np.sqrt(r * r + 400)), size)
+    two = Surface([plane])
+    fig = figure_of([two], {"sheet": "cover"}, size)
+    ring_label(fig, [0, 0, 0], *plane.at(20.0), "$s = 20\\,m_1$")
+    ring_label(fig, [0, 0, 0], *plane.at(top), "$80\\,m_1$")
+    fig.legend("fill", "cover", "the plane $x = 0$ at $t = 0$")
+    fig.legend("line", "r", "$s = \\sqrt{y^2 + z^2}$ constant, every $20\\,m_1$")
+    fig.legend("line", "meridian", "the angle about the line through the holes constant, every $15°$")
+    return [view("midplane", "Between two holes", "$m_1$", [two], fig.done(),
+                 settings="$m_1 = m_2 = 1$, holes at $x = \\pm 20\\,m_1$.",
+                 input=nr.ALVI_INPUT)]
+
+
 # Two of Kastor and Traschen's holes, each of mass parameter m, the unit, at z = +-2m on the axis,
 # falling together at H = -3c/(32m), as their spacetime diagrams declare; slices.py holds the rate
 # and the last ray of the midplane to reach infinity.
@@ -18910,6 +18947,7 @@ DRAWN = {
     "anti_de_sitter": anti_de_sitter,
     "malament_hogarth": malament_hogarth,
     "eih_many_bodies": eih_many_bodies,
+    "alvi_binary": alvi_binary,
     "bardeen_perturbations": bardeen_perturbations,
     "mixmaster": mixmaster,
     "kasner": kasner,
@@ -20833,6 +20871,11 @@ CAPTIONS = {
         "The surface is flat at the centre of the well and far from it, and between them it rises by "
         "$0.62\\,L$ out to $s = 3L$. The rise grows as the square root of the depth of the well, so a well a "
         "hundred times shallower rises ten times less.",
+    ],
+    ("alvi_binary", "midplane"): [
+        "The plane $x = 0$ midway between the holes at $t = 0$, every distance along it the metric distance; "
+        "flat where it crosses the line through the holes, it rises outward as Flamm's paraboloid of the total "
+        "mass $m$ does.",
     ],
     ("eih_many_bodies", "midplane"): [
         "The plane $x = 0$ midway between two bodies of equal mass at $x = \\pm 10\\,m$, at the moment $t = 0$ of "

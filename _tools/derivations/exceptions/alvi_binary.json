@@ -1,0 +1,10 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The midplane lies 20 m_1 from each hole, in the near zone, and the inner zone of hole 1 ends 6.32 m_1 from it, so the moment meets the inner chart nowhere.",
+      "drawings": {
+        "alvi_binary/inner/equator": ["midplane"]
+      }
+    }
+  ]
+}

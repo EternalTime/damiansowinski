@@ -138,6 +138,9 @@ NOT_DRAWN = {"skyrmion_hair", "ori_piran", "charged_godel_universe", "godel", "s
              # Spatial initial data have no intrinsic causal compactification.
              "misner_brill_lindquist", "brill_waves", "bowen_york",
              "kundt_waves", "wahlquist", "tippett_tsang", "petrov_homogeneous", "eih_many_bodies",
+             # Alvi's metric is joined from zones, each approximate and valid only in its own region, so
+             # no one chart reaches the infinities a compactification would bring to a finite distance.
+             "alvi_binary",
              "kerr_bertotti_robinson", "bardeen_perturbations", "super_entropic", "holographic_superconductor",
              # The exterior charts end at the direction-dependent singular surface; their global
              # extension and a conformal compactification are not established by these charts.

@@ -4544,6 +4544,84 @@ def eih_many_bodies(ck, src):
     }]
 
 
+# ---------------------------------------------------------------- Alvi's binary
+
+ALVI_BOX = 40                      # x/m_1 and y/m_1 run from -40 to 40, both holes and the field beyond them
+ALVI_CELLS = 200                   # the cells of the map across and up, each 0.4 m_1 on a side
+ALVI_MOMENT = {"t": 0.0, "z": 0.0}  # the moment and the orbital plane the map is read at
+ALVI_PARAMS = {"m": 2, "X_1": 0.5, "b": 40}
+ALVI_SCALE = {"kind": "log", "from": 1e-10, "to": 1e-2}   # the colours of K m_1^4
+# The cells drawn, outside the inner zones r_A < sqrt(m_A b), where the near zone ends.
+ALVI_DOMAIN = "((x - 20)**2 + y**2 >= 40) & ((x + 20)**2 + y**2 >= 40)"
+ALVI_CAPTION = ("The Kretschmann scalar $K$ over the orbital plane of the near zone; the Ricci scalar vanishes "
+                "there, and the inner zones, $r_1 < \\sqrt{m_1b}$ and $r_2 < \\sqrt{m_2b}$, are left clear.")
+ALVI_SETTINGS = "$m_1=m_2=1$, $b=40m_1$, holes at $x=\\pm20m_1$, $t=z=0$."
+ALVI_CLIP = "Logarithmic, $10^{-10}$ to $10^{-2}$."
+
+
+def alvi_binary(ck, src):
+    """The binary every other drawing of the spacetime declares, two holes of mass m_1 = 1 at
+    x = +-20 m_1 in Alvi's corotating near zone, its Kretschmann scalar over the orbital plane z = 0.
+
+    The chart does not depend on t, so one moment holds the map. The published K is kept through
+    the fourth post-Newtonian order, a quadratic in the tidal field of the two holes, and the
+    published Ricci scalar vanishes between them. The map runs over |x|, |y| <= 40 m_1 in cells of
+    0.4 m_1, coloured on a logarithmic scale from 10^-10 to 10^-2 in units of 1/m_1^4, and the
+    cells inside the inner zones, within sqrt(m_1 b) = 6.32 m_1 of a hole, are left clear, since
+    there the near zone gives way to the perturbed holes.
+
+    Checked here: the published Ricci scalar vanishes in the plane, in sixty digits; beside a hole
+    K tends to one hole's 48 m_1^2/r_1^6; far out K r^6 tends to 192 m_1^2, one hole of mass
+    m = 2 m_1; and every drawn cell lies inside the colours."""
+    name = "alvi_binary"
+    coords = ["x", "y", "t", "z"]
+    names = list(ALVI_PARAMS)
+    values = [float(ALVI_PARAMS[k]) for k in names]
+    K = Published(src, name, "corotating", "kretschmann", coords, names)
+    Ric = Published(src, name, "corotating", "ricci_scalar", coords, names)
+    plane, ricci = HeldSlice(K, ALVI_MOMENT), HeldSlice(Ric, ALVI_MOMENT)
+    rng = np.random.default_rng(2000)
+    points = [(float(x), float(y)) for x, y in rng.uniform(-40, 40, (16, 2)) if min(
+        math.hypot(x - 20, y), math.hypot(x + 20, y)) > 7]
+    worst = max(abs(float(ricci.exact([x, y, *values]))) for x, y in points)
+    ck(f"{name} the published Ricci scalar vanishes in the orbital plane, in sixty digits", worst < 1e-40,
+       f"worst {worst:.1e}")
+    near = [float(plane.exact([20 + d, 0.0, *values])) * d ** 6 / 48 for d in (1e-3, 1e-4)]
+    ck(f"{name} beside a hole K tends to one hole's 48m_1^2/r_1^6", all(abs(q - 1) < 1e-2 for q in near), f"{near}")
+    far = [float(plane.exact([r * math.cos(a), r * math.sin(a), *values])) * r ** 6 / 192 for r in (1e6, 1e7)
+           for a in (0.0, 0.7, math.pi / 2)]
+    ck(f"{name} K r^6 tends to 192m_1^2 far out, one hole of mass m = 2m_1", all(abs(q - 1) < 1e-4 for q in far),
+       f"{far}")
+
+    box = float(ALVI_BOX)
+    x_axis, y_axis = axis("$x/m_1$", -box, box), axis("$y/m_1$", -box, box)
+    shape_checks(ck, f"{name} map", [(x_axis["to"] - x_axis["from"]) / (y_axis["to"] - y_axis["from"])])
+    scale = dict(ALVI_SCALE)
+    xs, ys, grid = cells(plane, x_axis, y_axis, ALVI_CELLS, ALVI_CELLS, values)
+    X, Y = np.meshgrid(xs, ys)
+    keep = domain_function(name, "corotating", ALVI_DOMAIN, ["x", "y"], [])(X, Y)
+    ck(f"{name} the cells left clear are those inside the inner zones",
+       np.array_equal(keep, (np.hypot(X - 20, Y) ** 2 >= 40) & (np.hypot(X + 20, Y) ** 2 >= 40)),
+       f"{int((~keep).sum())} clear")
+    kept = grid[keep]
+    ck(f"{name} K is finite and positive at every cell drawn", np.all(np.isfinite(kept)) and np.all(kept > 0),
+       f"from {kept.min():.4e} to {kept.max():.4e}")
+    ck(f"{name} every cell drawn lies inside the colours", scale["from"] < kept.min() and kept.max() < scale["to"],
+       f"from {kept.min():.4e} to {kept.max():.4e}")
+    picks = sorted({(int(i), int(j)) for i, j in zip(rng.integers(0, ALVI_CELLS, 40), rng.integers(0, ALVI_CELLS, 40))
+                    if keep[j, i]} | {(0, 0), (ALVI_CELLS - 1, ALVI_CELLS - 1)})
+    agrees(ck, f"{name} map", plane, [[xs[i], ys[j], *values] for i, j in picks], [grid[j, i] for i, j in picks])
+    rows = [[rounded(v) if ok else None for v, ok in zip(row, inside)] for row, inside in zip(grid, keep)]
+    return [{
+        "id": "plane", "label": "the orbital plane", "kind": "map", "x": x_axis, "y": y_axis,
+        "colour": {"name": "$K\\,m_1^4$", "scale": scale, "ticks": value_ticks(scale)},
+        "map": {"metric": name, "system": "corotating", "scalar": "kretschmann", "x": "x", "y": "y",
+                "fixed": dict(plane.fixed), "params": dict(ALVI_PARAMS),
+                "domain": ALVI_DOMAIN, "nx": ALVI_CELLS, "ny": ALVI_CELLS, "cells": rows},
+        "marks": [], "legend": [], "caption": [ALVI_CAPTION], "settings": ALVI_SETTINGS, "clip": ALVI_CLIP,
+    }]
+
+
 # ---------------------------------------------------------------- Einstein's static field of 1912
 
 E1912_REACH = 6                   # the plot runs from the centre to r = 6 m, the reach of the embedding diagram
@@ -18532,6 +18610,7 @@ DRAWN = {
     "distorted_schwarzschild": distorted_schwarzschild,
     "eguchi_hanson": eguchi_hanson,
     "eih_many_bodies": eih_many_bodies,
+    "alvi_binary": alvi_binary,
     "einstein_1912_static": einstein_1912_static,
     "einstein_cluster": einstein_cluster,
     "einstein_dirac_maxwell_wormhole": einstein_dirac_maxwell_wormhole,
