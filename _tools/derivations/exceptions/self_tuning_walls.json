@@ -1,0 +1,25 @@
+{
+  "hidden": [
+    {
+      "reason": "The wall with two distances, at l_2 = 2 l_1, is another spacetime than the symmetric wall whose moment is embedded, Kachru, Schulz and Silverstein's wall whose scalar grows toward one singularity and falls toward the other.",
+      "drawings": [
+        "self_tuning_walls/two_sided/ty",
+        "conformal self_tuning_walls/two_sided"
+      ]
+    },
+    {
+      "reason": "The moving singularities are another spacetime than the static wall whose moment is embedded, Binetruy, Cline and Grojean's solution in which the singularities close on the wall.",
+      "drawings": [
+        "self_tuning_walls/moving/tz",
+        "conformal self_tuning_walls/moving"
+      ]
+    },
+    {
+      "reason": "The wall with a negative cosmological constant is another spacetime than the wall with none whose moment is embedded, Kanti, Olive and Pospelov's wall with a sinh in its warp factor.",
+      "drawings": [
+        "self_tuning_walls/negative_cosmological_constant/ty",
+        "conformal self_tuning_walls/negative_cosmological_constant"
+      ]
+    }
+  ]
+}
