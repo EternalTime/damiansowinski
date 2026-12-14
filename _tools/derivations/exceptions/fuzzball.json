@@ -1,0 +1,26 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The naive geometry, the member a = 0, is another spacetime than the circular geometry that these drawings show.",
+      "drawings": {
+        "fuzzball/d1d5_circle/radial": [
+          "throat"
+        ],
+        "conformal fuzzball/circle": [
+          "throat"
+        ]
+      }
+    },
+    {
+      "reason": "The circular geometry is another spacetime than the naive geometry, the member a = 0, that these drawings show.",
+      "drawings": {
+        "fuzzball/naive_d1d5/radial": [
+          "cap"
+        ],
+        "conformal fuzzball/naive": [
+          "cap"
+        ]
+      }
+    }
+  ]
+}
