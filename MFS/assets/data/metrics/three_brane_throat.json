@@ -120,6 +120,11 @@
       "id": "klebanov_strassler",
       "kind": "family",
       "text": "A throat of threebranes and wrapped fivebranes at the tip of a cone. It ends on a 3-sphere of finite radius, with no horizon [klebanovstrassler2000]."
+    },
+    {
+      "id": "fuzzball",
+      "kind": "family",
+      "text": "D1 and D5 branes wound on a circle make a throat of anti-de Sitter space of three dimensions times a 3-sphere, and their geometries with a wave end that throat in a cap [lunin2002]."
     }
   ],
   "references": [
@@ -146,7 +151,8 @@
     "freedman2000",
     "cvetic1999embed",
     "gauntlett2004deformation",
-    "klebanovstrassler2000"
+    "klebanovstrassler2000",
+    "lunin2002"
   ],
   "coordinates": [
     {

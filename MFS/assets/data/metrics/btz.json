@@ -206,6 +206,11 @@
       "id": "critical_collapse_3d",
       "kind": "family",
       "text": "A scalar field collapsing in three dimensions, tuned to the threshold at which it makes this black hole [pretorius2000]."
+    },
+    {
+      "id": "fuzzball",
+      "kind": "family",
+      "text": "The BTZ hole of zero mass times a 3-sphere is the region near the horizon of zero area of D1 and D5 branes wound on a circle [skenderis2008]."
     }
   ],
   "references": [
@@ -254,7 +259,8 @@
     "gutowski2004",
     "kamenshchik2000branes",
     "kumar2016quasinormal",
-    "pretorius2000"
+    "pretorius2000",
+    "skenderis2008"
   ],
   "coordinates": [
     {

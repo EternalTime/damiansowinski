@@ -107,6 +107,11 @@
       "id": "black_hole_bound_states",
       "kind": "family",
       "text": "Brandon Bates and Denef's torus has one such hole, with three of the four charges equal, and bound states of two whose charges are of different kinds [bates2011]."
+    },
+    {
+      "id": "fuzzball",
+      "kind": "family",
+      "text": "With the momentum taken away the hole of five dimensions keeps a horizon of zero area, and the geometries of D1 and D5 branes with a wave of any profile end in caps where that horizon would be [lunin2002]."
     }
   ],
   "references": [
@@ -131,7 +136,8 @@
     "horowitz1997naked",
     "behrndt1999",
     "gutowski2004",
-    "bates2011"
+    "bates2011",
+    "lunin2002"
   ],
   "coordinates": [
     {

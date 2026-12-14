@@ -57,6 +57,11 @@
       "id": "wiggly_string",
       "kind": "family",
       "text": "An average over small waves has unequal energy per length and tension, with a static gravitational field fixed by both quantities [campsemparan2010]."
+    },
+    {
+      "id": "fuzzball",
+      "kind": "family",
+      "text": "A fundamental string wound many times around a circle with a wave on it, whose field dualities turn into smooth geometries of D1 and D5 branes [lunin2001]."
     }
   ],
   "references": [

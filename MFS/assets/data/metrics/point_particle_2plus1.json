@@ -97,6 +97,11 @@
       "id": "critical_collapse_3d",
       "kind": "family",
       "text": "A scalar field collapsing at the threshold of black hole formation. A point particle at its centre shifts the critical solution in time and leaves its shape unchanged [pretorius2000]."
+    },
+    {
+      "id": "fuzzball",
+      "kind": "family",
+      "text": "Conical defects of anti-de Sitter space of three dimensions, the counterparts of these point masses, lie at the cores of geometries of D1 and D5 branes [balasubramanian2001]."
     }
   ],
   "references": [
@@ -127,7 +132,8 @@
     "gibbonsgreenperry1996",
     "mann1993",
     "emparan2000branes",
-    "pretorius2000"
+    "pretorius2000",
+    "balasubramanian2001"
   ],
   "coordinates": [
     {

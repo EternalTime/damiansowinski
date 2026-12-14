@@ -118,6 +118,11 @@
       "id": "black_hole_bound_states",
       "kind": "family",
       "text": "The five dimensional lift of one hole of a bound state in four. Gaiotto, Strominger, and Yin found in 2006 that its partner lifts to a spinning black hole too or to a black ring [gaiotto2006rings]."
+    },
+    {
+      "id": "fuzzball",
+      "kind": "family",
+      "text": "Smooth horizonless geometries with its mass, charges, and angular momenta, each a long throat that ends in a smooth cap [bena2016]."
     }
   ],
   "references": [
@@ -144,7 +149,8 @@
     "ruiperez2026",
     "behrndt1998bps",
     "gutowski2004",
-    "gaiotto2006rings"
+    "gaiotto2006rings",
+    "bena2016"
   ],
   "coordinates": [
     {

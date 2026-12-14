@@ -161,6 +161,11 @@
       "id": "black_hole_bound_states",
       "kind": "family",
       "text": "Two of its centres can be black holes of other charges. Gaiotto, Strominger, and Yin lifted a hole bound to a D6-brane to a black ring in this space [gaiotto2006rings]."
+    },
+    {
+      "id": "fuzzball",
+      "kind": "family",
+      "text": "Near the curve of a fuzzball the circle of the D1 and D5 branes shrinks as this monopole's circle does at its core, and the geometry is smooth there [lunin2002smooth]."
     }
   ],
   "references": [
@@ -201,7 +206,8 @@
     "cvetic1995singular",
     "gaiotto2006",
     "chamseddine1998",
-    "gaiotto2006rings"
+    "gaiotto2006rings",
+    "lunin2002smooth"
   ],
   "coordinates": [
     {

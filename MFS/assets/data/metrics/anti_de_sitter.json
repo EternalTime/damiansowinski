@@ -272,6 +272,11 @@
       "id": "thick_walls",
       "kind": "family",
       "text": "Smooth walls of scalar field in five dimensions, with anti-de Sitter space far away on both sides and a massless graviton bound to the wall [gremm2000thick]."
+    },
+    {
+      "id": "fuzzball",
+      "kind": "family",
+      "text": "Anti-de Sitter space of three dimensions times a 3-sphere is the core of the circular geometry of D1 and D5 branes at its largest spin [maldacena2002]."
     }
   ],
   "references": [
@@ -350,7 +355,8 @@
     "klebanovstrassler2000",
     "pretorius2000",
     "garfinkle2001",
-    "gremm2000thick"
+    "gremm2000thick",
+    "maldacena2002"
   ],
   "coordinates": [
     {

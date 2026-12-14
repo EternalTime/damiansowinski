@@ -68,6 +68,11 @@
       "id": "klebanov_strassler",
       "kind": "family",
       "text": "A throat whose wrapped branes have become flux through a 3-sphere of finite radius at its tip [giddings2002hierarchies]."
+    },
+    {
+      "id": "fuzzball",
+      "kind": "family",
+      "text": "Smooth geometries of D1 and D5 branes with no horizon, one for each ground state of the branes, each fixed by a curve in four dimensions as each of these is by droplets in a plane [lunin2002smooth]."
     }
   ],
   "references": [
@@ -80,7 +85,8 @@
     "myers2001",
     "blau2002penrose",
     "gauntlett2004deformation",
-    "giddings2002hierarchies"
+    "giddings2002hierarchies",
+    "lunin2002smooth"
   ],
   "coordinates": [
     {
