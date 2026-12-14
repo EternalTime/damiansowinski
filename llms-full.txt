@@ -2657,6 +2657,17 @@ A disc of dust turning rigidly about its axis and held up by rotation alone, the
 - chart Oblate Spheroidal: coordinates $(t, \xi, \eta, \phi)$, $$ds^2 = -e^{2\nu}c^2dt^2 + \rho_0^2\left(1 + \xi^2\right)\left(1 - \eta^2\right)e^{-2\nu}\left(d\phi - \omega\,c\,dt\right)^2 + \rho_0^2\left(\xi^2 + \eta^2\right)e^{2\alpha}\left(\dfrac{d\xi^2}{1 + \xi^2} + \dfrac{d\eta^2}{1 - \eta^2}\right)$$
 - chart The Black Hole Limit: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\dfrac{r^2\left(\left(r + m\right)^2 + m^2\cos^2\theta\right)}{\left(\left(r + m\right)^2 + m^2\right)^2 - m^2r^2\sin^2\theta}c^2dt^2 + \dfrac{\left(\left(\left(r + m\right)^2 + m^2\right)^2 - m^2r^2\sin^2\theta\right)\sin^2\theta}{\left(r + m\right)^2 + m^2\cos^2\theta}\left(d\phi - \dfrac{2m^2\left(r + m\right)}{\left(\left(r + m\right)^2 + m^2\right)^2 - m^2r^2\sin^2\theta}c\,dt\right)^2 + \dfrac{\left(r + m\right)^2 + m^2\cos^2\theta}{r^2}\left(dr^2 + r^2d\theta^2\right)$$
 
+### Rotating Neutron Star Exterior
+
+An exact solution of the Einstein-Maxwell equations for the field outside a spinning, magnetized, flattened star, with a mass, a spin, a magnetic dipole moment, and a free quadrupole moment, found by Vladimir S. Manko, Eckehard W. Mielke, and José D. Sanabria-Gómez in 2000. Its metric functions are ratios of polynomials in two spheroidal coordinates, and its limits include the $\delta = 2$ solution of Tomimatsu and Sato and Bonnor's magnetic dipole.
+
+- id: `rotating_neutron_star_exterior`
+- tags: stationary, axisymmetric, rotating, neutron star, exterior, quadrupole, magnetic field, Einstein-Maxwell, electrovacuum, exact solution, asymptotically flat, naked singularity, ring singularity, ergoregion, reflection symmetry, prolate spheroidal coordinates, frame dragging, angular momentum, idealized model, Lorentzian, four-dimensional
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/rotating_neutron_star_exterior.json
+- chart Prolate spheroidal: coordinates $(t, x, y, \phi)$, $$ds^2 = -f\left(dt - \omega\,d\phi\right)^2 + \dfrac{k^2}{f}\left(h\left(x^2 - y^2\right)\left(\dfrac{dx^2}{x^2 - 1} + \dfrac{dy^2}{1 - y^2}\right) + \left(x^2 - 1\right)\left(1 - y^2\right)d\phi^2\right)$$
+- chart Weyl-Papapetrou: coordinates $(t, \rho, z, \phi)$, $$ds^2 = -f\left(dt - \omega\,d\phi\right)^2 + \dfrac{1}{f}\left(h\left(d\rho^2 + dz^2\right) + \rho^2d\phi^2\right)$$
+
 ### The Newman-Tamburino Metrics
 
 The vacuum fields whose light rays spread apart and shear without twisting, every one of which Ezra Newman and Louis Tamburino found in 1962. They come in two classes, a spherical one that changes with the retarded time and a cylindrical one, and both are algebraically general.

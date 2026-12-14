@@ -979,7 +979,7 @@
       "idealized model",
       "black hole pair creation"
     ],
-    "version": "ca28db0f2d6c1f94",
+    "version": "073cd6d96ececc93",
     "diagrams": "c33a80d5fbd3405b",
     "conformal": "5a2e7ecd5c36aed6",
     "embedding": "46e51a0ccad0ce53",
@@ -2364,7 +2364,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "f380b60ff06111af",
+    "version": "57b1d21185e3a079",
     "diagrams": "e80c22fa8faff2b6",
     "conformal": "a17a7bab1947ec70",
     "embedding": "7ebe08e359710241"
@@ -2754,7 +2754,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "e44150d406e79516",
+    "version": "e10bd3e5481a0cec",
     "diagrams": "94462e128eea5d3d",
     "conformal": "73d1aa078d3b894f",
     "embedding": "5665ebc90d1d65e1",
@@ -3492,7 +3492,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "6b88368d1a4c89d5",
+    "version": "bc6747f9560806ac",
     "diagrams": "dfa07fae80435e7d",
     "conformal": "104baef8765896b0",
     "embedding": "cc9efb7cafec7946"
@@ -4355,7 +4355,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "d1a2ed254a7df248",
+    "version": "c32c7f80522e4549",
     "diagrams": "46c8aa74dccf2dc8",
     "conformal": "20eac56de27af9d3",
     "embedding": "48db04f9a5970be7",
@@ -4583,7 +4583,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "a77bc467fe4c97b7",
+    "version": "0a797ce193c16a2f",
     "diagrams": "1e74e2bd30acc12c",
     "conformal": "76f39633ed5e928c",
     "embedding": "21f2586270043652",
@@ -6159,6 +6159,37 @@
     "embedding": "1bebbd3e461aed13"
   },
   {
+    "id": "rotating_neutron_star_exterior",
+    "name": "Neutron Star Exterior",
+    "tags": [
+      "stationary",
+      "axisymmetric",
+      "rotating",
+      "neutron star",
+      "exterior",
+      "quadrupole",
+      "magnetic field",
+      "Einstein-Maxwell",
+      "electrovacuum",
+      "exact solution",
+      "asymptotically flat",
+      "naked singularity",
+      "ring singularity",
+      "ergoregion",
+      "reflection symmetry",
+      "prolate spheroidal coordinates",
+      "frame dragging",
+      "angular momentum",
+      "idealized model",
+      "Lorentzian",
+      "four-dimensional"
+    ],
+    "version": "387653c936c468a5",
+    "diagrams": "386e4b4f912604a8",
+    "embedding": "339fbfee6f756655",
+    "curvature": "8a86c791b3ebb88c"
+  },
+  {
     "id": "newman_tamburino",
     "name": "Newman-Tamburino",
     "tags": [
@@ -6760,7 +6791,7 @@
       "Einstein equations",
       "four-dimensional"
     ],
-    "version": "ebe7f823d0c3d4ee",
+    "version": "1ae815d89fa88c40",
     "diagrams": "e2a43d52eddddef5",
     "embedding": "2e6f3f376a50fc0b",
     "curvature": "b6b41b96690a223d"
@@ -8410,7 +8441,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "a27d266905a2a7c6",
+    "version": "f1914de2c68c5473",
     "diagrams": "b8a9287744afbad1",
     "conformal": "f4c269030698315c",
     "embedding": "c64f1f900fa70a89",
@@ -9003,7 +9034,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "8ff986b6ebf5575d",
+    "version": "706863ee712bd4c9",
     "diagrams": "c383ba43920e5b0b",
     "conformal": "f06e536b192c099c",
     "embedding": "633fa78640daea0a",

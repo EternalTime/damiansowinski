@@ -1,5 +1,5 @@
 {
-  "version": "ef7551b7a1d43188",
+  "version": "7d726fc566899c37",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -55123,6 +55123,182 @@
         "archiveprefix": "arXiv",
         "primaryclass": "gr-qc",
         "url": "https://arxiv.org/abs/2211.13616"
+      }
+    },
+    "manko2000neutron": {
+      "type": "article",
+      "fields": {
+        "title": "Exact solution for the exterior field of a rotating neutron star",
+        "author": "Manko, Vladimir S. and Mielke, Eckehard W. and Sanabria-G\\'omez, Jos\\'e D.",
+        "journal": "Physical Review D",
+        "volume": "61",
+        "number": "8",
+        "pages": "081501",
+        "year": "2000",
+        "doi": "10.1103/PhysRevD.61.081501",
+        "eprint": "gr-qc/0001081",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.61.081501"
+      }
+    },
+    "manko1999remarks": {
+      "type": "article",
+      "fields": {
+        "title": "Remarks on the charged, magnetized {Tomimatsu-Sato} $\\delta = 2$ solution",
+        "author": "Manko, O. V. and Manko, V. S. and Sanabria-G\\'omez, J. D.",
+        "journal": "General Relativity and Gravitation",
+        "volume": "31",
+        "number": "10",
+        "pages": "1539--1548",
+        "year": "1999",
+        "doi": "10.1023/A:1026782404418",
+        "eprint": "gr-qc/9911031",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1023/A:1026782404418"
+      }
+    },
+    "stute2002": {
+      "type": "article",
+      "fields": {
+        "title": "Towards a self-consistent relativistic model of the exterior gravitational field of rapidly rotating neutron stars",
+        "author": "Stute, M. and Camenzind, M.",
+        "journal": "Monthly Notices of the Royal Astronomical Society",
+        "volume": "336",
+        "number": "3",
+        "pages": "831--840",
+        "year": "2002",
+        "doi": "10.1046/j.1365-8711.2002.05820.x",
+        "eprint": "astro-ph/0301466",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1046/j.1365-8711.2002.05820.x"
+      }
+    },
+    "bertistergioulas2004": {
+      "type": "article",
+      "fields": {
+        "title": "Approximate matching of analytic and numerical solutions for rapidly rotating neutron stars",
+        "author": "Berti, Emanuele and Stergioulas, Nikolaos",
+        "journal": "Monthly Notices of the Royal Astronomical Society",
+        "volume": "350",
+        "number": "4",
+        "pages": "1416--1430",
+        "year": "2004",
+        "doi": "10.1111/j.1365-2966.2004.07740.x",
+        "eprint": "gr-qc/0310061",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1111/j.1365-2966.2004.07740.x"
+      }
+    },
+    "pappas2013allpurpose": {
+      "type": "article",
+      "fields": {
+        "title": "An all-purpose metric for the exterior of any kind of rotating neutron star",
+        "author": "Pappas, George and Apostolatos, Theocharis A.",
+        "journal": "Monthly Notices of the Royal Astronomical Society",
+        "volume": "429",
+        "number": "4",
+        "pages": "3007--3024",
+        "year": "2013",
+        "doi": "10.1093/mnras/sts556",
+        "eprint": "1209.6148",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1093/mnras/sts556"
+      }
+    },
+    "mankoruiz2016": {
+      "type": "article",
+      "fields": {
+        "title": "Exterior field of slowly and rapidly rotating neutron stars: Rehabilitating spacetime metrics involving hyperextreme objects",
+        "author": "Manko, V. S. and Ruiz, E.",
+        "journal": "Physical Review D",
+        "volume": "93",
+        "number": "10",
+        "pages": "104051",
+        "year": "2016",
+        "doi": "10.1103/PhysRevD.93.104051",
+        "eprint": "1603.08054",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.93.104051"
+      }
+    },
+    "pachon2006realistic": {
+      "type": "article",
+      "fields": {
+        "title": "Realistic exact solution for the exterior field of a rotating neutron star",
+        "author": "Pach\\'on, Leonardo A. and Rueda, Jorge A. and Sanabria-G\\'omez, Jos\\'e D.",
+        "journal": "Physical Review D",
+        "volume": "73",
+        "number": "10",
+        "pages": "104038",
+        "year": "2006",
+        "doi": "10.1103/PhysRevD.73.104038",
+        "eprint": "gr-qc/0606060",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.73.104038"
+      }
+    },
+    "pachon2012precession": {
+      "type": "article",
+      "fields": {
+        "title": "On the relativistic precession and oscillation frequencies of test particles around rapidly rotating compact stars",
+        "author": "Pach\\'on, Leonardo A. and Rueda, Jorge A. and Valenzuela-Toledo, C\\'esar A.",
+        "journal": "The Astrophysical Journal",
+        "volume": "756",
+        "number": "1",
+        "pages": "82",
+        "year": "2012",
+        "doi": "10.1088/0004-637X/756/1/82",
+        "eprint": "1112.1712",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0004-637X/756/1/82"
+      }
+    },
+    "dubeibe2007": {
+      "type": "article",
+      "fields": {
+        "title": "Chaotic dynamics around astrophysical objects with nonisotropic stresses",
+        "author": "Dubeibe, F. L. and Pach\\'on, Leonardo A. and Sanabria-G\\'omez, Jos\\'e D.",
+        "journal": "Physical Review D",
+        "volume": "75",
+        "number": "2",
+        "pages": "023008",
+        "year": "2007",
+        "doi": "10.1103/PhysRevD.75.023008",
+        "eprint": "gr-qc/0701065",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.75.023008"
+      }
+    },
+    "han2008": {
+      "type": "article",
+      "fields": {
+        "title": "Revised research about chaotic dynamics in {Manko} et al. spacetime",
+        "author": "Han, Wen-biao",
+        "journal": "Physical Review D",
+        "volume": "77",
+        "number": "12",
+        "pages": "123007",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.77.123007",
+        "eprint": "1006.2234",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.77.123007"
+      }
+    },
+    "sanabria2010": {
+      "type": "article",
+      "fields": {
+        "title": "Innermost stable circular orbits around magnetized rotating massive stars",
+        "author": "Sanabria-G\\'omez, Jos\\'e D. and Hern\\'andez-Pastora, Jos\\'e L. and Dubeibe, F. L.",
+        "journal": "Physical Review D",
+        "volume": "82",
+        "number": "12",
+        "pages": "124014",
+        "year": "2010",
+        "doi": "10.1103/PhysRevD.82.124014",
+        "eprint": "1009.0320",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.82.124014"
       }
     }
   }
