@@ -5675,6 +5675,8 @@ import self_tuning_walls as _self_tuning_walls
 DIMENSIONS.update(_self_tuning_walls.DIMENSIONS)
 HELD.update(_self_tuning_walls.HELD)
 RATES.update(_self_tuning_walls.RATES)
+import rotating_neutron_star_exterior as _rotating_neutron_star_exterior
+DIMENSIONS.update(_rotating_neutron_star_exterior.DIMENSIONS)
 
 if __name__ == "__main__":
     sys.exit(main())

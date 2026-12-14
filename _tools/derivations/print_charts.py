@@ -23,7 +23,8 @@ jackiw_teitelboim_black_hole, eternal_traversable_wormhole, unruh_acoustic_hole,
 poincare_dodecahedral, black_to_white_hole, big_rip, kerr_scalar_hair, bubbling_ads, lqc_bounce, limiting_curvature,
 maximally_supersymmetric_plane_wave, kodama_kink, bardeen_perturbations, holographic_superconductor, eye_of_the_storm,
 buchdahl_sphere, ozsvath_dust, kerr_disc_source, cahen_wallach, stu_black_holes, heterotic_m_theory_wall, dgp_wall,
-chaplygin_gas, rg_improved_black_hole, klebanov_strassler, critical_collapse_3d, sound_horizons and self_tuning_walls,
+chaplygin_gas, rg_improved_black_hole, klebanov_strassler, critical_collapse_3d, sound_horizons, self_tuning_walls and
+rotating_neutron_star_exterior,
 and Godel's cylindrical chart.
 
     .venv.noindex/bin/python _tools/derivations/print_charts.py [--metric <id>]... [--budget <seconds>]
@@ -37973,6 +37974,9 @@ _thick_walls.register(sys.modules[__name__])
 
 import flat_rotation_curve as _flat_rotation_curve
 _flat_rotation_curve.register(sys.modules[__name__])
+
+import rotating_neutron_star_exterior as _rotating_neutron_star_exterior
+_rotating_neutron_star_exterior.register(sys.modules[__name__])
 
 
 import self_tuning_walls as _self_tuning_walls
