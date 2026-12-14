@@ -36,6 +36,11 @@
       "id": "majumdar_papapetrou",
       "kind": "family",
       "text": "The other field of many bodies. There each body carries a charge equal to its mass, and all of them remain at rest; here nothing holds the bodies apart, so they orbit."
+    },
+    {
+      "id": "alvi_binary",
+      "kind": "composite",
+      "text": "Two of the bodies made black holes on a circular orbit, with this field between them and a tidally distorted hole around each [alvi2000]."
     }
   ],
   "references": [

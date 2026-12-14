@@ -589,6 +589,11 @@
       "id": "flat_rotation_curve",
       "kind": "composite",
       "text": "A halo whose circular orbits share one speed, ended at a radius with Schwarzschild's metric outside [nucamendi2001alternative]."
+    },
+    {
+      "id": "alvi_binary",
+      "kind": "composite",
+      "text": "Two of these holes on a circular orbit, each distorted by the other's tide and joined to a post-Newtonian field between them [alvi2000]."
     }
   ],
   "references": [
@@ -746,7 +751,8 @@
     "horowitz1997naked",
     "bonanno2000",
     "schutzhold2002",
-    "nucamendi2001alternative"
+    "nucamendi2001alternative",
+    "alvi2000"
   ],
   "coordinates": [
     {

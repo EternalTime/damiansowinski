@@ -37,7 +37,8 @@
     "baker2006",
     "hannam2007",
     "hannam2009",
-    "immerman2009"
+    "immerman2009",
+    "alvi2000"
   ],
   "coordinates": [
     {
@@ -4056,6 +4057,11 @@
       "id": "kerr",
       "kind": "family",
       "text": "A spinning hole carries an initial distortion whose evolution emits gravitational radiation as the hole approaches Kerr [gleiser1998by]."
+    },
+    {
+      "id": "alvi_binary",
+      "kind": "family",
+      "text": "Two black holes in orbit, in an approximate metric of the whole spacetime from which Kashif Alvi proposed taking initial data [alvi2000]."
     }
   ]
 }

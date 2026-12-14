@@ -136,6 +136,11 @@
       "id": "black_hole_bound_states",
       "kind": "generalisation",
       "text": "Extremal holes with charges of different kinds. Frederik Denef found in 2000 that their distances are fixed, and that their field has angular momentum though every hole is at rest [denef2000supergravity]."
+    },
+    {
+      "id": "alvi_binary",
+      "kind": "family",
+      "text": "Two black holes without charge that orbit each other, in an approximate solution that Kashif Alvi built [alvi2000]."
     }
   ],
   "references": [
@@ -181,7 +186,8 @@
     "myers1987compact",
     "schein1996",
     "ray2025",
-    "denef2000supergravity"
+    "denef2000supergravity",
+    "alvi2000"
   ],
   "coordinates": [
     {

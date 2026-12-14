@@ -105,6 +105,11 @@
       "id": "charged_shell_wormhole",
       "kind": "family",
       "text": "A static wormhole whose outside potential is found by the same inversion images, two charged spheres joined through a Reissner-Nordström black hole [schein1996]."
+    },
+    {
+      "id": "alvi_binary",
+      "kind": "family",
+      "text": "Two black holes in orbit, in an approximate metric of the whole spacetime that Kashif Alvi built as a source of initial data [alvi2000]."
     }
   ],
   "references": [
@@ -139,7 +144,8 @@
     "friedman1993",
     "brill1959",
     "brill1996",
-    "schein1996"
+    "schein1996",
+    "alvi2000"
   ],
   "coordinates": [
     {

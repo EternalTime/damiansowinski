@@ -67,6 +67,11 @@
       "id": "scalar_field_black_hole",
       "kind": "family",
       "text": "Schwarzschild's rod of Weyl's class with a growing dipole of a massless scalar field laid over it. Its horizon stays regular too, and its surroundings never flatten out [herdeiro2025]."
+    },
+    {
+      "id": "alvi_binary",
+      "kind": "family",
+      "text": "A hole whose tide comes from a companion black hole on a circular orbit. The tide turns with the companion and has a magnetic part, to first order in its strength [alvi2000]."
     }
   ],
   "references": [
@@ -83,7 +88,8 @@
     "binnington2009",
     "abdolrahimi2015",
     "bicak2000",
-    "herdeiro2025"
+    "herdeiro2025",
+    "alvi2000"
   ],
   "coordinates": [
     {
