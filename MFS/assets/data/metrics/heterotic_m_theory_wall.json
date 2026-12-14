@@ -64,6 +64,11 @@
       "id": "thick_walls",
       "kind": "family",
       "text": "Single walls of scalar field in an infinite fifth dimension, with anti-de Sitter space far away on both sides [gremm2000thick]."
+    },
+    {
+      "id": "self_tuning_walls",
+      "kind": "family",
+      "text": "Single walls that stay flat for any tension, with a massless scalar in the bulk that diverges at a naked singularity a finite distance away on each side [arkanihamed2000small, kachru2000selftuning]."
     }
   ],
   "references": [
@@ -79,7 +84,9 @@
     "lehners2007colliding",
     "reig2026dark",
     "blumenhagen2026towards",
-    "gremm2000thick"
+    "gremm2000thick",
+    "arkanihamed2000small",
+    "kachru2000selftuning"
   ],
   "coordinates": [
     {

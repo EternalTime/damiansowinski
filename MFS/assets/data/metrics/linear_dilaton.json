@@ -33,7 +33,8 @@
     "giddings1992",
     "gasperini1993prebigbang",
     "clement2003",
-    "maldacena2001"
+    "maldacena2001",
+    "kachru2000selftuning"
   ],
   "coordinates": [
     {
@@ -1452,6 +1453,11 @@
       "id": "chamseddine_volkov_monopole",
       "kind": "family",
       "text": "A monopole of gauged supergravity whose lift to ten dimensions is the geometry of fivebranes wrapped on a 2-sphere. Far from the centre the dilaton of that lift is linear in the radial coordinate, with a logarithmic correction [maldacena2001]."
+    },
+    {
+      "id": "self_tuning_walls",
+      "kind": "family",
+      "text": "A flat wall in five dimensions whose scalar may be the dilaton of string theory, strongly coupled at one naked singularity and weakly at the other. Shamit Kachru, Michael Schulz, and Eva Silverstein noted that a wall might have a linear dilaton along it, with a geometry that is not Poincaré invariant [kachru2000selftuning]."
     }
   ]
 }

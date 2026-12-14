@@ -125,6 +125,11 @@
       "id": "thick_walls",
       "kind": "limit_source",
       "text": "The wall made of a scalar field, with a thickness $\\delta$. In the limit $\\delta \\to 0$ it is Randall and Sundrum's, and a massless graviton is bound to it at any thickness [dewolfe2000, gremm2000thick]."
+    },
+    {
+      "id": "self_tuning_walls",
+      "kind": "limit_source",
+      "text": "A flat wall for any tension, with a massless scalar in the bulk that diverges at a naked singularity a finite distance away on each side. With a negative cosmological constant in the bulk its warp factor is Randall and Sundrum's cut off at the singularity, and Randall and Sundrum's wall is its limit as the singularity recedes to infinity [kanti2000static, csaki2000general]."
     }
   ],
   "references": [
@@ -159,7 +164,9 @@
     "emparan2000branes",
     "dvali2000brane",
     "giddings2002hierarchies",
-    "gremm2000thick"
+    "gremm2000thick",
+    "kanti2000static",
+    "csaki2000general"
   ],
   "coordinates": [
     {

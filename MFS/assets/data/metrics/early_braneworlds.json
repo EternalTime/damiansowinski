@@ -55,6 +55,11 @@
       "id": "thick_walls",
       "kind": "family",
       "text": "Walls of scalar field with their own gravity included. A massless chiral fermion is still trapped on the kink, and a massless graviton is bound to it as well [kehagias2001localized]."
+    },
+    {
+      "id": "self_tuning_walls",
+      "kind": "family",
+      "text": "A wall in five dimensions on which the vacuum energy of the Standard Model curves the fifth dimension and leaves the four on the wall flat. Nima Arkani-Hamed, Savas Dimopoulos, Nemanja Kaloper, and Raman Sundrum traced that idea to the walls of the 1980s [arkanihamed2000small]."
     }
   ],
   "references": [
@@ -74,7 +79,8 @@
     "csaki2001",
     "lukas1999universe",
     "dvali2000brane",
-    "kehagias2001localized"
+    "kehagias2001localized",
+    "arkanihamed2000small"
   ],
   "coordinates": [
     {

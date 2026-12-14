@@ -80,6 +80,11 @@
       "id": "kodama_kink",
       "kind": "family",
       "text": "A kink of scalar field in four dimensions that holds a wormhole open with negative kinetic energy. The scalar of a thick wall has positive kinetic energy, and its kink separates two regions of anti-de Sitter space [gremm2000thick]."
+    },
+    {
+      "id": "self_tuning_walls",
+      "kind": "family",
+      "text": "Walls of zero thickness that stay flat for any tension, with a massless scalar that diverges at a naked singularity on each side. Alexandros Kehagias and Kyriakos Tamvakis made a thick wall self tuning, its width set by the vacuum energy on it and its warp factor Gremm's [kehagias2002selftuning, gremm2000thick]."
     }
   ],
   "references": [
@@ -99,7 +104,8 @@
     "tan2022sound",
     "tan2025double",
     "jia2026spectral",
-    "emparan2001thick"
+    "emparan2001thick",
+    "kehagias2002selftuning"
   ],
   "coordinates": [
     {

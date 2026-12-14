@@ -271,6 +271,11 @@
       "id": "ads_big_crunch",
       "kind": "composite",
       "text": "Anti-de Sitter space far away, and inside a light cone an open Friedmann universe that collapses with a rolling scalar field [hertog2004crunch]."
+    },
+    {
+      "id": "self_tuning_walls",
+      "kind": "family",
+      "text": "A flat wall in five dimensions with a massless scalar on both sides. Across the fifth dimension its equations are those of a flat Friedmann universe of four space dimensions filled with a massless scalar, with the distance from the wall as time, and Nima Arkani-Hamed and coauthors likened each singularity to a big crunch [arkanihamed2000small]."
     }
   ],
   "references": [
@@ -363,7 +368,8 @@
     "hawking1998open",
     "deffayet2001cosmology",
     "kamenshchik2001alternative",
-    "hertog2004crunch"
+    "hertog2004crunch",
+    "arkanihamed2000small"
   ],
   "coordinates": [
     {
