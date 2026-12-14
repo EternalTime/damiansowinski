@@ -1415,6 +1415,18 @@ The Friedmann-Lemaître-Robertson-Walker metric describing a homogeneous, isotro
 - chart Comoving Spherical: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -c^2 dt^2 + a^2\left(\dfrac{dr^2}{1-kr^2} + r^2 d\theta^2 + r^2\sin^2\theta\, d\phi^2\right)$$
 - chart Conformal Time Spherical: coordinates $(\eta, r, \theta, \phi)$, $$ds^2 = a^2\left(-d\eta^2 + \dfrac{dr^2}{1-kr^2} + r^2 d\theta^2 + r^2\sin^2\theta\, d\phi^2\right)$$
 
+### Fuzzballs
+
+Geometries of D1 and D5 branes wound on a circle, one for each profile of the wave on the fundamental string that dualities turn them into, whose throats end in caps where the naive geometry of the branes has a horizon of zero area. A circular profile gives the geometry whose core is global anti-de Sitter space of three dimensions times a 3-sphere, smooth at its largest spin.
+
+- id: `fuzzball`
+- tags: string theory, supergravity, brane, AdS/CFT, holography, black hole entropy, information paradox, no horizon, conical singularity, Kaluza-Klein, anti-de Sitter, harmonic function, throat, dilaton, rotating, stationary, angular momentum, extremal, orbifold, supersymmetric, higher dimensions, six-dimensional, asymptotically flat, exact solution, Lorentzian, idealized model
+- signature: (-,+,+,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/fuzzball.json
+- chart Lunin-Mathur, Circular Profile: coordinates $(t, y, r, \theta, \phi, \psi)$, $$ds^2 = -\dfrac{1}{h}\left(c^2dt^2 - dy^2\right) + hf\left(d\theta^2 + \dfrac{dr^2}{r^2 + a^2}\right) - \dfrac{2a\sqrt{Q_1 Q_5}}{hf}\left(\cos^2\theta\,dy\,d\psi + \sin^2\theta\,c\,dt\,d\phi\right) + h\left(r^2 + \dfrac{a^2Q_1 Q_5\cos^2\theta}{h^2f^2}\right)\cos^2\theta\,d\psi^2 + h\left(r^2 + a^2 - \dfrac{a^2Q_1 Q_5\sin^2\theta}{h^2f^2}\right)\sin^2\theta\,d\phi^2$$
+- chart Fundamental String, Circular Profile: coordinates $(t, y, r, \theta, \phi, \psi)$, $$ds^2 = -\dfrac{f}{f + Q_5}\left(c^2dt^2 - dy^2\right) + \dfrac{Q_1}{f + Q_5}\left(c\,dt - dy\right)^2 - \dfrac{2a\sqrt{Q_1 Q_5}\sin^2\theta}{f + Q_5}\left(c\,dt\,d\phi - dy\,d\phi\right) + f\left(\dfrac{dr^2}{r^2 + a^2} + d\theta^2\right) + \left(r^2 + a^2\right)\sin^2\theta\,d\phi^2 + r^2\cos^2\theta\,d\psi^2$$
+- chart Naive D1-D5 Geometry: coordinates $(t, y, r, \theta, \phi, \psi)$, $$ds^2 = -\dfrac{1}{h}\left(c^2dt^2 - dy^2\right) + h\left(dr^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2 + \cos^2\theta\,d\psi^2\right)\right)$$
+
 ### Critical Collapse in Three Dimensions
 
 A massless scalar field collapsing in three spacetime dimensions, tuned to the threshold of black hole formation. Frans Pretorius and Matthew W. Choptuik simulated it in 2000, and near its centre it agrees with a self similar metric of David Garfinkle, who found a family of them in closed form in 2001, one for each whole number $n$, with $n = 4$ in agreement.

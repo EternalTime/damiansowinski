@@ -126,7 +126,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "77fd74954837f9a4",
+    "version": "6b668a2076e31fa2",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -371,7 +371,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "184f09b027c006c5",
+    "version": "61510cbbf6468980",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -841,7 +841,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "83bd84c3b6b56720",
+    "version": "00e032e3112d1d62",
     "diagrams": "e06db6cd616f0ae4",
     "conformal": "3b2693a7a9691132",
     "embedding": "7d07c7f54d0959fc",
@@ -1554,7 +1554,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "69b860538c404686",
+    "version": "af984f17f2313727",
     "diagrams": "bdaefdbb18d751c9",
     "conformal": "b92adf8ac5f81806",
     "embedding": "eabc5caf8eb84bcd",
@@ -3039,6 +3039,43 @@
     "embedding": "36a4b8cf07813dbb"
   },
   {
+    "id": "fuzzball",
+    "name": "Fuzzballs",
+    "tags": [
+      "string theory",
+      "supergravity",
+      "brane",
+      "AdS/CFT",
+      "holography",
+      "black hole entropy",
+      "information paradox",
+      "no horizon",
+      "conical singularity",
+      "Kaluza-Klein",
+      "anti-de Sitter",
+      "harmonic function",
+      "throat",
+      "dilaton",
+      "rotating",
+      "stationary",
+      "angular momentum",
+      "extremal",
+      "orbifold",
+      "supersymmetric",
+      "higher dimensions",
+      "six-dimensional",
+      "asymptotically flat",
+      "exact solution",
+      "Lorentzian",
+      "idealized model"
+    ],
+    "version": "f465e3bf0b0325f0",
+    "diagrams": "8edbb9658ce01b20",
+    "conformal": "3702cbb7747745ed",
+    "embedding": "03c738715b30a261",
+    "curvature": "f91a83dc8131453b"
+  },
+  {
     "id": "critical_collapse_3d",
     "name": "Garfinkle Critical Collapse",
     "tags": [
@@ -3095,7 +3132,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "a391f97295c9b36f",
+    "version": "072714f826d4bf05",
     "diagrams": "d86ff0a92ec2a5b0",
     "embedding": "0674f5fcca5d25f8"
   },
@@ -4193,7 +4230,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "d2d54e4b70430719",
+    "version": "8206911df796ba3c",
     "diagrams": "e9244cb74392e23f",
     "conformal": "f602e8960e9f39f9",
     "embedding": "dfb086757c0677ec"
@@ -6669,7 +6706,7 @@
       "conformally flat",
       "tachyon"
     ],
-    "version": "1ff089ac2cd7f655",
+    "version": "e7d4bb6056033ca0",
     "diagrams": "31e9dff1390f00d4",
     "conformal": "e4928f85ed18ab72",
     "embedding": "c40545f1ea0c929c"
@@ -8299,7 +8336,7 @@
       "idealized model",
       "dyon"
     ],
-    "version": "eb34a08ca65cd938",
+    "version": "b99faef385857504",
     "diagrams": "3ed264d5e1cddbce",
     "conformal": "0d346a206bbd9515",
     "embedding": "1154c266ff9d9f93"
@@ -8341,7 +8378,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "725b94a416edb5a4",
+    "version": "1eccbbfba89e22ef",
     "diagrams": "e574af654990108c",
     "conformal": "5eac0de61d9d83c8",
     "embedding": "7006f557a81541c6",

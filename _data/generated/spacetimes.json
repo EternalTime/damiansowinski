@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 294,
+  "count": 295,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -1981,6 +1981,11 @@
           "id": "thick_walls",
           "kind": "family",
           "text": "Smooth walls of scalar field in five dimensions, with anti-de Sitter space far away on both sides and a massless graviton bound to the wall [gremm2000thick]."
+        },
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "Anti-de Sitter space of three dimensions times a 3-sphere is the core of the circular geometry of D1 and D5 branes at its largest spin [maldacena2002]."
         }
       ],
       "references": [
@@ -2059,7 +2064,8 @@
         "klebanovstrassler2000",
         "pretorius2000",
         "garfinkle2001",
-        "gremm2000thick"
+        "gremm2000thick",
+        "maldacena2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -4963,6 +4969,11 @@
           "id": "critical_collapse_3d",
           "kind": "family",
           "text": "A scalar field collapsing in three dimensions, tuned to the threshold at which it makes this black hole [pretorius2000]."
+        },
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "The BTZ hole of zero mass times a 3-sphere is the region near the horizon of zero area of D1 and D5 branes wound on a circle [skenderis2008]."
         }
       ],
       "references": [
@@ -5011,7 +5022,8 @@
         "gutowski2004",
         "kamenshchik2000branes",
         "kumar2016quasinormal",
-        "pretorius2000"
+        "pretorius2000",
+        "skenderis2008"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/btz.json",
@@ -9988,6 +10000,11 @@
           "id": "black_hole_bound_states",
           "kind": "family",
           "text": "The five dimensional lift of one hole of a bound state in four. Gaiotto, Strominger, and Yin found in 2006 that its partner lifts to a spinning black hole too or to a black ring [gaiotto2006rings]."
+        },
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "Smooth horizonless geometries with its mass, charges, and angular momenta, each a long throat that ends in a smooth cap [bena2016]."
         }
       ],
       "references": [
@@ -10014,7 +10031,8 @@
         "ruiperez2026",
         "behrndt1998bps",
         "gutowski2004",
-        "gaiotto2006rings"
+        "gaiotto2006rings",
+        "bena2016"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bmpv.json",
@@ -17722,6 +17740,11 @@
           "id": "klebanov_strassler",
           "kind": "family",
           "text": "A throat whose wrapped branes have become flux through a 3-sphere of finite radius at its tip [giddings2002hierarchies]."
+        },
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "Smooth geometries of D1 and D5 branes with no horizon, one for each ground state of the branes, each fixed by a curve in four dimensions as each of these is by droplets in a plane [lunin2002smooth]."
         }
       ],
       "references": [
@@ -17734,7 +17757,8 @@
         "myers2001",
         "blau2002penrose",
         "gauntlett2004deformation",
-        "giddings2002hierarchies"
+        "giddings2002hierarchies",
+        "lunin2002smooth"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bubbling_ads.json",
@@ -36157,6 +36181,449 @@
       ]
     },
     {
+      "id": "fuzzball",
+      "name": "Fuzzballs",
+      "short_name": "Fuzzballs",
+      "description": "Geometries of D1 and D5 branes wound on a circle, one for each profile of the wave on the fundamental string that dualities turn them into, whose throats end in caps where the naive geometry of the branes has a horizon of zero area. A circular profile gives the geometry whose core is global anti-de Sitter space of three dimensions times a 3-sphere, smooth at its largest spin.",
+      "tags": [
+        "string theory",
+        "supergravity",
+        "brane",
+        "AdS/CFT",
+        "holography",
+        "black hole entropy",
+        "information paradox",
+        "no horizon",
+        "conical singularity",
+        "Kaluza-Klein",
+        "anti-de Sitter",
+        "harmonic function",
+        "throat",
+        "dilaton",
+        "rotating",
+        "stationary",
+        "angular momentum",
+        "extremal",
+        "orbifold",
+        "supersymmetric",
+        "higher dimensions",
+        "six-dimensional",
+        "asymptotically flat",
+        "exact solution",
+        "Lorentzian",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+,+,+)",
+      "convention": "We keep factors of $c$ explicit, with $t$ having dimensions of time, take components in the chart $x^0 = ct$ with the Ricci tensor $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$, and write each chart on six dimensions, with $y \\sim y + 2\\pi R$ around the circle of radius $R$ and $Q_1$ and $Q_5$ the charges of the D1 and D5 branes as lengths squared, the other four dimensions of type IIB supergravity forming a 4-torus.",
+      "related": [
+        {
+          "id": "string_wave",
+          "kind": "family",
+          "text": "A travelling wave on a cosmic string in four dimensions. Lunin and Mathur's string is a fundamental string wound many times around a circle, with the same kind of wave running along it in one direction [lunin2001]."
+        },
+        {
+          "id": "string_bh_three_four_charges",
+          "kind": "family",
+          "text": "Black holes of the same branes with momentum as a third charge. With the momentum taken away the horizon of the hole of five dimensions has zero area, the naive geometry these replace [lunin2002, mathur2005]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "family",
+          "text": "At its largest spin the circular geometry has global anti-de Sitter space of three dimensions times a 3-sphere at its core [maldacena2002]."
+        },
+        {
+          "id": "btz",
+          "kind": "family",
+          "text": "The naive geometry of the branes ends in the BTZ black hole of zero mass times a 3-sphere [skenderis2008]."
+        },
+        {
+          "id": "point_particle_2plus1",
+          "kind": "family",
+          "text": "Point masses in three dimensions with no cosmological constant, each a cone. Their counterparts in anti-de Sitter space of three dimensions lie at the cores of these geometries [balasubramanian2001]."
+        },
+        {
+          "id": "kaluza_klein_monopole",
+          "kind": "family",
+          "text": "Near the curve the circle of the branes shrinks as it does at the core of a Kaluza-Klein monopole, and the geometry is smooth there [lunin2002smooth]."
+        },
+        {
+          "id": "bubbling_ads",
+          "kind": "family",
+          "text": "Another family of smooth geometries with no horizon, one for each state of a dual field theory; here each geometry is fixed by a curve in four dimensions [lunin2002smooth]."
+        },
+        {
+          "id": "bmpv",
+          "kind": "family",
+          "text": "The spinning black hole of three charges. Iosif Bena and six coauthors built smooth horizonless geometries with its mass, charges, and angular momenta [bena2016]."
+        },
+        {
+          "id": "three_brane_throat",
+          "kind": "family",
+          "text": "The throat of three-branes is anti-de Sitter space of five dimensions times a 5-sphere, as the throat of the naive geometry of D1 and D5 branes is of three dimensions times a 3-sphere [lunin2002]."
+        }
+      ],
+      "references": [
+        "lunin2002",
+        "rychkov2006",
+        "mathur2005",
+        "lunin2001",
+        "balasubramanian2001",
+        "maldacena2002",
+        "lunin2002smooth",
+        "lunin2002statistical",
+        "sen2010",
+        "giusto2004",
+        "lunin2004",
+        "bena2006",
+        "skenderis2008",
+        "mathur2009",
+        "bena2015",
+        "bena2016",
+        "chen2015",
+        "raju2019",
+        "mathur2019",
+        "bianchi2020",
+        "ikeda2021",
+        "bacchini2021",
+        "mathur2024"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/fuzzball.json",
+      "charts": [
+        {
+          "id": "d1d5_circle",
+          "name": "Lunin-Mathur, Circular Profile",
+          "coordinates": [
+            "t",
+            "y",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "y \\in [0, 2\\pi R)",
+            "r \\in [0, \\infty)",
+            "\\theta \\in [0, \\pi/2]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\psi \\in [0, 2\\pi)",
+            "r = 0,\\; \\theta = \\pi/2 \\;\\text{(the circle of the profile, smooth for } a = \\sqrt{Q_1 Q_5}/R\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "a",
+              "description": "Rotation parameter, a length, the radius of the circular profile; the geometry is smooth for $a = \\sqrt{Q_1Q_5}/R$, and for $a = \\sqrt{Q_1Q_5}/(nR)$, a profile wound $n$ times, it has a conical singularity of opening angle $2\\pi/n$ on the circle of the profile"
+            },
+            {
+              "symbol": "Q_1",
+              "description": "Charge of the D1 branes, a length squared"
+            },
+            {
+              "symbol": "Q_5",
+              "description": "Charge of the D5 branes, a length squared"
+            },
+            {
+              "symbol": "f = r^2 + a^2\\cos^2\\theta",
+              "description": "An area, zero on the circle of the profile"
+            },
+            {
+              "symbol": "h = \\sqrt{\\left(1 + \\dfrac{Q_1}{f}\\right)\\left(1 + \\dfrac{Q_5}{f}\\right)}",
+              "description": "A pure number, 1 far from the branes"
+            }
+          ],
+          "convention": "We use Lunin and Mathur's coordinates $(t, y, r, \\theta, \\phi, \\psi)$, with $r$, $\\theta$, $\\phi$, and $\\psi$ oblate coordinates on the four flat dimensions across the branes, in which the profile is the circle $r = 0$, $\\theta = \\pi/2$ of radius $a$. The metric is in the reduction of type IIB supergravity on the 4-torus, whose metric in the string frame is $\\sqrt{f_1/f_5}\\,dz_i\\,dz_i$ with $f_1 = 1 + Q_1/f$ and $f_5 = 1 + Q_5/f$, and it is the Einstein metric and the string metric of six dimensions at once, since the dilaton of six dimensions is constant. With the dilaton $e^{2\\Phi} = f_1/f_5$ and the 3-form of the Ramond-Ramond sector it solves the equations of type IIB supergravity. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\dfrac{1}{h}\\left(c^2dt^2 - dy^2\\right) + hf\\left(d\\theta^2 + \\dfrac{dr^2}{r^2 + a^2}\\right) - \\dfrac{2a\\sqrt{Q_1 Q_5}}{hf}\\left(\\cos^2\\theta\\,dy\\,d\\psi + \\sin^2\\theta\\,c\\,dt\\,d\\phi\\right) + h\\left(r^2 + \\dfrac{a^2Q_1 Q_5\\cos^2\\theta}{h^2f^2}\\right)\\cos^2\\theta\\,d\\psi^2 + h\\left(r^2 + a^2 - \\dfrac{a^2Q_1 Q_5\\sin^2\\theta}{h^2f^2}\\right)\\sin^2\\theta\\,d\\phi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^2 + a^2\\cos^2\\theta}{\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{r^2 + a^2\\cos^2\\theta}{\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{a\\,\\sqrt{Q_1}\\sqrt{Q_5}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}\\sin^2\\theta}{\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_1\\right)\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_5\\right)}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-\\dfrac{a\\,\\sqrt{Q_1}\\sqrt{Q_5}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}\\sin^2\\theta}{\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_1\\right)\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_5\\right)}"
+            },
+            {
+              "indices": [
+                "y",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{a\\,\\sqrt{Q_1}\\sqrt{Q_5}\\cos^2\\theta}{\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "y"
+              ],
+              "value": "-\\dfrac{a\\,\\sqrt{Q_1}\\sqrt{Q_5}\\cos^2\\theta}{\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}}{r^2 + a^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}\\left(r^4 - a^2\\,r^2\\sin^2\\theta + 2a^2\\,r^2 + Q_1\\,r^2 + Q_5\\,r^2 - a^4\\sin^2\\theta + a^4 + a^2\\,Q_1 + a^2\\,Q_5 + Q_1\\,Q_5\\right)\\sin^2\\theta}{\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_1\\right)\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_5\\right)}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{\\left(r^4 + a^2\\,r^2\\cos^2\\theta + Q_1\\,r^2 + Q_5\\,r^2 + Q_1\\,Q_5\\right)\\cos^2\\theta}{\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{\\left(Q_1 - Q_5\\right)^2\\left(r^2 + a^2\\sin^2\\theta\\right)\\sqrt{r^2 + a^2\\cos^2\\theta + Q_1}\\sqrt{r^2 + a^2\\cos^2\\theta + Q_5}\\left(r^2 - a^2\\sin^2\\theta + a^2\\right)}{\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_1\\right)^3\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_5\\right)^3}",
+          "kretschmann": "K = \\dfrac{96Q_1^2\\,r^{12} + 192Q_1\\,Q_5\\,r^{12} + 96Q_5^2\\,r^{12} - 64a^2\\,Q_1^2\\,r^{10}\\sin^2\\theta + 320a^2\\,Q_1^2\\,r^{10} - 128a^2\\,Q_1\\,Q_5\\,r^{10}\\sin^2\\theta + 640a^2\\,Q_1\\,Q_5\\,r^{10} - 64a^2\\,Q_5^2\\,r^{10}\\sin^2\\theta + 320a^2\\,Q_5^2\\,r^{10} + 48Q_1^3\\,r^{10} + 720Q_1^2\\,Q_5\\,r^{10} + 720Q_1\\,Q_5^2\\,r^{10} + 48Q_5^3\\,r^{10} + 448a^4\\,Q_1^2\\,r^8\\sin^2\\theta - 608a^4\\,Q_1^2\\,r^8\\sin^4\\theta + 352a^4\\,Q_1^2\\,r^8 + 896a^4\\,Q_1\\,Q_5\\,r^8\\sin^2\\theta - 1216a^4\\,Q_1\\,Q_5\\,r^8\\sin^4\\theta + 704a^4\\,Q_1\\,Q_5\\,r^8 + 448a^4\\,Q_5^2\\,r^8\\sin^2\\theta - 608a^4\\,Q_5^2\\,r^8\\sin^4\\theta + 352a^4\\,Q_5^2\\,r^8 + 112a^2\\,Q_1^3\\,r^8\\sin^2\\theta + 64a^2\\,Q_1^3\\,r^8 + 144a^2\\,Q_1^2\\,Q_5\\,r^8\\sin^2\\theta + 1728a^2\\,Q_1^2\\,Q_5\\,r^8 + 144a^2\\,Q_1\\,Q_5^2\\,r^8\\sin^2\\theta + 1728a^2\\,Q_1\\,Q_5^2\\,r^8 + 112a^2\\,Q_5^3\\,r^8\\sin^2\\theta + 64a^2\\,Q_5^3\\,r^8 + 17Q_1^4\\,r^8 + 356Q_1^3\\,Q_5\\,r^8 + 1606Q_1^2\\,Q_5^2\\,r^8 + 356Q_1\\,Q_5^3\\,r^8 + 17Q_5^4\\,r^8 + 1664a^6\\,Q_1^2\\,r^6\\sin^2\\theta - 2944a^6\\,Q_1^2\\,r^6\\sin^4\\theta + 1152a^6\\,Q_1^2\\,r^6\\sin^6\\theta + 128a^6\\,Q_1^2\\,r^6 + 3328a^6\\,Q_1\\,Q_5\\,r^6\\sin^2\\theta - 5888a^6\\,Q_1\\,Q_5\\,r^6\\sin^4\\theta + 2304a^6\\,Q_1\\,Q_5\\,r^6\\sin^6\\theta + 256a^6\\,Q_1\\,Q_5\\,r^6 + 1664a^6\\,Q_5^2\\,r^6\\sin^2\\theta - 2944a^6\\,Q_5^2\\,r^6\\sin^4\\theta + 1152a^6\\,Q_5^2\\,r^6\\sin^6\\theta + 128a^6\\,Q_5^2\\,r^6 + 800a^4\\,Q_1^3\\,r^6\\sin^2\\theta - 576a^4\\,Q_1^3\\,r^6\\sin^4\\theta - 32a^4\\,Q_1^3\\,r^6 + 4320a^4\\,Q_1^2\\,Q_5\\,r^6\\sin^2\\theta - 4032a^4\\,Q_1^2\\,Q_5\\,r^6\\sin^4\\theta + 1056a^4\\,Q_1^2\\,Q_5\\,r^6 + 4320a^4\\,Q_1\\,Q_5^2\\,r^6\\sin^2\\theta - 4032a^4\\,Q_1\\,Q_5^2\\,r^6\\sin^4\\theta + 1056a^4\\,Q_1\\,Q_5^2\\,r^6 + 800a^4\\,Q_5^3\\,r^6\\sin^2\\theta - 576a^4\\,Q_5^3\\,r^6\\sin^4\\theta - 32a^4\\,Q_5^3\\,r^6 + 32a^2\\,Q_1^4\\,r^6\\sin^2\\theta + 18a^2\\,Q_1^4\\,r^6 + 720a^2\\,Q_1^3\\,Q_5\\,r^6\\sin^2\\theta + 352a^2\\,Q_1^3\\,Q_5\\,r^6 + 1376a^2\\,Q_1^2\\,Q_5^2\\,r^6\\sin^2\\theta + 2524a^2\\,Q_1^2\\,Q_5^2\\,r^6 + 720a^2\\,Q_1\\,Q_5^3\\,r^6\\sin^2\\theta + 352a^2\\,Q_1\\,Q_5^3\\,r^6 + 32a^2\\,Q_5^4\\,r^6\\sin^2\\theta + 18a^2\\,Q_5^4\\,r^6 + 88Q_1^4\\,Q_5\\,r^6 + 776Q_1^3\\,Q_5^2\\,r^6 + 776Q_1^2\\,Q_5^3\\,r^6 + 88Q_1\\,Q_5^4\\,r^6 + 1664a^8\\,Q_1^2\\,r^4\\sin^2\\theta - 4032a^8\\,Q_1^2\\,r^4\\sin^4\\theta + 2944a^8\\,Q_1^2\\,r^4\\sin^6\\theta - 608a^8\\,Q_1^2\\,r^4\\sin^8\\theta + 32a^8\\,Q_1^2\\,r^4 + 3328a^8\\,Q_1\\,Q_5\\,r^4\\sin^2\\theta - 8064a^8\\,Q_1\\,Q_5\\,r^4\\sin^4\\theta + 5888a^8\\,Q_1\\,Q_5\\,r^4\\sin^6\\theta - 1216a^8\\,Q_1\\,Q_5\\,r^4\\sin^8\\theta + 64a^8\\,Q_1\\,Q_5\\,r^4 + 1664a^8\\,Q_5^2\\,r^4\\sin^2\\theta - 4032a^8\\,Q_5^2\\,r^4\\sin^4\\theta + 2944a^8\\,Q_5^2\\,r^4\\sin^6\\theta - 608a^8\\,Q_5^2\\,r^4\\sin^8\\theta + 32a^8\\,Q_5^2\\,r^4 + 1152a^6\\,Q_1^3\\,r^4\\sin^2\\theta - 1728a^6\\,Q_1^3\\,r^4\\sin^4\\theta + 576a^6\\,Q_1^3\\,r^4\\sin^6\\theta + 8064a^6\\,Q_1^2\\,Q_5\\,r^4\\sin^2\\theta - 12096a^6\\,Q_1^2\\,Q_5\\,r^4\\sin^4\\theta + 4032a^6\\,Q_1^2\\,Q_5\\,r^4\\sin^6\\theta + 8064a^6\\,Q_1\\,Q_5^2\\,r^4\\sin^2\\theta - 12096a^6\\,Q_1\\,Q_5^2\\,r^4\\sin^4\\theta + 4032a^6\\,Q_1\\,Q_5^2\\,r^4\\sin^6\\theta + 1152a^6\\,Q_5^3\\,r^4\\sin^2\\theta - 1728a^6\\,Q_5^3\\,r^4\\sin^4\\theta + 576a^6\\,Q_5^3\\,r^4\\sin^6\\theta + 146a^4\\,Q_1^4\\,r^4\\sin^2\\theta - 98a^4\\,Q_1^4\\,r^4\\sin^4\\theta + 17a^4\\,Q_1^4\\,r^4 + 3232a^4\\,Q_1^3\\,Q_5\\,r^4\\sin^2\\theta - 2152a^4\\,Q_1^3\\,Q_5\\,r^4\\sin^4\\theta - 172a^4\\,Q_1^3\\,Q_5\\,r^4 + 8028a^4\\,Q_1^2\\,Q_5^2\\,r^4\\sin^2\\theta - 5964a^4\\,Q_1^2\\,Q_5^2\\,r^4\\sin^4\\theta + 598a^4\\,Q_1^2\\,Q_5^2\\,r^4 + 3232a^4\\,Q_1\\,Q_5^3\\,r^4\\sin^2\\theta - 2152a^4\\,Q_1\\,Q_5^3\\,r^4\\sin^4\\theta - 172a^4\\,Q_1\\,Q_5^3\\,r^4 + 146a^4\\,Q_5^4\\,r^4\\sin^2\\theta - 98a^4\\,Q_5^4\\,r^4\\sin^4\\theta + 17a^4\\,Q_5^4\\,r^4 + 200a^2\\,Q_1^4\\,Q_5\\,r^4\\sin^2\\theta + 32a^2\\,Q_1^4\\,Q_5\\,r^4 + 1304a^2\\,Q_1^3\\,Q_5^2\\,r^4\\sin^2\\theta + 512a^2\\,Q_1^3\\,Q_5^2\\,r^4 + 1304a^2\\,Q_1^2\\,Q_5^3\\,r^4\\sin^2\\theta + 512a^2\\,Q_1^2\\,Q_5^3\\,r^4 + 200a^2\\,Q_1\\,Q_5^4\\,r^4\\sin^2\\theta + 32a^2\\,Q_1\\,Q_5^4\\,r^4 + 184Q_1^4\\,Q_5^2\\,r^4 + 304Q_1^3\\,Q_5^3\\,r^4 + 184Q_1^2\\,Q_5^4\\,r^4 + 448a^{10}\\,Q_1^2\\,r^2\\sin^2\\theta - 1664a^{10}\\,Q_1^2\\,r^2\\sin^4\\theta + 1664a^{10}\\,Q_1^2\\,r^2\\sin^6\\theta - 448a^{10}\\,Q_1^2\\,r^2\\sin^8\\theta - 64a^{10}\\,Q_1^2\\,r^2\\sin^{10}\\theta + 64a^{10}\\,Q_1^2\\,r^2 + 896a^{10}\\,Q_1\\,Q_5\\,r^2\\sin^2\\theta - 3328a^{10}\\,Q_1\\,Q_5\\,r^2\\sin^4\\theta + 3328a^{10}\\,Q_1\\,Q_5\\,r^2\\sin^6\\theta - 896a^{10}\\,Q_1\\,Q_5\\,r^2\\sin^8\\theta - 128a^{10}\\,Q_1\\,Q_5\\,r^2\\sin^{10}\\theta + 128a^{10}\\,Q_1\\,Q_5\\,r^2 + 448a^{10}\\,Q_5^2\\,r^2\\sin^2\\theta - 1664a^{10}\\,Q_5^2\\,r^2\\sin^4\\theta + 1664a^{10}\\,Q_5^2\\,r^2\\sin^6\\theta - 448a^{10}\\,Q_5^2\\,r^2\\sin^8\\theta - 64a^{10}\\,Q_5^2\\,r^2\\sin^{10}\\theta + 64a^{10}\\,Q_5^2\\,r^2 + 352a^8\\,Q_1^3\\,r^2\\sin^2\\theta - 1152a^8\\,Q_1^3\\,r^2\\sin^4\\theta + 800a^8\\,Q_1^3\\,r^2\\sin^6\\theta - 112a^8\\,Q_1^3\\,r^2\\sin^8\\theta + 112a^8\\,Q_1^3\\,r^2 + 3744a^8\\,Q_1^2\\,Q_5\\,r^2\\sin^2\\theta - 8064a^8\\,Q_1^2\\,Q_5\\,r^2\\sin^4\\theta + 4320a^8\\,Q_1^2\\,Q_5\\,r^2\\sin^6\\theta - 144a^8\\,Q_1^2\\,Q_5\\,r^2\\sin^8\\theta + 144a^8\\,Q_1^2\\,Q_5\\,r^2 + 3744a^8\\,Q_1\\,Q_5^2\\,r^2\\sin^2\\theta - 8064a^8\\,Q_1\\,Q_5^2\\,r^2\\sin^4\\theta + 4320a^8\\,Q_1\\,Q_5^2\\,r^2\\sin^6\\theta - 144a^8\\,Q_1\\,Q_5^2\\,r^2\\sin^8\\theta + 144a^8\\,Q_1\\,Q_5^2\\,r^2 + 352a^8\\,Q_5^3\\,r^2\\sin^2\\theta - 1152a^8\\,Q_5^3\\,r^2\\sin^4\\theta + 800a^8\\,Q_5^3\\,r^2\\sin^6\\theta - 112a^8\\,Q_5^3\\,r^2\\sin^8\\theta + 112a^8\\,Q_5^3\\,r^2 + 66a^6\\,Q_1^4\\,r^2\\sin^2\\theta - 146a^6\\,Q_1^4\\,r^2\\sin^4\\theta + 32a^6\\,Q_1^4\\,r^2\\sin^6\\theta + 48a^6\\,Q_1^4\\,r^2 + 2488a^6\\,Q_1^3\\,Q_5\\,r^2\\sin^2\\theta - 3232a^6\\,Q_1^3\\,Q_5\\,r^2\\sin^4\\theta + 720a^6\\,Q_1^3\\,Q_5\\,r^2\\sin^6\\theta + 24a^6\\,Q_1^3\\,Q_5\\,r^2 + 6604a^6\\,Q_1^2\\,Q_5^2\\,r^2\\sin^2\\theta - 8028a^6\\,Q_1^2\\,Q_5^2\\,r^2\\sin^4\\theta + 1376a^6\\,Q_1^2\\,Q_5^2\\,r^2\\sin^6\\theta + 48a^6\\,Q_1^2\\,Q_5^2\\,r^2 + 2488a^6\\,Q_1\\,Q_5^3\\,r^2\\sin^2\\theta - 3232a^6\\,Q_1\\,Q_5^3\\,r^2\\sin^4\\theta + 720a^6\\,Q_1\\,Q_5^3\\,r^2\\sin^6\\theta + 24a^6\\,Q_1\\,Q_5^3\\,r^2 + 66a^6\\,Q_5^4\\,r^2\\sin^2\\theta - 146a^6\\,Q_5^4\\,r^2\\sin^4\\theta + 32a^6\\,Q_5^4\\,r^2\\sin^6\\theta + 48a^6\\,Q_5^4\\,r^2 + 400a^4\\,Q_1^4\\,Q_5\\,r^2\\sin^2\\theta - 200a^4\\,Q_1^4\\,Q_5\\,r^2\\sin^4\\theta + 8a^4\\,Q_1^4\\,Q_5\\,r^2 + 2608a^4\\,Q_1^3\\,Q_5^2\\,r^2\\sin^2\\theta - 1304a^4\\,Q_1^3\\,Q_5^2\\,r^2\\sin^4\\theta + 24a^4\\,Q_1^3\\,Q_5^2\\,r^2 + 2608a^4\\,Q_1^2\\,Q_5^3\\,r^2\\sin^2\\theta - 1304a^4\\,Q_1^2\\,Q_5^3\\,r^2\\sin^4\\theta + 24a^4\\,Q_1^2\\,Q_5^3\\,r^2 + 400a^4\\,Q_1\\,Q_5^4\\,r^2\\sin^2\\theta - 200a^4\\,Q_1\\,Q_5^4\\,r^2\\sin^4\\theta + 8a^4\\,Q_1\\,Q_5^4\\,r^2 + 256a^2\\,Q_1^4\\,Q_5^2\\,r^2\\sin^2\\theta + 56a^2\\,Q_1^4\\,Q_5^2\\,r^2 + 192a^2\\,Q_1^3\\,Q_5^3\\,r^2\\sin^2\\theta + 208a^2\\,Q_1^3\\,Q_5^3\\,r^2 + 256a^2\\,Q_1^2\\,Q_5^4\\,r^2\\sin^2\\theta + 56a^2\\,Q_1^2\\,Q_5^4\\,r^2 + 96Q_1^4\\,Q_5^3\\,r^2 + 96Q_1^3\\,Q_5^4\\,r^2 - 64a^{12}\\,Q_1^2\\sin^2\\theta + 32a^{12}\\,Q_1^2\\sin^4\\theta - 128a^{12}\\,Q_1^2\\sin^6\\theta + 352a^{12}\\,Q_1^2\\sin^8\\theta - 320a^{12}\\,Q_1^2\\sin^{10}\\theta + 96a^{12}\\,Q_1^2\\sin^{12}\\theta + 32a^{12}\\,Q_1^2 - 128a^{12}\\,Q_1\\,Q_5\\sin^2\\theta + 64a^{12}\\,Q_1\\,Q_5\\sin^4\\theta - 256a^{12}\\,Q_1\\,Q_5\\sin^6\\theta + 704a^{12}\\,Q_1\\,Q_5\\sin^8\\theta - 640a^{12}\\,Q_1\\,Q_5\\sin^{10}\\theta + 192a^{12}\\,Q_1\\,Q_5\\sin^{12}\\theta + 64a^{12}\\,Q_1\\,Q_5 - 64a^{12}\\,Q_5^2\\sin^2\\theta + 32a^{12}\\,Q_5^2\\sin^4\\theta - 128a^{12}\\,Q_5^2\\sin^6\\theta + 352a^{12}\\,Q_5^2\\sin^8\\theta - 320a^{12}\\,Q_5^2\\sin^{10}\\theta + 96a^{12}\\,Q_5^2\\sin^{12}\\theta + 32a^{12}\\,Q_5^2 - 112a^{10}\\,Q_1^3\\sin^2\\theta + 32a^{10}\\,Q_1^3\\sin^6\\theta + 64a^{10}\\,Q_1^3\\sin^8\\theta - 48a^{10}\\,Q_1^3\\sin^{10}\\theta + 64a^{10}\\,Q_1^3 - 144a^{10}\\,Q_1^2\\,Q_5\\sin^2\\theta - 1056a^{10}\\,Q_1^2\\,Q_5\\sin^6\\theta + 1728a^{10}\\,Q_1^2\\,Q_5\\sin^8\\theta - 720a^{10}\\,Q_1^2\\,Q_5\\sin^{10}\\theta + 192a^{10}\\,Q_1^2\\,Q_5 - 144a^{10}\\,Q_1\\,Q_5^2\\sin^2\\theta - 1056a^{10}\\,Q_1\\,Q_5^2\\sin^6\\theta + 1728a^{10}\\,Q_1\\,Q_5^2\\sin^8\\theta - 720a^{10}\\,Q_1\\,Q_5^2\\sin^{10}\\theta + 192a^{10}\\,Q_1\\,Q_5^2 - 112a^{10}\\,Q_5^3\\sin^2\\theta + 32a^{10}\\,Q_5^3\\sin^6\\theta + 64a^{10}\\,Q_5^3\\sin^8\\theta - 48a^{10}\\,Q_5^3\\sin^{10}\\theta + 64a^{10}\\,Q_5^3 - 48a^8\\,Q_1^4\\sin^2\\theta + 17a^8\\,Q_1^4\\sin^4\\theta - 18a^8\\,Q_1^4\\sin^6\\theta + 17a^8\\,Q_1^4\\sin^8\\theta + 32a^8\\,Q_1^4 - 24a^8\\,Q_1^3\\,Q_5\\sin^2\\theta - 172a^8\\,Q_1^3\\,Q_5\\sin^4\\theta - 352a^8\\,Q_1^3\\,Q_5\\sin^6\\theta + 356a^8\\,Q_1^3\\,Q_5\\sin^8\\theta + 192a^8\\,Q_1^3\\,Q_5 - 48a^8\\,Q_1^2\\,Q_5^2\\sin^2\\theta + 598a^8\\,Q_1^2\\,Q_5^2\\sin^4\\theta - 2524a^8\\,Q_1^2\\,Q_5^2\\sin^6\\theta + 1606a^8\\,Q_1^2\\,Q_5^2\\sin^8\\theta + 368a^8\\,Q_1^2\\,Q_5^2 - 24a^8\\,Q_1\\,Q_5^3\\sin^2\\theta - 172a^8\\,Q_1\\,Q_5^3\\sin^4\\theta - 352a^8\\,Q_1\\,Q_5^3\\sin^6\\theta + 356a^8\\,Q_1\\,Q_5^3\\sin^8\\theta + 192a^8\\,Q_1\\,Q_5^3 - 48a^8\\,Q_5^4\\sin^2\\theta + 17a^8\\,Q_5^4\\sin^4\\theta - 18a^8\\,Q_5^4\\sin^6\\theta + 17a^8\\,Q_5^4\\sin^8\\theta + 32a^8\\,Q_5^4 - 8a^6\\,Q_1^4\\,Q_5\\sin^2\\theta + 32a^6\\,Q_1^4\\,Q_5\\sin^4\\theta - 88a^6\\,Q_1^4\\,Q_5\\sin^6\\theta + 64a^6\\,Q_1^4\\,Q_5 - 24a^6\\,Q_1^3\\,Q_5^2\\sin^2\\theta + 512a^6\\,Q_1^3\\,Q_5^2\\sin^4\\theta - 776a^6\\,Q_1^3\\,Q_5^2\\sin^6\\theta + 288a^6\\,Q_1^3\\,Q_5^2 - 24a^6\\,Q_1^2\\,Q_5^3\\sin^2\\theta + 512a^6\\,Q_1^2\\,Q_5^3\\sin^4\\theta - 776a^6\\,Q_1^2\\,Q_5^3\\sin^6\\theta + 288a^6\\,Q_1^2\\,Q_5^3 - 8a^6\\,Q_1\\,Q_5^4\\sin^2\\theta + 32a^6\\,Q_1\\,Q_5^4\\sin^4\\theta - 88a^6\\,Q_1\\,Q_5^4\\sin^6\\theta + 64a^6\\,Q_1\\,Q_5^4 - 56a^4\\,Q_1^4\\,Q_5^2\\sin^2\\theta + 184a^4\\,Q_1^4\\,Q_5^2\\sin^4\\theta + 80a^4\\,Q_1^4\\,Q_5^2 - 208a^4\\,Q_1^3\\,Q_5^3\\sin^2\\theta + 304a^4\\,Q_1^3\\,Q_5^3\\sin^4\\theta + 256a^4\\,Q_1^3\\,Q_5^3 - 56a^4\\,Q_1^2\\,Q_5^4\\sin^2\\theta + 184a^4\\,Q_1^2\\,Q_5^4\\sin^4\\theta + 80a^4\\,Q_1^2\\,Q_5^4 - 96a^2\\,Q_1^4\\,Q_5^3\\sin^2\\theta + 96a^2\\,Q_1^4\\,Q_5^3 - 96a^2\\,Q_1^3\\,Q_5^4\\sin^2\\theta + 96a^2\\,Q_1^3\\,Q_5^4 + 48Q_1^4\\,Q_5^4}{2\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_1\\right)^5\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_5\\right)^5}"
+        },
+        {
+          "id": "fp_circle",
+          "name": "Fundamental String, Circular Profile",
+          "coordinates": [
+            "t",
+            "y",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "y \\in [0, 2\\pi R)",
+            "r \\in [0, \\infty)",
+            "\\theta \\in [0, \\pi/2]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\psi \\in [0, 2\\pi)",
+            "r = 0,\\; \\theta = \\pi/2 \\;\\text{(the string, a singular source)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "a",
+              "description": "Radius of the circle the string traces, a length"
+            },
+            {
+              "symbol": "Q_1",
+              "description": "Charge of the momentum on the string, a length squared, which the dualities turn into the charge of the D1 branes"
+            },
+            {
+              "symbol": "Q_5",
+              "description": "Charge of the winding of the string, a length squared, which the dualities turn into the charge of the D5 branes"
+            },
+            {
+              "symbol": "f = r^2 + a^2\\cos^2\\theta",
+              "description": "An area, zero on the circle of the string"
+            }
+          ],
+          "convention": "We use the coordinates $(t, y, r, \\theta, \\phi, \\psi)$ of the D1-D5 chart, with the string wound around the circle of $y$ and lying on the circle $r = 0$, $\\theta = \\pi/2$ of radius $a$. The metric is the string metric in the reduction of type IIB supergravity on a flat 4-torus, and with the dilaton $e^{2\\Phi} = f/(f + Q_5)$ and the 2-form $B = -Q_5\\,c\\,dt\\wedge dy/(f + Q_5) + a\\sqrt{Q_1Q_5}\\sin^2\\theta\\,(c\\,dt - dy)\\wedge d\\phi/(f + Q_5)$ of the Neveu-Schwarz sector it solves the equations of type IIB supergravity. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\dfrac{f}{f + Q_5}\\left(c^2dt^2 - dy^2\\right) + \\dfrac{Q_1}{f + Q_5}\\left(c\\,dt - dy\\right)^2 - \\dfrac{2a\\sqrt{Q_1 Q_5}\\sin^2\\theta}{f + Q_5}\\left(c\\,dt\\,d\\phi - dy\\,d\\phi\\right) + f\\left(\\dfrac{dr^2}{r^2 + a^2} + d\\theta^2\\right) + \\left(r^2 + a^2\\right)\\sin^2\\theta\\,d\\phi^2 + r^2\\cos^2\\theta\\,d\\psi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^2 + a^2\\cos^2\\theta - Q_1}{r^2 + a^2\\cos^2\\theta + Q_5}"
+            },
+            {
+              "indices": [
+                "t",
+                "y"
+              ],
+              "value": "-\\dfrac{Q_1}{r^2 + a^2\\cos^2\\theta + Q_5}"
+            },
+            {
+              "indices": [
+                "y",
+                "t"
+              ],
+              "value": "-\\dfrac{Q_1}{r^2 + a^2\\cos^2\\theta + Q_5}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{a\\,\\sqrt{Q_1}\\sqrt{Q_5}\\sin^2\\theta}{r^2 - a^2\\sin^2\\theta + a^2 + Q_5}"
+            },
+            {
+              "indices": [
+                "y",
+                "\\phi"
+              ],
+              "value": "\\dfrac{a\\,\\sqrt{Q_1}\\sqrt{Q_5}\\sin^2\\theta}{r^2 - a^2\\sin^2\\theta + a^2 + Q_5}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-\\dfrac{a\\,\\sqrt{Q_1}\\sqrt{Q_5}\\sin^2\\theta}{r^2 - a^2\\sin^2\\theta + a^2 + Q_5}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "y"
+              ],
+              "value": "\\dfrac{a\\,\\sqrt{Q_1}\\sqrt{Q_5}\\sin^2\\theta}{r^2 - a^2\\sin^2\\theta + a^2 + Q_5}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{r^2 + a^2\\cos^2\\theta + Q_1}{r^2 + a^2\\cos^2\\theta + Q_5}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^2 + a^2\\cos^2\\theta}{r^2 + a^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2 + a^2\\cos^2\\theta"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\left(r^2 + a^2\\right)\\sin^2\\theta"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "r^2\\cos^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{14Q_5^2\\left(r^2 + a^2\\sin^2\\theta\\right)}{\\left(r^2 - a^2\\sin^2\\theta + a^2\\right)^2\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_5\\right)^2}",
+          "kretschmann": "K = \\dfrac{4Q_5^2\\left(24r^8 + 32a^2\\,r^6\\sin^2\\theta + 32a^2\\,r^6 + 12Q_5\\,r^6 + 160a^4\\,r^4\\sin^2\\theta - 112a^4\\,r^4\\sin^4\\theta + 52a^2\\,Q_5\\,r^4\\sin^2\\theta - 8a^2\\,Q_5\\,r^4 + 7Q_5^2\\,r^4 + 128a^6\\,r^2\\sin^2\\theta - 160a^6\\,r^2\\sin^4\\theta + 32a^6\\,r^2\\sin^6\\theta + 104a^4\\,Q_5\\,r^2\\sin^2\\theta - 52a^4\\,Q_5\\,r^2\\sin^4\\theta - 4a^4\\,Q_5\\,r^2 + 22a^2\\,Q_5^2\\,r^2\\sin^2\\theta - 4a^2\\,Q_5^2\\,r^2 - 32a^8\\sin^6\\theta + 24a^8\\sin^8\\theta + 8a^8 + 4a^6\\,Q_5\\sin^2\\theta - 8a^6\\,Q_5\\sin^4\\theta - 12a^6\\,Q_5\\sin^6\\theta + 16a^6\\,Q_5 + 4a^4\\,Q_5^2\\sin^2\\theta + 7a^4\\,Q_5^2\\sin^4\\theta + 8a^4\\,Q_5^2\\right)}{\\left(r^2 - a^2\\sin^2\\theta + a^2\\right)^4\\left(r^2 - a^2\\sin^2\\theta + a^2 + Q_5\\right)^4}"
+        },
+        {
+          "id": "naive_d1d5",
+          "name": "Naive D1-D5 Geometry",
+          "coordinates": [
+            "t",
+            "y",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "y \\in [0, 2\\pi R)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi/2]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\psi \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(a horizon of zero area)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "Q_1",
+              "description": "Charge of the D1 branes, a length squared"
+            },
+            {
+              "symbol": "Q_5",
+              "description": "Charge of the D5 branes, a length squared"
+            },
+            {
+              "symbol": "h = \\sqrt{\\left(1 + \\dfrac{Q_1}{r^2}\\right)\\left(1 + \\dfrac{Q_5}{r^2}\\right)}",
+              "description": "A pure number, 1 far from the branes and $\\sqrt{Q_1Q_5}/r^2$ in the throat"
+            }
+          ],
+          "convention": "We use the coordinates $(t, y, r, \\theta, \\phi, \\psi)$ of the D1-D5 chart at $a = 0$, with $r$ the radius of the four flat dimensions across the branes and $\\theta$, $\\phi$, and $\\psi$ the Hopf angles of its 3-spheres. The metric is in the reduction of type IIB supergravity on the 4-torus, the Einstein metric and the string metric of six dimensions at once as in the D1-D5 chart, and with the dilaton $e^{2\\Phi} = (r^2 + Q_1)/(r^2 + Q_5)$ and the 3-form of the Ramond-Ramond sector it solves the equations of type IIB supergravity. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\dfrac{1}{h}\\left(c^2dt^2 - dy^2\\right) + h\\left(dr^2 + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2 + \\cos^2\\theta\\,d\\psi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^2}{\\sqrt{r^2 + Q_1}\\sqrt{r^2 + Q_5}}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{r^2}{\\sqrt{r^2 + Q_1}\\sqrt{r^2 + Q_5}}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\sqrt{r^2 + Q_1}\\sqrt{r^2 + Q_5}}{r^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\sqrt{r^2 + Q_1}\\sqrt{r^2 + Q_5}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\sqrt{r^2 + Q_1}\\sqrt{r^2 + Q_5}\\sin^2\\theta"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\sqrt{r^2 + Q_1}\\sqrt{r^2 + Q_5}\\cos^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{r^4\\left(Q_1 - Q_5\\right)^2}{\\left(r^2 + Q_1\\right)^{5/2}\\left(r^2 + Q_5\\right)^{5/2}}",
+          "kretschmann": "K = \\dfrac{96Q_1^2\\,r^{12} + 192Q_1\\,Q_5\\,r^{12} + 96Q_5^2\\,r^{12} + 48Q_1^3\\,r^{10} + 720Q_1^2\\,Q_5\\,r^{10} + 720Q_1\\,Q_5^2\\,r^{10} + 48Q_5^3\\,r^{10} + 17Q_1^4\\,r^8 + 356Q_1^3\\,Q_5\\,r^8 + 1606Q_1^2\\,Q_5^2\\,r^8 + 356Q_1\\,Q_5^3\\,r^8 + 17Q_5^4\\,r^8 + 88Q_1^4\\,Q_5\\,r^6 + 776Q_1^3\\,Q_5^2\\,r^6 + 776Q_1^2\\,Q_5^3\\,r^6 + 88Q_1\\,Q_5^4\\,r^6 + 184Q_1^4\\,Q_5^2\\,r^4 + 304Q_1^3\\,Q_5^3\\,r^4 + 184Q_1^2\\,Q_5^4\\,r^4 + 96Q_1^4\\,Q_5^3\\,r^2 + 96Q_1^3\\,Q_5^4\\,r^2 + 48Q_1^4\\,Q_5^4}{2\\left(r^2 + Q_1\\right)^5\\left(r^2 + Q_5\\right)^5}"
+        }
+      ]
+    },
+    {
       "id": "critical_collapse_3d",
       "name": "Critical Collapse in Three Dimensions",
       "short_name": "Garfinkle Critical Collapse",
@@ -36772,6 +37239,11 @@
           "id": "wiggly_string",
           "kind": "family",
           "text": "An average over small waves has unequal energy per length and tension, with a static gravitational field fixed by both quantities [campsemparan2010]."
+        },
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "A fundamental string wound many times around a circle with a wave on it, whose field dualities turn into smooth geometries of D1 and D5 branes [lunin2001]."
         }
       ],
       "references": [
@@ -49191,6 +49663,11 @@
           "id": "black_hole_bound_states",
           "kind": "family",
           "text": "Two of its centres can be black holes of other charges. Gaiotto, Strominger, and Yin lifted a hole bound to a D6-brane to a black ring in this space [gaiotto2006rings]."
+        },
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "Near the curve of a fuzzball the circle of the D1 and D5 branes shrinks as this monopole's circle does at its core, and the geometry is smooth there [lunin2002smooth]."
         }
       ],
       "references": [
@@ -49231,7 +49708,8 @@
         "cvetic1995singular",
         "gaiotto2006",
         "chamseddine1998",
-        "gaiotto2006rings"
+        "gaiotto2006rings",
+        "lunin2002smooth"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kaluza_klein_monopole.json",
@@ -76653,6 +77131,11 @@
           "id": "critical_collapse_3d",
           "kind": "family",
           "text": "A scalar field collapsing at the threshold of black hole formation. A point particle at its centre shifts the critical solution in time and leaves its shape unchanged [pretorius2000]."
+        },
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "Conical defects of anti-de Sitter space of three dimensions, the counterparts of these point masses, lie at the cores of geometries of D1 and D5 branes [balasubramanian2001]."
         }
       ],
       "references": [
@@ -76683,7 +77166,8 @@
         "gibbonsgreenperry1996",
         "mann1993",
         "emparan2000branes",
-        "pretorius2000"
+        "pretorius2000",
+        "balasubramanian2001"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/point_particle_2plus1.json",
@@ -95759,6 +96243,11 @@
           "id": "black_hole_bound_states",
           "kind": "family",
           "text": "Brandon Bates and Denef's torus has one such hole, with three of the four charges equal, and bound states of two whose charges are of different kinds [bates2011]."
+        },
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "With the momentum taken away the hole of five dimensions keeps a horizon of zero area, and the geometries of D1 and D5 branes with a wave of any profile end in caps where that horizon would be [lunin2002]."
         }
       ],
       "references": [
@@ -95783,7 +96272,8 @@
         "horowitz1997naked",
         "behrndt1999",
         "gutowski2004",
-        "bates2011"
+        "bates2011",
+        "lunin2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/string_bh_three_four_charges.json",
@@ -96343,6 +96833,11 @@
           "id": "klebanov_strassler",
           "kind": "family",
           "text": "A throat of threebranes and wrapped fivebranes at the tip of a cone. It ends on a 3-sphere of finite radius, with no horizon [klebanovstrassler2000]."
+        },
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "D1 and D5 branes wound on a circle make a throat of anti-de Sitter space of three dimensions times a 3-sphere, and their geometries with a wave end that throat in a cap [lunin2002]."
         }
       ],
       "references": [
@@ -96369,7 +96864,8 @@
         "freedman2000",
         "cvetic1999embed",
         "gauntlett2004deformation",
-        "klebanovstrassler2000"
+        "klebanovstrassler2000",
+        "lunin2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/three_brane_throat.json",
