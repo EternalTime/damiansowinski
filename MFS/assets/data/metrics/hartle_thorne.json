@@ -72,6 +72,11 @@
       "id": "quevedo_mashhoon",
       "kind": "family",
       "text": "An exact rotating deformed vacuum field, related to the exterior solution in the limit of slow rotation and small deformation [bini2009]."
+    },
+    {
+      "id": "rotating_neutron_star_exterior",
+      "kind": "family",
+      "text": "An exact field outside a spinning, magnetized star with a free quadrupole moment. Emanuele Berti and Nikolaos Stergioulas recommended this metric for the slower rotation rates at which the exact field cannot be matched to numerical stars [bertistergioulas2004]."
     }
   ],
   "references": [
@@ -94,7 +99,8 @@
     "will2014",
     "boshkayev2019",
     "chinea1999kramer",
-    "bini2009"
+    "bini2009",
+    "bertistergioulas2004"
   ],
   "coordinates": [
     {

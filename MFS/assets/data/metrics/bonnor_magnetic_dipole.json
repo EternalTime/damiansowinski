@@ -83,6 +83,11 @@
       "id": "kaluza_klein_monopole",
       "kind": "family",
       "text": "Gross and Perry's monopole of Kaluza-Klein theory. Their monopole and antimonopole pair is the dipole's counterpart in that theory [grossperry1983, emparan2000]."
+    },
+    {
+      "id": "rotating_neutron_star_exterior",
+      "kind": "generalisation",
+      "text": "A spinning star with a magnetic dipole and a free mass quadrupole moment. With no spin and no extra quadrupole it is this field [manko2000neutron]."
     }
   ],
   "references": [
@@ -97,7 +102,8 @@
     "ernst1976",
     "manko1994",
     "grossperry1983",
-    "bonnor1954"
+    "bonnor1954",
+    "manko2000neutron"
   ],
   "coordinates": [
     {

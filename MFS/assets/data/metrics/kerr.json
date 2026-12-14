@@ -286,6 +286,11 @@
       "id": "sound_horizons",
       "kind": "family",
       "text": "Long waves on water that swirls to a drain. They have an ergosphere outside their horizon, and the drain and the swirl vary independently [schutzhold2002]."
+    },
+    {
+      "id": "rotating_neutron_star_exterior",
+      "kind": "generalisation",
+      "text": "A spinning star with a magnetic dipole and a free mass quadrupole moment, which has Kerr's metric among its members [manko2000neutron]. Below the extreme spin that member needs an imaginary value of the quadrupole parameter [pappas2013allpurpose]."
     }
   ],
   "references": [
@@ -369,7 +374,9 @@
     "bicak1993kerr",
     "emparan2000branes2",
     "reuter2011",
-    "schutzhold2002"
+    "schutzhold2002",
+    "manko2000neutron",
+    "pappas2013allpurpose"
   ],
   "coordinates": [
     {

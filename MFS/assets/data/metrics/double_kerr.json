@@ -83,6 +83,11 @@
       "id": "black_hole_bound_states",
       "kind": "family",
       "text": "Two extremal holes at rest whose field has angular momentum. Their charges fix a distance at which the axis between them is regular, with no strut [bates2011]."
+    },
+    {
+      "id": "rotating_neutron_star_exterior",
+      "kind": "family",
+      "text": "A spinning star with a magnetic dipole and a free quadrupole moment. Without the dipole it belongs to the pairs with reflection symmetry, as the case in which the four roots of the axis equation coincide in two pairs [mankoruiz2016, pappas2013allpurpose]."
     }
   ],
   "references": [
@@ -115,7 +120,9 @@
     "neugebauer2003",
     "alekseev2010",
     "astorino2025binary",
-    "bates2011"
+    "bates2011",
+    "mankoruiz2016",
+    "pappas2013allpurpose"
   ],
   "coordinates": [
     {

@@ -68,6 +68,11 @@
       "id": "quevedo_mashhoon",
       "kind": "generalisation",
       "text": "A rotating deformed vacuum field with the Erez-Rosen field at $a=0$ and $\\delta=1$ [bini2009]."
+    },
+    {
+      "id": "rotating_neutron_star_exterior",
+      "kind": "family",
+      "text": "A spinning, magnetized star with a free mass quadrupole moment. Without spin and dipole it is static and keeps a quadrupole moment of at least a quarter of the cube of its mass, in geometric units, for a real quadrupole parameter [bertistergioulas2004]."
     }
   ],
   "references": [
@@ -89,7 +94,8 @@
     "quevedomashhoon1985",
     "quevedoparkes1989",
     "memmen2021",
-    "bini2009"
+    "bini2009",
+    "bertistergioulas2004"
   ],
   "coordinates": [
     {

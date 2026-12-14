@@ -97,6 +97,11 @@
       "id": "scalar_collapse_cosmology",
       "kind": "family",
       "text": "Fisher's solution with the exponent $\\sqrt{3}/2$ multiplied by a factor of time. Jibril Ben Achour, Adolfo Cisterna, and Mokhtar Hassaine built its counterpart on the Zipoy-Voorhees metric in 2026 [benachour2026]."
+    },
+    {
+      "id": "rotating_neutron_star_exterior",
+      "kind": "generalisation",
+      "text": "A spinning, magnetized star with a free mass quadrupole moment. With no spin, no dipole, and no extra quadrupole it is the member with $\\delta = 2$ [manko2000neutron]."
     }
   ],
   "references": [
@@ -126,7 +131,8 @@
     "geroch1982",
     "astorino2022swirling",
     "boshkayev2012qm",
-    "benachour2026"
+    "benachour2026",
+    "manko2000neutron"
   ],
   "coordinates": [
     {

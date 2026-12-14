@@ -37,7 +37,8 @@
     "tao2023",
     "kurmanov2025qm",
     "zhang2025",
-    "wangzeng2026"
+    "wangzeng2026",
+    "manko2000neutron"
   ],
   "related": [
     {
@@ -59,6 +60,11 @@
       "id": "hartle_thorne",
       "kind": "family",
       "text": "The exterior field of a slowly rotating, slightly deformed body. A slow rotation and small deformation limit of the broader family agrees after a change of coordinates [bini2009]."
+    },
+    {
+      "id": "rotating_neutron_star_exterior",
+      "kind": "family",
+      "text": "Another exact field of a spinning mass with a free quadrupole moment, with a magnetic dipole moment as well [manko2000neutron]."
     }
   ],
   "coordinates": [

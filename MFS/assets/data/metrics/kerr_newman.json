@@ -108,6 +108,11 @@
       "id": "bmpv",
       "kind": "family",
       "text": "A charged spinning hole of five dimensions that is supersymmetric, which in four dimensions only the hole with no spin can be [gauntlett1999]."
+    },
+    {
+      "id": "rotating_neutron_star_exterior",
+      "kind": "family",
+      "text": "A spinning star with a magnetic dipole and a free quadrupole moment, and no charge. Leonardo A. Pachón, Jorge A. Rueda, and José D. Sanabria-Gómez added a charge and an octupole parameter in 2006, and their field has this metric as a limit [pachon2006realistic]."
     }
   ],
   "references": [
@@ -143,7 +148,8 @@
     "israel1970",
     "lopez1984electron",
     "burinskii2002sources",
-    "gauntlett1999"
+    "gauntlett1999",
+    "pachon2006realistic"
   ],
   "coordinates": [
     {
