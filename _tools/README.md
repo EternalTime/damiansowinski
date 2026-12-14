@@ -933,6 +933,7 @@ Lense and Thirring's weak field chart of the slowly rotating star holds where $m
 Natário's plane flow chart, the Brinkmann chart of the pp-wave, Robinson and Trautman's chart of $x$ and $y$, Minkowski's double null chart, the Cartesian and null cylindrical charts of the Aichelburg-Sexl shock, and the global and conformal charts of the domain wall would each only repeat a plane drawn elsewhere, flat or the same as another chart's.
 The Hopf chart of the spinning black hole of Breckenridge, Myers, Peet, and Vafa holds the Hopf fibre as a coordinate direction only on the axes $\theta = 0$ and $\theta = \pi/2$, where its angles are degenerate, and its plane of $t$ and $r$ with the fibre divided out is the plane its Euler chart draws.
 The corotating chart of Gutowski and Reall's hole of anti-de Sitter space has the plane of $t$ and $R$ its static chart draws, the Hopf fibre divided out of both.
+The frame of the fundamental string of the fuzzball geometries has, on the axis $\theta = 0$ with the circle $y$ divided out, the light cones of the D1-D5 chart's plane, drawn there, and off the axis $g_{t\phi}$ turns every ray in $\phi$.
 
 Nothing at all is drawn of Lentz's soliton, the Mixmaster universe or Gott's core.
 Lentz's soliton exists only as a numerical integral over his rhomboid sources, so no soliton of the class can be written down, and a potential written in its place would draw another soliton of the class.

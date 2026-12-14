@@ -5378,3 +5378,6 @@ import self_tuning_walls_drawings as _self_tuning_walls_drawings  # noqa: E402
 _self_tuning_walls_drawings.register_slices(sys.modules[__name__])
 import rotating_neutron_star_exterior_drawings as _rotating_neutron_star_exterior_drawings  # noqa: E402
 _rotating_neutron_star_exterior_drawings.register_slices(sys.modules[__name__])
+
+import fuzzball_drawings as _fuzzball_drawings  # noqa: E402
+_fuzzball_drawings.register_slices(sys.modules[__name__])

@@ -32570,6 +32570,9 @@ _rotating_neutron_star_exterior_drawings.register_conformal(sys.modules[__name__
 import self_tuning_walls_drawings as _self_tuning_walls_drawings
 _self_tuning_walls_drawings.register_conformal(sys.modules[__name__])
 
+import fuzzball_drawings as _fuzzball_drawings
+_fuzzball_drawings.register_conformal(sys.modules[__name__])
+
 import klebanov_strassler_drawings as _klebanov_strassler_drawings
 _klebanov_strassler_drawings.register_conformal(sys.modules[__name__])
 
