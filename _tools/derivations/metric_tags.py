@@ -462,6 +462,11 @@ REGIONS = {
         "why": "Kerr radiating, Kerr in Einstein's static universe and Kerr in an expanding universe "
                "are three spacetimes, the first of pure radiation and the others of a fluid",
     },
+    "fuzzball": {
+        "regions": [["d1d5_circle", "fp_circle"]],
+        "why": "the geometries of the page rotate, a > 0, in the frames of the D1 and D5 branes and of the "
+               "fundamental string; the naive geometry, the member a = 0, is static and is drawn beside them",
+    },
 }
 
 # Where the charts cannot decide a tag and the entry's history and sources do.

@@ -5742,5 +5742,10 @@ RATES.update(_self_tuning_walls.RATES)
 import rotating_neutron_star_exterior as _rotating_neutron_star_exterior
 DIMENSIONS.update(_rotating_neutron_star_exterior.DIMENSIONS)
 
+import fuzzball as _fuzzball
+DIMENSIONS.update(_fuzzball.DIMENSIONS)
+HELD.update(_fuzzball.HELD)
+RATES.update(_fuzzball.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
