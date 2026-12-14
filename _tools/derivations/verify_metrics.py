@@ -5671,5 +5671,10 @@ DIMENSIONS.update(_flat_rotation_curve.DIMENSIONS)
 HELD.update(_flat_rotation_curve.HELD)
 RATES.update(_flat_rotation_curve.RATES)
 
+import self_tuning_walls as _self_tuning_walls
+DIMENSIONS.update(_self_tuning_walls.DIMENSIONS)
+HELD.update(_self_tuning_walls.HELD)
+RATES.update(_self_tuning_walls.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
