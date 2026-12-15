@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 304,
+  "count": 305,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -10072,6 +10072,11 @@
           "id": "fuzzball",
           "kind": "family",
           "text": "Smooth horizonless geometries with its mass, charges, and angular momenta, each a long throat that ends in a smooth cap [bena2016]."
+        },
+        {
+          "id": "godel_black_hole_5d",
+          "kind": "family",
+          "text": "A neutral black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the supersymmetric rotating universe of minimal supergravity, with no supersymmetry of its own [gimon2003]. Herdeiro set this hole in the same universe as an extremal limit of the Kerr-Newman-Gödel black holes [herdeiro2003kerr]."
         }
       ],
       "references": [
@@ -10099,7 +10104,9 @@
         "behrndt1998bps",
         "gutowski2004",
         "gaiotto2006rings",
-        "bena2016"
+        "bena2016",
+        "gimon2003",
+        "herdeiro2003kerr"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bmpv.json",
@@ -40000,6 +40007,665 @@
       ]
     },
     {
+      "id": "godel_black_hole_5d",
+      "name": "Gimon-Hashimoto Black Hole",
+      "short_name": "Gimon-Hashimoto",
+      "description": "The black hole of five dimensions that Eric Gimon and Akikazu Hashimoto found in 2003 in the rotating universe of minimal supergravity, a neutral hole with no supersymmetry. Its horizon area vanishes as $8j^2m$ approaches 1, and the closed timelike curves of the universe are outside the velocity of light surface, which is outside the horizon.",
+      "tags": [
+        "black hole",
+        "rotating",
+        "rotating black hole",
+        "stationary",
+        "exact solution",
+        "higher dimensions",
+        "five-dimensional",
+        "supergravity",
+        "string theory",
+        "Einstein-Maxwell",
+        "electromagnetic field",
+        "closed timelike curves",
+        "time machine",
+        "causal structure",
+        "horizon",
+        "event horizon",
+        "ergoregion",
+        "naked singularity",
+        "curvature singularity",
+        "black hole thermodynamics",
+        "black hole entropy",
+        "holography",
+        "pp-wave",
+        "quasinormal modes",
+        "superradiance",
+        "frame dragging",
+        "mass",
+        "angular momentum"
+      ],
+      "signature": "(-,+,+,+,+)",
+      "convention": "We keep factors of $c$ explicit, with the Ricci tensor $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. The metric and the potential $A$ satisfy $R_{\\mu\\nu} = 2F_{\\mu\\alpha}F_\\nu{}^\\alpha - \\frac{1}{3}g_{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}$ and $\\nabla_\\mu F^{\\mu\\nu} = \\frac{1}{2\\sqrt{3}}\\epsilon^{\\nu\\alpha\\beta\\gamma\\delta}F_{\\alpha\\beta}F_{\\gamma\\delta}$ with $F = dA$, the equations of minimal supergravity in five dimensions [gimon2003].",
+      "related": [
+        {
+          "id": "tangherlini",
+          "kind": "special_case",
+          "text": "This hole with the rotation of the universe set to zero, $j = 0$ [gimon2003]."
+        },
+        {
+          "id": "myers_perry",
+          "kind": "family",
+          "text": "The rotating black hole of five dimensions in flat space. With $j = 0$ the rotating hole of Gimon and Hashimoto is its member with equal rotation parameters [gimon2003, barnich2005]."
+        },
+        {
+          "id": "godel",
+          "kind": "family",
+          "text": "A rotating universe of four dimensions, homogeneous, with closed timelike curves through every point. The universe of this hole, $m = 0$, is a maximally supersymmetric analogue of it in five dimensions [gauntlett2003]."
+        },
+        {
+          "id": "som_raychaudhuri",
+          "kind": "family",
+          "text": "A homogeneous universe of charged dust in rigid rotation, in four dimensions. Boyda, Ganguli, Hořava, and Varadarajan found it closer to the universe of this hole than Gödel's own universe is [boyda2003]."
+        },
+        {
+          "id": "bmpv",
+          "kind": "family",
+          "text": "A supersymmetric spinning black hole of five dimensions in flat space. Herdeiro set it in the universe of this hole as an extremal limit of the Kerr-Newman-Gödel black holes [herdeiro2003kerr], and Wu's charged rotating holes include it [wu2008]."
+        },
+        {
+          "id": "pp_wave",
+          "kind": "dual",
+          "text": "Lifted to eleven dimensions, the universe of this hole is T-dual to a pp-wave of type IIB string theory [boyda2003], and the hole to a black string in a pp-wave whose 3-sphere is squashed at large $r$ [gimon2003]."
+        }
+      ],
+      "references": [
+        "gauntlett2003",
+        "gimon2003",
+        "herdeiro2003",
+        "boyda2003",
+        "gimon2003strings",
+        "herdeiro2003kerr",
+        "brecher2003",
+        "klemm2005",
+        "barnich2005",
+        "kerner2007",
+        "wu2008",
+        "konoplya2005",
+        "konoplya2011spectrum",
+        "konoplya2011superradiance",
+        "li2013",
+        "tomizawa2009",
+        "peng2009",
+        "eickhoff2018"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/godel_black_hole_5d.json",
+      "charts": [
+        {
+          "id": "static",
+          "name": "Static Hole, Euler Angles",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\psi",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in \\left(\\sqrt{2m\\left(1 - 8j^2m\\right)}, \\infty\\right)",
+            "\\theta \\in [0, \\pi]",
+            "\\psi \\in [0, 4\\pi)",
+            "\\phi \\in [0, 2\\pi)",
+            "r^2 = 2m\\left(1 - 8j^2m\\right) \\;\\text{(the horizon, for } 8j^2m < 1\\text{)}",
+            "r^2 = \\dfrac{1 - 8j^2m}{4j^2} \\;\\text{(the velocity of light surface)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "m",
+              "description": "Mass parameter, an area, zero for the empty universe"
+            },
+            {
+              "symbol": "j",
+              "description": "Rotation parameter of the universe, an inverse length"
+            }
+          ],
+          "convention": "We use Gimon and Hashimoto's coordinates $(t, r, \\theta, \\psi, \\phi)$, with $t$ having dimensions of time, Euler angles $(\\theta, \\psi, \\phi)$ on the 3-sphere and $\\sigma = d\\phi + \\cos\\theta\\,d\\psi$, and take components in the chart $x^0 = ct$. The Maxwell field of minimal supergravity is $A = \\frac{\\sqrt{3}}{2}jr^2\\sigma$, with $\\epsilon^{tr\\theta\\psi\\phi} > 0$. The horizon is at $r^2 = 2m(1 - 8j^2m)$ and the velocity of light surface outside it at $r^2 = (1 - 8j^2m)/(4j^2)$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2m}{r^2}\\right)c^2dt^2 - 2jr^2\\,c\\,dt\\,\\left(d\\phi + \\cos\\theta\\,d\\psi\\right) - j^2r^2\\left(r^2 + 2m\\right)\\left(d\\phi + \\cos\\theta\\,d\\psi\\right)^2 + \\dfrac{dr^2}{1 - \\dfrac{2m\\left(1 - 8j^2m\\right)}{r^2}} + \\dfrac{r^2}{4}\\left(d\\theta^2 + d\\psi^2 + d\\phi^2 + 2\\cos\\theta\\,d\\psi\\,d\\phi\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^2 - 2m}{r^2}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\psi"
+              ],
+              "value": "-j\\,r^2\\cos\\theta"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "t"
+              ],
+              "value": "-j\\,r^2\\cos\\theta"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-j\\,r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-j\\,r^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^2}{r^2 + 16m^2\\,j^2 - 2m}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r^2}{4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{r^2\\left(4j^2\\,r^2\\cos^2\\theta + 8m\\,j^2\\cos^2\\theta - 1\\right)}{4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{r^2\\left(4j^2\\,r^2 + 8m\\,j^2 - 1\\right)\\cos\\theta}{4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{r^2\\left(4j^2\\,r^2 + 8m\\,j^2 - 1\\right)\\cos\\theta}{4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{r^2\\left(4j^2\\,r^2 + 8m\\,j^2 - 1\\right)}{4}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{16j^2\\left(r^2 - m\\right)}{r^2}",
+          "kretschmann": "K = 2176j^4 - \\dfrac{4352j^4m}{r^2} + \\dfrac{7936j^4m^2}{r^4} - \\dfrac{1152j^2m^2\\left(1 - 8j^2m\\right)}{r^6} + \\dfrac{288m^2\\left(1 - 8j^2m\\right)^2}{r^8}"
+        },
+        {
+          "id": "rotating",
+          "name": "Rotating Hole, Euler Angles",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\psi",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (r_+, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\psi \\in [0, 4\\pi)",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_\\pm \\;\\text{(the horizons)}",
+            "4j^2r^6 - \\left(1 - 8j^2m\\right)r^4 - 2ml^2 = 0 \\;\\text{(the velocity of light surface)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "m",
+              "description": "Mass parameter, an area, zero for the empty universe"
+            },
+            {
+              "symbol": "j",
+              "description": "Rotation parameter of the universe, an inverse length"
+            },
+            {
+              "symbol": "l",
+              "description": "Rotation parameter of the hole, a length; the horizon does not rotate at $l = -4jm$"
+            },
+            {
+              "symbol": "V = 1 - \\dfrac{2m}{r^2} + \\dfrac{8jm\\left(l + 2jm\\right)}{r^2} + \\dfrac{2ml^2}{r^4}",
+              "description": "Metric function of the radius, a pure number, whose zeros are the horizons"
+            }
+          ],
+          "convention": "We use Gimon and Hashimoto's coordinates $(t, r, \\theta, \\psi, \\phi)$ of the static chart, with $t$ having dimensions of time and $\\sigma = d\\phi + \\cos\\theta\\,d\\psi$, and take components in the chart $x^0 = ct$. The Maxwell field of minimal supergravity is $A = \\frac{\\sqrt{3}}{2}jr^2\\sigma$, as for the static hole, with $\\epsilon^{tr\\theta\\psi\\phi} > 0$. The horizons are at $r_\\pm^2 = m(1 - 8j^2m - 4jl) \\pm \\sqrt{m(1 - 8j^2m)(m - 8j^2m^2 - 8jlm - 2l^2)}$, the zeros of $V$, and the velocity of light surface at $4j^2r^6 = (1 - 8j^2m)r^4 + 2ml^2$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2m}{r^2}\\right)c^2dt^2 - 2\\left(jr^2 + \\dfrac{ml}{r^2}\\right)c\\,dt\\,\\left(d\\phi + \\cos\\theta\\,d\\psi\\right) - \\left(j^2r^2\\left(r^2 + 2m\\right) - \\dfrac{ml^2}{2r^2}\\right)\\left(d\\phi + \\cos\\theta\\,d\\psi\\right)^2 + \\dfrac{dr^2}{V} + \\dfrac{r^2}{4}\\left(d\\theta^2 + d\\psi^2 + d\\phi^2 + 2\\cos\\theta\\,d\\psi\\,d\\phi\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^2 - 2m}{r^2}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{\\left(j\\,r^4 + m\\,l\\right)\\cos\\theta}{r^2}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "t"
+              ],
+              "value": "-\\dfrac{\\left(j\\,r^4 + m\\,l\\right)\\cos\\theta}{r^2}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{j\\,r^4 + m\\,l}{r^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-\\dfrac{j\\,r^4 + m\\,l}{r^2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^4}{r^4 + 16m^2\\,j^2\\,r^2 + 8m\\,l\\,j\\,r^2 - 2m\\,r^2 + 2m\\,l^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r^2}{4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{4j^2\\,r^6\\cos^2\\theta + 8m\\,j^2\\,r^4\\cos^2\\theta - r^4 - 2m\\,l^2\\cos^2\\theta}{4r^2}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{\\left(4j^2\\,r^6 + 8m\\,j^2\\,r^4 - r^4 - 2m\\,l^2\\right)\\cos\\theta}{4r^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{\\left(4j^2\\,r^6 + 8m\\,j^2\\,r^4 - r^4 - 2m\\,l^2\\right)\\cos\\theta}{4r^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{4j^2\\,r^6 + 8m\\,j^2\\,r^4 - r^4 - 2m\\,l^2}{4r^2}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{16j^2\\left(r^2 - m\\right)}{r^2}",
+          "kretschmann": "K = 2176j^4 - \\dfrac{4352j^4m}{r^2} + \\dfrac{7936j^4m^2}{r^4} - \\dfrac{1152j^2m^2\\left(1 - 8j^2m - 4jl\\right)}{r^6} + \\dfrac{96m^2\\left(3\\left(1 - 8j^2m - 4jl\\right)^2 + 32j^2l^2\\right)}{r^8} - \\dfrac{1536l^2m^2\\left(1 - 8j^2m - 4jl\\right)}{r^{10}} + \\dfrac{1536l^4m^2}{r^{12}}"
+        },
+        {
+          "id": "charged",
+          "name": "Charged Rotating Hole, Euler Angles",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\psi",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (r_+, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\psi \\in [0, 4\\pi)",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{(the outer horizon, the largest zero of } V\\text{)}",
+            "g_{\\phi\\phi} = 0 \\;\\text{(the velocity of light surface)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "m",
+              "description": "Mass parameter, an area, zero for the empty universe"
+            },
+            {
+              "symbol": "j",
+              "description": "Rotation parameter of the universe, an inverse length"
+            },
+            {
+              "symbol": "l",
+              "description": "Rotation parameter of the hole, a length; the horizon does not rotate at $l = -4jm$"
+            },
+            {
+              "symbol": "q",
+              "description": "Charge parameter, an area, Wu's $q$"
+            },
+            {
+              "symbol": "V = 1 - \\dfrac{2m}{r^2} + \\dfrac{8j\\left(m + q\\right)\\left(l + 2j\\left(m + 2q\\right)\\right)}{r^2} + \\dfrac{2\\left(m - q\\right)l^2 + q^2\\left(1 - 16jl - 8j^2\\left(m + 3q\\right)\\right)}{r^4}",
+              "description": "Metric function of the radius, a pure number, whose zeros are the horizons"
+            }
+          ],
+          "convention": "We use Wu's form of Gimon and Hashimoto's coordinates $(t, r, \\theta, \\psi, \\phi)$, with $t$ having dimensions of time, $\\sigma = d\\phi + \\cos\\theta\\,d\\psi$ and Wu's $a$ written $l$, and take components in the chart $x^0 = ct$. The Maxwell field of minimal supergravity is $A = \\frac{\\sqrt{3}q}{2r^2}c\\,dt + \\frac{\\sqrt{3}}{2}\\left(jr^2 + 2jq - \\frac{ql}{2r^2}\\right)\\sigma$, with $\\epsilon^{tr\\theta\\psi\\phi} > 0$. The horizons are the zeros of $V$, the outer at $r = r_+$, and the velocity of light surface is where $g_{\\phi\\phi} = 0$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2m}{r^2} + \\dfrac{q^2}{r^4}\\right)c^2dt^2 - 2\\left(jr^2 + 3jq + \\dfrac{\\left(2m - q\\right)l}{2r^2} - \\dfrac{q^2l}{2r^4}\\right)c\\,dt\\,\\left(d\\phi + \\cos\\theta\\,d\\psi\\right) - \\left(j^2r^2\\left(r^2 + 2m + 6q\\right) - 3jql - \\dfrac{\\left(m - q\\right)l^2}{2r^2} + \\dfrac{q^2l^2}{4r^4}\\right)\\left(d\\phi + \\cos\\theta\\,d\\psi\\right)^2 + \\dfrac{dr^2}{V} + \\dfrac{r^2}{4}\\left(d\\theta^2 + d\\psi^2 + d\\phi^2 + 2\\cos\\theta\\,d\\psi\\,d\\phi\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^4 - 2m\\,r^2 + q^2}{r^4}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{\\left(2j\\,r^6 + 6q\\,j\\,r^4 + 2m\\,l\\,r^2 - q\\,l\\,r^2 - q^2\\,l\\right)\\cos\\theta}{2r^4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "t"
+              ],
+              "value": "-\\dfrac{\\left(2j\\,r^6 + 6q\\,j\\,r^4 + 2m\\,l\\,r^2 - q\\,l\\,r^2 - q^2\\,l\\right)\\cos\\theta}{2r^4}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{2j\\,r^6 + 6q\\,j\\,r^4 + 2m\\,l\\,r^2 - q\\,l\\,r^2 - q^2\\,l}{2r^4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-\\dfrac{2j\\,r^6 + 6q\\,j\\,r^4 + 2m\\,l\\,r^2 - q\\,l\\,r^2 - q^2\\,l}{2r^4}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^4}{r^4 + 16m^2\\,j^2\\,r^2 + 48m\\,q\\,j^2\\,r^2 + 8m\\,l\\,j\\,r^2 - 2m\\,r^2 + 32q^2\\,j^2\\,r^2 + 8q\\,l\\,j\\,r^2 - 8m\\,q^2\\,j^2 + 2m\\,l^2 - 24q^3\\,j^2 - 16q^2\\,l\\,j + q^2 - 2q\\,l^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r^2}{4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{4j^2\\,r^8\\cos^2\\theta + 8m\\,j^2\\,r^6\\cos^2\\theta + 24q\\,j^2\\,r^6\\cos^2\\theta - r^6 - 12q\\,l\\,j\\,r^4\\cos^2\\theta - 2m\\,l^2\\,r^2\\cos^2\\theta + 2q\\,l^2\\,r^2\\cos^2\\theta + q^2\\,l^2\\cos^2\\theta}{4r^4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{\\left(4j^2\\,r^8 + 8m\\,j^2\\,r^6 + 24q\\,j^2\\,r^6 - r^6 - 12q\\,l\\,j\\,r^4 - 2m\\,l^2\\,r^2 + 2q\\,l^2\\,r^2 + q^2\\,l^2\\right)\\cos\\theta}{4r^4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{\\left(4j^2\\,r^8 + 8m\\,j^2\\,r^6 + 24q\\,j^2\\,r^6 - r^6 - 12q\\,l\\,j\\,r^4 - 2m\\,l^2\\,r^2 + 2q\\,l^2\\,r^2 + q^2\\,l^2\\right)\\cos\\theta}{4r^4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{4j^2\\,r^8 + 8m\\,j^2\\,r^6 + 24q\\,j^2\\,r^6 - r^6 - 12q\\,l\\,j\\,r^4 - 2m\\,l^2\\,r^2 + 2q\\,l^2\\,r^2 + q^2\\,l^2}{4r^4}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{16j^2\\,r^8 - 16m\\,j^2\\,r^6 + 48q\\,j^2\\,r^6 + 96q^2\\,j^2\\,r^4 + 16m\\,q^2\\,j^2\\,r^2 + 48q^3\\,j^2\\,r^2 - 16q^2\\,l\\,j\\,r^2 - 2q^2\\,r^2 + 4q^2\\,l^2}{r^8}",
+          "kretschmann": "K = 2176j^4 - \\dfrac{4352j^4\\left(m - 3q\\right)}{r^2} + \\dfrac{256j^4\\left(31m^2 - 6m\\,q + 201q^2\\right)}{r^4} + \\dfrac{32j^2\\left(288m^3\\,j^2 + 768m^2\\,q\\,j^2 + 144m^2\\,l\\,j - 36m^2 - 1112m\\,q^2\\,j^2 - 264m\\,q\\,l\\,j + 12m\\,q + 1944q^3\\,j^2 - 544q^2\\,l\\,j - 65q^2\\right)}{r^6} + \\dfrac{18432m^4\\,j^4 + 110592m^3\\,q\\,j^4 + 18432m^3\\,l\\,j^3 - 4608m^3\\,j^2 + 156160m^2\\,q^2\\,j^4 + 76800m^2\\,q\\,l\\,j^3 - 13824m^2\\,q\\,j^2 + 7680m^2\\,l^2\\,j^2 - 2304m^2\\,l\\,j + 288m^2 - 27648m\\,q^3\\,j^4 + 41984m\\,q^2\\,l\\,j^3 + 1216m\\,q^2\\,j^2 + 7680m\\,q\\,l^2\\,j^2 - 2688m\\,q\\,l\\,j + 69120q^4\\,j^4 + 13824q^3\\,l\\,j^3 - 192q^3\\,j^2 + 12992q^2\\,l^2\\,j^2 + 1536q^2\\,l\\,j}{r^8} - \\dfrac{46080m^3\\,q^2\\,j^4 - 12288m^3\\,l^2\\,j^2 + 276480m^2\\,q^3\\,j^4 + 75264m^2\\,q^2\\,l\\,j^3 - 11520m^2\\,q^2\\,j^2 - 24576m^2\\,q\\,l^2\\,j^2 - 6144m^2\\,l^3\\,j + 1536m^2\\,l^2 + 408576m\\,q^4\\,j^4 + 237312m\\,q^3\\,l\\,j^3 - 34560m\\,q^3\\,j^2 + 51776m\\,q^2\\,l^2\\,j^2 - 9408m\\,q^2\\,l\\,j + 720m\\,q^2 - 1536m\\,q\\,l^2 - 18432q^5\\,j^4 + 43776q^4\\,l\\,j^3 + 768q^4\\,j^2 + 23616q^3\\,l^2\\,j^2 - 1440q^3\\,l\\,j + 6144q^2\\,l^3\\,j + 384q^2\\,l^2}{r^{10}} + \\dfrac{32512m^2\\,q^4\\,j^4 - 21504m^2\\,q^2\\,l^2\\,j^2 + 1536m^2\\,l^4 + 195072m\\,q^5\\,j^4 + 74752m\\,q^4\\,l\\,j^3 - 8128m\\,q^4\\,j^2 - 52224m\\,q^3\\,l^2\\,j^2 - 21504m\\,q^2\\,l^3\\,j + 2688m\\,q^2\\,l^2 - 3072m\\,q\\,l^4 + 292608q^6\\,j^4 + 224256q^5\\,l\\,j^3 - 24384q^5\\,j^2 + 69760q^4\\,l^2\\,j^2 - 9344q^4\\,l\\,j + 508q^4 + 12288q^3\\,l^3\\,j - 1536q^3\\,l^2 + 1536q^2\\,l^4}{r^{12}} + \\dfrac{8q^2\\,l^2\\left(904m\\,q^2\\,j^2 - 192m\\,l^2 + 2712q^3\\,j^2 + 1400q^2\\,l\\,j - 113q^2 + 192q\\,l^2\\right)}{r^{14}} + \\dfrac{136q^4\\,l^4}{r^{16}}"
+        },
+        {
+          "id": "universe",
+          "name": "Empty Universe, Cartesian",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "x_4"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "x_4 \\in (-\\infty, \\infty)",
+            "x_1^2 + x_2^2 + x_3^2 + x_4^2 = \\dfrac{1}{4j^2} \\;\\text{(the velocity of light surface of the observer at the origin)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "j",
+              "description": "Rotation parameter of the universe, an inverse length"
+            }
+          ],
+          "convention": "We use the Cartesian coordinates $(t, x_1, x_2, x_3, x_4)$ of Gauntlett, Gutowski, Hull, Pakis, and Reall, with $t$ having dimensions of time and $(x_1, x_2, x_3, x_4)$ those of flat space, and take components in the chart $x^0 = ct$. The Maxwell field of minimal supergravity is $A = \\sqrt{3}j(x_1\\,dx_2 - x_2\\,dx_1 - x_3\\,dx_4 + x_4\\,dx_3)$, with $\\epsilon^{tx_1x_2x_3x_4} > 0$. The universe has no horizon, and the velocity of light surface of the observer at the origin is at $x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1/(4j^2)$.",
+          "line_element": "ds^2 = -\\left(c\\,dt + 2j\\left(x_1\\,dx_2 - x_2\\,dx_1 - x_3\\,dx_4 + x_4\\,dx_3\\right)\\right)^2 + dx_1^2 + dx_2^2 + dx_3^2 + dx_4^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "t",
+                "x_1"
+              ],
+              "value": "2j\\,x_2"
+            },
+            {
+              "indices": [
+                "x_1",
+                "t"
+              ],
+              "value": "2j\\,x_2"
+            },
+            {
+              "indices": [
+                "t",
+                "x_2"
+              ],
+              "value": "-2j\\,x_1"
+            },
+            {
+              "indices": [
+                "x_2",
+                "t"
+              ],
+              "value": "-2j\\,x_1"
+            },
+            {
+              "indices": [
+                "t",
+                "x_3"
+              ],
+              "value": "-2j\\,x_4"
+            },
+            {
+              "indices": [
+                "x_3",
+                "t"
+              ],
+              "value": "-2j\\,x_4"
+            },
+            {
+              "indices": [
+                "t",
+                "x_4"
+              ],
+              "value": "2j\\,x_3"
+            },
+            {
+              "indices": [
+                "x_4",
+                "t"
+              ],
+              "value": "2j\\,x_3"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "-\\left(2j\\,x_2 + 1\\right)\\left(2j\\,x_2 - 1\\right)"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_2"
+              ],
+              "value": "4j^2\\,x_1\\,x_2"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_1"
+              ],
+              "value": "4j^2\\,x_1\\,x_2"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_3"
+              ],
+              "value": "4j^2\\,x_2\\,x_4"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_1"
+              ],
+              "value": "4j^2\\,x_2\\,x_4"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_4"
+              ],
+              "value": "-4j^2\\,x_2\\,x_3"
+            },
+            {
+              "indices": [
+                "x_4",
+                "x_1"
+              ],
+              "value": "-4j^2\\,x_2\\,x_3"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "-\\left(2j\\,x_1 + 1\\right)\\left(2j\\,x_1 - 1\\right)"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_3"
+              ],
+              "value": "-4j^2\\,x_1\\,x_4"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_2"
+              ],
+              "value": "-4j^2\\,x_1\\,x_4"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_4"
+              ],
+              "value": "4j^2\\,x_1\\,x_3"
+            },
+            {
+              "indices": [
+                "x_4",
+                "x_2"
+              ],
+              "value": "4j^2\\,x_1\\,x_3"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "-\\left(2j\\,x_4 + 1\\right)\\left(2j\\,x_4 - 1\\right)"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_4"
+              ],
+              "value": "4j^2\\,x_3\\,x_4"
+            },
+            {
+              "indices": [
+                "x_4",
+                "x_3"
+              ],
+              "value": "4j^2\\,x_3\\,x_4"
+            },
+            {
+              "indices": [
+                "x_4",
+                "x_4"
+              ],
+              "value": "-\\left(2j\\,x_3 + 1\\right)\\left(2j\\,x_3 - 1\\right)"
+            }
+          ],
+          "ricci_scalar": "R = 16j^2",
+          "kretschmann": "K = 2176j^4"
+        }
+      ]
+    },
+    {
       "id": "global_monopole",
       "name": "Global Monopole and Letelier's Cloud of Strings",
       "short_name": "Global Monopole",
@@ -40595,6 +41261,11 @@
           "id": "bmpv",
           "kind": "family",
           "text": "A spinning black hole of supergravity in five dimensions with closed timelike curves, in view from far away when it spins past its bound. The same theory holds a maximally supersymmetric analogue of Gödel's universe [gauntlett2003, gibbons1999susy]."
+        },
+        {
+          "id": "godel_black_hole_5d",
+          "kind": "family",
+          "text": "A black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in a maximally supersymmetric analogue of this universe, homogeneous and rotating, with closed timelike curves through every point [gimon2003, gauntlett2003]."
         }
       ],
       "references": [
@@ -40630,7 +41301,8 @@
         "astorino2022swirling",
         "wylleman2010",
         "gauntlett2003",
-        "gibbons1999susy"
+        "gibbons1999susy",
+        "gimon2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/godel.json",
@@ -72333,6 +73005,11 @@
           "id": "black_hole_bubbles",
           "kind": "dual",
           "text": "With the time, the rotation parameter, and an angle of the black hole of five dimensions with one rotation continued, its horizon becomes Edward Witten's bubble of nothing deformed by the rotation [dowker1995]."
+        },
+        {
+          "id": "godel_black_hole_5d",
+          "kind": "family",
+          "text": "The black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the rotating universe of minimal supergravity. When that universe does not rotate, their rotating hole is this one with equal spins in its two planes [gimon2003, barnich2005]."
         }
       ],
       "references": [
@@ -72362,7 +73039,9 @@
         "breckenridge1997",
         "gauntlett1999",
         "gutowski2004",
-        "harmark2004"
+        "harmark2004",
+        "gimon2003",
+        "barnich2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/myers_perry.json",
@@ -80789,6 +81468,11 @@
           "id": "vsi_spacetimes",
           "kind": "generalisation",
           "text": "Every curved spacetime of four dimensions whose curvature scalars of all orders vanish, among them the pp-waves [pravda2002]."
+        },
+        {
+          "id": "godel_black_hole_5d",
+          "kind": "dual",
+          "text": "A black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the rotating universe of minimal supergravity. Lifted to eleven dimensions, that universe is T-dual to a pp-wave of type IIB string theory [boyda2003], and the hole to a black string in a pp-wave whose 3-sphere is squashed far from the string [gimon2003]."
         }
       ],
       "references": [
@@ -80841,7 +81525,9 @@
         "nappi1992",
         "griffithspodolsky1998",
         "kruglikovsteneker2022",
-        "pravda2002"
+        "pravda2002",
+        "boyda2003",
+        "gimon2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/pp_wave.json",
@@ -88839,6 +89525,11 @@
           "id": "einstein_base_black_holes",
           "kind": "generalisation",
           "text": "Its round sphere replaced by any Einstein space of the same Ricci curvature, such as a product of two spheres [gibbonswiltshire1987]. The hole is then not asymptotically flat, and with a product of spheres below eleven dimensions it is unstable [gibbons2002, gibbons2002gravitational]."
+        },
+        {
+          "id": "godel_black_hole_5d",
+          "kind": "generalisation",
+          "text": "The static hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the rotating universe of minimal supergravity. When that universe does not rotate, $j = 0$, it is this hole with $D = 5$ [gimon2003]."
         }
       ],
       "references": [
@@ -88876,7 +89567,8 @@
         "emparan2002weyl",
         "dowker1995",
         "gibbonswiltshire1987",
-        "gibbons2002gravitational"
+        "gibbons2002gravitational",
+        "gimon2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/tangherlini.json",
@@ -92391,6 +93083,11 @@
           "id": "charged_godel_universe",
           "kind": "generalisation",
           "text": "The homogeneous family of charged dust with a cosmological constant. Its member with zero cosmological constant is the Som-Raychaudhuri universe."
+        },
+        {
+          "id": "godel_black_hole_5d",
+          "kind": "family",
+          "text": "A black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the supersymmetric universe of Gödel's kind that Gauntlett, Gutowski, Hull, Pakis, and Reall found [gimon2003]. Boyda, Ganguli, Hořava, and Varadarajan found this universe closer to that one than Gödel's own universe is [boyda2003]."
         }
       ],
       "references": [
@@ -92413,7 +93110,8 @@
         "maitra1966",
         "chan2024",
         "gurses2010",
-        "reboucas2009"
+        "reboucas2009",
+        "gimon2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/som_raychaudhuri.json",

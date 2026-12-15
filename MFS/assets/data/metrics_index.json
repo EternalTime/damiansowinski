@@ -841,7 +841,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "00e032e3112d1d62",
+    "version": "75b7adb5beb07cb1",
     "diagrams": "e06db6cd616f0ae4",
     "conformal": "3b2693a7a9691132",
     "embedding": "7d07c7f54d0959fc",
@@ -3338,6 +3338,44 @@
     "curvature": "2430253afb672a6f"
   },
   {
+    "id": "godel_black_hole_5d",
+    "name": "Gimon-Hashimoto",
+    "tags": [
+      "black hole",
+      "rotating",
+      "rotating black hole",
+      "stationary",
+      "exact solution",
+      "higher dimensions",
+      "five-dimensional",
+      "supergravity",
+      "string theory",
+      "Einstein-Maxwell",
+      "electromagnetic field",
+      "closed timelike curves",
+      "time machine",
+      "causal structure",
+      "horizon",
+      "event horizon",
+      "ergoregion",
+      "naked singularity",
+      "curvature singularity",
+      "black hole thermodynamics",
+      "black hole entropy",
+      "holography",
+      "pp-wave",
+      "quasinormal modes",
+      "superradiance",
+      "frame dragging",
+      "mass",
+      "angular momentum"
+    ],
+    "version": "abeb3db863f3a5b4",
+    "diagrams": "99e9085f6f41aa9e",
+    "embedding": "886937f0430aae8f",
+    "curvature": "eee9de94c4716143"
+  },
+  {
     "id": "global_monopole",
     "name": "Global Monopole",
     "tags": [
@@ -3411,7 +3449,7 @@
       "idealized model",
       "negative cosmological constant"
     ],
-    "version": "3ab5915d1dbcd35c",
+    "version": "3dbf971dc8ca6a32",
     "diagrams": "7bf82d9d4b9ce74d",
     "embedding": "05f185c5abaada89"
   },
@@ -6270,7 +6308,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "8b3beffa4c81e1fc",
+    "version": "2dc1dd9714469e0e",
     "diagrams": "fbe2465fce912260",
     "conformal": "42cc22e76d6903e7",
     "embedding": "b633d0ecea5ae29e",
@@ -6961,7 +6999,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "cadd68e64e31a723",
+    "version": "47db27c26fd75174",
     "diagrams": "6e432dbfef4f0d7d",
     "embedding": "c2fea606320f23bc"
   },
@@ -7722,7 +7760,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "ea459a067657e639",
+    "version": "162a31c1f2303d89",
     "diagrams": "5e6f09418e784399",
     "conformal": "94cab2e957646c35",
     "embedding": "68458b3281a24534"
@@ -8006,7 +8044,7 @@
       "idealized model",
       "rigid rotation"
     ],
-    "version": "247351cd93654271",
+    "version": "acd82939dd8441e0",
     "diagrams": "24d791c0188bc8ef",
     "embedding": "5696bd98df41ef9d"
   },
