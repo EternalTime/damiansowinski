@@ -309,6 +309,11 @@ REGIONS = {
         "why": "einstein prints the metric of four dimensions the star reduces to, which carries a Maxwell "
                "field and a scalar field; the entry's spacetime is the solution of five dimensions",
     },
+    "spacelike_branes": {
+        "regions": [["s0_brane", "s0_rn"], ["sm5_brane", "sm5_kmp"], ["tw_einstein"]],
+        "why": "the S0-brane, the SM5-brane and Townsend and Wohlfarth's universe are three spacetimes, "
+               "each in two charts or one",
+    },
     "kasner_scalar": {
         "regions": [["synchronous", "logarithmic"]],
         "why": "kaluza_klein prints Kasner's vacuum of five dimensions, whose reduction along its "
