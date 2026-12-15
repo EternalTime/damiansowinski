@@ -5858,5 +5858,13 @@ import janus as _janus
 DIMENSIONS.update(_janus.DIMENSIONS)
 HELD.update(_janus.HELD)
 
+import bumpy_black_holes as _bumpy_black_holes
+DIMENSIONS.update(_bumpy_black_holes.DIMENSIONS)
+HELD.update(_bumpy_black_holes.HELD)
+RATES.update(_bumpy_black_holes.RATES)
+ORDERS.update(_bumpy_black_holes.ORDERS)
+SQUARED.update(_bumpy_black_holes.SQUARED)
+DIFFERENCED.update(_bumpy_black_holes.DIFFERENCED)
+
 if __name__ == "__main__":
     sys.exit(main())

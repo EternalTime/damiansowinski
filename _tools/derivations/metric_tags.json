@@ -4401,6 +4401,65 @@
    "\\phi"
   ]
  },
+ "bumpy_black_holes/point_masses": {
+  "stamp": "d113bf0919641500",
+  "relations": {},
+  "orders": [
+   {
+    "mu": 1
+   },
+   1
+  ],
+  "dimension": 4,
+  "ricci_flat": false,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [
+   {
+    "coord": "t",
+    "timelike": true,
+    "hypersurface_orthogonal": true,
+    "translation": true
+   },
+   {
+    "coord": "\\phi",
+    "timelike": false,
+    "hypersurface_orthogonal": true,
+    "translation": false
+   }
+  ],
+  "sphere": null
+ },
+ "bumpy_black_holes/quasi_kerr": {
+  "stamp": "18e1b1b8a01291db",
+  "relations": {},
+  "orders": [
+   {
+    "a": 1,
+    "epsilon": 2
+   },
+   2
+  ],
+  "dimension": 4,
+  "ricci_flat": true,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [
+   {
+    "coord": "t",
+    "timelike": true,
+    "hypersurface_orthogonal": false,
+    "translation": true
+   },
+   {
+    "coord": "\\phi",
+    "timelike": true,
+    "hypersurface_orthogonal": false,
+    "translation": false
+   }
+  ],
+  "sphere": null
+ },
  "c_metric/hong_teo": {
   "stamp": "643b2c69e832ec0c",
   "relations": {},

@@ -38032,6 +38032,9 @@ _football_extra_dimensions.register(sys.modules[__name__])
 import janus as _janus
 _janus.register(sys.modules[__name__])
 
+import bumpy_black_holes as _bumpy_black_holes
+_bumpy_black_holes.register(sys.modules[__name__])
+
 
 if __name__ == "__main__":
     main()
