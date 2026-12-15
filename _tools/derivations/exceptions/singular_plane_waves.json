@@ -1,0 +1,13 @@
+{
+  "hidden": [
+    {
+      "reason": "Blau and O'Loughlin's vacuum member and the isotropic member n = 2, other spacetimes than the member of Schwarzschild's singularity whose ring is embedded.",
+      "drawings": [
+        "singular_plane_waves/turning/front",
+        "singular_plane_waves/conformally_flat/front"
+      ]
+    }
+  ],
+  "flat": "Its moments are flat planes, and the ring of free particles on them, stacked up its axis of time, shows the tidal distortion of the wave.",
+  "height": "Its view tube stacks the ring of free particles up its axis of time, a grid whose height is the time."
+}

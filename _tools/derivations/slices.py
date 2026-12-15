@@ -5414,3 +5414,6 @@ _godel_black_hole_5d_drawings.register_slices(sys.modules[__name__])
 
 import warped_ads_black_holes_drawings as _warped_ads_black_holes_drawings  # noqa: E402
 _warped_ads_black_holes_drawings.register_slices(sys.modules[__name__])
+
+import singular_plane_waves_drawings as _singular_plane_waves_drawings  # noqa: E402
+_singular_plane_waves_drawings.register_slices(sys.modules[__name__])

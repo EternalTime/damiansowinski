@@ -23037,6 +23037,9 @@ _godel_black_hole_5d_drawings.register_embedding(sys.modules[__name__])
 import warped_ads_black_holes_drawings as _warped_ads_black_holes_drawings
 _warped_ads_black_holes_drawings.register_embedding(sys.modules[__name__])
 
+import singular_plane_waves_drawings as _singular_plane_waves_drawings
+_singular_plane_waves_drawings.register_embedding(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())
 

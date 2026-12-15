@@ -3302,6 +3302,7 @@ class StacksAndMovies(unittest.TestCase):
               "linear_dilaton": 2.0,
               "maximally_supersymmetric_plane_wave": 0.8,
               "cahen_wallach": 2.0,
+              "singular_plane_waves": 2.0,
               "kowalski_glikman": 1 / 6,
               "holographic_superconductor": 1.0,
               "stiff_fluid_universes": 1.5})   # the height of a unit of time
@@ -3357,6 +3358,7 @@ class StacksAndMovies(unittest.TestCase):
               ("gowdy", "torus"): "$t$", ("light_beam", "ring"): "$u$",
               ("maximally_supersymmetric_plane_wave", "ring"): "$\\mu cu$",
               ("cahen_wallach", "ring"): "$cu/L$",
+              ("singular_plane_waves", "ring"): "$cu/L$",
               ("kowalski_glikman", "ring"): "$\\mu cu$",
               ("string_wave", "ring"): "$u$", ("simpson_visser", "inside"): "$c\\tau$",
               ("hotta_tanaka", "ring"): "$\\tau$", ("holographic_superconductor", "ring"): "$-\\rho$",
@@ -6122,6 +6124,12 @@ class Slices(unittest.TestCase):
             lo, hi = self.reach(surface)
             a = math.sqrt((hi - 1) / (hi + 1))
             return (lambda X: 0.0), [-a, a]
+        if key in ("singular_plane_waves/brinkmann/front", "singular_plane_waves/rosen/front"):
+            # The wave front cu = t on v = 0 meets the plane at one event: (t, 0) in the Brinkmann chart and
+            # (t, -t^(-1/5)/5) in the Rosen chart, both drawn with (v - cu)/2 across and (cu + v)/2 up, so Y - X = t.
+            t = surface["time"]
+            V = -t ** -0.2 / 5 if "/rosen/" in key else 0.0
+            return (lambda X: X + t), [(V - t) / 2]
         if key == "waves_in_friedmann/closed_toroidal/closed":
             # The closed stiff universe at its greatest expansion, eta = pi/4, from axis to axis.
             return (lambda X: math.pi / 4), list(self.reach(surface))
@@ -6615,6 +6623,11 @@ class Slices(unittest.TestCase):
                         v = math.tan((T + X) / 2 - math.pi / 4) - (0.5 if u > 1e-9 else 0.0)
                         want = hotta_tanaka_moment(t)
                         self.assertLess(abs(u - want[0]) + abs(v - want[1]), 5e-4, where)
+                    elif metric_id == "singular_plane_waves":
+                        # The wave front cu = t on v = 0 meets the axis at the event p = arctan(v/L) = 0,
+                        # q = arctan(cu/L) = arctan(t), at X = q - p and T = q + p.
+                        (X, T), = points
+                        self.assertLess(abs(X - math.atan(t)) + abs(T - math.atan(t)), 2e-4, where)
                     elif metric_id in ("maximally_supersymmetric_plane_wave", "cahen_wallach"):
                         # The wave front at mu c u = t meets the axis at the event v = 0, which
                         # p = arctan(2 mu v) - pi/2 and q = mu c u + pi/2 put at T = t, X = t + pi.

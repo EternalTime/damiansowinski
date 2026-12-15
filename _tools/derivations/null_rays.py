@@ -15923,6 +15923,15 @@ def settings(spec, entry):
         # captions name: x = 1 there is x = l. Petrov's chart is in pure numbers and keeps x = 1.
         elif spec.metric == "vsi_spacetimes" and spec.system != "petrov" and plain == "x" and value == 1:
             shown = r"\ell"
+        # The singular homogeneous plane waves are drawn in units of a length L with c = 1, and each named by
+        # its frequency squares, which may be negative: omega_2 = i sqrt(6)/5 is omega_2^2 = -6/25.
+        elif spec.metric == "singular_plane_waves" and plain in ("omega_1", "omega_2"):
+            parts.append(f"${names[plain]}^2 = {sp.latex(sp.expand(value ** 2))}$")
+            continue
+        elif spec.metric == "singular_plane_waves" and plain in ("x", "X", "xi") and value == 1:
+            shown = "L"
+        elif spec.metric == "singular_plane_waves" and plain == "T" and value == 1:
+            shown = "L/c"
         parts.append(f"${names[plain]} = {shown}$")
     return ", ".join(parts)
 
@@ -19668,6 +19677,9 @@ _godel_black_hole_5d_drawings.register_null(sys.modules[__name__])
 
 import warped_ads_black_holes_drawings as _warped_ads_black_holes_drawings
 _warped_ads_black_holes_drawings.register_null(sys.modules[__name__])
+
+import singular_plane_waves_drawings as _singular_plane_waves_drawings
+_singular_plane_waves_drawings.register_null(sys.modules[__name__])
 
 if __name__ == "__main__":
     sys.exit(main())
