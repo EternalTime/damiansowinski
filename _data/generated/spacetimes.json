@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 301,
+  "count": 302,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -58772,6 +58772,11 @@
           "id": "minkowski",
           "kind": "special_case",
           "text": "The radiation turned off. At $f = 0$ the metric is flat space, in coordinates that end on a cylinder growing at the speed of light [griffithspodolsky1998]."
+        },
+        {
+          "id": "vsi_spacetimes",
+          "kind": "generalisation",
+          "text": "Every spacetime of four dimensions whose curvature scalars of all orders vanish, of types III, N, and O; the Koutras-McIntosh spacetimes are its members of type O [pravda2002]."
         }
       ],
       "references": [
@@ -58786,7 +58791,8 @@
         "podolskybelan2004",
         "barnes2001",
         "podolskyprikryl2009",
-        "kruglikovsteneker2022"
+        "kruglikovsteneker2022",
+        "pravda2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/koutras_mcintosh.json",
@@ -60062,6 +60068,11 @@
           "id": "koutras_mcintosh",
           "kind": "family",
           "text": "Their counterpart of pure radiation, conformally flat and with the same rolling fronts and the same singular cylinder [griffithspodolsky1998, podolskybelan2004]."
+        },
+        {
+          "id": "vsi_spacetimes",
+          "kind": "generalisation",
+          "text": "Kundt's class with every curvature scalar zero, of types III, N, and O; Kundt's waves are its vacuum members of type N [pravda2002]."
         }
       ],
       "references": [
@@ -66310,6 +66321,11 @@
           "id": "kowalski_glikman",
           "kind": "family",
           "text": "The maximally supersymmetric wave of eleven dimensional supergravity, with a null 4-form. Three transverse directions oscillate at twice the frequency of the other six [figueroa2003maximally]."
+        },
+        {
+          "id": "vsi_spacetimes",
+          "kind": "family",
+          "text": "The spacetimes of every dimension whose curvature scalars all vanish, among them the plane waves of ten dimensions such as this one [coley2003pp]."
         }
       ],
       "references": [
@@ -66327,7 +66343,8 @@
         "hubeny2002",
         "lin2004",
         "bonnor1969light",
-        "figueroa2003maximally"
+        "figueroa2003maximally",
+        "coley2003pp"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/maximally_supersymmetric_plane_wave.json",
@@ -68137,6 +68154,11 @@
           "id": "flat_rotation_curve",
           "kind": "generalisation",
           "text": "Static halos whose circular orbits share one speed $v$. With $v = 0$ the scalar field halo is flat [matos2000spherical]."
+        },
+        {
+          "id": "vsi_spacetimes",
+          "kind": "generalisation",
+          "text": "Curved spacetimes in which every scalar built from the curvature and its derivatives is zero, the value it takes in flat space [pravda2002]."
         }
       ],
       "references": [
@@ -68234,7 +68256,8 @@
         "gregory2007perspective",
         "wu2026quantum",
         "garay2000",
-        "matos2000spherical"
+        "matos2000spherical",
+        "pravda2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/minkowski.json",
@@ -80319,6 +80342,11 @@
           "id": "koutras_mcintosh",
           "kind": "generalisation",
           "text": "Plane waves of pure radiation set on half planes that turn from one front to the next. At $a = 0$ Koutras and McIntosh's family is the conformally flat plane wave [griffithspodolsky1998, kruglikovsteneker2022]."
+        },
+        {
+          "id": "vsi_spacetimes",
+          "kind": "generalisation",
+          "text": "Every curved spacetime of four dimensions whose curvature scalars of all orders vanish, among them the pp-waves [pravda2002]."
         }
       ],
       "references": [
@@ -80370,7 +80398,8 @@
         "nappi1993",
         "nappi1992",
         "griffithspodolsky1998",
-        "kruglikovsteneker2022"
+        "kruglikovsteneker2022",
+        "pravda2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/pp_wave.json",
@@ -90232,6 +90261,11 @@
           "id": "koutras_mcintosh",
           "kind": "family",
           "text": "Conformally flat pure radiation without a cosmological constant, the class that holds Wils's metric. With $\\Lambda < 0$ part of that class is a conformally flat Siklos wave [podolskyprikryl2009]."
+        },
+        {
+          "id": "vsi_spacetimes",
+          "kind": "family",
+          "text": "Waves of Kundt's class with no cosmological constant, whose curvature scalars are all zero; the Siklos waves are such waves on anti-de Sitter space, with every scalar constant [ortaggio2016em]."
         }
       ],
       "references": [
@@ -90256,7 +90290,8 @@
         "griffiths2004",
         "hotta1993",
         "gibbons2008petrov",
-        "podolskyprikryl2009"
+        "podolskyprikryl2009",
+        "ortaggio2016em"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/siklos.json",
@@ -106894,6 +106929,458 @@
           ],
           "ricci_scalar": "R = -\\dfrac{2\\left(4a - 3r_s\\right)\\delta(\\ell)}{a^2}",
           "kretschmann": "K = \\dfrac{12r_s^2}{\\left(a + |\\ell|\\right)^6} \\;\\text{for}\\; \\ell \\neq 0"
+        }
+      ]
+    },
+    {
+      "id": "vsi_spacetimes",
+      "name": "Vanishing Scalar Invariant Spacetimes",
+      "short_name": "VSI Spacetimes",
+      "description": "Curved spacetimes in which every scalar built from the curvature and its covariant derivatives vanishes, as in flat space. Their rays neither expand, shear, nor twist, their curvature is of algebraic type III, N, or O, and they include the pp-waves and a vacuum of type III found by Aleksei Petrov.",
+      "tags": [
+        "vanishing scalar invariants",
+        "Kundt class",
+        "algebraically special",
+        "Petrov type N",
+        "null congruence",
+        "shear-free",
+        "gravitational wave",
+        "pp-wave",
+        "null dust",
+        "Einstein-Yang-Mills",
+        "Yang-Mills field",
+        "string theory",
+        "supergravity",
+        "higher dimensions",
+        "radiating",
+        "time-dependent",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "pp_wave",
+          "kind": "special_case",
+          "text": "The members with $\\epsilon = 0$ and $W_2 = H_1 = 0$; their vacuum members are of type N [pravda2002]."
+        },
+        {
+          "id": "kundt_waves",
+          "kind": "special_case",
+          "text": "The vacuum members of type N with $\\epsilon = 1$ and $W_2 = H_1 = 0$, Kundt's own waves in Kundt's chart with $-v$ for $v$ [pravda2002]."
+        },
+        {
+          "id": "koutras_mcintosh",
+          "kind": "special_case",
+          "text": "The members of type O, pure radiation whose Weyl tensor vanishes [pravda2002]."
+        },
+        {
+          "id": "minkowski",
+          "kind": "special_case",
+          "text": "The member with $\\epsilon = 0$ and $W_2 = H_1 = H_0 = 0$, whose curvature scalars vanish because its curvature does [pravda2002]."
+        },
+        {
+          "id": "siklos",
+          "kind": "family",
+          "text": "Waves of Kundt's class and Weyl type N on anti-de Sitter space, whose curvature scalars are all constant; with no cosmological constant such waves are members, with every scalar zero [ortaggio2016em]."
+        },
+        {
+          "id": "maximally_supersymmetric_plane_wave",
+          "kind": "family",
+          "text": "A plane wave of ten dimensions with a 5-form field, from the class of every dimension whose curvature scalars all vanish [coley2003pp]."
+        }
+      ],
+      "references": [
+        "pravda2002",
+        "koutrasmcintosh1996",
+        "bicakpravda1998",
+        "pravda1999",
+        "kundt1961",
+        "coley2006vsi",
+        "fuster2005",
+        "petrov1962",
+        "hervik2014universal",
+        "coley2002",
+        "coley2003pp",
+        "coley2004vsi",
+        "ortaggio2013review",
+        "coley2007sugra",
+        "senovilla2003",
+        "pelavas2005",
+        "page2009vsi",
+        "coley2009characterized",
+        "hervik2011",
+        "coley2008quantum",
+        "ortaggio2016em",
+        "hervik2017universal4d",
+        "ortaggio2024doublecopy"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/vsi_spacetimes.json",
+      "charts": [
+        {
+          "id": "canonical_recurrent",
+          "name": "Canonical, $\\epsilon = 0$",
+          "coordinates": [
+            "u",
+            "v",
+            "x",
+            "y"
+          ],
+          "domains": [
+            "u \\in (-\\infty, \\infty)",
+            "v \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)"
+          ],
+          "parameters": [
+            {
+              "symbol": "W_2 = W_2(u,x,y)",
+              "description": "A pure number, a free function of $u$, $x$, and $y$"
+            },
+            {
+              "symbol": "H_1 = H_1(u,x,y)",
+              "description": "An inverse length, a free function of $u$, $x$, and $y$, the part of $H$ linear in $v$"
+            },
+            {
+              "symbol": "H_0 = H_0(u,x,y)",
+              "description": "A pure number, a free function of $u$, $x$, and $y$, the part of $H$ free of $v$"
+            },
+            {
+              "symbol": "H = vH_1 + H_0",
+              "description": "The profile, a pure number, linear in $v$ at $\\epsilon = 0$; where $H_1 = 0$ the vector $\\partial_v$ is covariantly constant"
+            }
+          ],
+          "convention": "We use the canonical coordinates of Coley, Fuster, Hervik, and Pelavas, with $u$, $v$, $x$, and $y$ having dimensions of length: $u$ labels the wave fronts, $v$ is an affine parameter along the rays $\\partial_v$, and $x$ and $y$ are coordinates on each front. The chart contains every member with $\\epsilon = 0$, whose rays have a recurrent direction, so $W_1 = 0$; it leaves $W_2$, $H_1$, and $H_0$ free, and no field equation is imposed. Its members with $W_2 = H_1 = 0$ are the pp-waves. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = 2\\,du\\left(dv + H\\,du + W_2\\,dy\\right) + dx^2 + dy^2",
+          "metric_components": [
+            {
+              "indices": [
+                "u",
+                "u"
+              ],
+              "value": "2v\\,H_1 + 2H_0"
+            },
+            {
+              "indices": [
+                "u",
+                "v"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "v",
+                "u"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "u",
+                "y"
+              ],
+              "value": "W_2"
+            },
+            {
+              "indices": [
+                "y",
+                "u"
+              ],
+              "value": "W_2"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = 0"
+        },
+        {
+          "id": "canonical_general",
+          "name": "Canonical, $\\epsilon = 1$",
+          "coordinates": [
+            "u",
+            "v",
+            "x",
+            "y"
+          ],
+          "domains": [
+            "u \\in (-\\infty, \\infty)",
+            "v \\in (-\\infty, \\infty)",
+            "x \\in (0, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "x = 0 \\;\\text{(the envelope of the wave fronts)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "W_2 = W_2(u,x,y)",
+              "description": "A pure number, a free function of $u$, $x$, and $y$"
+            },
+            {
+              "symbol": "H_1 = H_1(u,x,y)",
+              "description": "An inverse length, a free function of $u$, $x$, and $y$, the part of $H$ linear in $v$"
+            },
+            {
+              "symbol": "H_0 = H_0(u,x,y)",
+              "description": "A pure number, a free function of $u$, $x$, and $y$, the part of $H$ free of $v$"
+            },
+            {
+              "symbol": "W_1 = -\\dfrac{2v}{x}",
+              "description": "A pure number, fixed by $\\epsilon = 1$"
+            },
+            {
+              "symbol": "H = \\dfrac{v^2}{2x^2} + vH_1 + H_0",
+              "description": "The profile, a pure number, quadratic in $v$ at $\\epsilon = 1$"
+            }
+          ],
+          "convention": "We use the same canonical coordinates, with $u$, $v$, $x$, and $y$ having dimensions of length and $x$ positive. The chart contains every member with $\\epsilon = 1$; it leaves $W_2$, $H_1$, and $H_0$ free, and no field equation is imposed. With $-v$ for $v$, its vacuum members of type N with $W_2 = H_1 = 0$ are Kundt's waves in Kundt's chart, and its members of type O with $W_2 = H_1 = 0$ are Koutras-McIntosh spacetimes. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = 2\\,du\\left(dv + H\\,du + W_1\\,dx + W_2\\,dy\\right) + dx^2 + dy^2",
+          "metric_components": [
+            {
+              "indices": [
+                "u",
+                "u"
+              ],
+              "value": "\\dfrac{2v\\,x^2\\,H_1 + 2x^2\\,H_0 + v^2}{x^2}"
+            },
+            {
+              "indices": [
+                "u",
+                "v"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "v",
+                "u"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "u",
+                "x"
+              ],
+              "value": "-\\dfrac{2v}{x}"
+            },
+            {
+              "indices": [
+                "x",
+                "u"
+              ],
+              "value": "-\\dfrac{2v}{x}"
+            },
+            {
+              "indices": [
+                "u",
+                "y"
+              ],
+              "value": "W_2"
+            },
+            {
+              "indices": [
+                "y",
+                "u"
+              ],
+              "value": "W_2"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = 0"
+        },
+        {
+          "id": "petrov",
+          "name": "Petrov",
+          "coordinates": [
+            "u",
+            "v",
+            "x",
+            "y"
+          ],
+          "domains": [
+            "u \\in (-\\infty, \\infty)",
+            "v \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\ell",
+              "description": "A length setting the scale"
+            }
+          ],
+          "convention": "We use the coordinates of Hervik, Pravda, and Pravdová, all pure numbers, and a length $\\ell$ setting the scale; at $\\ell = 1$ the line element is Petrov's. The chart contains one vacuum member of type III with $\\epsilon = 0$, whose rays $\\partial_v$ have a recurrent direction. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = \\ell^2\\left(2\\,du\\,dv - x\\left(v + e^x\\right)du^2 + e^x\\left(dx^2 + e^{-2u}dy^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "u",
+                "u"
+              ],
+              "value": "-x\\,\\ell^2\\left(v + e^{x}\\right)"
+            },
+            {
+              "indices": [
+                "u",
+                "v"
+              ],
+              "value": "\\ell^2"
+            },
+            {
+              "indices": [
+                "v",
+                "u"
+              ],
+              "value": "\\ell^2"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\ell^2e^{x}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\ell^2e^{x}e^{-2u}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = 0"
+        },
+        {
+          "id": "fuster_van_holten",
+          "name": "Fuster-van Holten",
+          "coordinates": [
+            "u",
+            "v",
+            "x",
+            "y"
+          ],
+          "domains": [
+            "u \\in (-\\infty, \\infty)",
+            "v \\in (-\\infty, \\infty)",
+            "x \\in (0, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "x = 0 \\;\\text{(the envelope of the wave fronts)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "g = g(u)",
+              "description": "An inverse length, a function of $u$; the Weyl tensor is of type III where $g \\neq 0$ and of type N where $g = 0$"
+            },
+            {
+              "symbol": "\\sigma = \\sigma(u)",
+              "description": "An inverse area, a function of $u$, with $\\sigma \\ge g^2$; the Ricci tensor is $R_{uu} = 2\\left(\\sigma - g^2\\right)$, the energy of the Yang-Mills wave, and $\\sigma = g^2$ is a vacuum"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "A length, the unit of $\\sqrt{2}\\,x$ inside the logarithm"
+            }
+          ],
+          "convention": "We use the coordinates of Fuster and van Holten turned to the signature $(-,+,+,+)$ by $u \\to -u$, with $u$, $v$, $x$, and $y$ having dimensions of length and $x$ positive. The chart contains their members with $\\epsilon = 1$ and a non-Abelian plane wave, with $g$ real and the free function of their solution set to zero. Its vacuum members have $\\sigma = g^2$, and at $g = 0$ the Weyl tensor is of type N and, with $-v$ for $v$, the line element is that of Kundt's waves in Kundt's chart. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = 2\\,du\\,dv + 2\\left(gx - \\dfrac{2v}{x}\\right)du\\,dx - 2gy\\,du\\,dy + \\left(\\dfrac{v^2}{x^2} - 2gv + g^2\\left(x^2 + y^2\\right) - 4\\sigma x^2\\left(\\ln\\left(\\dfrac{\\sqrt{2}\\,x}{\\ell}\\right) - 1\\right)\\right)du^2 + dx^2 + dy^2",
+          "metric_components": [
+            {
+              "indices": [
+                "u",
+                "u"
+              ],
+              "value": "\\dfrac{x^4\\,g^2 + x^2\\,y^2\\,g^2 - 2v\\,x^2\\,g - 4x^4\\,\\sigma\\,\\ln\\left(\\dfrac{x}{\\ell}\\right) - 2x^4\\,\\sigma\\,\\ln\\left(2\\right) + 4x^4\\,\\sigma + v^2}{x^2}"
+            },
+            {
+              "indices": [
+                "u",
+                "v"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "v",
+                "u"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "u",
+                "x"
+              ],
+              "value": "\\dfrac{x^2\\,g - 2v}{x}"
+            },
+            {
+              "indices": [
+                "x",
+                "u"
+              ],
+              "value": "\\dfrac{x^2\\,g - 2v}{x}"
+            },
+            {
+              "indices": [
+                "u",
+                "y"
+              ],
+              "value": "-y\\,g"
+            },
+            {
+              "indices": [
+                "y",
+                "u"
+              ],
+              "value": "-y\\,g"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = 0"
         }
       ]
     },

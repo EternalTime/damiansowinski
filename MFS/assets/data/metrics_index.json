@@ -5041,7 +5041,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "1d6fa8a44ff64b34",
+    "version": "945ea1af2dbfc563",
     "diagrams": "de57f46c4261fd59"
   },
   {
@@ -5162,7 +5162,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "6717f74ebc2e2ae8",
+    "version": "86700ec9e3de508b",
     "diagrams": "652793375fdb6141",
     "embedding": "aa93f3cc510fade8"
   },
@@ -5767,7 +5767,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "8c1c2484737e6e1d",
+    "version": "fab99aafe8eef25d",
     "diagrams": "bd7d5856e23baa9e",
     "conformal": "6e8ff72887f4535c",
     "embedding": "7f912752b70715b6"
@@ -5901,7 +5901,7 @@
       "spherically symmetric",
       "Einstein equations"
     ],
-    "version": "eba4506340abffdd",
+    "version": "5a67ddcf49004559",
     "diagrams": "8682a860d329f091",
     "conformal": "9da752365c77270b",
     "embedding": "32a5018b0ec61d91"
@@ -6931,7 +6931,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "054b5fd5d33c497f",
+    "version": "cadd68e64e31a723",
     "diagrams": "6e432dbfef4f0d7d",
     "embedding": "c2fea606320f23bc"
   },
@@ -7864,7 +7864,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "475d4c908fbed274",
+    "version": "e9094fb6dfd4cd5c",
     "diagrams": "630177f337a42e3a",
     "conformal": "c5087b775be3abf6",
     "embedding": "ad8fbfdcb04765f7"
@@ -9130,6 +9130,35 @@
     "conformal": "651a421afaa54900",
     "embedding": "c9905ef896f1be24",
     "curvature": "adaffee969055c19"
+  },
+  {
+    "id": "vsi_spacetimes",
+    "name": "VSI Spacetimes",
+    "tags": [
+      "vanishing scalar invariants",
+      "Kundt class",
+      "algebraically special",
+      "Petrov type N",
+      "null congruence",
+      "shear-free",
+      "gravitational wave",
+      "pp-wave",
+      "null dust",
+      "Einstein-Yang-Mills",
+      "Yang-Mills field",
+      "string theory",
+      "supergravity",
+      "higher dimensions",
+      "radiating",
+      "time-dependent",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "a106e5b07c7a3b8c",
+    "diagrams": "8662e7b3212b2d34"
   },
   {
     "id": "vuorio_warped_ads",

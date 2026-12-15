@@ -1,5 +1,5 @@
 {
-  "version": "7f66cec2b29e6d36",
+  "version": "27480f7774419d58",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -57481,6 +57481,278 @@
         "eprint": "2412.19773",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1007/JHEP12(2025)090"
+      }
+    },
+    "coley2004vsi": {
+      "type": "article",
+      "fields": {
+        "title": "Vanishing scalar invariant spacetimes in higher dimensions",
+        "author": "Coley, A. and Milson, R. and Pravda, V. and Pravdov\\'a, A.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "21",
+        "number": "23",
+        "pages": "5519--5542",
+        "year": "2004",
+        "doi": "10.1088/0264-9381/21/23/014",
+        "eprint": "gr-qc/0410070",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/gr-qc/0410070"
+      }
+    },
+    "coley2006vsi": {
+      "type": "article",
+      "fields": {
+        "title": "Higher dimensional {VSI} spacetimes",
+        "author": "Coley, A. and Fuster, A. and Hervik, S. and Pelavas, N.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "23",
+        "number": "24",
+        "pages": "7431--7444",
+        "year": "2006",
+        "doi": "10.1088/0264-9381/23/24/014",
+        "eprint": "gr-qc/0611019",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/gr-qc/0611019"
+      }
+    },
+    "coley2007sugra": {
+      "type": "article",
+      "fields": {
+        "title": "Vanishing scalar invariant spacetimes in supergravity",
+        "author": "Coley, Alan and Fuster, Andrea and Hervik, Sigbjørn and Pelavas, Nicos",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2007",
+        "number": "05",
+        "pages": "032",
+        "year": "2007",
+        "doi": "10.1088/1126-6708/2007/05/032",
+        "eprint": "hep-th/0703256",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/hep-th/0703256"
+      }
+    },
+    "fuster2005": {
+      "type": "article",
+      "fields": {
+        "title": "Type {III} {Einstein-Yang-Mills} solutions",
+        "author": "Fuster, Andrea and van Holten, Jan-Willem",
+        "journal": "Physical Review D",
+        "volume": "72",
+        "number": "2",
+        "pages": "024011",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.72.024011",
+        "eprint": "gr-qc/0505159",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/gr-qc/0505159"
+      }
+    },
+    "senovilla2003": {
+      "type": "article",
+      "fields": {
+        "title": "On the existence of horizons in spacetimes with vanishing curvature invariants",
+        "author": "Senovilla, Jos\\'e M. M.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2003",
+        "number": "11",
+        "pages": "046",
+        "year": "2003",
+        "doi": "10.1088/1126-6708/2003/11/046",
+        "eprint": "hep-th/0311172",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/hep-th/0311172"
+      }
+    },
+    "page2009vsi": {
+      "type": "article",
+      "fields": {
+        "title": "Nonvanishing local scalar invariants even in {VSI} spacetimes with all polynomial curvature scalar invariants vanishing",
+        "author": "Page, Don N.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "26",
+        "number": "5",
+        "pages": "055016",
+        "year": "2009",
+        "doi": "10.1088/0264-9381/26/5/055016",
+        "eprint": "0806.2144",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/0806.2144"
+      }
+    },
+    "coley2009characterized": {
+      "type": "article",
+      "fields": {
+        "title": "Spacetimes characterized by their scalar curvature invariants",
+        "author": "Coley, Alan and Hervik, Sigbjørn and Pelavas, Nicos",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "26",
+        "number": "2",
+        "pages": "025013",
+        "year": "2009",
+        "doi": "10.1088/0264-9381/26/2/025013",
+        "eprint": "0901.0791",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/0901.0791"
+      }
+    },
+    "hervik2014universal": {
+      "type": "article",
+      "fields": {
+        "title": "Type {III} and {N} universal spacetimes",
+        "author": "Hervik, Sigbjørn and Pravda, Vojtěch and Pravdov\\'a, Alena",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "31",
+        "number": "21",
+        "pages": "215005",
+        "year": "2014",
+        "doi": "10.1088/0264-9381/31/21/215005",
+        "eprint": "1311.0234",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/1311.0234"
+      }
+    },
+    "ortaggio2024doublecopy": {
+      "type": "article",
+      "fields": {
+        "title": "{Kerr-Schild} double copy for {Kundt} spacetimes of any dimension",
+        "author": "Ortaggio, Marcello and Pravda, Vojtěch and Pravdov\\'a, Alena",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2024",
+        "number": "02",
+        "pages": "069",
+        "year": "2024",
+        "doi": "10.1007/JHEP02(2024)069",
+        "eprint": "2312.00706",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2312.00706"
+      }
+    },
+    "pravda1999": {
+      "type": "article",
+      "fields": {
+        "title": "Curvature invariants in type-{III} spacetimes",
+        "author": "Pravda, V.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "16",
+        "number": "10",
+        "pages": "3321--3326",
+        "year": "1999",
+        "doi": "10.1088/0264-9381/16/10/321",
+        "eprint": "gr-qc/9906121",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/gr-qc/9906121"
+      }
+    },
+    "coley2003pp": {
+      "type": "article",
+      "fields": {
+        "title": "Generalizations of {pp}-wave spacetimes in higher dimensions",
+        "author": "Coley, A. and Milson, R. and Pelavas, N. and Pravda, V. and Pravdov\\'a, A. and Zalaletdinov, R.",
+        "journal": "Physical Review D",
+        "volume": "67",
+        "number": "10",
+        "pages": "104020",
+        "year": "2003",
+        "doi": "10.1103/PhysRevD.67.104020",
+        "eprint": "gr-qc/0212063",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/gr-qc/0212063"
+      }
+    },
+    "pelavas2005": {
+      "type": "article",
+      "fields": {
+        "title": "{VSI}$_i$ space-times and the $\\epsilon$-property",
+        "author": "Pelavas, N. and Coley, A. and Milson, R. and Pravda, V. and Pravdov\\'a, A.",
+        "journal": "Journal of Mathematical Physics",
+        "volume": "46",
+        "number": "6",
+        "pages": "063501",
+        "year": "2005",
+        "doi": "10.1063/1.1904707",
+        "eprint": "gr-qc/0503040",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/gr-qc/0503040"
+      }
+    },
+    "coley2008quantum": {
+      "type": "article",
+      "fields": {
+        "title": "Metrics with vanishing quantum corrections",
+        "author": "Coley, A. A. and Gibbons, G. W. and Hervik, S. and Pope, C. N.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "25",
+        "number": "14",
+        "pages": "145017",
+        "year": "2008",
+        "doi": "10.1088/0264-9381/25/14/145017",
+        "eprint": "0803.2438",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/0803.2438"
+      }
+    },
+    "hervik2011": {
+      "type": "article",
+      "fields": {
+        "title": "A spacetime not characterized by its invariants is of aligned type {II}",
+        "author": "Hervik, Sigbjørn",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "28",
+        "number": "21",
+        "pages": "215009",
+        "year": "2011",
+        "doi": "10.1088/0264-9381/28/21/215009",
+        "eprint": "1109.2551",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/1109.2551"
+      }
+    },
+    "ortaggio2013review": {
+      "type": "article",
+      "fields": {
+        "title": "Algebraic classification of higher dimensional spacetimes based on null alignment",
+        "author": "Ortaggio, Marcello and Pravda, Vojtěch and Pravdov\\'a, Alena",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "30",
+        "number": "1",
+        "pages": "013001",
+        "year": "2013",
+        "doi": "10.1088/0264-9381/30/1/013001",
+        "eprint": "1211.7289",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/1211.7289"
+      }
+    },
+    "ortaggio2016em": {
+      "type": "article",
+      "fields": {
+        "title": "Electromagnetic fields with vanishing scalar invariants",
+        "author": "Ortaggio, Marcello and Pravda, Vojtěch",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "33",
+        "number": "11",
+        "pages": "115010",
+        "year": "2016",
+        "doi": "10.1088/0264-9381/33/11/115010",
+        "eprint": "1506.04538",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/1506.04538"
+      }
+    },
+    "hervik2017universal4d": {
+      "type": "article",
+      "fields": {
+        "title": "Universal spacetimes in four dimensions",
+        "author": "Hervik, S. and Pravda, V. and Pravdov\\'a, A.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2017",
+        "number": "10",
+        "pages": "028",
+        "year": "2017",
+        "doi": "10.1007/JHEP10(2017)028",
+        "eprint": "1707.00264",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/1707.00264"
       }
     }
   }

@@ -3855,6 +3855,19 @@ Matt Visser's traversable wormhole of 1989: two copies of the Schwarzschild exte
 - chart Schwarzschild: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{r_s}{r}\right)c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{r_s}{r}} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 - chart Through the Throat: coordinates $(t, \ell, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{r_s}{a + |\ell|}\right)c^2dt^2 + \dfrac{d\ell^2}{1 - \dfrac{r_s}{a + |\ell|}} + \left(a + |\ell|\right)^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 
+### Vanishing Scalar Invariant Spacetimes
+
+Curved spacetimes in which every scalar built from the curvature and its covariant derivatives vanishes, as in flat space. Their rays neither expand, shear, nor twist, their curvature is of algebraic type III, N, or O, and they include the pp-waves and a vacuum of type III found by Aleksei Petrov.
+
+- id: `vsi_spacetimes`
+- tags: vanishing scalar invariants, Kundt class, algebraically special, Petrov type N, null congruence, shear-free, gravitational wave, pp-wave, null dust, Einstein-Yang-Mills, Yang-Mills field, string theory, supergravity, higher dimensions, radiating, time-dependent, exact solution, Lorentzian, Einstein equations, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/vsi_spacetimes.json
+- chart Canonical, $\epsilon = 0$: coordinates $(u, v, x, y)$, $$ds^2 = 2\,du\left(dv + H\,du + W_2\,dy\right) + dx^2 + dy^2$$
+- chart Canonical, $\epsilon = 1$: coordinates $(u, v, x, y)$, $$ds^2 = 2\,du\left(dv + H\,du + W_1\,dx + W_2\,dy\right) + dx^2 + dy^2$$
+- chart Petrov: coordinates $(u, v, x, y)$, $$ds^2 = \ell^2\left(2\,du\,dv - x\left(v + e^x\right)du^2 + e^x\left(dx^2 + e^{-2u}dy^2\right)\right)$$
+- chart Fuster-van Holten: coordinates $(u, v, x, y)$, $$ds^2 = 2\,du\,dv + 2\left(gx - \dfrac{2v}{x}\right)du\,dx - 2gy\,du\,dy + \left(\dfrac{v^2}{x^2} - 2gv + g^2\left(x^2 + y^2\right) - 4\sigma x^2\left(\ln\left(\dfrac{\sqrt{2}\,x}{\ell}\right) - 1\right)\right)du^2 + dx^2 + dy^2$$
+
 ### Vuorio's Universe and Warped Anti-de Sitter Space
 
 An empty space of gravity in three dimensions with a mass for the graviton, whose time twists about every point. It is anti-de Sitter space with its light cones stretched or squashed along one direction, and stretched, as in Vuorio's universe, it holds closed timelike curves through every event.
