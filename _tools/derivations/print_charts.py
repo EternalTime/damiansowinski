@@ -25,7 +25,7 @@ maximally_supersymmetric_plane_wave, kodama_kink, bardeen_perturbations, hologra
 buchdahl_sphere, ozsvath_dust, kerr_disc_source, cahen_wallach, stu_black_holes, heterotic_m_theory_wall, dgp_wall,
 chaplygin_gas, rg_improved_black_hole, klebanov_strassler, critical_collapse_3d, sound_horizons, self_tuning_walls,
 rotating_neutron_star_exterior, alvi_binary, fuzzball, karch_randall, kol_cone, generalized_weyl, black_hole_bubbles,
-mtz_black_holes, zero_scalar_curvature_wormholes, vsi_spacetimes, spacelike_branes and einstein_base_black_holes, and Godel's cylindrical chart.
+mtz_black_holes, zero_scalar_curvature_wormholes, vsi_spacetimes, spacelike_branes, einstein_base_black_holes and godel_black_hole_5d, and Godel's cylindrical chart.
 
     .venv.noindex/bin/python _tools/derivations/print_charts.py [--metric <id>]... [--budget <seconds>]
     .venv.noindex/bin/python _tools/derivations/verify_metrics.py --system <id>/<system>
@@ -38015,6 +38015,9 @@ _vsi_spacetimes.register(sys.modules[__name__])
 
 import einstein_base_black_holes as _einstein_base_black_holes
 _einstein_base_black_holes.register(sys.modules[__name__])
+
+import godel_black_hole_5d as _godel_black_hole_5d
+_godel_black_hole_5d.register(sys.modules[__name__])
 
 
 if __name__ == "__main__":

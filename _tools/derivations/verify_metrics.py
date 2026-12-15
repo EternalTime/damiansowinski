@@ -5822,5 +5822,10 @@ DIMENSIONS.update(_einstein_base_black_holes.DIMENSIONS)
 HELD.update(_einstein_base_black_holes.HELD)
 RATES.update(_einstein_base_black_holes.RATES)
 
+import godel_black_hole_5d as _godel_black_hole_5d
+DIMENSIONS.update(_godel_black_hole_5d.DIMENSIONS)
+HELD.update(_godel_black_hole_5d.HELD)
+RATES.update(_godel_black_hole_5d.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
