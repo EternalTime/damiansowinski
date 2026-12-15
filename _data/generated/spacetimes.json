@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 298,
+  "count": 299,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -1991,6 +1991,11 @@
           "id": "fuzzball",
           "kind": "family",
           "text": "Anti-de Sitter space of three dimensions times a 3-sphere is the core of the circular geometry of D1 and D5 branes at its largest spin [maldacena2002]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "The bubble of anti-de Sitter space, an expanding bubble of nothing that is locally anti-de Sitter space far from its wall, with a boundary that is de Sitter space of three dimensions times a circle [balasubramanian2002nothing]."
         }
       ],
       "references": [
@@ -2071,7 +2076,8 @@
         "pretorius2000",
         "garfinkle2001",
         "gremm2000thick",
-        "maldacena2002"
+        "maldacena2002",
+        "balasubramanian2002nothing"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -3508,6 +3514,11 @@
           "id": "klebanov_strassler",
           "kind": "family",
           "text": "A throat of ten dimensions that ends smoothly, with no horizon, where a 2-sphere shrinks to a point. The gauge theory dual to it confines [klebanovstrassler2000]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "Bubbles of nothing made by the same exchange of a time with a circle, applied to the spherical black hole of anti-de Sitter space with an angle continued as well, so that the bubble expands [birmingham2002bubbles, balasubramanian2002nothing]."
         }
       ],
       "references": [
@@ -3534,7 +3545,9 @@
         "bannister1987",
         "sarioglu2009comment",
         "bonnor2008second",
-        "klebanovstrassler2000"
+        "klebanovstrassler2000",
+        "birmingham2002bubbles",
+        "balasubramanian2002nothing"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ads_soliton.json",
@@ -9572,6 +9585,11 @@
           "id": "generalized_weyl",
           "kind": "limit_source",
           "text": "The black hole of five dimensions in the throat of a static Kaluza-Klein bubble becomes this string wrapped on the circle in the limit where its horizon \"swallows the throat of the bubble\" [emparan2002weyl]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "dual",
+          "text": "With its time and its circle exchanged, the black string becomes a static bubble of nothing, which Kaluza-Klein space at a finite temperature can nucleate [brown2014hot]."
         }
       ],
       "references": [
@@ -9607,7 +9625,8 @@
         "emparan2000branes2",
         "kol2005topology",
         "kol2003conical",
-        "emparan2002weyl"
+        "emparan2002weyl",
+        "brown2014hot"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/black_string.json",
@@ -17709,6 +17728,670 @@
       ]
     },
     {
+      "id": "black_hole_bubbles",
+      "name": "Bubbles of Nothing",
+      "short_name": "Bubbles of Nothing",
+      "description": "Smooth solutions of Einstein's equations in which a circle shrinks to a point all over a sphere and space ends there, on a bubble of nothing that expands and sweeps out de Sitter space. Edward Witten found the bubble in 1982 as the decay of the vacuum of Kaluza and Klein's theory, and in 2002 Ofer Aharony, Michal Fabinger, Gary Horowitz, and Eva Silverstein made bubbles from Kerr's black hole, and Danny Birmingham and Massimiliano Rinaldi, and Vijay Balasubramanian and Simon Ross, from the black holes of anti-de Sitter space.",
+      "tags": [
+        "bubble",
+        "Kaluza-Klein",
+        "compact dimension",
+        "static",
+        "stationary",
+        "time-dependent",
+        "de Sitter",
+        "anti-de Sitter",
+        "AdS/CFT",
+        "holography",
+        "cosmological constant",
+        "negative cosmological constant",
+        "no singularity",
+        "cosmological horizon",
+        "instability",
+        "tunnelling",
+        "gravitational instanton",
+        "negative energy",
+        "cigar",
+        "topology",
+        "string theory",
+        "higher dimensions",
+        "four-dimensional",
+        "five-dimensional",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,\\ldots,+)",
+      "convention": "We use units with $c = 1$, in which every coordinate and parameter is a pure number or a length, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "tangherlini",
+          "kind": "dual",
+          "text": "Schwarzschild's black hole in five dimensions, whose continuation in its time and in an angle of its 3-sphere is Witten's bubble [dowker1995, aharony2002bubbles]."
+        },
+        {
+          "id": "schwarzschild",
+          "kind": "dual",
+          "text": "The black hole whose continuation in its time and its polar angle is the bubble of four dimensions, its horizon becoming the bubble [aharony2002bubbles, horowitz2002kkbubbles]."
+        },
+        {
+          "id": "kerr",
+          "kind": "dual",
+          "text": "Kerr's black hole, whose continuation with its rotation parameter made imaginary is the Kerr bubble, smooth with a twisted circle [aharony2002bubbles]."
+        },
+        {
+          "id": "myers_perry",
+          "kind": "dual",
+          "text": "Rotating black holes in more dimensions. Continued, they give bubbles that stop accelerating when every rotation is nonzero, and in five dimensions with one rotation Witten's bubble deformed by the rotation [aharony2002bubbles, dowker1995]."
+        },
+        {
+          "id": "schwarzschild_ads",
+          "kind": "dual",
+          "text": "The black hole of anti-de Sitter space whose continuation is the bubble of anti-de Sitter space. Its two black holes at one temperature become two bubbles for one length of the circle [balasubramanian2002nothing, birmingham2002bubbles]."
+        },
+        {
+          "id": "ads_soliton",
+          "kind": "family",
+          "text": "Gary Horowitz and Robert Myers's soliton, obtained by the same continuation in anti-de Sitter space, on which they based a new positive energy conjecture [birmingham2002bubbles, balasubramanian2002nothing]."
+        },
+        {
+          "id": "black_string",
+          "kind": "dual",
+          "text": "Schwarzschild's black hole at every point of a circle. Exchanging its time with the circle gives a static bubble of nothing [bah2021]."
+        },
+        {
+          "id": "topological_star",
+          "kind": "family",
+          "text": "A static bubble supported by magnetic flux. With no flux it is the static bubble of the black string, which is unstable [bah2021]."
+        },
+        {
+          "id": "kaluza_klein_melvin",
+          "kind": "family",
+          "text": "The twisted flat space whose decay by a bubble Fay Dowker, Jerome Gauntlett, Gary Gibbons, and Gary Horowitz described with the Kerr instanton of five dimensions [dowker1995]."
+        },
+        {
+          "id": "kaluza_klein_monopole",
+          "kind": "family",
+          "text": "Reduced along a circle that also turns about the axis, the Kerr instanton's bubble appears in four dimensions as a monopole and an antimonopole accelerating apart [dowker1995]."
+        },
+        {
+          "id": "de_sitter",
+          "kind": "piece",
+          "text": "The geometry each bubble sweeps out, of three dimensions for Witten's bubble and for the bubble of anti-de Sitter space of five dimensions [aharony2002bubbles, balasubramanian2002nothing]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "family",
+          "text": "Far from its bubble the bubble of anti-de Sitter space is locally anti-de Sitter space, in coordinates whose slices are de Sitter space [balasubramanian2002nothing]."
+        },
+        {
+          "id": "moving_mirror",
+          "kind": "family",
+          "text": "A mirror moving with constant proper acceleration, whose Bogoliubov coefficients have the same form as those of the Kerr bubble [aharony2002bubbles]."
+        },
+        {
+          "id": "milne",
+          "kind": "family",
+          "text": "Milne's universe, a wedge of flat spacetime expanding in proportion to proper time, which the space around the Kerr bubble resembles at late times [aharony2002bubbles]."
+        },
+        {
+          "id": "nariai",
+          "kind": "family",
+          "text": "The limit of Schwarzschild-de Sitter space whose two horizons meet. Marco Astorino, Roberto Emparan, and Adriano Viganò regard it as an expanding circular bubble of nothing [astorino2022bubbles]."
+        },
+        {
+          "id": "universe_from_nothing",
+          "kind": "family",
+          "text": "A universe created from nothing by an instanton. Tetsuya Shiromizu, Shinya Tomizawa, Yuki Uchida, and Shinji Mukohyama created in the same way an inflationary universe whose space ends on a brane, like a bubble of nothing [shiromizu2005bubble]."
+        }
+      ],
+      "references": [
+        "witten1982kk",
+        "dowker1995",
+        "aharony2002bubbles",
+        "horowitz2002kkbubbles",
+        "horowitz2025bubbles",
+        "birmingham2002bubbles",
+        "balasubramanian2002nothing",
+        "dine2004catastrophic",
+        "shiromizu2005bubble",
+        "balasubramanian2005ado",
+        "horowitz2008instability",
+        "brown2014hot",
+        "bachelot2017waves",
+        "bah2021",
+        "astorino2022bubbles",
+        "tomizawa2024expanding",
+        "ookouchi2025singular",
+        "astorino2026kerr",
+        "gautam2026semilinear"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/black_hole_bubbles.json",
+      "charts": [
+        {
+          "id": "witten",
+          "name": "Witten",
+          "coordinates": [
+            "\\tau",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\chi"
+          ],
+          "domains": [
+            "\\tau \\in (-\\infty, \\infty)",
+            "r \\in [r_0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\chi \\in [0, 2\\pi r_0)",
+            "r = r_0 \\;\\text{(the bubble)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_0",
+              "description": "Radius of the bubble at $\\tau = 0$, a length, where the circle $\\chi$ shrinks to a point"
+            }
+          ],
+          "convention": "We use Witten's coordinates $(\\tau, r, \\theta, \\phi, \\chi)$, with $\\tau$, $\\theta$, and $\\phi$ pure numbers and $r$ and $\\chi$ lengths [dowker1995]. The metric is Schwarzschild's black hole of five dimensions with its time continued to $i\\chi$ and the polar angle of its 3-sphere to $\\pi/2 + i\\tau$, and solves $R_{\\mu\\nu} = 0$. The circle $\\chi$ has period $2\\pi r_0$, and with that period the bubble $r = r_0$ is a regular point of the plane of $r$ and $\\chi$.",
+          "line_element": "ds^2 = \\left(1 - \\dfrac{r_0^2}{r^2}\\right)d\\chi^2 + \\dfrac{dr^2}{1 - r_0^2/r^2} + r^2\\left(-d\\tau^2 + \\cosh^2\\tau\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-r^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^2}{r^2 - r_0^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2\\cosh^2\\tau"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\cosh^2\\tau\\sin^2\\theta"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{r^2 - r_0^2}{r^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{72r_0^4}{r^8}"
+        },
+        {
+          "id": "static",
+          "name": "Static",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\chi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [r_0, \\infty)",
+            "\\theta \\in [0, \\pi/2)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\chi \\in [0, 2\\pi r_0)",
+            "r = r_0 \\;\\text{(the bubble)}",
+            "\\theta \\to \\pi/2 \\;\\text{(the horizon of the boost)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_0",
+              "description": "Radius of the bubble at $t = 0$, a length, where the circle $\\chi$ shrinks to a point"
+            }
+          ],
+          "convention": "We use the static coordinates $(t, r, \\theta, \\phi, \\chi)$ of Dowker, Gauntlett, Gibbons, and Horowitz, with $t$, $\\theta$, and $\\phi$ pure numbers and $r$ and $\\chi$ lengths [dowker1995]. The metric is Schwarzschild's black hole of five dimensions with its time continued to $i\\chi$ and the angle $\\psi$ of its 3-sphere, $d\\theta^2 + \\sin^2\\theta\\,d\\phi^2 + \\cos^2\\theta\\,d\\psi^2$, continued to $it$, and solves $R_{\\mu\\nu} = 0$. The circle $\\chi$ has period $2\\pi r_0$, as in Witten's coordinates.",
+          "line_element": "ds^2 = \\left(1 - \\dfrac{r_0^2}{r^2}\\right)d\\chi^2 + \\dfrac{dr^2}{1 - r_0^2/r^2} + r^2\\left(-\\cos^2\\theta\\,dt^2 + d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-r^2\\cos^2\\theta"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^2}{r^2 - r_0^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{r^2 - r_0^2}{r^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{72r_0^4}{r^8}"
+        },
+        {
+          "id": "kerr",
+          "name": "Kerr",
+          "coordinates": [
+            "\\tau",
+            "r",
+            "\\phi",
+            "\\chi"
+          ],
+          "domains": [
+            "\\tau \\in (-\\infty, \\infty)",
+            "r \\in [r_b, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\chi \\in [0, 2\\pi R)",
+            "r = r_b \\;\\text{(the bubble)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_0",
+              "description": "A length, $2GM$ for the mass $M$ of the black hole continued"
+            },
+            {
+              "symbol": "\\beta",
+              "description": "Rotation parameter, a length, continued from Kerr's $a = i\\beta$"
+            },
+            {
+              "symbol": "r_b",
+              "description": "Radius of the bubble, a length, $(r_0 + \\sqrt{r_0^2 + 4\\beta^2})/2$, the larger root of $r^2 - \\beta^2 - r_0\\,r = 0$"
+            }
+          ],
+          "convention": "We use the coordinates $(\\tau, r, \\phi, \\chi)$ of Aharony, Fabinger, Horowitz, and Silverstein, with $\\tau$ and $\\phi$ pure numbers and $r$ and $\\chi$ lengths [aharony2002bubbles]. The metric is Kerr's black hole with its time continued to $i\\chi$, its polar angle to $\\pi/2 + i\\tau$, and its rotation parameter $a$ to $i\\beta$, and solves $R_{\\mu\\nu} = 0$. With $R = 2r_0\\,r_b/\\sqrt{r_0^2 + 4\\beta^2}$ and $\\Omega = \\beta/(r_0\\,r_b)$, the bubble $r = r_b$ is regular when $(\\chi, \\phi)$ is identified with $(\\chi + 2\\pi R, \\phi + 2\\pi R\\Omega)$, and the identification of $\\phi$ with $\\phi + 2\\pi$ is kept.",
+          "line_element": "ds^2 = -\\left(r^2 + \\beta^2\\sinh^2\\tau\\right)d\\tau^2 + d\\chi^2 + \\left(r^2 - \\beta^2\\right)\\cosh^2\\tau\\,d\\phi^2 - \\dfrac{r_0\\,r}{r^2 + \\beta^2\\sinh^2\\tau}\\left(d\\chi + \\beta\\cosh^2\\tau\\,d\\phi\\right)^2 + \\dfrac{r^2 + \\beta^2\\sinh^2\\tau}{r^2 - \\beta^2 - r_0\\,r}dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-\\left(r^2 + \\beta^2\\sinh^2\\tau\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^2 + \\beta^2\\sinh^2\\tau}{r^2 - r\\,r_0 - \\beta^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\left(r^4 + r^2\\,\\beta^2\\sinh^2\\tau - r^2\\,\\beta^2 - r\\,r_0\\,\\beta^2\\sinh^2\\tau - r\\,r_0\\,\\beta^2 - \\beta^4\\sinh^2\\tau\\right)\\cosh^2\\tau}{r^2 + \\beta^2\\sinh^2\\tau}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\chi"
+              ],
+              "value": "-\\dfrac{r\\,r_0\\,\\beta\\cosh^2\\tau}{r^2 + \\beta^2\\sinh^2\\tau}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{r\\,r_0\\,\\beta\\cosh^2\\tau}{r^2 + \\beta^2\\sinh^2\\tau}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{r^2 - r\\,r_0 + \\beta^2\\sinh^2\\tau}{r^2 + \\beta^2\\sinh^2\\tau}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{12r_0^2\\left(r + \\beta\\sinh\\tau\\right)\\left(r - \\beta\\sinh\\tau\\right)\\left(r^2 - 4r\\,\\beta\\sinh\\tau + \\beta^2\\sinh^2\\tau\\right)\\left(r^2 + 4r\\,\\beta\\sinh\\tau + \\beta^2\\sinh^2\\tau\\right)}{\\left(r^2 + \\beta^2\\sinh^2\\tau\\right)^6}"
+        },
+        {
+          "id": "kerr_milne",
+          "name": "Kerr, Milne Time",
+          "coordinates": [
+            "t",
+            "r",
+            "\\phi",
+            "\\chi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [r_b, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\chi \\in [0, 2\\pi R)",
+            "r = r_b \\;\\text{(the bubble)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_0",
+              "description": "A length, $2GM$ for the mass $M$ of the black hole continued"
+            },
+            {
+              "symbol": "\\beta",
+              "description": "Rotation parameter, a length, continued from Kerr's $a = i\\beta$"
+            },
+            {
+              "symbol": "r_b",
+              "description": "Radius of the bubble, a length, $(r_0 + \\sqrt{r_0^2 + 4\\beta^2})/2$, the larger root of $r^2 - \\beta^2 - r_0\\,r = 0$"
+            }
+          ],
+          "convention": "We use the time $t = \\sinh\\tau$ of Aharony, Fabinger, Horowitz, and Silverstein, a pure number, with $\\phi$ a pure number and $r$ and $\\chi$ lengths [aharony2002bubbles]. The metric is Kerr's black hole with its time continued to $i\\chi$, its polar angle to $\\pi/2 + i\\tau$, and its rotation parameter $a$ to $i\\beta$, and solves $R_{\\mu\\nu} = 0$. With $R = 2r_0\\,r_b/\\sqrt{r_0^2 + 4\\beta^2}$ and $\\Omega = \\beta/(r_0\\,r_b)$, the bubble $r = r_b$ is regular when $(\\chi, \\phi)$ is identified with $(\\chi + 2\\pi R, \\phi + 2\\pi R\\Omega)$, and the identification of $\\phi$ with $\\phi + 2\\pi$ is kept.",
+          "line_element": "ds^2 = -\\dfrac{r^2 + \\beta^2t^2}{1 + t^2}dt^2 + d\\chi^2 + \\left(r^2 - \\beta^2\\right)\\left(1 + t^2\\right)d\\phi^2 - \\dfrac{r_0\\,r}{r^2 + \\beta^2t^2}\\left(d\\chi + \\beta\\left(1 + t^2\\right)d\\phi\\right)^2 + \\dfrac{r^2 + \\beta^2t^2}{r^2 - \\beta^2 - r_0\\,r}dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^2 + \\beta^2\\,t^2}{t^2 + 1}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^2 + \\beta^2\\,t^2}{r^2 - r\\,r_0 - \\beta^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\left(t^2 + 1\\right)\\left(r^4 + r^2\\,\\beta^2\\,t^2 - r^2\\,\\beta^2 - r\\,r_0\\,\\beta^2\\,t^2 - r\\,r_0\\,\\beta^2 - \\beta^4\\,t^2\\right)}{r^2 + \\beta^2\\,t^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\chi"
+              ],
+              "value": "-\\dfrac{r\\,r_0\\,\\beta\\left(t^2 + 1\\right)}{r^2 + \\beta^2\\,t^2}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{r\\,r_0\\,\\beta\\left(t^2 + 1\\right)}{r^2 + \\beta^2\\,t^2}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{r^2 - r\\,r_0 + \\beta^2\\,t^2}{r^2 + \\beta^2\\,t^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{12r_0^2\\left(r + \\beta\\,t\\right)\\left(r - \\beta\\,t\\right)\\left(r^2 - 4r\\,\\beta\\,t + \\beta^2\\,t^2\\right)\\left(r^2 + 4r\\,\\beta\\,t + \\beta^2\\,t^2\\right)}{\\left(r^2 + \\beta^2\\,t^2\\right)^6}"
+        },
+        {
+          "id": "kerr_five",
+          "name": "Kerr, Five Dimensions",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\chi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [r_b, \\infty)",
+            "\\theta \\in [0, \\pi/2)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\chi \\in [0, 2\\pi R)",
+            "r = r_b \\;\\text{(the bubble)}",
+            "\\theta \\to \\pi/2 \\;\\text{(the horizon of the boost)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_0",
+              "description": "Mass parameter, a length, the radius of the bubble at $\\beta = 0$"
+            },
+            {
+              "symbol": "\\beta",
+              "description": "Rotation parameter, a length, continued from the rotation parameter $a = i\\beta$ of Kerr's black hole of five dimensions with one rotation"
+            },
+            {
+              "symbol": "r_b",
+              "description": "Radius of the bubble, a length, $\\sqrt{r_0^2 + \\beta^2}$"
+            }
+          ],
+          "convention": "We use the coordinates $(t, r, \\theta, \\phi, \\chi)$ of Dowker, Gauntlett, Gibbons, and Horowitz, with $t$, $\\theta$, and $\\phi$ pure numbers and $r$ and $\\chi$ lengths, and write their $\\mu$ as $r_0^2$ and their $\\alpha$ as $\\beta$ [dowker1995]. The metric is Kerr's black hole of five dimensions with one rotation, its time continued to $i\\chi$, its rotation parameter to $i\\beta$, and the angle $\\psi$ of its 3-sphere, $d\\theta^2 + \\sin^2\\theta\\,d\\phi^2 + \\cos^2\\theta\\,d\\psi^2$ at $\\beta = 0$, continued to $it$, and solves $R_{\\mu\\nu} = 0$. With $R = r_0^2/r_b$ and $\\Omega = \\beta/r_0^2$, the bubble $r = r_b$ is regular when $(\\chi, \\phi)$ is identified with $(\\chi + 2\\pi R, \\phi + 2\\pi R\\Omega)$, and the identification of $\\phi$ with $\\phi + 2\\pi$ is kept.",
+          "line_element": "ds^2 = d\\chi^2 + \\left(r^2 - \\beta^2\\right)\\sin^2\\theta\\,d\\phi^2 - \\dfrac{r_0^2}{r^2 - \\beta^2\\cos^2\\theta}\\left(d\\chi + \\beta\\sin^2\\theta\\,d\\phi\\right)^2 + \\left(r^2 - \\beta^2\\cos^2\\theta\\right)\\left(\\dfrac{dr^2}{r^2 - \\beta^2 - r_0^2} + d\\theta^2\\right) - r^2\\cos^2\\theta\\,dt^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-r^2\\cos^2\\theta"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^2 - \\beta^2\\cos^2\\theta}{r^2 - r_0^2 - \\beta^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2 - \\beta^2\\cos^2\\theta"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\left(r^4 - r^2\\,\\beta^2\\cos^2\\theta - r^2\\,\\beta^2 + r_0^2\\,\\beta^2\\cos^2\\theta - r_0^2\\,\\beta^2 + \\beta^4\\cos^2\\theta\\right)\\sin^2\\theta}{r^2 - \\beta^2\\cos^2\\theta}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\chi"
+              ],
+              "value": "-\\dfrac{r_0^2\\,\\beta\\sin^2\\theta}{r^2 - \\beta^2\\cos^2\\theta}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{r_0^2\\,\\beta\\sin^2\\theta}{r^2 - \\beta^2\\cos^2\\theta}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{r^2 - r_0^2 - \\beta^2\\cos^2\\theta}{r^2 - \\beta^2\\cos^2\\theta}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{24r_0^4\\left(r^2 + 3\\beta^2\\cos^2\\theta\\right)\\left(3r^2 + \\beta^2\\cos^2\\theta\\right)}{\\left(r^2 - \\beta^2\\cos^2\\theta\\right)^6}"
+        },
+        {
+          "id": "ads_five",
+          "name": "Anti-de Sitter, Five Dimensions",
+          "coordinates": [
+            "\\tau",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\chi"
+          ],
+          "domains": [
+            "\\tau \\in (-\\infty, \\infty)",
+            "r \\in [r_b, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\chi \\in [0, 2\\pi L^2r_b/(2r_b^2 + L^2))",
+            "r = r_b \\;\\text{(the bubble)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_0",
+              "description": "Mass parameter of the black hole continued, a length"
+            },
+            {
+              "symbol": "L",
+              "description": "Anti-de Sitter radius, a length, with $\\Lambda = -6/L^2$"
+            },
+            {
+              "symbol": "r_b",
+              "description": "Radius of the bubble, a length, with $r_b^2 = (L^2/2)(\\sqrt{1 + 4r_0^2/L^2} - 1)$"
+            }
+          ],
+          "convention": "We use the coordinates $(\\tau, r, \\theta, \\phi, \\chi)$ of Balasubramanian and Ross, with $\\tau$, $\\theta$, and $\\phi$ pure numbers and $r$ and $\\chi$ lengths [balasubramanian2002nothing]. The metric is the black hole of anti-de Sitter space of five dimensions with its time continued to $i\\chi$ and the polar angle of its 3-sphere to $\\pi/2 + i\\tau$, and solves $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$ [birmingham2002bubbles]. The circle $\\chi$ has period $2\\pi L^2r_b/(2r_b^2 + L^2)$, and with that period the bubble $r = r_b$ is a regular point of the plane of $r$ and $\\chi$.",
+          "line_element": "ds^2 = \\left(1 + \\dfrac{r^2}{L^2} - \\dfrac{r_0^2}{r^2}\\right)d\\chi^2 + \\dfrac{dr^2}{1 + r^2/L^2 - r_0^2/r^2} + r^2\\left(-d\\tau^2 + \\cosh^2\\tau\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-r^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^2\\,L^2}{r^4 + r^2\\,L^2 - r_0^2\\,L^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2\\cosh^2\\tau"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\cosh^2\\tau\\sin^2\\theta"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{r^4 + r^2\\,L^2 - r_0^2\\,L^2}{r^2\\,L^2}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{20}{L^2}",
+          "kretschmann": "K = \\dfrac{40r^8 + 72r_0^4\\,L^4}{r^8\\,L^4}"
+        },
+        {
+          "id": "ads_four",
+          "name": "Anti-de Sitter, Four Dimensions",
+          "coordinates": [
+            "\\tau",
+            "r",
+            "\\phi",
+            "\\chi"
+          ],
+          "domains": [
+            "\\tau \\in (-\\infty, \\infty)",
+            "r \\in [r_b, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\chi \\in [0, 4\\pi L^2r_b/(3r_b^2 + L^2))",
+            "r = r_b \\;\\text{(the bubble)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_0",
+              "description": "Mass parameter of the black hole continued, a length, twice Birmingham and Rinaldi's $M$"
+            },
+            {
+              "symbol": "L",
+              "description": "Anti-de Sitter radius, a length, with $\\Lambda = -3/L^2$"
+            },
+            {
+              "symbol": "r_b",
+              "description": "Radius of the bubble, a length, the real root of $r_b^3 + L^2r_b = r_0L^2$"
+            }
+          ],
+          "convention": "We use the coordinates $(\\tau, r, \\phi, \\chi)$ of Birmingham and Rinaldi in four dimensions, with $\\tau$ and $\\phi$ pure numbers and $r$ and $\\chi$ lengths [birmingham2002bubbles]. The metric is the black hole of anti-de Sitter space of four dimensions with its time continued to $i\\chi$ and its polar angle to $\\pi/2 + i\\tau$, and solves $R_{\\mu\\nu} = -(3/L^2)g_{\\mu\\nu}$. The circle $\\chi$ has period $4\\pi L^2r_b/(3r_b^2 + L^2)$, and with that period the bubble $r = r_b$ is a regular point of the plane of $r$ and $\\chi$.",
+          "line_element": "ds^2 = \\left(1 + \\dfrac{r^2}{L^2} - \\dfrac{r_0}{r}\\right)d\\chi^2 + \\dfrac{dr^2}{1 + r^2/L^2 - r_0/r} + r^2\\left(-d\\tau^2 + \\cosh^2\\tau\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-r^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r\\,L^2}{r^3 + r\\,L^2 - r_0\\,L^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\cosh^2\\tau"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{r^3 + r\\,L^2 - r_0\\,L^2}{r\\,L^2}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{12}{L^2}",
+          "kretschmann": "K = \\dfrac{24r^6 + 12r_0^2\\,L^4}{r^6\\,L^4}"
+        }
+      ]
+    },
+    {
       "id": "bubbling_ads",
       "name": "Bubbling Anti-de Sitter Space",
       "short_name": "Bubbling Anti-de Sitter",
@@ -25196,6 +25879,11 @@
           "id": "rg_improved_black_hole",
           "kind": "limit_source",
           "text": "Schwarzschild's hole with a running Newton's constant, whose core is de Sitter's. As $m \\to \\infty$ the whole metric becomes de Sitter's static one [bonanno2000]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "composite",
+          "text": "Bubbles of nothing, whose walls sweep out de Sitter space of three dimensions as they expand [aharony2002bubbles]."
         }
       ],
       "references": [
@@ -25256,7 +25944,8 @@
         "deffayet2001cosmology",
         "deffayet2002accelerated",
         "kamenshchik2001alternative",
-        "bonanno2000"
+        "bonanno2000",
+        "aharony2002bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/de_sitter.json",
@@ -49783,6 +50472,11 @@
           "id": "kerr_melvin",
           "kind": "family",
           "text": "Kerr's black hole in the Melvin universe of Einstein-Maxwell theory. Liang Ma, Peng-Yu Wu, and Hong Lü used the rotation that makes this universe to set a Kerr black hole in a uniform magnetic field of Kaluza-Klein theory in 2026 [ma2026]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "Bubbles of nothing. Fay Dowker, Jerome Gauntlett, Gary Gibbons, and Gary Horowitz showed that this twisted flat space can decay through the bubble of the Kerr instanton of five dimensions [dowker1995]."
         }
       ],
       "references": [
@@ -50128,6 +50822,11 @@
           "id": "fuzzball",
           "kind": "family",
           "text": "Near the curve of a fuzzball the circle of the D1 and D5 branes shrinks as this monopole's circle does at its core, and the geometry is smooth there [lunin2002smooth]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "Bubbles of nothing. Reduced along a circle that also turns about the axis, the bubble of the Kerr instanton of five dimensions is a monopole and an antimonopole accelerating apart [dowker1995]."
         }
       ],
       "references": [
@@ -52655,6 +53354,11 @@
           "id": "rotating_neutron_star_exterior",
           "kind": "generalisation",
           "text": "A spinning star with a magnetic dipole and a free mass quadrupole moment, which has Kerr's metric among its members [manko2000neutron]. Below the extreme spin that member needs an imaginary value of the quadrupole parameter [pappas2013allpurpose]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "dual",
+          "text": "With its time, its polar angle, and its rotation parameter continued, its horizon becomes a bubble of nothing, smooth only when a step around its circle is joined to a turn about the axis [aharony2002bubbles]."
         }
       ],
       "references": [
@@ -52740,7 +53444,8 @@
         "reuter2011",
         "schutzhold2002",
         "manko2000neutron",
-        "pappas2013allpurpose"
+        "pappas2013allpurpose",
+        "aharony2002bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kerr.json",
@@ -66281,6 +66986,11 @@
           "id": "brout_englert_gunzig",
           "kind": "generalisation",
           "text": "Milne's universe with matter created inside it. A constant density of created particles turns its linear expansion into the hyperbolic sine of de Sitter space [gott1983]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "The Kerr bubble of nothing, around which space expands in proportion to proper time at late times, as Milne's universe does [aharony2002bubbles]."
         }
       ],
       "references": [
@@ -66314,7 +67024,8 @@
         "ellis1974",
         "bah2021",
         "devega1994linear",
-        "gott1983"
+        "gott1983",
+        "aharony2002bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/milne.json",
@@ -69731,6 +70442,11 @@
           "id": "witten_black_hole",
           "kind": "family",
           "text": "The other solvable model of Hawking's radiation in two dimensions, a black hole that forms from a pulse of matter and radiates at a temperature that is the same for every mass [callan1992]. The mirror of Carlitz and Willey radiates at one temperature at every time [carlitz1987, good2016]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "The Kerr bubble of nothing, whose Bogoliubov coefficients have the same form as those of a mirror moving with constant proper acceleration [aharony2002bubbles]."
         }
       ],
       "references": [
@@ -69748,7 +70464,8 @@
         "hawking1976",
         "wilson2011",
         "chen2017",
-        "callan1992"
+        "callan1992",
+        "aharony2002bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/moving_mirror.json",
@@ -70608,6 +71325,11 @@
           "id": "generalized_weyl",
           "kind": "family",
           "text": "Troels Harmark wrote this hole with rods: a finite rod for its horizon, in the direction that contains its two angular velocities, between two half lines for its two angles [harmark2004]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "dual",
+          "text": "With the time, the rotation parameter, and an angle of the black hole of five dimensions with one rotation continued, its horizon becomes Edward Witten's bubble of nothing deformed by the rotation [dowker1995]."
         }
       ],
       "references": [
@@ -71891,6 +72613,11 @@
           "id": "cahen_wallach",
           "kind": "family",
           "text": "The Lorentzian symmetric spaces that do not split into a product. This one is a product of two symmetric pieces, de Sitter space of two dimensions and a sphere [figueroa2003maximally]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "Expanding bubbles of nothing. Marco Astorino, Roberto Emparan, and Adriano Viganò regard Nariai's solution as containing an expanding circular bubble of nothing [astorino2022bubbles]."
         }
       ],
       "references": [
@@ -71914,7 +72641,8 @@
         "ruban1969",
         "krasinski2001ruban",
         "freund1980",
-        "figueroa2003maximally"
+        "figueroa2003maximally",
+        "astorino2022bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/nariai.json",
@@ -85660,6 +86388,11 @@
           "id": "generalized_weyl",
           "kind": "family",
           "text": "Its time and its angle around an axis are two potentials of thin rods in flat space, and with a flat time added its Euclidean section is a static Kaluza-Klein bubble [emparan2002weyl]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "dual",
+          "text": "With its time continued to a circle and its polar angle to a time, its horizon becomes a bubble of nothing expanding through flat spacetime of three dimensions times a circle [aharony2002bubbles]."
         }
       ],
       "references": [
@@ -85819,7 +86552,8 @@
         "schutzhold2002",
         "nucamendi2001alternative",
         "alvi2000",
-        "emparan2002weyl"
+        "emparan2002weyl",
+        "aharony2002bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
@@ -86333,6 +87067,11 @@
           "id": "ads_big_crunch",
           "kind": "family",
           "text": "A collapse in anti-de Sitter space with no horizon around it. Its singularity reaches the boundary at the global time $\\pi L/2c$ [hertog2004crunch]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "dual",
+          "text": "With its time continued to a circle and an angle to a time, its horizon becomes a bubble whose wall sweeps out de Sitter space. The small and the large black hole at one temperature become two bubbles for one length of the circle [balasubramanian2002nothing, birmingham2002bubbles]."
         }
       ],
       "references": [
@@ -86375,7 +87114,9 @@
         "cai2002constant",
         "behrndt1999",
         "emparan2000branes2",
-        "hertog2004crunch"
+        "hertog2004crunch",
+        "balasubramanian2002nothing",
+        "birmingham2002bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild_ads.json",
@@ -87016,6 +87757,11 @@
           "id": "generalized_weyl",
           "kind": "family",
           "text": "In five dimensions this hole is a generalised Weyl solution, one finite rod for time between two half lines for the angles, and in six or more it has too few commuting Killing vectors to be one [emparan2002weyl]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "dual",
+          "text": "With its time continued to a circle and an angle of its 3-sphere to a time, its horizon becomes Edward Witten's bubble of nothing, the expanding end of space through which the vacuum of Kaluza and Klein's theory can decay [dowker1995]."
         }
       ],
       "references": [
@@ -87050,7 +87796,8 @@
         "gauntlett1999",
         "behrndt1999",
         "kol2005topology",
-        "emparan2002weyl"
+        "emparan2002weyl",
+        "dowker1995"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/tangherlini.json",
@@ -100858,6 +101605,11 @@
           "id": "ads_soliton",
           "kind": "family",
           "text": "The same exchange of time and a circle done in anti-de Sitter space, where it needs no flux: the planar black hole's horizon becomes a tip where the circle closes [horowitz1998]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "Bubbles of nothing that expand, made from black holes by continuing their time and an angle. With no magnetic flux the topological star is a static bubble of nothing, which is unstable [bah2021]."
         }
       ],
       "references": [
@@ -101743,6 +102495,11 @@
           "id": "hawking_turok_instanton",
           "kind": "family",
           "text": "The no-boundary proposal applied to a deformed 4-sphere cut through its poles, which continues to an infinite open universe [hawking1998open]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "Bubbles of nothing. Tetsuya Shiromizu, Shinya Tomizawa, Yuki Uchida, and Shinji Mukohyama obtained an inflationary universe created from nothing whose space ends on a closed 2-brane, like the surface of the Kaluza-Klein bubble of nothing [shiromizu2005bubble]."
         }
       ],
       "references": [
@@ -101759,7 +102516,8 @@
         "bousso1996",
         "laflamme1987",
         "weinberg2007hm",
-        "hawking1998open"
+        "hawking1998open",
+        "shiromizu2005bubble"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/universe_from_nothing.json",

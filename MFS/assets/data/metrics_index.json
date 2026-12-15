@@ -126,7 +126,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "588170b99d2e707d",
+    "version": "8a309eb2145425f0",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -243,7 +243,7 @@
       "idealized model",
       "Einstein space"
     ],
-    "version": "519705e8e17de3d6",
+    "version": "08b769ac323b8d2a",
     "diagrams": "222337856526a602",
     "conformal": "be0bf05b08f0c825",
     "embedding": "819ee1c2da820b20"
@@ -796,7 +796,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "d13aabfdbaaddaf9",
+    "version": "9ae4e16bb79dafe5",
     "diagrams": "606c7fd2b39fc9d5",
     "conformal": "ef75cb2ee29e15d6",
     "embedding": "163c135cc969d5f9"
@@ -1530,6 +1530,45 @@
     "curvature": "bb2eddea9277bcf9"
   },
   {
+    "id": "black_hole_bubbles",
+    "name": "Bubbles of Nothing",
+    "tags": [
+      "bubble",
+      "Kaluza-Klein",
+      "compact dimension",
+      "static",
+      "stationary",
+      "time-dependent",
+      "de Sitter",
+      "anti-de Sitter",
+      "AdS/CFT",
+      "holography",
+      "cosmological constant",
+      "negative cosmological constant",
+      "no singularity",
+      "cosmological horizon",
+      "instability",
+      "tunnelling",
+      "gravitational instanton",
+      "negative energy",
+      "cigar",
+      "topology",
+      "string theory",
+      "higher dimensions",
+      "four-dimensional",
+      "five-dimensional",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "ad885a21810a4e30",
+    "diagrams": "5907ba3676203128",
+    "conformal": "1ac02c3325f697e1",
+    "embedding": "f147132d51ca44f6",
+    "curvature": "d5acf744d56c797f"
+  },
+  {
     "id": "bubbling_ads",
     "name": "Bubbling Anti-de Sitter",
     "tags": [
@@ -2207,7 +2246,7 @@
       "spherically symmetric",
       "dark energy"
     ],
-    "version": "94b502c2b514efee",
+    "version": "25fbce0ef2c56d03",
     "diagrams": "b1166493c0272984",
     "conformal": "5b2642d34289c174",
     "embedding": "168a0415f5dda720"
@@ -4238,7 +4277,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "114bc399d519b04a",
+    "version": "c4d9fa04054a0d20",
     "diagrams": "9f6be913605f535e",
     "conformal": "dbbf049d030986e6",
     "embedding": "244b7c88e353c551"
@@ -4271,7 +4310,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "8206911df796ba3c",
+    "version": "efac8bd896db9ed3",
     "diagrams": "e9244cb74392e23f",
     "conformal": "f602e8960e9f39f9",
     "embedding": "dfb086757c0677ec"
@@ -4494,7 +4533,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "c32c7f80522e4549",
+    "version": "1b20a8b720fcc989",
     "diagrams": "46c8aa74dccf2dc8",
     "conformal": "20eac56de27af9d3",
     "embedding": "48db04f9a5970be7",
@@ -5782,7 +5821,7 @@
       "spherically symmetric",
       "Einstein equations"
     ],
-    "version": "c6eeb1b46b7d1174",
+    "version": "8d8b4870e1f16fad",
     "diagrams": "434dbc69f632abef",
     "conformal": "cc9acbf2b37188d5",
     "embedding": "6358a5e6f5a871e8"
@@ -6049,7 +6088,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "42552f9529538594",
+    "version": "0aa0272da825a4cb",
     "diagrams": "f915b6d6d0acda91",
     "conformal": "7301354c65cbdd6a",
     "embedding": "a2489fca30a75f70"
@@ -6146,7 +6185,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "de199461f44c348b",
+    "version": "8b3beffa4c81e1fc",
     "diagrams": "fbe2465fce912260",
     "conformal": "42cc22e76d6903e7",
     "embedding": "b633d0ecea5ae29e",
@@ -6247,7 +6286,7 @@
       "Einstein space",
       "stationary"
     ],
-    "version": "bda26a6f0e2640c9",
+    "version": "9105187825cdaaa3",
     "diagrams": "37b04b7cf3bacecd",
     "conformal": "4fac9b552eb536ea",
     "embedding": "1199648bcf6666d8"
@@ -7469,7 +7508,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "17c48a371927c7c1",
+    "version": "727824ab7dd3ff32",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -7531,7 +7570,7 @@
       "idealized model",
       "Einstein space"
     ],
-    "version": "a61b71df51d79b81",
+    "version": "3fd6936f1c1a7097",
     "diagrams": "1fc6612302f13cf4",
     "conformal": "01527c3f93dbe1c9",
     "embedding": "d3f0fd120a6d665b"
@@ -7598,7 +7637,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "a3ad8d646d288326",
+    "version": "149109c2da3ac0e3",
     "diagrams": "5e6f09418e784399",
     "conformal": "94cab2e957646c35",
     "embedding": "68458b3281a24534"
@@ -8704,7 +8743,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "6e20c3f68a6836c7",
+    "version": "b6c5040dfb71025a",
     "diagrams": "56374ab8866166ca",
     "conformal": "21c461f09f96be29",
     "embedding": "30db83ef9fd21560",
@@ -8761,7 +8800,7 @@
       "conformally flat",
       "spherically symmetric"
     ],
-    "version": "67059063f4cc1eeb",
+    "version": "fefa939ac8748506",
     "diagrams": "a9188dda865e16c7",
     "conformal": "f418f5e5af0df32b",
     "embedding": "5c081e057e4b8c91"

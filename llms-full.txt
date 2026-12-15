@@ -793,6 +793,22 @@ A spherical charged membrane joins two regions of de Sitter space with different
 - chart Conformal, Outside the Membrane: coordinates $(\zeta, \rho, \theta, \phi)$, $$ds^2 = \dfrac{\ell_o^2}{\zeta^2}\left(-d\zeta^2 + d\rho^2 + \rho^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
 - chart Wall Proper Time and Areal Radius, Inside the Membrane: coordinates $(\tau, r, \theta, \phi)$, $$ds^2 = \dfrac{\left(dr-\dfrac{r}{R_0}\tanh\left(\dfrac{\tau}{R_0}\right)d\tau\right)^2}{\cosh\left(\dfrac{\tau}{R_0}\right)^2\left(1-\dfrac{r^2}{\ell_i^2 \cosh\left(\dfrac{\tau}{R_0}\right)^2}\right)}-\dfrac{r^2}{R_0^2 \cosh\left(\dfrac{\tau}{R_0}\right)^2}d\tau^2+r^2\left(d\theta^2+\sin^2\theta\,d\phi^2\right)$$
 
+### Bubbles of Nothing
+
+Smooth solutions of Einstein's equations in which a circle shrinks to a point all over a sphere and space ends there, on a bubble of nothing that expands and sweeps out de Sitter space. Edward Witten found the bubble in 1982 as the decay of the vacuum of Kaluza and Klein's theory, and in 2002 Ofer Aharony, Michal Fabinger, Gary Horowitz, and Eva Silverstein made bubbles from Kerr's black hole, and Danny Birmingham and Massimiliano Rinaldi, and Vijay Balasubramanian and Simon Ross, from the black holes of anti-de Sitter space.
+
+- id: `black_hole_bubbles`
+- tags: bubble, Kaluza-Klein, compact dimension, static, stationary, time-dependent, de Sitter, anti-de Sitter, AdS/CFT, holography, cosmological constant, negative cosmological constant, no singularity, cosmological horizon, instability, tunnelling, gravitational instanton, negative energy, cigar, topology, string theory, higher dimensions, four-dimensional, five-dimensional, exact solution, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,\ldots,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/black_hole_bubbles.json
+- chart Witten: coordinates $(\tau, r, \theta, \phi, \chi)$, $$ds^2 = \left(1 - \dfrac{r_0^2}{r^2}\right)d\chi^2 + \dfrac{dr^2}{1 - r_0^2/r^2} + r^2\left(-d\tau^2 + \cosh^2\tau\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+- chart Static: coordinates $(t, r, \theta, \phi, \chi)$, $$ds^2 = \left(1 - \dfrac{r_0^2}{r^2}\right)d\chi^2 + \dfrac{dr^2}{1 - r_0^2/r^2} + r^2\left(-\cos^2\theta\,dt^2 + d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Kerr: coordinates $(\tau, r, \phi, \chi)$, $$ds^2 = -\left(r^2 + \beta^2\sinh^2\tau\right)d\tau^2 + d\chi^2 + \left(r^2 - \beta^2\right)\cosh^2\tau\,d\phi^2 - \dfrac{r_0\,r}{r^2 + \beta^2\sinh^2\tau}\left(d\chi + \beta\cosh^2\tau\,d\phi\right)^2 + \dfrac{r^2 + \beta^2\sinh^2\tau}{r^2 - \beta^2 - r_0\,r}dr^2$$
+- chart Kerr, Milne Time: coordinates $(t, r, \phi, \chi)$, $$ds^2 = -\dfrac{r^2 + \beta^2t^2}{1 + t^2}dt^2 + d\chi^2 + \left(r^2 - \beta^2\right)\left(1 + t^2\right)d\phi^2 - \dfrac{r_0\,r}{r^2 + \beta^2t^2}\left(d\chi + \beta\left(1 + t^2\right)d\phi\right)^2 + \dfrac{r^2 + \beta^2t^2}{r^2 - \beta^2 - r_0\,r}dr^2$$
+- chart Kerr, Five Dimensions: coordinates $(t, r, \theta, \phi, \chi)$, $$ds^2 = d\chi^2 + \left(r^2 - \beta^2\right)\sin^2\theta\,d\phi^2 - \dfrac{r_0^2}{r^2 - \beta^2\cos^2\theta}\left(d\chi + \beta\sin^2\theta\,d\phi\right)^2 + \left(r^2 - \beta^2\cos^2\theta\right)\left(\dfrac{dr^2}{r^2 - \beta^2 - r_0^2} + d\theta^2\right) - r^2\cos^2\theta\,dt^2$$
+- chart Anti-de Sitter, Five Dimensions: coordinates $(\tau, r, \theta, \phi, \chi)$, $$ds^2 = \left(1 + \dfrac{r^2}{L^2} - \dfrac{r_0^2}{r^2}\right)d\chi^2 + \dfrac{dr^2}{1 + r^2/L^2 - r_0^2/r^2} + r^2\left(-d\tau^2 + \cosh^2\tau\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+- chart Anti-de Sitter, Four Dimensions: coordinates $(\tau, r, \phi, \chi)$, $$ds^2 = \left(1 + \dfrac{r^2}{L^2} - \dfrac{r_0}{r}\right)d\chi^2 + \dfrac{dr^2}{1 + r^2/L^2 - r_0/r} + r^2\left(-d\tau^2 + \cosh^2\tau\,d\phi^2\right)$$
+
 ### Bubbling Anti-de Sitter Space
 
 Every smooth solution of type IIB supergravity in ten dimensions that keeps half of its supersymmetry and the symmetry of two 3-spheres, each one fixed by colouring a plane black and white. A black disc is anti-de Sitter space of five dimensions times a 5-sphere, a black half plane is the maximally supersymmetric plane wave, and any other pattern of droplets is a new geometry with no horizon. Hai Lin, Oleg Lunin, and Juan Maldacena found them in 2004, with the plane the phase space of free fermions in the dual gauge theory.

@@ -1,5 +1,5 @@
 {
-  "version": "2aa804092ba612eb",
+  "version": "e831e663508a5e63",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -56762,6 +56762,225 @@
         "eprint": "2012.00381",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1007/JHEP02(2021)005"
+      }
+    },
+    "aharony2002bubbles": {
+      "type": "article",
+      "fields": {
+        "title": "Clean time-dependent string backgrounds from bubble baths",
+        "author": "Aharony, Ofer and Fabinger, Michal and Horowitz, Gary T. and Silverstein, Eva",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "7",
+        "pages": "007",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/07/007",
+        "eprint": "hep-th/0204158",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/07/007"
+      }
+    },
+    "horowitz2002kkbubbles": {
+      "type": "article",
+      "fields": {
+        "title": "Colliding {Kaluza-Klein} bubbles",
+        "author": "Horowitz, Gary T. and Maeda, Kengo",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "19",
+        "number": "21",
+        "pages": "5543--5555",
+        "year": "2002",
+        "doi": "10.1088/0264-9381/19/21/317",
+        "eprint": "hep-th/0207270",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/19/21/317"
+      }
+    },
+    "horowitz2025bubbles": {
+      "type": "article",
+      "fields": {
+        "title": "Arbitrarily negative energy for small {Kaluza-Klein} bubbles",
+        "author": "Horowitz, Gary T. and Lu, Guanyu",
+        "journal": "Physical Review D",
+        "volume": "112",
+        "number": "8",
+        "pages": "086015",
+        "year": "2025",
+        "doi": "10.1103/xmm8-7kv6",
+        "eprint": "2507.22120",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/xmm8-7kv6"
+      }
+    },
+    "birmingham2002bubbles": {
+      "type": "article",
+      "fields": {
+        "title": "Bubbles in anti-de {Sitter} space",
+        "author": "Birmingham, Danny and Rinaldi, Massimiliano",
+        "journal": "Physics Letters B",
+        "volume": "544",
+        "number": "3-4",
+        "pages": "316--320",
+        "year": "2002",
+        "doi": "10.1016/S0370-2693(02)02261-X",
+        "eprint": "hep-th/0205246",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(02)02261-X"
+      }
+    },
+    "balasubramanian2002nothing": {
+      "type": "article",
+      "fields": {
+        "title": "The dual of nothing",
+        "author": "Balasubramanian, Vijay and Ross, Simon F.",
+        "journal": "Physical Review D",
+        "volume": "66",
+        "number": "8",
+        "pages": "086002",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.66.086002",
+        "eprint": "hep-th/0205290",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.66.086002"
+      }
+    },
+    "horowitz2008instability": {
+      "type": "article",
+      "fields": {
+        "title": "Nonperturbative instability of {$AdS_5\\times S^5/\\mathbb{Z}_k$}",
+        "author": "Horowitz, Gary T. and Orgera, Jacopo and Polchinski, Joe",
+        "journal": "Physical Review D",
+        "volume": "77",
+        "number": "2",
+        "pages": "024004",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.77.024004",
+        "eprint": "0709.4262",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.77.024004"
+      }
+    },
+    "shiromizu2005bubble": {
+      "type": "article",
+      "fields": {
+        "title": "{Kaluza-Klein} bubble like structure and celestial sphere in the inflationary universe",
+        "author": "Shiromizu, Tetsuya and Tomizawa, Shinya and Uchida, Yuki and Mukohyama, Shinji",
+        "journal": "General Relativity and Gravitation",
+        "volume": "37",
+        "number": "11",
+        "pages": "1823--1831",
+        "year": "2005",
+        "doi": "10.1007/s10714-005-0162-4",
+        "eprint": "hep-th/0406181",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s10714-005-0162-4"
+      }
+    },
+    "dine2004catastrophic": {
+      "type": "article",
+      "fields": {
+        "title": "Catastrophic decays of compactified space-times",
+        "author": "Dine, Michael and Fox, Patrick J. and Gorbatov, Elie",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "9",
+        "pages": "037",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/09/037",
+        "eprint": "hep-th/0405190",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/09/037"
+      }
+    },
+    "balasubramanian2005ado": {
+      "type": "article",
+      "fields": {
+        "title": "Much ado about nothing",
+        "author": "Balasubramanian, Vijay and Larjo, Klaus and Sim\\'on, Joan",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "22",
+        "number": "19",
+        "pages": "4149--4169",
+        "year": "2005",
+        "doi": "10.1088/0264-9381/22/19/023",
+        "eprint": "hep-th/0502111",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/22/19/023"
+      }
+    },
+    "brown2014hot": {
+      "type": "article",
+      "fields": {
+        "title": "Decay of hot {Kaluza-Klein} space",
+        "author": "Brown, Adam R.",
+        "journal": "Physical Review D",
+        "volume": "90",
+        "number": "10",
+        "pages": "104017",
+        "year": "2014",
+        "doi": "10.1103/PhysRevD.90.104017",
+        "eprint": "1408.5903",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.90.104017"
+      }
+    },
+    "bachelot2017waves": {
+      "type": "article",
+      "fields": {
+        "title": "Waves in the {Witten} bubble of nothing and the {Hawking} wormhole",
+        "author": "Bachelot, Alain",
+        "journal": "Communications in Mathematical Physics",
+        "volume": "351",
+        "number": "2",
+        "pages": "599--651",
+        "year": "2017",
+        "doi": "10.1007/s00220-016-2792-7",
+        "eprint": "1601.03682",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s00220-016-2792-7"
+      }
+    },
+    "ookouchi2025singular": {
+      "type": "article",
+      "fields": {
+        "title": "Decay of {Kaluza-Klein} vacuum via singular instanton",
+        "author": "Ookouchi, Yutaka and Sato, Ryota and Tsukahara, Sohei",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2025",
+        "number": "10",
+        "pages": "040",
+        "year": "2025",
+        "doi": "10.1007/JHEP10(2025)040",
+        "eprint": "2404.13917",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP10(2025)040"
+      }
+    },
+    "astorino2026kerr": {
+      "type": "article",
+      "fields": {
+        "title": "Kerr black holes in an expanding bubble",
+        "author": "Astorino, Marco",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2026",
+        "number": "3",
+        "pages": "061",
+        "year": "2026",
+        "doi": "10.1088/1475-7516/2026/03/061",
+        "eprint": "2507.22114",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2026/03/061"
+      }
+    },
+    "gautam2026semilinear": {
+      "type": "misc",
+      "fields": {
+        "title": "Semilinear wave equations on the {Witten} bubble spacetime",
+        "author": "Gautam, Onyx",
+        "year": "2026",
+        "eprint": "2609.06609",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2609.06609"
       }
     }
   }
