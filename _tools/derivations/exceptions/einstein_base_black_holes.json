@@ -1,0 +1,15 @@
+{
+  "hidden_views": [
+    {
+      "reason": "Each base makes its own black hole, the two 2-spheres in six dimensions and the product of spheres and T^{1,1} in seven, each marked on the drawings of its own chart.",
+      "drawings": {
+        "einstein_base_black_holes/six/radial": ["seven_product", "seven_t11"],
+        "einstein_base_black_holes/seven_product/radial": ["six", "seven_t11"],
+        "einstein_base_black_holes/seven_t11/radial": ["six", "seven_product"],
+        "conformal einstein_base_black_holes/six": ["seven_product", "seven_t11"],
+        "conformal einstein_base_black_holes/seven_product": ["six", "seven_t11"],
+        "conformal einstein_base_black_holes/seven_t11": ["six", "seven_product"]
+      }
+    }
+  ]
+}

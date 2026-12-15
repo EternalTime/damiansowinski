@@ -1,8 +1,8 @@
 """The drawings of the black holes whose horizon is an Einstein space, in units of r_h, r_h = 1.
 
 On the plane of t and r at fixed angles every chart's metric is -f c^2 dt^2 + dr^2/f with
-f = 1 - (r_h/r)^(D-3), Tangherlini's of the same D, and the reflections of each angle fix the plane,
-so its radial null curves are null geodesics, ct -+ r_* constant with dr_*/dr = 1/f and r_*(0) = 0:
+f = 1 - (r_h/r)^(D-3), Tangherlini's of the same D, and Gamma^a_tt, Gamma^a_tr and Gamma^a_rr vanish
+for every angle a, so its radial null curves are null geodesics, ct -+ r_* constant with dr_*/dr = 1/f and r_*(0) = 0:
 
     D = 6:  r_* = r + ln|r - 1|/3 - ln(r^2 + r + 1)/6 - (arctan((2r + 1)/sqrt 3) - pi/6)/sqrt 3,
     D = 7:  r_* = r + ln|(r - 1)/(r + 1)|/4 - arctan(r)/2,
