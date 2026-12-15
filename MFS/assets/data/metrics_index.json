@@ -126,7 +126,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "c8744201da034de8",
+    "version": "e5e4035f8fbb5ea1",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -371,7 +371,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "2c6f69512d8c01a5",
+    "version": "c77e1e3728639919",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -4307,6 +4307,47 @@
     "embedding": "3f3bef969a674ac2"
   },
   {
+    "id": "janus",
+    "name": "Janus",
+    "tags": [
+      "domain wall",
+      "scalar field",
+      "massless scalar field",
+      "dilaton",
+      "Einstein-scalar",
+      "anti-de Sitter",
+      "negative cosmological constant",
+      "cosmological constant",
+      "AdS/CFT",
+      "holography",
+      "supergravity",
+      "string theory",
+      "three-dimensional",
+      "five-dimensional",
+      "higher dimensions",
+      "2+1 dimensional gravity",
+      "black hole",
+      "BTZ black hole",
+      "event horizon",
+      "horizon",
+      "time-dependent",
+      "static",
+      "stationary",
+      "conformally flat",
+      "naked singularity",
+      "causal structure",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "9d942f2e8f8ec291",
+    "diagrams": "32c8e42749b69958",
+    "conformal": "bc60d7961b2eaf06",
+    "embedding": "f7079dfdb9f207a5",
+    "curvature": "58c3f31408679491"
+  },
+  {
     "id": "kaluza_klein_black_hole",
     "name": "Kaluza-Klein Black Holes",
     "tags": [
@@ -4473,7 +4514,7 @@
       "idealized model",
       "stationary"
     ],
-    "version": "ad25306fa01f1b54",
+    "version": "3bee53c5ab64a7d9",
     "diagrams": "6f9c20de0311d0c0",
     "conformal": "261bc37c73a96c2d",
     "embedding": "870376a082a189e6",
@@ -8672,7 +8713,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "b875b83ea85c61fe",
+    "version": "0807102b2e6b6def",
     "diagrams": "d73246b5d9341646",
     "conformal": "e318b3131146a327",
     "embedding": "8fb0ba19fb8571c9",
@@ -8759,7 +8800,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "88031e89937c65d3",
+    "version": "d84a761014465929",
     "diagrams": "e574af654990108c",
     "conformal": "5eac0de61d9d83c8",
     "embedding": "7006f557a81541c6",

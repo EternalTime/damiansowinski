@@ -1,5 +1,5 @@
 {
-  "version": "4ceb5d59be6f4f00",
+  "version": "3a1816d8a3380ac4",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -59532,6 +59532,311 @@
         "eprint": "0902.0375",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1088/1126-6708/2009/03/136"
+      }
+    },
+    "bak2003": {
+      "type": "article",
+      "fields": {
+        "title": "A dilatonic deformation of {AdS}$_5$ and its field theory dual",
+        "author": "Bak, Dongsu and Gutperle, Michael and Hirano, Shinji",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2003",
+        "number": "05",
+        "pages": "072",
+        "year": "2003",
+        "doi": "10.1088/1126-6708/2003/05/072",
+        "eprint": "hep-th/0304129",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2003/05/072"
+      }
+    },
+    "freedman2004": {
+      "type": "article",
+      "fields": {
+        "title": "Fake supergravity and domain wall stability",
+        "author": "Freedman, D. Z. and N{\\'u}{\\~n}ez, C. and Schnabl, M. and Skenderis, K.",
+        "journal": "Physical Review D",
+        "volume": "69",
+        "number": "10",
+        "pages": "104027",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.69.104027",
+        "eprint": "hep-th/0312055",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.69.104027"
+      }
+    },
+    "papadimitriou2004": {
+      "type": "article",
+      "fields": {
+        "title": "Correlation functions in holographic {RG} flows",
+        "author": "Papadimitriou, Ioannis and Skenderis, Kostas",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "10",
+        "pages": "075",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/10/075",
+        "eprint": "hep-th/0407071",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/10/075"
+      }
+    },
+    "clark2005dual": {
+      "type": "article",
+      "fields": {
+        "title": "Dual of the {J}anus solution: An interface conformal field theory",
+        "author": "Clark, A. B. and Freedman, D. Z. and Karch, A. and Schnabl, M.",
+        "journal": "Physical Review D",
+        "volume": "71",
+        "number": "6",
+        "pages": "066003",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.71.066003",
+        "eprint": "hep-th/0407073",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.71.066003"
+      }
+    },
+    "clark2005super": {
+      "type": "article",
+      "fields": {
+        "title": "Super {J}anus",
+        "author": "Clark, Adam B. and Karch, Andreas",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2005",
+        "number": "10",
+        "pages": "094",
+        "year": "2005",
+        "doi": "10.1088/1126-6708/2005/10/094",
+        "eprint": "hep-th/0506265",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2005/10/094"
+      }
+    },
+    "dhoker2006": {
+      "type": "article",
+      "fields": {
+        "title": "Ten-dimensional supersymmetric {J}anus solutions",
+        "author": "D'Hoker, Eric and Estes, John and Gutperle, Michael",
+        "journal": "Nuclear Physics B",
+        "volume": "757",
+        "number": "1-2",
+        "pages": "79--116",
+        "year": "2006",
+        "doi": "10.1016/j.nuclphysb.2006.08.017",
+        "eprint": "hep-th/0603012",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.nuclphysb.2006.08.017"
+      }
+    },
+    "bak2007dual": {
+      "type": "article",
+      "fields": {
+        "title": "Dual of big bang and big crunch",
+        "author": "Bak, Dongsu",
+        "journal": "Physical Review D",
+        "volume": "75",
+        "number": "2",
+        "pages": "026003",
+        "year": "2007",
+        "doi": "10.1103/PhysRevD.75.026003",
+        "eprint": "hep-th/0603080",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.75.026003"
+      }
+    },
+    "bak2007three": {
+      "type": "article",
+      "fields": {
+        "title": "Three dimensional {J}anus and time-dependent black holes",
+        "author": "Bak, Dongsu and Gutperle, Michael and Hirano, Shinji",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2007",
+        "number": "02",
+        "pages": "068",
+        "year": "2007",
+        "doi": "10.1088/1126-6708/2007/02/068",
+        "eprint": "hep-th/0701108",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2007/02/068"
+      }
+    },
+    "bak2007time": {
+      "type": "article",
+      "fields": {
+        "title": "Time dependent black holes and thermal equilibration",
+        "author": "Bak, Dongsu and Gutperle, Michael and Karch, Andreas",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2007",
+        "number": "12",
+        "pages": "034",
+        "year": "2007",
+        "doi": "10.1088/1126-6708/2007/12/034",
+        "eprint": "0708.3691",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2007/12/034"
+      }
+    },
+    "bak2011": {
+      "type": "article",
+      "fields": {
+        "title": "Janus black holes",
+        "author": "Bak, Dongsu and Gutperle, Michael and Janik, Romuald A.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2011",
+        "number": "10",
+        "pages": "056",
+        "year": "2011",
+        "doi": "10.1007/JHEP10(2011)056",
+        "eprint": "1109.2736",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP10(2011)056"
+      }
+    },
+    "nakaguchi2015": {
+      "type": "article",
+      "fields": {
+        "title": "Holographic entanglement and causal shadow in time-dependent {J}anus black hole",
+        "author": "Nakaguchi, Y{\\=u}ki and Ogawa, Noriaki and Ugajin, Tomonori",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2015",
+        "number": "7",
+        "pages": "080",
+        "year": "2015",
+        "doi": "10.1007/JHEP07(2015)080",
+        "eprint": "1412.8600",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP07(2015)080"
+      }
+    },
+    "bak2021": {
+      "type": "article",
+      "fields": {
+        "title": "Unitarity of entanglement and islands in two-sided {J}anus black holes",
+        "author": "Bak, Dongsu and Kim, Chanju and Yi, Sang-Heon and Yoon, Junggi",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2021",
+        "number": "1",
+        "pages": "155",
+        "year": "2021",
+        "doi": "10.1007/JHEP01(2021)155",
+        "eprint": "2006.11717",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP01(2021)155"
+      }
+    },
+    "karch2021": {
+      "type": "article",
+      "fields": {
+        "title": "Universal relations for holographic interfaces",
+        "author": "Karch, Andreas and Luo, Zhu-Xi and Sun, Hao-Yu",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2021",
+        "number": "9",
+        "pages": "172",
+        "year": "2021",
+        "doi": "10.1007/JHEP09(2021)172",
+        "eprint": "2107.02165",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP09(2021)172"
+      }
+    },
+    "suh2023": {
+      "type": "article",
+      "fields": {
+        "title": "Brane-jet stabilities from {J}anus and {S}asaki-{E}instein",
+        "author": "Suh, Minwoo",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2023",
+        "number": "8",
+        "pages": "164",
+        "year": "2023",
+        "doi": "10.1007/JHEP08(2023)164",
+        "eprint": "2110.14686",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP08(2023)164"
+      }
+    },
+    "bachas2023": {
+      "type": "article",
+      "fields": {
+        "title": "Energy transport for thick holographic branes",
+        "author": "Bachas, Constantin and Baiguera, Stefano and Chapman, Shira and Policastro, Giuseppe and Schwartzman, Tal",
+        "journal": "Physical Review Letters",
+        "volume": "131",
+        "number": "2",
+        "pages": "021601",
+        "year": "2023",
+        "doi": "10.1103/PhysRevLett.131.021601",
+        "eprint": "2212.14058",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.131.021601"
+      }
+    },
+    "bak2024": {
+      "type": "article",
+      "fields": {
+        "title": "Janus deformation of de {S}itter space and transitions in gravitational algebras",
+        "author": "Bak, Dongsu and Kim, Chanju and Yi, Sang-Heon",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2024",
+        "number": "11",
+        "pages": "094",
+        "year": "2024",
+        "doi": "10.1007/JHEP11(2024)094",
+        "eprint": "2407.04316",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP11(2024)094"
+      }
+    },
+    "kawamoto2025": {
+      "type": "article",
+      "fields": {
+        "title": "Traversable {AdS} wormhole via non-local double trace or {J}anus deformation",
+        "author": "Kawamoto, Taishi and Maeda, Ryota and Nakamura, Nanami and Takayanagi, Tadashi",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2025",
+        "number": "4",
+        "pages": "086",
+        "year": "2025",
+        "doi": "10.1007/JHEP04(2025)086",
+        "eprint": "2502.03531",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP04(2025)086"
+      }
+    },
+    "suzuki2025": {
+      "type": "misc",
+      "fields": {
+        "title": "Time-like {J}anus solution -- holographic global quantum quench --",
+        "author": "Suzuki, Kenta",
+        "year": "2025",
+        "eprint": "2509.01925",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2509.01925"
+      }
+    },
+    "camargo2026": {
+      "type": "misc",
+      "fields": {
+        "title": "Complex {CFT}s: Holography and interfaces",
+        "author": "Camargo-Carlos, Luis and Gutperle, Michael",
+        "year": "2026",
+        "eprint": "2608.08292",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2608.08292"
+      }
+    },
+    "arav2026": {
+      "type": "misc",
+      "fields": {
+        "title": "Energy transmission across holographic conformal interfaces in general dimensions",
+        "author": "Arav, Igal and Bertrand, Theodore and Chapman, Shira and Policastro, Giuseppe and Waeber, Sebastian",
+        "year": "2026",
+        "eprint": "2609.38318",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2609.38318"
       }
     }
   }

@@ -1911,6 +1911,20 @@ A black hole in two spacetime dimensions, in the gravity of Claudio Teitelboim a
 - chart Global: coordinates $(\tau, \sigma)$, $$ds^2 = \dfrac{L^2}{\sin^2\sigma}\left(-d\tau^2 + d\sigma^2\right)$$
 - chart Poincaré: coordinates $(T, z)$, $$ds^2 = \dfrac{L^2}{z^2}\left(-c^2dT^2 + dz^2\right)$$
 
+### Janus
+
+Anti-de Sitter space sliced by copies of anti-de Sitter space of one dimension fewer, with a dilaton that changes from slice to slice, dual to a gauge theory whose coupling differs between the two halves of its boundary. In three dimensions the solution has a closed form, and slicing it by black holes of anti-de Sitter space of two dimensions gives black holes, static or changing in time, whose dilaton differs across the boundary.
+
+- id: `janus`
+- tags: domain wall, scalar field, massless scalar field, dilaton, Einstein-scalar, anti-de Sitter, negative cosmological constant, cosmological constant, AdS/CFT, holography, supergravity, string theory, three-dimensional, five-dimensional, higher dimensions, 2+1 dimensional gravity, black hole, BTZ black hole, event horizon, horizon, time-dependent, static, stationary, conformally flat, naked singularity, causal structure, exact solution, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,\ldots,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/janus.json
+- chart Five Dimensions: coordinates $(t, x_1, x_2, z, u)$, $$ds^2 = \dfrac{L^2}{u\,z^2}\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dz^2\right) + \dfrac{3L^2du^2}{u^2\left(12 - 12u + \gamma^2u^4\right)}$$
+- chart Poincaré Slices: coordinates $(t, x, r)$, $$ds^2 = \dfrac{f\,L^2}{x^2}\left(-c^2dt^2 + dx^2\right) + dr^2$$
+- chart Global Slices: coordinates $(t, \psi, r)$, $$ds^2 = \dfrac{f}{\cos^2\psi}\left(-c^2dt^2 + L^2d\psi^2\right) + dr^2$$
+- chart Static Black Hole: coordinates $(t, w, r)$, $$ds^2 = f\left(-\dfrac{r_0^2\left(w^2 - 1\right)}{L^2}c^2dt^2 + \dfrac{L^2dw^2}{w^2 - 1}\right) + dr^2$$
+- chart Black Hole Changing in Time: coordinates $(t, \theta, r)$, $$ds^2 = f\left(-c^2dt^2 + r_0^2\cos^2\left(\dfrac{ct}{L}\right)d\theta^2\right) + dr^2$$
+
 ### Kaluza-Klein Black Holes
 
 The charged black holes of gravity in five dimensions with the fifth dimension a small circle, vacuum solutions that reduce in four dimensions to black holes with an electric charge, a magnetic charge, or both, and a scalar field. The electric hole is Schwarzschild's black string set moving around the circle, and Gary Gibbons and David Wiltshire classified the family in 1986.

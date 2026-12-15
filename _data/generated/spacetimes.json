@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 308,
+  "count": 309,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -2001,6 +2001,11 @@
           "id": "warped_ads_black_holes",
           "kind": "family",
           "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of this space stretched along a spacelike fibre [anninos2009]."
+        },
+        {
+          "id": "janus",
+          "kind": "generalisation",
+          "text": "Anti-de Sitter space with a dilaton that changes across its slices of anti-de Sitter space of one dimension fewer, dual to a gauge theory whose coupling differs between two halves of the boundary. With a constant dilaton it is this space [bak2003, freedman2004]."
         }
       ],
       "references": [
@@ -2083,7 +2088,9 @@
         "gremm2000thick",
         "maldacena2002",
         "balasubramanian2002nothing",
-        "anninos2009"
+        "anninos2009",
+        "bak2003",
+        "freedman2004"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -5014,6 +5021,11 @@
           "id": "warped_ads_black_holes",
           "kind": "generalisation",
           "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of anti-de Sitter space stretched along a spacelike fibre. With no stretching they are this black hole in a rotating frame [anninos2009]."
+        },
+        {
+          "id": "janus",
+          "kind": "generalisation",
+          "text": "Black holes of anti-de Sitter space of three dimensions with a dilaton that changes across slices of anti-de Sitter space of two dimensions. With a constant dilaton each of them is this black hole [bak2021, kawamoto2025]."
         }
       ],
       "references": [
@@ -5064,7 +5076,9 @@
         "kumar2016quasinormal",
         "pretorius2000",
         "skenderis2008",
-        "henneaux2002"
+        "henneaux2002",
+        "bak2021",
+        "kawamoto2025"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/btz.json",
@@ -51462,6 +51476,434 @@
       ]
     },
     {
+      "id": "janus",
+      "name": "Janus",
+      "short_name": "Janus",
+      "description": "Anti-de Sitter space sliced by copies of anti-de Sitter space of one dimension fewer, with a dilaton that changes from slice to slice, dual to a gauge theory whose coupling differs between the two halves of its boundary. In three dimensions the solution has a closed form, and slicing it by black holes of anti-de Sitter space of two dimensions gives black holes, static or changing in time, whose dilaton differs across the boundary.",
+      "tags": [
+        "domain wall",
+        "scalar field",
+        "massless scalar field",
+        "dilaton",
+        "Einstein-scalar",
+        "anti-de Sitter",
+        "negative cosmological constant",
+        "cosmological constant",
+        "AdS/CFT",
+        "holography",
+        "supergravity",
+        "string theory",
+        "three-dimensional",
+        "five-dimensional",
+        "higher dimensions",
+        "2+1 dimensional gravity",
+        "black hole",
+        "BTZ black hole",
+        "event horizon",
+        "horizon",
+        "time-dependent",
+        "static",
+        "stationary",
+        "conformally flat",
+        "naked singularity",
+        "causal structure",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,\\ldots,+)",
+      "convention": "We keep factors of $c$ explicit, take components in the chart $x^0 = ct$, write a dot in the geodesic equations for a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$, and take the Ricci tensor as the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. The dilaton $\\phi$ is a pure number, and each metric solves $R_{\\mu\\nu} = -(2/L^2)g_{\\mu\\nu} + \\partial_\\mu\\phi\\,\\partial_\\nu\\phi$ in three dimensions or $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu} + \\partial_\\mu\\phi\\,\\partial_\\nu\\phi$ in five, with $\\nabla^\\mu\\partial_\\mu\\phi = 0$.",
+      "related": [
+        {
+          "id": "anti_de_sitter",
+          "kind": "special_case",
+          "text": "The vacuum of a negative cosmological constant. With a constant dilaton the Janus solution of any dimension is anti-de Sitter space sliced by copies of anti-de Sitter space of one dimension fewer [bak2003, freedman2004]."
+        },
+        {
+          "id": "btz",
+          "kind": "special_case",
+          "text": "The black hole of anti-de Sitter space of three dimensions. At $\\gamma = 0$ the static Janus black hole and the one that changes in time are both this black hole [bak2021, kawamoto2025]."
+        },
+        {
+          "id": "karch_randall",
+          "kind": "family",
+          "text": "A wall in anti-de Sitter space of five dimensions that is itself anti-de Sitter space of four dimensions. The Janus solution of five dimensions is sliced in the same way and has no brane, and its dilaton changes smoothly from slice to slice [bak2003]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Smooth walls of scalar field in five dimensions with anti-de Sitter space far away on both sides. The Janus solution is a smooth wall of the same kind made by a massless dilaton, sliced by copies of anti-de Sitter space of four dimensions [bak2003]."
+        },
+        {
+          "id": "three_brane_throat",
+          "kind": "family",
+          "text": "The throat of the three-brane, anti-de Sitter space of five dimensions times a sphere of five. The Janus solution of type IIB supergravity has the same sphere and the same 5-form field, with anti-de Sitter space deformed by a dilaton that changes from slice to slice [bak2003]."
+        }
+      ],
+      "references": [
+        "bak2003",
+        "freedman2004",
+        "papadimitriou2004",
+        "clark2005dual",
+        "clark2005super",
+        "dhoker2006",
+        "bak2007dual",
+        "bak2007three",
+        "bak2007time",
+        "azeyanagi2008",
+        "bak2011",
+        "nakaguchi2015",
+        "bak2021",
+        "karch2021",
+        "suh2023",
+        "bachas2023",
+        "bak2024",
+        "kawamoto2025",
+        "suzuki2025",
+        "camargo2026",
+        "arav2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/janus.json",
+      "charts": [
+        {
+          "id": "five_dimensions",
+          "name": "Five Dimensions",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "z",
+            "u"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "z \\in (0, \\infty)",
+            "u \\in (0, u_0]",
+            "u \\to 0 \\;\\text{(the boundary)}",
+            "z \\to 0 \\;\\text{(the interface)}",
+            "u = u_0 \\;\\text{(the slice where the two halves meet)}",
+            "0 \\le \\gamma < 9/8"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of anti-de Sitter space and of its slices, a length"
+            },
+            {
+              "symbol": "\\gamma",
+              "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+            },
+            {
+              "symbol": "u_0",
+              "description": "Smallest positive root of $12 - 12u + \\gamma^2u^4$, a pure number, 1 at $\\gamma = 0$, on the slice where the two halves meet"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, z, u)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $z$ lengths on the slices of constant $u$, which are anti-de Sitter space of four dimensions in its Poincaré chart, and $u$ a pure number across them, the inverse of their warp factor. This is the Janus solution of type IIB supergravity reduced to five dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $d\\phi/du = -\\sqrt{3}\\gamma u/\\sqrt{12 - 12u + \\gamma^2u^4}$ [bak2003, papadimitriou2004]. The chart covers one half of the solution, from its half of the boundary at $u \\to 0$ to the slice $u = u_0$, where a second copy of it, with the opposite sign of $d\\phi/du$, covers the other half; the two halves of the boundary meet at the interface $z \\to 0$, and the solution is regular for $\\gamma < 9/8$ [papadimitriou2004].",
+          "line_element": "ds^2 = \\dfrac{L^2}{u\\,z^2}\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dz^2\\right) + \\dfrac{3L^2du^2}{u^2\\left(12 - 12u + \\gamma^2u^4\\right)}",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{L^2}{u\\,z^2}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "\\dfrac{L^2}{u\\,z^2}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "\\dfrac{L^2}{u\\,z^2}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{L^2}{u\\,z^2}"
+            },
+            {
+              "indices": [
+                "u",
+                "u"
+              ],
+              "value": "\\dfrac{3L^2}{u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{\\gamma^2\\,u^4 - 20}{L^2}",
+          "kretschmann": "K = \\dfrac{7\\gamma^4\\,u^8 - 24\\gamma^2\\,u^4 + 240}{6L^4}"
+        },
+        {
+          "id": "poincare",
+          "name": "Poincaré Slices",
+          "coordinates": [
+            "t",
+            "x",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (0, \\infty)",
+            "r \\in (-\\infty, \\infty)",
+            "r \\to \\pm\\infty \\;\\text{(the two halves of the boundary)}",
+            "x \\to 0 \\;\\text{(the interface)}",
+            "0 \\le \\gamma < 1/\\sqrt{2}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of anti-de Sitter space and of its slices, a length"
+            },
+            {
+              "symbol": "\\gamma",
+              "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+            },
+            {
+              "symbol": "f = \\dfrac{1}{2}\\left(1 + \\sqrt{1 - 2\\gamma^2}\\cosh\\left(\\dfrac{2r}{L}\\right)\\right)",
+              "description": "Warp factor of the slices, a pure number, with $\\partial_rf = h/L$"
+            },
+            {
+              "symbol": "h = \\sqrt{1 - 2\\gamma^2}\\sinh\\left(\\dfrac{2r}{L}\\right)",
+              "description": "Pure number, with $\\partial_rh = 2(2f - 1)/L$ and $h^2 = 4f^2 - 4f + 2\\gamma^2$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x, r)$, with $t$ having dimensions of time, $x$ a length on the slices of constant $r$, which are anti-de Sitter space of two dimensions in its Poincaré chart, and $r$ the proper distance across them. This is the Janus solution of three dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $\\phi = \\frac{1}{\\sqrt{2}}\\ln\\frac{1 + \\sqrt{1 - 2\\gamma^2} + \\sqrt{2}\\gamma\\tanh(r/L)}{1 + \\sqrt{1 - 2\\gamma^2} - \\sqrt{2}\\gamma\\tanh(r/L)}$ [freedman2004, bak2007three]. The two halves of the boundary lie at $r \\to \\infty$ and $r \\to -\\infty$, where the dilaton tends to $\\pm\\frac{1}{\\sqrt{2}}\\operatorname{arctanh}(\\sqrt{2}\\gamma)$, and they meet at the interface $x \\to 0$.",
+          "line_element": "ds^2 = \\dfrac{f\\,L^2}{x^2}\\left(-c^2dt^2 + dx^2\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{L^2\\,f}{x^2}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{L^2\\,f}{x^2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{\\gamma^2 - 6f^2}{L^2\\,f^2}",
+          "kretschmann": "K = \\dfrac{3\\gamma^4 - 4\\gamma^2\\,f^2 + 12f^4}{L^4\\,f^4}"
+        },
+        {
+          "id": "global",
+          "name": "Global Slices",
+          "coordinates": [
+            "t",
+            "\\psi",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\psi \\in (-\\pi/2, \\pi/2)",
+            "r \\in (-\\infty, \\infty)",
+            "r \\to \\pm\\infty \\;\\text{(the two halves of the boundary)}",
+            "\\psi \\to \\pm\\pi/2 \\;\\text{(the two interfaces)}",
+            "0 \\le \\gamma < 1/\\sqrt{2}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of anti-de Sitter space and of its slices, a length"
+            },
+            {
+              "symbol": "\\gamma",
+              "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+            },
+            {
+              "symbol": "f = \\dfrac{1}{2}\\left(1 + \\sqrt{1 - 2\\gamma^2}\\cosh\\left(\\dfrac{2r}{L}\\right)\\right)",
+              "description": "Warp factor of the slices, a pure number, with $\\partial_rf = h/L$"
+            },
+            {
+              "symbol": "h = \\sqrt{1 - 2\\gamma^2}\\sinh\\left(\\dfrac{2r}{L}\\right)",
+              "description": "Pure number, with $\\partial_rh = 2(2f - 1)/L$ and $h^2 = 4f^2 - 4f + 2\\gamma^2$"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\psi, r)$, with $t$ having dimensions of time, $\\psi$ an angle on the slices of constant $r$, which are anti-de Sitter space of two dimensions in its global chart, and $r$ the proper distance across them. This is the Janus solution of three dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $\\phi = \\frac{1}{\\sqrt{2}}\\ln\\frac{1 + \\sqrt{1 - 2\\gamma^2} + \\sqrt{2}\\gamma\\tanh(r/L)}{1 + \\sqrt{1 - 2\\gamma^2} - \\sqrt{2}\\gamma\\tanh(r/L)}$ [bak2007three, bak2021]. The two halves of the boundary lie at $r \\to \\infty$ and $r \\to -\\infty$, where the dilaton tends to $\\pm\\frac{1}{\\sqrt{2}}\\operatorname{arctanh}(\\sqrt{2}\\gamma)$, and they meet at two interfaces, at $\\psi \\to \\pi/2$ and $\\psi \\to -\\pi/2$.",
+          "line_element": "ds^2 = \\dfrac{f}{\\cos^2\\psi}\\left(-c^2dt^2 + L^2d\\psi^2\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{f}{\\cos^2\\psi}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{L^2\\,f}{\\cos^2\\psi}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{\\gamma^2 - 6f^2}{L^2\\,f^2}",
+          "kretschmann": "K = \\dfrac{3\\gamma^4 - 4\\gamma^2\\,f^2 + 12f^4}{L^4\\,f^4}"
+        },
+        {
+          "id": "static_black_hole",
+          "name": "Static Black Hole",
+          "coordinates": [
+            "t",
+            "w",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "w \\in (1, \\infty)",
+            "r \\in (-\\infty, \\infty)",
+            "w = 1 \\;\\text{(the horizon)}",
+            "r \\to \\pm\\infty \\;\\text{(the two halves of the boundary)}",
+            "w \\to \\infty \\;\\text{(the interface)}",
+            "0 \\le \\gamma < 1/\\sqrt{2}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of anti-de Sitter space and of its slices, a length"
+            },
+            {
+              "symbol": "\\gamma",
+              "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Radius of the horizon at $\\gamma = 0$, a length"
+            },
+            {
+              "symbol": "f = \\dfrac{1}{2}\\left(1 + \\sqrt{1 - 2\\gamma^2}\\cosh\\left(\\dfrac{2r}{L}\\right)\\right)",
+              "description": "Warp factor of the slices, a pure number, with $\\partial_rf = h/L$"
+            },
+            {
+              "symbol": "h = \\sqrt{1 - 2\\gamma^2}\\sinh\\left(\\dfrac{2r}{L}\\right)",
+              "description": "Pure number, with $\\partial_rh = 2(2f - 1)/L$ and $h^2 = 4f^2 - 4f + 2\\gamma^2$"
+            }
+          ],
+          "convention": "We use coordinates $(t, w, r)$, with $t$ having dimensions of time, $w$ a pure number on the slices of constant $r$, which are the black hole of anti-de Sitter space of two dimensions with its horizon at $w = 1$, and $r$ the proper distance across them. This is the static black hole of the Janus solution of three dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $\\phi = \\frac{1}{\\sqrt{2}}\\ln\\frac{1 + \\sqrt{1 - 2\\gamma^2} + \\sqrt{2}\\gamma\\tanh(r/L)}{1 + \\sqrt{1 - 2\\gamma^2} - \\sqrt{2}\\gamma\\tanh(r/L)}$ [bak2011, bak2021]. Outside the horizon the two halves of the boundary lie at $r \\to \\infty$ and $r \\to -\\infty$, where the dilaton tends to $\\pm\\frac{1}{\\sqrt{2}}\\operatorname{arctanh}(\\sqrt{2}\\gamma)$, and they meet at the interface $w \\to \\infty$; at $\\gamma = 0$ the chart is the planar black hole of anti-de Sitter space of three dimensions with its horizon at the radius $r_0$ [bak2021].",
+          "line_element": "ds^2 = f\\left(-\\dfrac{r_0^2\\left(w^2 - 1\\right)}{L^2}c^2dt^2 + \\dfrac{L^2dw^2}{w^2 - 1}\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r_0^2\\,f\\left(w^2 - 1\\right)}{L^2}"
+            },
+            {
+              "indices": [
+                "w",
+                "w"
+              ],
+              "value": "\\dfrac{L^2\\,f}{w^2 - 1}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{\\gamma^2 - 6f^2}{L^2\\,f^2}",
+          "kretschmann": "K = \\dfrac{3\\gamma^4 - 4\\gamma^2\\,f^2 + 12f^4}{L^4\\,f^4}"
+        },
+        {
+          "id": "black_hole",
+          "name": "Black Hole Changing in Time",
+          "coordinates": [
+            "t",
+            "\\theta",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\pi L/(2c), \\pi L/(2c))",
+            "\\theta \\in [0, 2\\pi)",
+            "r \\in (-\\infty, \\infty)",
+            "r \\to \\pm\\infty \\;\\text{(the two boundaries)}",
+            "t \\to \\pm\\pi L/(2c) \\;\\text{(where the circles of constant } t \\text{ and } r\\text{ shrink to points)}",
+            "0 \\le \\gamma < 1/\\sqrt{2}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of anti-de Sitter space and of its slices, a length"
+            },
+            {
+              "symbol": "\\gamma",
+              "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Radius of the horizon at $\\gamma = 0$, a length"
+            },
+            {
+              "symbol": "f = \\dfrac{1}{2}\\left(1 + \\sqrt{1 - 2\\gamma^2}\\cosh\\left(\\dfrac{2r}{L}\\right)\\right)",
+              "description": "Warp factor of the slices, a pure number, with $\\partial_rf = h/L$"
+            },
+            {
+              "symbol": "h = \\sqrt{1 - 2\\gamma^2}\\sinh\\left(\\dfrac{2r}{L}\\right)",
+              "description": "Pure number, with $\\partial_rh = 2(2f - 1)/L$ and $h^2 = 4f^2 - 4f + 2\\gamma^2$"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\theta, r)$, with $t$ having dimensions of time, $\\theta$ an angle on the slices of constant $r$, which are anti-de Sitter space of two dimensions with $\\theta$ periodic, and $r$ the proper distance across them. This is the black hole changing in time of the Janus solution of three dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $\\phi = \\frac{1}{\\sqrt{2}}\\ln\\frac{1 + \\sqrt{1 - 2\\gamma^2} + \\sqrt{2}\\gamma\\tanh(r/L)}{1 + \\sqrt{1 - 2\\gamma^2} - \\sqrt{2}\\gamma\\tanh(r/L)}$ [bak2007three]. Its boundary is two separate circles, at $r \\to \\infty$ and $r \\to -\\infty$, on which the dilaton takes the constant values $\\pm\\frac{1}{\\sqrt{2}}\\operatorname{arctanh}(\\sqrt{2}\\gamma)$; at $\\gamma = 0$ the chart is the black hole of anti-de Sitter space of three dimensions with its horizon at the radius $r_0$ [kawamoto2025].",
+          "line_element": "ds^2 = f\\left(-c^2dt^2 + r_0^2\\cos^2\\left(\\dfrac{ct}{L}\\right)d\\theta^2\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-f"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r_0^2\\,f\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{\\gamma^2 - 6f^2}{L^2\\,f^2}",
+          "kretschmann": "K = \\dfrac{3\\gamma^4 - 4\\gamma^2\\,f^2 + 12f^4}{L^4\\,f^4}"
+        }
+      ]
+    },
+    {
       "id": "kaluza_klein_black_hole",
       "name": "Kaluza-Klein Black Holes",
       "short_name": "Kaluza-Klein Black Holes",
@@ -53185,6 +53627,11 @@
           "id": "dgp_wall",
           "kind": "family",
           "text": "A wall in flat space of five dimensions, on which a curvature term in the wall's own action keeps gravity four dimensional up to a crossover length. On this wall a bound graviton of small mass keeps it four dimensional between $L$ and $\\ell^3/L^2$ [kaloper2005]."
+        },
+        {
+          "id": "janus",
+          "kind": "family",
+          "text": "Anti-de Sitter space of five dimensions sliced by copies of anti-de Sitter space of four, with a dilaton that changes from slice to slice and no brane. Its dual gauge theory has a different coupling on each half of the boundary [bak2003]."
         }
       ],
       "references": [
@@ -53218,7 +53665,8 @@
         "geng2020massive",
         "wang2002thick",
         "emparan2020qbtz",
-        "emparan2000branes"
+        "emparan2000branes",
+        "bak2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/karch_randall.json",
@@ -101006,6 +101454,11 @@
           "id": "karch_randall",
           "kind": "family",
           "text": "A wall of zero thickness whose slices are anti-de Sitter space of four dimensions, with a tension below Randall and Sundrum's and a warp factor that falls, reaches a least value, and grows toward the boundary [karch2001]."
+        },
+        {
+          "id": "janus",
+          "kind": "family",
+          "text": "A smooth wall made by the massless dilaton of type IIB supergravity, sliced by copies of anti-de Sitter space of four dimensions. In the words of Dongsu Bak, Michael Gutperle, and Shinji Hirano it is \"more like a (very thick) domain wall\" [bak2003]."
         }
       ],
       "references": [
@@ -101027,7 +101480,8 @@
         "jia2026spectral",
         "emparan2001thick",
         "kehagias2002selftuning",
-        "karch2001"
+        "karch2001",
+        "bak2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/thick_walls.json",
@@ -102383,6 +102837,11 @@
           "id": "spacelike_branes",
           "kind": "family",
           "text": "The SD-brane, a D-brane whose time obeys a Dirichlet boundary condition and which exists for one moment of time, with a Ramond-Ramond charge of the kind the three-brane has [gutperle2002spacelike]."
+        },
+        {
+          "id": "janus",
+          "kind": "family",
+          "text": "A deformation of the throat in which the dilaton changes across slices of anti-de Sitter space of four dimensions, so that the dual gauge theory has a different coupling on each half of the boundary [bak2003]."
         }
       ],
       "references": [
@@ -102411,7 +102870,8 @@
         "gauntlett2004deformation",
         "klebanovstrassler2000",
         "lunin2002",
-        "gutperle2002spacelike"
+        "gutperle2002spacelike",
+        "bak2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/three_brane_throat.json",
