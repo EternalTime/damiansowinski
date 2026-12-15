@@ -5755,5 +5755,10 @@ DIMENSIONS.update(_fuzzball.DIMENSIONS)
 HELD.update(_fuzzball.HELD)
 RATES.update(_fuzzball.RATES)
 
+import generalized_weyl as _generalized_weyl
+DIMENSIONS.update(_generalized_weyl.DIMENSIONS)
+HELD.update(_generalized_weyl.HELD)
+RATES.update(_generalized_weyl.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())

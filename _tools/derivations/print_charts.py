@@ -24,7 +24,7 @@ poincare_dodecahedral, black_to_white_hole, big_rip, kerr_scalar_hair, bubbling_
 maximally_supersymmetric_plane_wave, kodama_kink, bardeen_perturbations, holographic_superconductor, eye_of_the_storm,
 buchdahl_sphere, ozsvath_dust, kerr_disc_source, cahen_wallach, stu_black_holes, heterotic_m_theory_wall, dgp_wall,
 chaplygin_gas, rg_improved_black_hole, klebanov_strassler, critical_collapse_3d, sound_horizons, self_tuning_walls,
-rotating_neutron_star_exterior, alvi_binary, fuzzball, karch_randall and kol_cone, and Godel's cylindrical chart.
+rotating_neutron_star_exterior, alvi_binary, fuzzball, karch_randall, kol_cone and generalized_weyl, and Godel's cylindrical chart.
 
     .venv.noindex/bin/python _tools/derivations/print_charts.py [--metric <id>]... [--budget <seconds>]
     .venv.noindex/bin/python _tools/derivations/verify_metrics.py --system <id>/<system>
@@ -37993,6 +37993,9 @@ _karch_randall.register(sys.modules[__name__])
 
 import fuzzball as _fuzzball
 _fuzzball.register(sys.modules[__name__])
+
+import generalized_weyl as _generalized_weyl
+_generalized_weyl.register(sys.modules[__name__])
 
 
 if __name__ == "__main__":

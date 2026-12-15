@@ -653,6 +653,10 @@ OVERRULED = {
                "t + 4j phi / (c(1 - 4 sigma)), which do not close up round the axis, so the Weyl "
                "class is static in every patch and only stationary as a whole, and the Lewis "
                "class is static in no patch"),
+    ("generalized_weyl", "vacuum"): (
+        True, "U_1, U_2 and nu are left free in Weyl's chart; the two holes on a bubble are the solution "
+              "of the vacuum equations its parameters state, Laplace's equation and a quadrature, which "
+              "print_charts.py holds to a vanishing Ricci tensor, and both ring charts are vacua"),
 }
 
 
