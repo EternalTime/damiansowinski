@@ -5747,6 +5747,9 @@ import karch_randall as _karch_randall
 DIMENSIONS.update(_karch_randall.DIMENSIONS)
 HELD.update(_karch_randall.HELD)
 
+import black_hole_bubbles as _black_hole_bubbles
+DIMENSIONS.update(_black_hole_bubbles.DIMENSIONS)
+
 import rotating_neutron_star_exterior as _rotating_neutron_star_exterior
 DIMENSIONS.update(_rotating_neutron_star_exterior.DIMENSIONS)
 
