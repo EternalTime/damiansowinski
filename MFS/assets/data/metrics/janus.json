@@ -1,0 +1,4288 @@
+{
+  "id": "janus",
+  "name": "Janus",
+  "short_name": "Janus",
+  "description": "Anti-de Sitter space sliced by copies of anti-de Sitter space of one dimension fewer, with a dilaton that changes from slice to slice, dual to a gauge theory whose coupling differs between the two halves of its boundary. In three dimensions the solution has a closed form, and slicing it by black holes of anti-de Sitter space of two dimensions gives black holes, static or changing in time, whose dilaton differs across the boundary.",
+  "tags": [
+    "domain wall",
+    "scalar field",
+    "massless scalar field",
+    "dilaton",
+    "Einstein-scalar",
+    "anti-de Sitter",
+    "negative cosmological constant",
+    "cosmological constant",
+    "AdS/CFT",
+    "holography",
+    "supergravity",
+    "string theory",
+    "three-dimensional",
+    "five-dimensional",
+    "higher dimensions",
+    "2+1 dimensional gravity",
+    "black hole",
+    "BTZ black hole",
+    "event horizon",
+    "horizon",
+    "time-dependent",
+    "static",
+    "stationary",
+    "conformally flat",
+    "naked singularity",
+    "causal structure",
+    "exact solution",
+    "Lorentzian",
+    "Einstein equations",
+    "idealized model"
+  ],
+  "signature": "(-,+,\\ldots,+)",
+  "convention": "We keep factors of $c$ explicit, take components in the chart $x^0 = ct$, write a dot in the geodesic equations for a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$, and take the Ricci tensor as the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. The dilaton $\\phi$ is a pure number, and each metric solves $R_{\\mu\\nu} = -(2/L^2)g_{\\mu\\nu} + \\partial_\\mu\\phi\\,\\partial_\\nu\\phi$ in three dimensions or $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu} + \\partial_\\mu\\phi\\,\\partial_\\nu\\phi$ in five, with $\\nabla^\\mu\\partial_\\mu\\phi = 0$.",
+  "history": "Anti-de Sitter space of five dimensions can be sliced by copies of anti-de Sitter space of four dimensions [bak2003]. Dongsu Bak, Michael Gutperle, and Shinji Hirano found in 2003 a solution of type IIB supergravity in which the dilaton changes from slice to slice [bak2003]. The coupling of the dual gauge theory then differs between the two halves of the boundary, and they named the solution after \"a Roman God, Janus, who has two faces\" [bak2003]. The bulk has no brane, and the jump in the coupling appears only on the boundary; in their words the solution is \"more like a (very thick) domain wall\" [bak2003]. They gave its warp factor through an integral, solved it numerically, and showed the background stable under small scalar perturbations [bak2003]. Past a critical strength of the dilaton the geometry develops a naked singularity [bak2003].¶Daniel Z. Freedman, Carlos Núñez, Martin Schnabl, and Kostas Skenderis proved with fake supergravity in 2004 that the solution is stable nonperturbatively for a broad class of deformations, and they wrote down its counterpart in every dimension, in closed form in three [freedman2004]. Ioannis Papadimitriou and Skenderis found that year an expectation value of the operator dual to the dilaton that grows without bound toward the interface between the two halves of the boundary, and a vanishing expectation value of the stress tensor [papadimitriou2004]. Adam B. Clark, Freedman, Andreas Karch, and Schnabl identified the dual in 2005 as $\\mathcal{N}=4$ super Yang-Mills theory on two half spaces with different couplings, with its conformal symmetry reduced to SO(3,2) and its supersymmetry broken [clark2005dual]. They called such a theory an interface conformal field theory [clark2005dual]. Clark and Karch found that year a supersymmetric version in gauged supergravity of five dimensions, solved numerically [clark2005super].¶Eric D'Hoker, John Estes, and Gutperle wrote the solution of five dimensions in 2006 with elliptic functions, and obtained every solution with a varying axion as an SL(2,R) image of one without [dhoker2006]. Bak continued the solution in 2007 to a cosmology in which the coupling is driven to zero or to infinity at a big bang and a big crunch related by S-duality [bak2007dual]. Bak, Gutperle, and Hirano embedded the Janus solution of three dimensions in type IIB supergravity that year and built from it a black hole of anti-de Sitter space of three dimensions that changes in time, whose two boundaries have different constant values of the dilaton [bak2007three]. With Karch, Bak and Gutperle described its dual that year as a thermofield state built from two different Hamiltonians [bak2007time]. In it the expectation value of the operator dual to the dilaton decays exponentially as the system equilibrates, and they found the same decay from gravity and from field theory [bak2007time]. They also found its conformal diagram to be a rectangle wider than it is tall [bak2007time].¶Tatsuo Azeyanagi, Karch, Tadashi Takayanagi, and Ethan G. Thompson computed in 2008 from holographic entanglement entropy the boundary entropy of the interface dual to the solution of three dimensions [azeyanagi2008]. It is $(c/6)\\log(1/\\sqrt{1-2\\gamma^2})$, with $c$ the central charge and $\\gamma$ the strength of the deformation, $\\gamma^2<1/2$ [azeyanagi2008]. Bak, Gutperle, and Romuald A. Janik found in closed form a static black hole of the same theory in 2011, in equilibrium with a nonuniform horizon, whose entropy is that of the undeformed black hole plus the entanglement entropy of the interface [bak2011]. Yūki Nakaguchi, Noriaki Ogawa, and Tomonori Ugajin showed in 2015 that the black hole that changes in time has a causal shadow, a region causally disconnected from both boundaries [nakaguchi2015].¶Bak, Chanju Kim, Sang-Heon Yi, and Junggi Yoon studied the entanglement of intervals in the static black hole in 2021 and found that its growth stops at a time that increases with $\\gamma$ [bak2021]. Karch, Zhu-Xi Luo, and Hao-Yu Sun noted that year a limit, $\\gamma^2=1/2$, at which the space becomes the product of a line and anti-de Sitter space of two dimensions [karch2021]. Minwoo Suh found in 2023 the force on a D3-brane probe in the solution of five dimensions attractive, so that the solution is stable against brane jets [suh2023]. Constantin Bachas, Stefano Baiguera, Shira Chapman, Giuseppe Policastro, and Tal Schwartzman computed that year the transmission coefficient of the interface, the fraction of energy transmitted through it, $\\sqrt{2}\\gamma/\\operatorname{arctanh}(\\sqrt{2}\\gamma)$, which falls from one to zero as $\\gamma^2$ approaches $1/2$ [bachas2023]. Bak, Kim, and Yi built the counterpart in de Sitter space in 2024, interpolating between two de Sitter spaces in the far past and the far future [bak2024].¶Taishi Kawamoto, Ryota Maeda, Nanami Nakamura, and Takayanagi showed in 2025 that $\\gamma$ can be taken imaginary with the metric real, and that the black hole that changes in time then becomes a traversable wormhole whose two boundaries are causally connected [kawamoto2025]. Kenta Suzuki, in a preprint of that year, took the parameter imaginary as well to build a Janus solution across a moment of time, a model of a global quantum quench that breaks the null energy condition [suzuki2025]. Luis Camargo-Carlos and Gutperle took $\\gamma$ imaginary in 2026 and found a transmission coefficient above one and a negative reflection coefficient, \"impossible for a unitary CFT\" [camargo2026]. Igal Arav, Theodore Bertrand, Chapman, Policastro, and Sebastian Waeber, in a preprint of that year, extended the transmission coefficient to every dimension and found that it falls to zero at the critical deformation in each [arav2026].",
+  "related": [
+    {
+      "id": "anti_de_sitter",
+      "kind": "special_case",
+      "text": "The vacuum of a negative cosmological constant. With a constant dilaton the Janus solution of any dimension is anti-de Sitter space sliced by copies of anti-de Sitter space of one dimension fewer [bak2003, freedman2004]."
+    },
+    {
+      "id": "btz",
+      "kind": "special_case",
+      "text": "The black hole of anti-de Sitter space of three dimensions. At $\\gamma = 0$ the static Janus black hole and the one that changes in time are both this black hole [bak2021, kawamoto2025]."
+    },
+    {
+      "id": "karch_randall",
+      "kind": "family",
+      "text": "A wall in anti-de Sitter space of five dimensions that is itself anti-de Sitter space of four dimensions. The Janus solution of five dimensions is sliced in the same way and has no brane, and its dilaton changes smoothly from slice to slice [bak2003]."
+    },
+    {
+      "id": "thick_walls",
+      "kind": "family",
+      "text": "Smooth walls of scalar field in five dimensions with anti-de Sitter space far away on both sides. The Janus solution is a smooth wall of the same kind made by a massless dilaton, sliced by copies of anti-de Sitter space of four dimensions [bak2003]."
+    },
+    {
+      "id": "three_brane_throat",
+      "kind": "family",
+      "text": "The throat of the three-brane, anti-de Sitter space of five dimensions times a sphere of five. The Janus solution of type IIB supergravity has the same sphere and the same 5-form field, with anti-de Sitter space deformed by a dilaton that changes from slice to slice [bak2003]."
+    }
+  ],
+  "references": [
+    "bak2003",
+    "freedman2004",
+    "papadimitriou2004",
+    "clark2005dual",
+    "clark2005super",
+    "dhoker2006",
+    "bak2007dual",
+    "bak2007three",
+    "bak2007time",
+    "azeyanagi2008",
+    "bak2011",
+    "nakaguchi2015",
+    "bak2021",
+    "karch2021",
+    "suh2023",
+    "bachas2023",
+    "bak2024",
+    "kawamoto2025",
+    "suzuki2025",
+    "camargo2026",
+    "arav2026"
+  ],
+  "coordinates": [
+    {
+      "id": "five_dimensions",
+      "name": "Five Dimensions",
+      "coords": [
+        "t",
+        "x_1",
+        "x_2",
+        "z",
+        "u"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "x_1 \\in (-\\infty, \\infty)",
+        "x_2 \\in (-\\infty, \\infty)",
+        "z \\in (0, \\infty)",
+        "u \\in (0, u_0]",
+        "u \\to 0 \\;\\text{(the boundary)}",
+        "z \\to 0 \\;\\text{(the interface)}",
+        "u = u_0 \\;\\text{(the slice where the two halves meet)}",
+        "0 \\le \\gamma < 9/8"
+      ],
+      "parameters": [
+        {
+          "symbol": "L",
+          "description": "Radius of anti-de Sitter space and of its slices, a length"
+        },
+        {
+          "symbol": "\\gamma",
+          "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+        },
+        {
+          "symbol": "u_0",
+          "description": "Smallest positive root of $12 - 12u + \\gamma^2u^4$, a pure number, 1 at $\\gamma = 0$, on the slice where the two halves meet"
+        }
+      ],
+      "convention": "We use coordinates $(t, x_1, x_2, z, u)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $z$ lengths on the slices of constant $u$, which are anti-de Sitter space of four dimensions in its Poincaré chart, and $u$ a pure number across them, the inverse of their warp factor. This is the Janus solution of type IIB supergravity reduced to five dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $d\\phi/du = -\\sqrt{3}\\gamma u/\\sqrt{12 - 12u + \\gamma^2u^4}$ [bak2003, papadimitriou2004]. The chart covers one half of the solution, from its half of the boundary at $u \\to 0$ to the slice $u = u_0$, where a second copy of it, with the opposite sign of $d\\phi/du$, covers the other half; the two halves of the boundary meet at the interface $z \\to 0$, and the solution is regular for $\\gamma < 9/8$ [papadimitriou2004].",
+      "line_element": "ds^2 = \\dfrac{L^2}{u\\,z^2}\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dz^2\\right) + \\dfrac{3L^2du^2}{u^2\\left(12 - 12u + \\gamma^2u^4\\right)}",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{L^2}{u\\,z^2}"
+        },
+        {
+          "indices": [
+            "x_1",
+            "x_1"
+          ],
+          "value": "\\dfrac{L^2}{u\\,z^2}"
+        },
+        {
+          "indices": [
+            "x_2",
+            "x_2"
+          ],
+          "value": "\\dfrac{L^2}{u\\,z^2}"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "\\dfrac{L^2}{u\\,z^2}"
+        },
+        {
+          "indices": [
+            "u",
+            "u"
+          ],
+          "value": "\\dfrac{3L^2}{u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{u\\,z^2}{L^2}"
+        },
+        {
+          "indices": [
+            "x_1",
+            "x_1"
+          ],
+          "value": "\\dfrac{u\\,z^2}{L^2}"
+        },
+        {
+          "indices": [
+            "x_2",
+            "x_2"
+          ],
+          "value": "\\dfrac{u\\,z^2}{L^2}"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "\\dfrac{u\\,z^2}{L^2}"
+        },
+        {
+          "indices": [
+            "u",
+            "u"
+          ],
+          "value": "\\dfrac{u^2\\left(12 - 12u + \\gamma^2u^4\\right)}{3L^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "z"
+                ],
+                "value": "-\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "t"
+                ],
+                "value": "-\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1",
+                  "z"
+                ],
+                "value": "-\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "z",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2",
+                  "z"
+                ],
+                "value": "-\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "z",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{1}{z}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "u"
+                ],
+                "value": "-\\dfrac{1}{2u}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "u",
+                  "t"
+                ],
+                "value": "-\\dfrac{1}{2u}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1",
+                  "u"
+                ],
+                "value": "-\\dfrac{1}{2u}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "u",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{1}{2u}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2",
+                  "u"
+                ],
+                "value": "-\\dfrac{1}{2u}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "u",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{1}{2u}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "u"
+                ],
+                "value": "-\\dfrac{1}{2u}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "u",
+                  "z"
+                ],
+                "value": "-\\dfrac{1}{2u}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{12 - 12u + \\gamma^2u^4}{6z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "\\dfrac{12 - 12u + \\gamma^2u^4}{6z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "\\dfrac{12 - 12u + \\gamma^2u^4}{6z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{12 - 12u + \\gamma^2u^4}{6z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{3\\gamma^2\\,u^4 - 18u + 12}{u\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "z"
+                ],
+                "value": "\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "t"
+                ],
+                "value": "\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1",
+                  "z"
+                ],
+                "value": "-\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "z",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2",
+                  "z"
+                ],
+                "value": "-\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "z",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{L^2}{u\\,z^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "u"
+                ],
+                "value": "\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "u",
+                  "t"
+                ],
+                "value": "\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1",
+                  "u"
+                ],
+                "value": "-\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "u",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2",
+                  "u"
+                ],
+                "value": "-\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "u",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z",
+                  "u"
+                ],
+                "value": "-\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "u",
+                  "z"
+                ],
+                "value": "-\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "z",
+                  "z"
+                ],
+                "value": "\\dfrac{L^2}{2u^2\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u",
+                  "u"
+                ],
+                "value": "-\\dfrac{9L^2\\left(\\gamma^2\\,u^4 - 6u + 4\\right)}{u^3\\left(12 - 12u + \\gamma^2u^4\\right)^2}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x_1",
+                  "t",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x_1",
+                  "x_1",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x_2",
+                  "t",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x_2",
+                  "x_2",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "t",
+                  "z"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "z",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "t",
+                  "t",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "t",
+                  "x_1",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_2",
+                  "x_1",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_2",
+                  "x_2",
+                  "x_1"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "z",
+                  "x_1",
+                  "z"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "z",
+                  "z",
+                  "x_1"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "t",
+                  "t",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "t",
+                  "x_2",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_1",
+                  "x_1",
+                  "x_2"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_1",
+                  "x_2",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "z",
+                  "x_2",
+                  "z"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "z",
+                  "z",
+                  "x_2"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "t",
+                  "z"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "z",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_1",
+                  "x_1",
+                  "z"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_1",
+                  "z",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_2",
+                  "x_2",
+                  "z"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_2",
+                  "z",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 + 12}{12u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "u",
+                  "t",
+                  "u"
+                ],
+                "value": "\\dfrac{3\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "u",
+                  "u",
+                  "t"
+                ],
+                "value": "-\\dfrac{3\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "u",
+                  "x_1",
+                  "u"
+                ],
+                "value": "\\dfrac{3\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "u",
+                  "u",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{3\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "u",
+                  "x_2",
+                  "u"
+                ],
+                "value": "\\dfrac{3\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "u",
+                  "u",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{3\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "u",
+                  "z",
+                  "u"
+                ],
+                "value": "\\dfrac{3\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "u",
+                  "u",
+                  "z"
+                ],
+                "value": "-\\dfrac{3\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "t",
+                  "t",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "t",
+                  "u",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_1",
+                  "x_1",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_1",
+                  "u",
+                  "x_1"
+                ],
+                "value": "\\dfrac{\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_2",
+                  "x_2",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_2",
+                  "u",
+                  "x_2"
+                ],
+                "value": "\\dfrac{\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "z",
+                  "z",
+                  "u"
+                ],
+                "value": "-\\dfrac{\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "z",
+                  "u",
+                  "z"
+                ],
+                "value": "\\dfrac{\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u\\,z^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x_1",
+                  "t",
+                  "x_1"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x_1",
+                  "x_1",
+                  "t"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x_2",
+                  "t",
+                  "x_2"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x_2",
+                  "x_2",
+                  "t"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "t",
+                  "z"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "z",
+                  "z",
+                  "t"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "t",
+                  "t",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "t",
+                  "x_1",
+                  "t"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_2",
+                  "x_1",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_2",
+                  "x_2",
+                  "x_1"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "z",
+                  "x_1",
+                  "z"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "z",
+                  "z",
+                  "x_1"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "t",
+                  "t",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "t",
+                  "x_2",
+                  "t"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_1",
+                  "x_1",
+                  "x_2"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_1",
+                  "x_2",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "z",
+                  "x_2",
+                  "z"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "z",
+                  "z",
+                  "x_2"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "t",
+                  "z"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "t",
+                  "z",
+                  "t"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_1",
+                  "x_1",
+                  "z"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_1",
+                  "z",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_2",
+                  "x_2",
+                  "z"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "x_2",
+                  "z",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2\\,u^4 + 12\\right)}{12u^2\\,z^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "u",
+                  "t",
+                  "u"
+                ],
+                "value": "-\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "u",
+                  "u",
+                  "t"
+                ],
+                "value": "\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "u",
+                  "x_1",
+                  "u"
+                ],
+                "value": "\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "u",
+                  "u",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "u",
+                  "x_2",
+                  "u"
+                ],
+                "value": "\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "u",
+                  "u",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "u",
+                  "z",
+                  "u"
+                ],
+                "value": "\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "u",
+                  "u",
+                  "z"
+                ],
+                "value": "-\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "t",
+                  "t",
+                  "u"
+                ],
+                "value": "\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "t",
+                  "u",
+                  "t"
+                ],
+                "value": "-\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_1",
+                  "x_1",
+                  "u"
+                ],
+                "value": "-\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_1",
+                  "u",
+                  "x_1"
+                ],
+                "value": "\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_2",
+                  "x_2",
+                  "u"
+                ],
+                "value": "-\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "x_2",
+                  "u",
+                  "x_2"
+                ],
+                "value": "\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "z",
+                  "z",
+                  "u"
+                ],
+                "value": "-\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "z",
+                  "u",
+                  "z"
+                ],
+                "value": "\\dfrac{3L^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{4u^3\\,z^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{4}{u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{4}{u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{4}{u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{4}{u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{3\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{4}{L^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{4}{L^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{4}{L^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{4}{L^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)}{L^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{4u\\,z^2}{L^4}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{4u\\,z^2}{L^4}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{4u\\,z^2}{L^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{4u\\,z^2}{L^4}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{u^2\\left(\\gamma\\,u^2 - 2\\right)\\left(\\gamma\\,u^2 + 2\\right)\\left(12 - 12u + \\gamma^2u^4\\right)}{3L^4}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{\\gamma^2\\,u^4 - 20}{L^2}",
+      "kretschmann": "K = \\dfrac{7\\gamma^4\\,u^8 - 24\\gamma^2\\,u^4 + 240}{6L^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 - 12}{2u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 - 12}{2u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 - 12}{2u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 - 12}{2u\\,z^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{3\\gamma^2\\,u^4 + 36}{2u^2\\left(12 - 12u + \\gamma^2u^4\\right)}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 - 12}{2L^2}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 - 12}{2L^2}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 - 12}{2L^2}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{\\gamma^2\\,u^4 - 12}{2L^2}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{\\gamma^2\\,u^4 + 12}{2L^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{u\\,z^2\\left(\\gamma^2\\,u^4 - 12\\right)}{2L^4}"
+              },
+              {
+                "indices": [
+                  "x_1",
+                  "x_1"
+                ],
+                "value": "-\\dfrac{u\\,z^2\\left(\\gamma^2\\,u^4 - 12\\right)}{2L^4}"
+              },
+              {
+                "indices": [
+                  "x_2",
+                  "x_2"
+                ],
+                "value": "-\\dfrac{u\\,z^2\\left(\\gamma^2\\,u^4 - 12\\right)}{2L^4}"
+              },
+              {
+                "indices": [
+                  "z",
+                  "z"
+                ],
+                "value": "-\\dfrac{u\\,z^2\\left(\\gamma^2\\,u^4 - 12\\right)}{2L^4}"
+              },
+              {
+                "indices": [
+                  "u",
+                  "u"
+                ],
+                "value": "\\dfrac{u^2\\left(\\gamma^2\\,u^4 + 12\\right)\\left(12 - 12u + \\gamma^2u^4\\right)}{6L^4}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} - \\dfrac{2}{z}\\dot{t}\\dot{z} - \\dfrac{1}{u}\\dot{t}\\dot{u} = 0",
+        "\\ddot{x_1} - \\dfrac{2}{z}\\dot{x_1}\\dot{z} - \\dfrac{1}{u}\\dot{x_1}\\dot{u} = 0",
+        "\\ddot{x_2} - \\dfrac{2}{z}\\dot{x_2}\\dot{z} - \\dfrac{1}{u}\\dot{x_2}\\dot{u} = 0",
+        "\\ddot{z} - \\dfrac{1}{z}\\dot{t}^2 + \\dfrac{1}{z}\\dot{x_1}^2 + \\dfrac{1}{z}\\dot{x_2}^2 - \\dfrac{1}{z}\\dot{z}^2 - \\dfrac{1}{u}\\dot{z}\\dot{u} = 0",
+        "\\ddot{u} - \\dfrac{12 - 12u + \\gamma^2u^4}{6z^2}\\dot{t}^2 + \\dfrac{12 - 12u + \\gamma^2u^4}{6z^2}\\dot{x_1}^2 + \\dfrac{12 - 12u + \\gamma^2u^4}{6z^2}\\dot{x_2}^2 + \\dfrac{12 - 12u + \\gamma^2u^4}{6z^2}\\dot{z}^2 - \\dfrac{3\\gamma^2\\,u^4 - 18u + 12}{u\\left(12 - 12u + \\gamma^2u^4\\right)}\\dot{u}^2 = 0"
+      ]
+    },
+    {
+      "id": "poincare",
+      "name": "Poincaré Slices",
+      "coords": [
+        "t",
+        "x",
+        "r"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "x \\in (0, \\infty)",
+        "r \\in (-\\infty, \\infty)",
+        "r \\to \\pm\\infty \\;\\text{(the two halves of the boundary)}",
+        "x \\to 0 \\;\\text{(the interface)}",
+        "0 \\le \\gamma < 1/\\sqrt{2}"
+      ],
+      "parameters": [
+        {
+          "symbol": "L",
+          "description": "Radius of anti-de Sitter space and of its slices, a length"
+        },
+        {
+          "symbol": "\\gamma",
+          "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+        },
+        {
+          "symbol": "f = \\dfrac{1}{2}\\left(1 + \\sqrt{1 - 2\\gamma^2}\\cosh\\left(\\dfrac{2r}{L}\\right)\\right)",
+          "description": "Warp factor of the slices, a pure number, with $\\partial_rf = h/L$"
+        },
+        {
+          "symbol": "h = \\sqrt{1 - 2\\gamma^2}\\sinh\\left(\\dfrac{2r}{L}\\right)",
+          "description": "Pure number, with $\\partial_rh = 2(2f - 1)/L$ and $h^2 = 4f^2 - 4f + 2\\gamma^2$"
+        }
+      ],
+      "convention": "We use coordinates $(t, x, r)$, with $t$ having dimensions of time, $x$ a length on the slices of constant $r$, which are anti-de Sitter space of two dimensions in its Poincaré chart, and $r$ the proper distance across them. This is the Janus solution of three dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $\\phi = \\frac{1}{\\sqrt{2}}\\ln\\frac{1 + \\sqrt{1 - 2\\gamma^2} + \\sqrt{2}\\gamma\\tanh(r/L)}{1 + \\sqrt{1 - 2\\gamma^2} - \\sqrt{2}\\gamma\\tanh(r/L)}$ [freedman2004, bak2007three]. The two halves of the boundary lie at $r \\to \\infty$ and $r \\to -\\infty$, where the dilaton tends to $\\pm\\frac{1}{\\sqrt{2}}\\operatorname{arctanh}(\\sqrt{2}\\gamma)$, and they meet at the interface $x \\to 0$.",
+      "line_element": "ds^2 = \\dfrac{f\\,L^2}{x^2}\\left(-c^2dt^2 + dx^2\\right) + dr^2",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{L^2\\,f}{x^2}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "\\dfrac{L^2\\,f}{x^2}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "1"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{x^2}{L^2\\,f}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "\\dfrac{x^2}{L^2\\,f}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "1"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "-\\dfrac{1}{x}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "-\\dfrac{1}{x}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{1}{x}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{1}{x}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "r"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "r",
+                  "x"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{L\\,h}{2x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{L\\,h}{2x^2}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{L^2\\,f}{x^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{L^2\\,f}{x^3}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{L^2\\,f}{x^3}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{L^2\\,f}{x^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{L\\,h}{2x^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{L\\,h}{2x^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "r"
+                ],
+                "value": "\\dfrac{L\\,h}{2x^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "r",
+                  "x"
+                ],
+                "value": "\\dfrac{L\\,h}{2x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{L\\,h}{2x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{L\\,h}{2x^2}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\gamma^2 + 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\gamma^2 + 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "r",
+                  "x",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "r",
+                  "r",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "x",
+                  "x",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "x",
+                  "r",
+                  "x"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2 + 2f^2\\right)}{2x^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2 + 2f^2\\right)}{2x^4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "-\\dfrac{L^2\\left(\\gamma^2 + 2f^2\\right)}{2x^4}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{L^2\\left(\\gamma^2 + 2f^2\\right)}{2x^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "r",
+                  "x",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "r",
+                  "r",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "x",
+                  "x",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "x",
+                  "r",
+                  "x"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2f}{x^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{2f}{x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{2}{L^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{2}{L^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2x^2}{L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{2x^2}{L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{\\gamma^2 - 6f^2}{L^2\\,f^2}",
+      "kretschmann": "K = \\dfrac{3\\gamma^4 - 4\\gamma^2\\,f^2 + 12f^4}{L^4\\,f^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\,x^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{x^2\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f^3}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{x^2\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f^3}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} - \\dfrac{2}{x}\\dot{t}\\dot{x} + \\dfrac{h}{L\\,f}\\dot{t}\\dot{r} = 0",
+        "\\ddot{x} - \\dfrac{1}{x}\\dot{t}^2 - \\dfrac{1}{x}\\dot{x}^2 + \\dfrac{h}{L\\,f}\\dot{x}\\dot{r} = 0",
+        "\\ddot{r} + \\dfrac{L\\,h}{2x^2}\\dot{t}^2 - \\dfrac{L\\,h}{2x^2}\\dot{x}^2 = 0"
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global Slices",
+      "coords": [
+        "t",
+        "\\psi",
+        "r"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "\\psi \\in (-\\pi/2, \\pi/2)",
+        "r \\in (-\\infty, \\infty)",
+        "r \\to \\pm\\infty \\;\\text{(the two halves of the boundary)}",
+        "\\psi \\to \\pm\\pi/2 \\;\\text{(the two interfaces)}",
+        "0 \\le \\gamma < 1/\\sqrt{2}"
+      ],
+      "parameters": [
+        {
+          "symbol": "L",
+          "description": "Radius of anti-de Sitter space and of its slices, a length"
+        },
+        {
+          "symbol": "\\gamma",
+          "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+        },
+        {
+          "symbol": "f = \\dfrac{1}{2}\\left(1 + \\sqrt{1 - 2\\gamma^2}\\cosh\\left(\\dfrac{2r}{L}\\right)\\right)",
+          "description": "Warp factor of the slices, a pure number, with $\\partial_rf = h/L$"
+        },
+        {
+          "symbol": "h = \\sqrt{1 - 2\\gamma^2}\\sinh\\left(\\dfrac{2r}{L}\\right)",
+          "description": "Pure number, with $\\partial_rh = 2(2f - 1)/L$ and $h^2 = 4f^2 - 4f + 2\\gamma^2$"
+        }
+      ],
+      "convention": "We use coordinates $(t, \\psi, r)$, with $t$ having dimensions of time, $\\psi$ an angle on the slices of constant $r$, which are anti-de Sitter space of two dimensions in its global chart, and $r$ the proper distance across them. This is the Janus solution of three dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $\\phi = \\frac{1}{\\sqrt{2}}\\ln\\frac{1 + \\sqrt{1 - 2\\gamma^2} + \\sqrt{2}\\gamma\\tanh(r/L)}{1 + \\sqrt{1 - 2\\gamma^2} - \\sqrt{2}\\gamma\\tanh(r/L)}$ [bak2007three, bak2021]. The two halves of the boundary lie at $r \\to \\infty$ and $r \\to -\\infty$, where the dilaton tends to $\\pm\\frac{1}{\\sqrt{2}}\\operatorname{arctanh}(\\sqrt{2}\\gamma)$, and they meet at two interfaces, at $\\psi \\to \\pi/2$ and $\\psi \\to -\\pi/2$.",
+      "line_element": "ds^2 = \\dfrac{f}{\\cos^2\\psi}\\left(-c^2dt^2 + L^2d\\psi^2\\right) + dr^2",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{f}{\\cos^2\\psi}"
+        },
+        {
+          "indices": [
+            "\\psi",
+            "\\psi"
+          ],
+          "value": "\\dfrac{L^2\\,f}{\\cos^2\\psi}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "1"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{\\cos^2\\psi}{f}"
+        },
+        {
+          "indices": [
+            "\\psi",
+            "\\psi"
+          ],
+          "value": "\\dfrac{\\cos^2\\psi}{L^2\\,f}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "1"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "\\psi"
+                ],
+                "value": "\\tan\\psi"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\psi",
+                  "t"
+                ],
+                "value": "\\tan\\psi"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "\\tan\\psi"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi",
+                  "r"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "r",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\tan\\psi}{L^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{h}{2L\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{L\\,h}{2\\cos^2\\psi}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{f\\sin\\psi}{\\cos^3\\psi}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\psi",
+                  "t"
+                ],
+                "value": "-\\dfrac{f\\sin\\psi}{\\cos^3\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{f\\sin\\psi}{\\cos^3\\psi}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{h}{2L\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{h}{2L\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{h}{2L\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{L^2\\,f\\sin\\psi}{\\cos^3\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi",
+                  "r"
+                ],
+                "value": "\\dfrac{L\\,h}{2\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "r",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{L\\,h}{2\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{L\\,h}{2\\cos^2\\psi}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\psi",
+                  "t",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{\\gamma^2 + 2f^2}{2f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\psi",
+                  "\\psi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "r",
+                  "\\psi",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "r",
+                  "r",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "t",
+                  "t",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "t",
+                  "\\psi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\psi",
+                  "\\psi",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\psi",
+                  "r",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\cos^2\\psi}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\psi",
+                  "t",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2\\cos^4\\psi}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\psi",
+                  "\\psi",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 + 2f^2}{2\\cos^4\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "t",
+                  "t",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{\\gamma^2 + 2f^2}{2\\cos^4\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "t",
+                  "\\psi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2\\cos^4\\psi}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "r",
+                  "\\psi",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "r",
+                  "r",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\psi",
+                  "\\psi",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\psi",
+                  "r",
+                  "\\psi"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\cos^2\\psi}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2f}{L^2\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{2f}{\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{2}{L^2}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{2}{L^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2\\cos^2\\psi}{L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{2\\cos^2\\psi}{L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{\\gamma^2 - 6f^2}{L^2\\,f^2}",
+      "kretschmann": "K = \\dfrac{3\\gamma^4 - 4\\gamma^2\\,f^2 + 12f^4}{L^4\\,f^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\cos^2\\psi}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(\\gamma^2 - 2f^2\\right)\\cos^2\\psi}{2L^2\\,f^3}"
+              },
+              {
+                "indices": [
+                  "\\psi",
+                  "\\psi"
+                ],
+                "value": "-\\dfrac{\\left(\\gamma^2 - 2f^2\\right)\\cos^2\\psi}{2L^4\\,f^3}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} + 2\\tan\\psi\\,\\dot{t}\\dot{\\psi} + \\dfrac{h}{L\\,f}\\dot{t}\\dot{r} = 0",
+        "\\ddot{\\psi} + \\dfrac{\\tan\\psi}{L^2}\\dot{t}^2 + \\tan\\psi\\,\\dot{\\psi}^2 + \\dfrac{h}{L\\,f}\\dot{\\psi}\\dot{r} = 0",
+        "\\ddot{r} + \\dfrac{h}{2L\\cos^2\\psi}\\dot{t}^2 - \\dfrac{L\\,h}{2\\cos^2\\psi}\\dot{\\psi}^2 = 0"
+      ]
+    },
+    {
+      "id": "static_black_hole",
+      "name": "Static Black Hole",
+      "coords": [
+        "t",
+        "w",
+        "r"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "w \\in (1, \\infty)",
+        "r \\in (-\\infty, \\infty)",
+        "w = 1 \\;\\text{(the horizon)}",
+        "r \\to \\pm\\infty \\;\\text{(the two halves of the boundary)}",
+        "w \\to \\infty \\;\\text{(the interface)}",
+        "0 \\le \\gamma < 1/\\sqrt{2}"
+      ],
+      "parameters": [
+        {
+          "symbol": "L",
+          "description": "Radius of anti-de Sitter space and of its slices, a length"
+        },
+        {
+          "symbol": "\\gamma",
+          "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+        },
+        {
+          "symbol": "r_0",
+          "description": "Radius of the horizon at $\\gamma = 0$, a length"
+        },
+        {
+          "symbol": "f = \\dfrac{1}{2}\\left(1 + \\sqrt{1 - 2\\gamma^2}\\cosh\\left(\\dfrac{2r}{L}\\right)\\right)",
+          "description": "Warp factor of the slices, a pure number, with $\\partial_rf = h/L$"
+        },
+        {
+          "symbol": "h = \\sqrt{1 - 2\\gamma^2}\\sinh\\left(\\dfrac{2r}{L}\\right)",
+          "description": "Pure number, with $\\partial_rh = 2(2f - 1)/L$ and $h^2 = 4f^2 - 4f + 2\\gamma^2$"
+        }
+      ],
+      "convention": "We use coordinates $(t, w, r)$, with $t$ having dimensions of time, $w$ a pure number on the slices of constant $r$, which are the black hole of anti-de Sitter space of two dimensions with its horizon at $w = 1$, and $r$ the proper distance across them. This is the static black hole of the Janus solution of three dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $\\phi = \\frac{1}{\\sqrt{2}}\\ln\\frac{1 + \\sqrt{1 - 2\\gamma^2} + \\sqrt{2}\\gamma\\tanh(r/L)}{1 + \\sqrt{1 - 2\\gamma^2} - \\sqrt{2}\\gamma\\tanh(r/L)}$ [bak2011, bak2021]. Outside the horizon the two halves of the boundary lie at $r \\to \\infty$ and $r \\to -\\infty$, where the dilaton tends to $\\pm\\frac{1}{\\sqrt{2}}\\operatorname{arctanh}(\\sqrt{2}\\gamma)$, and they meet at the interface $w \\to \\infty$; at $\\gamma = 0$ the chart is the planar black hole of anti-de Sitter space of three dimensions with its horizon at the radius $r_0$ [bak2021].",
+      "line_element": "ds^2 = f\\left(-\\dfrac{r_0^2\\left(w^2 - 1\\right)}{L^2}c^2dt^2 + \\dfrac{L^2dw^2}{w^2 - 1}\\right) + dr^2",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{r_0^2\\,f\\left(w^2 - 1\\right)}{L^2}"
+        },
+        {
+          "indices": [
+            "w",
+            "w"
+          ],
+          "value": "\\dfrac{L^2\\,f}{w^2 - 1}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "1"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{L^2}{r_0^2\\,f\\left(w^2 - 1\\right)}"
+        },
+        {
+          "indices": [
+            "w",
+            "w"
+          ],
+          "value": "\\dfrac{w^2 - 1}{L^2\\,f}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "1"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{w}{w^2 - 1}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{w}{w^2 - 1}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{w}{w^2 - 1}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "r"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "r",
+                  "w"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\,w\\left(w^2 - 1\\right)}{L^4}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\,h\\left(w^2 - 1\\right)}{2L^3}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{L\\,h}{2\\left(w^2 - 1\\right)}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{r_0^2\\,f\\,w}{L^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_0^2\\,f\\,w}{L^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\,f\\,w}{L^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_0^2\\,h\\left(w^2 - 1\\right)}{2L^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_0^2\\,h\\left(w^2 - 1\\right)}{2L^3}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\,h\\left(w^2 - 1\\right)}{2L^3}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{L^2\\,f\\,w}{\\left(w^2 - 1\\right)^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "r"
+                ],
+                "value": "\\dfrac{L\\,h}{2\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "r",
+                  "w"
+                ],
+                "value": "\\dfrac{L\\,h}{2\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{L\\,h}{2\\left(w^2 - 1\\right)}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\gamma^2 + 2f^2}{2f\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2f\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "r",
+                  "w",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "r",
+                  "r",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(w^2 - 1\\right)\\left(\\gamma^2 + 2f^2\\right)}{2L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\left(w^2 - 1\\right)\\left(\\gamma^2 + 2f^2\\right)}{2L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{r_0^2\\left(w^2 - 1\\right)\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(w^2 - 1\\right)\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "w",
+                  "w",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "w",
+                  "r",
+                  "w"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\left(w^2 - 1\\right)}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)}{2L^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)}{2L^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)}{2L^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)}{2L^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(w^2 - 1\\right)\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\left(w^2 - 1\\right)\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{r_0^2\\left(w^2 - 1\\right)\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(w^2 - 1\\right)\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "r",
+                  "w",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "r",
+                  "r",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "w",
+                  "w",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "w",
+                  "r",
+                  "w"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2f\\left(w^2 - 1\\right)}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2r_0^2\\,f\\left(w^2 - 1\\right)}{L^4}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{2f}{w^2 - 1}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{2}{L^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{2}{L^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2}{r_0^2\\,f\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{2w^2 - 2}{L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{\\gamma^2 - 6f^2}{L^2\\,f^2}",
+      "kretschmann": "K = \\dfrac{3\\gamma^4 - 4\\gamma^2\\,f^2 + 12f^4}{L^4\\,f^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\left(w^2 - 1\\right)\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2f\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2r_0^2\\,f^3\\left(w^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\left(w^2 - 1\\right)\\left(\\gamma^2 - 2f^2\\right)}{2L^4\\,f^3}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} + \\dfrac{2w}{w^2 - 1}\\dot{t}\\dot{w} + \\dfrac{h}{L\\,f}\\dot{t}\\dot{r} = 0",
+        "\\ddot{w} + \\dfrac{r_0^2\\,w\\left(w^2 - 1\\right)}{L^4}\\dot{t}^2 - \\dfrac{w}{w^2 - 1}\\dot{w}^2 + \\dfrac{h}{L\\,f}\\dot{w}\\dot{r} = 0",
+        "\\ddot{r} + \\dfrac{r_0^2\\,h\\left(w^2 - 1\\right)}{2L^3}\\dot{t}^2 - \\dfrac{L\\,h}{2\\left(w^2 - 1\\right)}\\dot{w}^2 = 0"
+      ]
+    },
+    {
+      "id": "black_hole",
+      "name": "Black Hole Changing in Time",
+      "coords": [
+        "t",
+        "\\theta",
+        "r"
+      ],
+      "domains": [
+        "t \\in (-\\pi L/(2c), \\pi L/(2c))",
+        "\\theta \\in [0, 2\\pi)",
+        "r \\in (-\\infty, \\infty)",
+        "r \\to \\pm\\infty \\;\\text{(the two boundaries)}",
+        "t \\to \\pm\\pi L/(2c) \\;\\text{(where the circles of constant } t \\text{ and } r\\text{ shrink to points)}",
+        "0 \\le \\gamma < 1/\\sqrt{2}"
+      ],
+      "parameters": [
+        {
+          "symbol": "L",
+          "description": "Radius of anti-de Sitter space and of its slices, a length"
+        },
+        {
+          "symbol": "\\gamma",
+          "description": "Strength of the deformation, a pure number; across the slices the dilaton changes at the rate $\\gamma/L$ per unit proper distance where a slice has the radius $L$"
+        },
+        {
+          "symbol": "r_0",
+          "description": "Radius of the horizon at $\\gamma = 0$, a length"
+        },
+        {
+          "symbol": "f = \\dfrac{1}{2}\\left(1 + \\sqrt{1 - 2\\gamma^2}\\cosh\\left(\\dfrac{2r}{L}\\right)\\right)",
+          "description": "Warp factor of the slices, a pure number, with $\\partial_rf = h/L$"
+        },
+        {
+          "symbol": "h = \\sqrt{1 - 2\\gamma^2}\\sinh\\left(\\dfrac{2r}{L}\\right)",
+          "description": "Pure number, with $\\partial_rh = 2(2f - 1)/L$ and $h^2 = 4f^2 - 4f + 2\\gamma^2$"
+        }
+      ],
+      "convention": "We use coordinates $(t, \\theta, r)$, with $t$ having dimensions of time, $\\theta$ an angle on the slices of constant $r$, which are anti-de Sitter space of two dimensions with $\\theta$ periodic, and $r$ the proper distance across them. This is the black hole changing in time of the Janus solution of three dimensions, a solution of gravity with a negative cosmological constant and a massless dilaton, with $\\phi = \\frac{1}{\\sqrt{2}}\\ln\\frac{1 + \\sqrt{1 - 2\\gamma^2} + \\sqrt{2}\\gamma\\tanh(r/L)}{1 + \\sqrt{1 - 2\\gamma^2} - \\sqrt{2}\\gamma\\tanh(r/L)}$ [bak2007three]. Its boundary is two separate circles, at $r \\to \\infty$ and $r \\to -\\infty$, on which the dilaton takes the constant values $\\pm\\frac{1}{\\sqrt{2}}\\operatorname{arctanh}(\\sqrt{2}\\gamma)$; at $\\gamma = 0$ the chart is the black hole of anti-de Sitter space of three dimensions with its horizon at the radius $r_0$ [kawamoto2025].",
+      "line_element": "ds^2 = f\\left(-c^2dt^2 + r_0^2\\cos^2\\left(\\dfrac{ct}{L}\\right)d\\theta^2\\right) + dr^2",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-f"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "r_0^2\\,f\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "1"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{1}{f}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{1}{r_0^2\\,f\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "1"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{h}{2L\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_0^2\\sin\\left(\\dfrac{2c\\,t}{L}\\right)}{2L}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\tan\\left(\\dfrac{c\\,t}{L}\\right)}{L}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\tan\\left(\\dfrac{c\\,t}{L}\\right)}{L}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{h}{2L}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_0^2\\,h\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{h}{2L}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{h}{2L}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{h}{2L}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_0^2\\,f\\sin\\left(\\dfrac{2c\\,t}{L}\\right)}{2L}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_0^2\\,f\\sin\\left(\\dfrac{2c\\,t}{L}\\right)}{2L}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_0^2\\,f\\sin\\left(\\dfrac{2c\\,t}{L}\\right)}{2L}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{r_0^2\\,h\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_0^2\\,h\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_0^2\\,h\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(\\gamma^2 - 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_0^2\\left(\\gamma^2 - 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2\\,f}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{r_0^2\\left(\\gamma^2 + 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{r_0^2\\left(\\gamma^2 - 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(\\gamma^2 - 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(\\gamma^2 - 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_0^2\\left(\\gamma^2 - 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2\\,f}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2f}{L^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2r_0^2\\,f\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{L^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{2}{L^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2}{L^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{2}{L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2}{L^2\\,r_0^2\\,f\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{L^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{\\gamma^2 - 6f^2}{L^2\\,f^2}",
+      "kretschmann": "K = \\dfrac{3\\gamma^4 - 4\\gamma^2\\,f^2 + 12f^4}{L^4\\,f^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_0^2\\left(\\gamma^2 - 2f^2\\right)\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L^2\\,f}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,f^3}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\gamma^2 - 2f^2}{2L^2\\,r_0^2\\,f^3\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{\\gamma^2 + 2f^2}{2L^2\\,f^2}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} + \\dfrac{h}{L\\,f}\\dot{t}\\dot{r} - \\dfrac{r_0^2\\sin\\left(\\dfrac{2c\\,t}{L}\\right)}{2L}\\dot{\\theta}^2 = 0",
+        "\\ddot{\\theta} - \\dfrac{2\\tan\\left(\\dfrac{c\\,t}{L}\\right)}{L}\\dot{t}\\dot{\\theta} + \\dfrac{h}{L\\,f}\\dot{\\theta}\\dot{r} = 0",
+        "\\ddot{r} + \\dfrac{h}{2L}\\dot{t}^2 - \\dfrac{r_0^2\\,h\\cos^2\\left(\\dfrac{c\\,t}{L}\\right)}{2L}\\dot{\\theta}^2 = 0"
+      ]
+    }
+  ]
+}

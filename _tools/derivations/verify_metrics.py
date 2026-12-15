@@ -5840,5 +5840,9 @@ DIMENSIONS.update(_football_extra_dimensions.DIMENSIONS)
 HELD.update(_football_extra_dimensions.HELD)
 RATES.update(_football_extra_dimensions.RATES)
 
+import janus as _janus
+DIMENSIONS.update(_janus.DIMENSIONS)
+HELD.update(_janus.HELD)
+
 if __name__ == "__main__":
     sys.exit(main())
