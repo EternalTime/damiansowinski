@@ -7017,6 +7017,11 @@ def _ht_captions():
 
 HT_CAPTIONS = _ht_captions()
 
+# Views divided out on an axis whose rays' acceleration along the shrunk circle of a coordinate held fixed is
+# dropped by quotient_checks, each with its reason: the supersymmetric black ring drags the frames on its axis
+# x = -1 around phi, so Gamma^phi_ty is finite there, where d_phi is the zero vector.
+SHRUNK_AXES = set()
+
 CAPTIONS = {
     **{("brown_teitelboim", kind + "_" + side, "radial"): [
         "The plane of " + labels + " ($\\theta = \\pi/2$, $\\phi = 0$), " + side + " the membrane."
@@ -14972,7 +14977,11 @@ def quotient_checks(chart, n=241):
     there, as Black Saturn's Gamma^phi_rho phi = 1/rho on the plane of its ring and its ring
     chart's g_xx at x = -1. Each multiplies a component of the tangent that vanishes, the one
     along a coordinate held fixed, and is counted as contributing nothing; one that multiplied a
-    component that does not vanish would leave the check not finite, and the view refused.
+    component that does not vanish would leave the check not finite, and the view refused. On such
+    an axis the acceleration along the shrunk coordinate is dropped, since the basis vector along it
+    is zero: a ring that drags its axis around that coordinate, as the supersymmetric black ring
+    does, gives it a finite part that is no part of the vector. The drop is declared per view, in
+    SHRUNK_AXES, and every other view is checked with that part kept.
     """
     kept = vm.ORDERS.get((chart.spec.metric, chart.spec.system), ())
     if len(kept) > 2 and kept[2] is not None:
@@ -15011,6 +15020,13 @@ def quotient_checks(chart, n=241):
         dK = K[:, q.a:q.a + 1] * along[0][f] + K[:, q.b:q.b + 1] * along[1][f]
         GKK = np.einsum("nabc,nb,nc->na", G, K, K)
         acc = dK + GKK
+        if (spec.metric, spec.system, spec.view) in SHRUNK_AXES:
+            # Where the circle of a coordinate held fixed has shrunk to a point, the basis vector along it
+            # is zero, and a component of the acceleration along it is no part of the vector.
+            shrunk = np.zeros(acc.shape, dtype=bool)
+            for i in set(range(q.n)) - {q.a, q.b, q.k}:
+                shrunk[:, i] = g[:, i, i] == 0
+            acc = np.where(shrunk, 0.0, acc)
         across = acc - (np.sum(acc * K, 1) / np.sum(K * K, 1))[:, None] * K
         # A family whose tangent is exactly parallel, as v = const of an Eddington-Finkelstein chart
         # is, has both terms zero, and misses by nothing; the smallest float keeps that 0/0 a zero.
