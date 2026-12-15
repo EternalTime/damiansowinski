@@ -96,6 +96,11 @@
       "id": "godel_black_hole_5d",
       "kind": "family",
       "text": "A black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in a maximally supersymmetric analogue of this universe, homogeneous and rotating, with closed timelike curves through every point [gimon2003, gauntlett2003]."
+    },
+    {
+      "id": "warped_ads_black_holes",
+      "kind": "family",
+      "text": "Black holes of gravity in three dimensions. Squashed, and with a Maxwell field and a Chern-Simons term, they are the black holes of a universe of this type in three dimensions [banados2006godel, compere2009semi]."
     }
   ],
   "references": [
@@ -132,7 +137,9 @@
     "wylleman2010",
     "gauntlett2003",
     "gibbons1999susy",
-    "gimon2003"
+    "gimon2003",
+    "banados2006godel",
+    "compere2009semi"
   ],
   "coordinates": [
     {

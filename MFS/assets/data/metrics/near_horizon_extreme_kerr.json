@@ -77,6 +77,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "A supersymmetric hole of anti-de Sitter space in five dimensions. The region next to its horizon is homogeneous, a squashed 3-sphere fibred over anti-de Sitter space of two dimensions [gutowski2004]."
+    },
+    {
+      "id": "warped_ads_black_holes",
+      "kind": "family",
+      "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of warped anti-de Sitter space. Each slice of this throat at constant polar angle is the self dual solution found near the horizon of one of them close to extremality [detournay2025photon]."
     }
   ],
   "references": [
@@ -96,7 +101,8 @@
     "bengtsson2006",
     "maldacena2018",
     "gauntlett1999",
-    "gutowski2004"
+    "gutowski2004",
+    "detournay2025photon"
   ],
   "coordinates": [
     {

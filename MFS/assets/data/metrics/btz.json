@@ -216,6 +216,11 @@
       "id": "mtz_black_holes",
       "kind": "family",
       "text": "Black holes of three dimensions dressed in a scalar field regular everywhere, whose constant $B$ fixes the mass and the field; at $B = 0$ they are this hole with zero mass [henneaux2002]."
+    },
+    {
+      "id": "warped_ads_black_holes",
+      "kind": "generalisation",
+      "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of anti-de Sitter space stretched along a spacelike fibre. With no stretching they are this black hole in a rotating frame [anninos2009]."
     }
   ],
   "references": [

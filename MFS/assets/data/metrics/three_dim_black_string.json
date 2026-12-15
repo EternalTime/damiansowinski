@@ -65,6 +65,11 @@
       "id": "anti_de_sitter",
       "kind": "limit",
       "text": "In the limit $|Q| \\to M$ with $r$, $t$, and $x$ rescaled, the string becomes anti-de Sitter space of three dimensions with a constant dilaton, the ungauged model on $SL(2,\\mathbb{R})$ [horne1992black]."
+    },
+    {
+      "id": "warped_ads_black_holes",
+      "kind": "family",
+      "text": "Black holes of gravity in three dimensions. An orbifold of a marginal deformation of the Wess-Zumino-Witten model on $SL(2,\\mathbb{R})$ makes their squashed members backgrounds of string theory [compere2008godel]."
     }
   ],
   "references": [
@@ -109,7 +114,8 @@
     "asrat2025strings",
     "detournay2025asymptotic",
     "li2026spectra",
-    "horowitz1991"
+    "horowitz1991",
+    "compere2008godel"
   ],
   "coordinates": [
     {

@@ -287,6 +287,11 @@
       "id": "black_hole_bubbles",
       "kind": "family",
       "text": "The bubble of anti-de Sitter space, an expanding bubble of nothing that is locally anti-de Sitter space far from its wall, with a boundary that is de Sitter space of three dimensions times a circle [balasubramanian2002nothing]."
+    },
+    {
+      "id": "warped_ads_black_holes",
+      "kind": "family",
+      "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of this space stretched along a spacelike fibre [anninos2009]."
     }
   ],
   "references": [
@@ -368,7 +373,8 @@
     "garfinkle2001",
     "gremm2000thick",
     "maldacena2002",
-    "balasubramanian2002nothing"
+    "balasubramanian2002nothing",
+    "anninos2009"
   ],
   "coordinates": [
     {

@@ -57,6 +57,11 @@
       "id": "spinning_string",
       "kind": "family",
       "text": "The spinning particle of gravity in three dimensions, drawn out along a line into a string. Its closed timelike curves wind close about the source, and this universe's lie beyond a fixed distance from every point [reboucas2009]."
+    },
+    {
+      "id": "warped_ads_black_holes",
+      "kind": "family",
+      "text": "Black holes made by identifying points of the spacelike stretched space, also obtained from this universe by analytic continuation [anninos2009, moussa2003]."
     }
   ],
   "references": [
