@@ -796,7 +796,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "d98ebe56ff043148",
+    "version": "3c265e477cebbd57",
     "diagrams": "606c7fd2b39fc9d5",
     "conformal": "ef75cb2ee29e15d6",
     "embedding": "163c135cc969d5f9"
@@ -1839,7 +1839,7 @@
       "rigid rotation",
       "cosmological constant"
     ],
-    "version": "631a0be2c7e7f235",
+    "version": "219e746b3c2bcd44",
     "diagrams": "641e75f758483ab6",
     "embedding": "c87056e25873f24a",
     "curvature": "80fd5fac66098182"
@@ -4839,7 +4839,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "9b9957f7f2747dc3",
+    "version": "977e7b754325d4c6",
     "diagrams": "990c8f303900f750",
     "conformal": "a4d672cb360c0ce0",
     "embedding": "ec43b4fdedcaee5d",
@@ -4880,6 +4880,42 @@
     "diagrams": "40f73396333f824d",
     "conformal": "a8b689df2e308481",
     "embedding": "400c5460f3140ed9"
+  },
+  {
+    "id": "kol_cone",
+    "name": "Kol's Cone",
+    "tags": [
+      "vacuum",
+      "static",
+      "stationary",
+      "black string",
+      "black hole",
+      "horizon topology",
+      "topology",
+      "phase transition",
+      "Gregory-Laflamme instability",
+      "instability",
+      "critical phenomena",
+      "self-similar",
+      "Kaluza-Klein",
+      "compact dimension",
+      "higher dimensions",
+      "five-dimensional",
+      "six-dimensional",
+      "horizon",
+      "Killing horizon",
+      "curvature singularity",
+      "naked singularity",
+      "exact solution",
+      "Riemannian",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "16950e28bbe2b0eb",
+    "diagrams": "15cc879f4aed90b0",
+    "embedding": "28cb1ba86ac8e801",
+    "curvature": "6c314398179b0740"
   },
   {
     "id": "kopczynski_trautman",
@@ -6030,7 +6066,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "5901e31f01dce9c4",
+    "version": "83a5179137031ee1",
     "diagrams": "60b0d7a903cfcf6b",
     "embedding": "38c8718a8d5c3e37",
     "curvature": "9ccccc4c993a2f30"
@@ -7521,7 +7557,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "92cb1b25b82ab6ac",
+    "version": "41a552d250692d4e",
     "diagrams": "5e6f09418e784399",
     "conformal": "94cab2e957646c35",
     "embedding": "68458b3281a24534"

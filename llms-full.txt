@@ -910,7 +910,7 @@ Charged dust rotating rigidly with a magnetic field. Circular paths close in tim
 
 - id: `charged_godel_universe`
 - tags: dust, electric charge, magnetic field, rotating, closed timelike curves, cosmology, exact solution, stationary, homogeneous, cylindrical symmetry, axisymmetric, Lorentzian, Einstein equations, four-dimensional, rigid rotation, cosmological constant
-- signature: (-+++)
+- signature: (-,+,+,+)
 - full data: https://damiansowinski.com/MFS/assets/data/metrics/charged_godel_universe.json
 - chart Hyperbolic: coordinates $(t, r, \phi, z)$, $$ds^2 = -\left(c\,dt + \dfrac{2\omega(\cosh(mr)-1)}{m^2}d\phi\right)^2 + dr^2 + \left(\dfrac{\sinh(mr)}{m}\right)^2d\phi^2 + dz^2$$
 - chart Linear: coordinates $(t, r, \phi, z)$, $$ds^2 = -\left(c\,dt + \omega r^2d\phi\right)^2 + dr^2 + \left(r\right)^2d\phi^2 + dz^2$$
@@ -2104,6 +2104,19 @@ A static wormhole held open by a ghost scalar field with a quartic potential, fo
 - full data: https://damiansowinski.com/MFS/assets/data/metrics/kodama_kink.json
 - chart Areal Radius: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -e^{2\eta}c^2dt^2 + e^{2\alpha}dr^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 - chart Proper Radial Distance: coordinates $(t, R, \theta, \phi)$, $$ds^2 = -e^{2h}c^2dt^2 + dR^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+
+### Kol's Double Cone
+
+The Ricci flat cone over two spheres that Barak Kol proposed in 2002 for the point where a black string on a circle pinches off into a black hole, in its Euclidean section and in Lorentzian signature with the horizon through its tip.
+
+- id: `kol_cone`
+- tags: vacuum, static, stationary, black string, black hole, horizon topology, topology, phase transition, Gregory-Laflamme instability, instability, critical phenomena, self-similar, Kaluza-Klein, compact dimension, higher dimensions, five-dimensional, six-dimensional, horizon, Killing horizon, curvature singularity, naked singularity, exact solution, Riemannian, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,\ldots,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/kol_cone.json
+- chart Euclidean Section, Five Dimensions: coordinates $(t, \rho, \chi, \theta, \phi)$, $$ds^2 = d\rho^2 + \dfrac{\rho^2}{3}\left(d\chi^2 + \cos^2\chi\,dt^2 + d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Euclidean Section, Six Dimensions: coordinates $(t, \rho, \chi, \psi, \theta, \phi)$, $$ds^2 = d\rho^2 + \dfrac{\rho^2}{4}\left(d\chi^2 + \cos^2\chi\,dt^2\right) + \dfrac{\rho^2}{2}\left(d\psi^2 + \sin^2\psi\,d\theta^2 + \sin^2\psi\sin^2\theta\,d\phi^2\right)$$
+- chart Lorentzian Section, Five Dimensions: coordinates $(t, \rho, \chi, \theta, \phi)$, $$ds^2 = d\rho^2 + \dfrac{\rho^2}{3}\left(d\chi^2 - \cos^2\chi\,dt^2 + d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Lorentzian Section, Six Dimensions: coordinates $(t, \rho, \chi, \psi, \theta, \phi)$, $$ds^2 = d\rho^2 + \dfrac{\rho^2}{4}\left(d\chi^2 - \cos^2\chi\,dt^2\right) + \dfrac{\rho^2}{2}\left(d\psi^2 + \sin^2\psi\,d\theta^2 + \sin^2\psi\sin^2\theta\,d\phi^2\right)$$
 
 ### Kopczyński-Trautman Universe With Torsion
 

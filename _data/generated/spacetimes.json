@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 296,
+  "count": 297,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -9556,6 +9556,11 @@
           "id": "brane_black_holes",
           "kind": "family",
           "text": "Black strings stretched between two walls in anti-de Sitter space of four dimensions, which at large masses have more entropy than black holes localized on one wall [emparan2000branes2]."
+        },
+        {
+          "id": "kol_cone",
+          "kind": "family",
+          "text": "Barak Kol's cone over two spheres, the geometry at the waist of the most lumpy strings, where the horizon pinches and the string turns into a black hole on its circle [kol2005topology, kol2003conical]."
         }
       ],
       "references": [
@@ -9588,7 +9593,9 @@
         "horowitzmaeda2002",
         "myers1987compact",
         "horne1992black",
-        "emparan2000branes2"
+        "emparan2000branes2",
+        "kol2005topology",
+        "kol2003conical"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/black_string.json",
@@ -20946,7 +20953,7 @@
         "rigid rotation",
         "cosmological constant"
       ],
-      "signature": "(-+++)",
+      "signature": "(-,+,+,+)",
       "convention": "We keep $c$ explicit; the vorticity $\\omega$ has dimensions of inverse length. The Ricci tensor is $R_{\\mu\\nu}=R^\\alpha{}_{\\mu\\alpha\\nu}$.",
       "related": [
         {
@@ -56519,6 +56526,11 @@
           "id": "klebanov_strassler",
           "kind": "family",
           "text": "The same cone with $M$ fivebranes wrapped on the 2-sphere at its tip. The branes turn into flux, the radius of $T^{1,1}$ grows slowly up the throat, and the tip is rounded into a 3-sphere [klebanovstrassler2000]."
+        },
+        {
+          "id": "kol_cone",
+          "kind": "family",
+          "text": "A Ricci flat cone over two 2-spheres, where a black string on a circle pinches into a black hole, modelled on the conifold transition [kol2005topology]."
         }
       ],
       "references": [
@@ -56550,7 +56562,8 @@
         "choi2026fortuity",
         "amariti2026grey",
         "deddo2026giants",
-        "klebanovstrassler2000"
+        "klebanovstrassler2000",
+        "kol2005topology"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/klebanov_witten.json",
@@ -56918,6 +56931,354 @@
           ],
           "ricci_scalar": "R = \\dfrac{2 - 2\\left(\\partial_R r\\right)^2 - 4r\\,\\partial_R^2 r - 4r\\,\\partial_R h\\,\\partial_R r - 2r^2\\,\\partial_R^2 h - 2r^2\\left(\\partial_R h\\right)^2}{r^2}",
           "kretschmann": "K = 4\\left(\\partial_R^2h + \\left(\\partial_R h\\right)^2\\right)^2 + \\dfrac{8\\left(\\partial_R h\\right)^2\\left(\\partial_R r\\right)^2}{r^2} + \\dfrac{8\\left(\\partial_R^2r\\right)^2}{r^2} + \\dfrac{4\\left(1 - \\left(\\partial_R r\\right)^2\\right)^2}{r^4}"
+        }
+      ]
+    },
+    {
+      "id": "kol_cone",
+      "name": "Kol's Double Cone",
+      "short_name": "Kol's Cone",
+      "description": "The Ricci flat cone over two spheres that Barak Kol proposed in 2002 for the point where a black string on a circle pinches off into a black hole, in its Euclidean section and in Lorentzian signature with the horizon through its tip.",
+      "tags": [
+        "vacuum",
+        "static",
+        "stationary",
+        "black string",
+        "black hole",
+        "horizon topology",
+        "topology",
+        "phase transition",
+        "Gregory-Laflamme instability",
+        "instability",
+        "critical phenomena",
+        "self-similar",
+        "Kaluza-Klein",
+        "compact dimension",
+        "higher dimensions",
+        "five-dimensional",
+        "six-dimensional",
+        "horizon",
+        "Killing horizon",
+        "curvature singularity",
+        "naked singularity",
+        "exact solution",
+        "Riemannian",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,\\ldots,+)",
+      "convention": "The distance $\\rho$ from the tip is a length, every other coordinate is a pure number, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "black_string",
+          "kind": "family",
+          "text": "The uniform string on a circle, from which the branch of lumpy strings begins. At the far end of that branch the waist of the most lumpy strings narrows to the tip of this cone [kol2003conical, kalisch2016pseudo]."
+        },
+        {
+          "id": "tangherlini",
+          "kind": "family",
+          "text": "A small black hole on a large circle is Tangherlini's near its horizon. Grown until its poles meet around the circle, it reaches the merger at this cone [kol2006caged]."
+        },
+        {
+          "id": "myers_compactified",
+          "kind": "family",
+          "text": "Another black hole localized on a circle, extremal and charged, with a round horizon. Without charge the localized holes grow until their branch meets the lumpy strings at this cone [kudoh2005connecting]."
+        },
+        {
+          "id": "klebanov_witten",
+          "kind": "family",
+          "text": "Another Ricci flat cone over a product of spheres, the conifold over $T^{1,1}$, a circle bundle over two 2-spheres. Kol modelled the merger on the conifold transition, in which one sphere or the other shrinks to a point [kol2005topology, kol2006caged]."
+        }
+      ],
+      "references": [
+        "kol2006caged",
+        "kol2005topology",
+        "kol2006choptuik",
+        "asnin2006analytic",
+        "emparan2019topology",
+        "emparan2025string",
+        "gibbons2002gravitational",
+        "dewolfe2002stability",
+        "kol2003conical",
+        "sorkin2004critical",
+        "kudoh2005connecting",
+        "headrick2010new",
+        "kalisch2016pseudo",
+        "dias2026localized",
+        "kalisch2017critical",
+        "cardona2018critical",
+        "ammon2018notes",
+        "emparan2011selfsimilar",
+        "cardona2021critical",
+        "santos2026blackened"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kol_cone.json",
+      "charts": [
+        {
+          "id": "euclidean_five",
+          "name": "Euclidean Section, Five Dimensions",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\chi",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in [0, 2\\pi)",
+            "\\rho \\in (0, \\infty)",
+            "\\chi \\in [-\\pi/2, \\pi/2]",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\rho = 0 \\;\\text{(the tip, a curvature singularity)}"
+          ],
+          "parameters": [],
+          "convention": "We use coordinates $(t, \\rho, \\chi, \\theta, \\phi)$ in $D = 5$, with $\\chi$ the latitude and the Euclidean time $t$, an angle of period $2\\pi$, the longitude on one 2-sphere, and $\\theta$ and $\\phi$ the polar angles on the other. The metric is the Euclidean section of the cone, of signature $(+,+,+,+,+)$, and solves the vacuum Einstein equations $R_{\\mu\\nu} = 0$ for $\\rho > 0$. A dot in the geodesic equations is a derivative with respect to arc length.",
+          "line_element": "ds^2 = d\\rho^2 + \\dfrac{\\rho^2}{3}\\left(d\\chi^2 + \\cos^2\\chi\\,dt^2 + d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "\\dfrac{\\rho^2\\cos^2\\chi}{3}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{\\rho^2}{3}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\rho^2}{3}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\rho^2\\sin^2\\theta}{3}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{48}{\\rho^4}"
+        },
+        {
+          "id": "euclidean_six",
+          "name": "Euclidean Section, Six Dimensions",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\chi",
+            "\\psi",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in [0, 2\\pi)",
+            "\\rho \\in (0, \\infty)",
+            "\\chi \\in [-\\pi/2, \\pi/2]",
+            "\\psi \\in [0, \\pi]",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\rho = 0 \\;\\text{(the tip, a curvature singularity)}"
+          ],
+          "parameters": [],
+          "convention": "We use coordinates $(t, \\rho, \\chi, \\psi, \\theta, \\phi)$ in $D = 6$, with $\\chi$ the latitude and the Euclidean time $t$, an angle of period $2\\pi$, the longitude on the 2-sphere, and $\\psi$, $\\theta$, and $\\phi$ the angles on the 3-sphere. The metric is the Euclidean section of the cone, of signature $(+,+,+,+,+,+)$, and solves the vacuum Einstein equations $R_{\\mu\\nu} = 0$ for $\\rho > 0$. A dot in the geodesic equations is a derivative with respect to arc length.",
+          "line_element": "ds^2 = d\\rho^2 + \\dfrac{\\rho^2}{4}\\left(d\\chi^2 + \\cos^2\\chi\\,dt^2\\right) + \\dfrac{\\rho^2}{2}\\left(d\\psi^2 + \\sin^2\\psi\\,d\\theta^2 + \\sin^2\\psi\\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "\\dfrac{\\rho^2\\cos^2\\chi}{4}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{\\rho^2}{4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{\\rho^2}{2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\rho^2\\sin^2\\psi}{2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\rho^2\\sin^2\\psi\\sin^2\\theta}{2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{72}{\\rho^4}"
+        },
+        {
+          "id": "lorentzian_five",
+          "name": "Lorentzian Section, Five Dimensions",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\chi",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in (0, \\infty)",
+            "\\chi \\in (-\\pi/2, \\pi/2)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\chi = \\pm\\pi/2 \\;\\text{(the horizon)}",
+            "\\rho = 0 \\;\\text{(the tip, where the two pieces of the horizon meet)}"
+          ],
+          "parameters": [],
+          "convention": "We use coordinates $(t, \\rho, \\chi, \\theta, \\phi)$ in $D = 5$, with $t$ the Euclidean time made real, a dimensionless time, and $\\chi$, $\\theta$, and $\\phi$ as in the Euclidean section. The metric is the Lorentzian section of the cone, of signature $(-,+,+,+,+)$, and solves the vacuum Einstein equations $R_{\\mu\\nu} = 0$ for $\\rho > 0$. The horizon is $\\chi = \\pm\\pi/2$, in two pieces on which $g_{tt}$ vanishes, and the two pieces meet at the tip $\\rho = 0$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = d\\rho^2 + \\dfrac{\\rho^2}{3}\\left(d\\chi^2 - \\cos^2\\chi\\,dt^2 + d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\rho^2\\cos^2\\chi}{3}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{\\rho^2}{3}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\rho^2}{3}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\rho^2\\sin^2\\theta}{3}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{48}{\\rho^4}"
+        },
+        {
+          "id": "lorentzian_six",
+          "name": "Lorentzian Section, Six Dimensions",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\chi",
+            "\\psi",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in (0, \\infty)",
+            "\\chi \\in (-\\pi/2, \\pi/2)",
+            "\\psi \\in [0, \\pi]",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\chi = \\pm\\pi/2 \\;\\text{(the horizon)}",
+            "\\rho = 0 \\;\\text{(the tip, where the two pieces of the horizon meet)}"
+          ],
+          "parameters": [],
+          "convention": "We use coordinates $(t, \\rho, \\chi, \\psi, \\theta, \\phi)$ in $D = 6$, with $t$ the Euclidean time made real, a dimensionless time, and $\\chi$, $\\psi$, $\\theta$, and $\\phi$ as in the Euclidean section. The metric is the Lorentzian section of the cone, of signature $(-,+,+,+,+,+)$, and solves the vacuum Einstein equations $R_{\\mu\\nu} = 0$ for $\\rho > 0$. The horizon is $\\chi = \\pm\\pi/2$, in two pieces on which $g_{tt}$ vanishes, and the two pieces meet at the tip $\\rho = 0$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = d\\rho^2 + \\dfrac{\\rho^2}{4}\\left(d\\chi^2 - \\cos^2\\chi\\,dt^2\\right) + \\dfrac{\\rho^2}{2}\\left(d\\psi^2 + \\sin^2\\psi\\,d\\theta^2 + \\sin^2\\psi\\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\rho^2\\cos^2\\chi}{4}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{\\rho^2}{4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{\\rho^2}{2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\rho^2\\sin^2\\psi}{2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\rho^2\\sin^2\\psi\\sin^2\\theta}{2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{72}{\\rho^4}"
         }
       ]
     },
@@ -69545,6 +69906,11 @@
           "id": "kaluza_klein_black_hole",
           "kind": "family",
           "text": "Charged black holes seen from four dimensions in a five dimensional vacuum geometry with a compact circle [horowitz2012]."
+        },
+        {
+          "id": "kol_cone",
+          "kind": "family",
+          "text": "The pinch where an uncharged hole on a circle, grown until its poles meet, turns into a lumpy black string, at a cone over two spheres [kol2006caged]."
         }
       ],
       "references": [
@@ -86200,6 +86566,11 @@
           "id": "stu_black_holes",
           "kind": "generalisation",
           "text": "Its hole in five dimensions with three charges and a negative cosmological constant, a black hole of gauged supergravity [behrndt1999]."
+        },
+        {
+          "id": "kol_cone",
+          "kind": "family",
+          "text": "Tangherlini's hole on a circle, grown until its poles meet around it, reaches a cone over two spheres, where it turns into a lumpy black string [kol2005topology]."
         }
       ],
       "references": [
@@ -86232,7 +86603,8 @@
         "banados1994",
         "clement2004",
         "gauntlett1999",
-        "behrndt1999"
+        "behrndt1999",
+        "kol2005topology"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/tangherlini.json",
