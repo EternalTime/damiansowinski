@@ -85,6 +85,11 @@
       "id": "self_tuning_walls",
       "kind": "family",
       "text": "Walls of zero thickness that stay flat for any tension, with a massless scalar that diverges at a naked singularity on each side. Alexandros Kehagias and Kyriakos Tamvakis made a thick wall self tuning, its width set by the vacuum energy on it and its warp factor Gremm's [kehagias2002selftuning, gremm2000thick]."
+    },
+    {
+      "id": "karch_randall",
+      "kind": "family",
+      "text": "A wall of zero thickness whose slices are anti-de Sitter space of four dimensions, with a tension below Randall and Sundrum's and a warp factor that falls, reaches a least value, and grows toward the boundary [karch2001]."
     }
   ],
   "references": [
@@ -105,7 +110,8 @@
     "tan2025double",
     "jia2026spectral",
     "emparan2001thick",
-    "kehagias2002selftuning"
+    "kehagias2002selftuning",
+    "karch2001"
   ],
   "coordinates": [
     {

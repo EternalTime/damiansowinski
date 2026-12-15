@@ -81,6 +81,11 @@
       "id": "brane_black_holes",
       "kind": "family",
       "text": "The spacetime this metric is read from, the C-metric of anti-de Sitter space cut along $x = 0$ and glued to a copy of itself, with the black hole on the wall [emparan2000branes2]."
+    },
+    {
+      "id": "karch_randall",
+      "kind": "family",
+      "text": "The wall of this kind in anti-de Sitter space of five dimensions, with three dimensions of space and no black hole, whose warp factor reaches a least value and grows toward the boundary [karch2001]."
     }
   ],
   "references": [

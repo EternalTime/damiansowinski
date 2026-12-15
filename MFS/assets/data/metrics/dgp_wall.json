@@ -73,6 +73,11 @@
       "id": "thick_walls",
       "kind": "family",
       "text": "Walls whose warp factor falls off fast enough on both sides to bind a massless graviton, with no curvature term in the action of the wall [csaki2000thick]."
+    },
+    {
+      "id": "karch_randall",
+      "kind": "family",
+      "text": "A wall in anti-de Sitter space of five dimensions with a tension below the critical one, on which a bound graviton of small mass keeps gravity four dimensional over a finite range [karch2001, kaloper2005]."
     }
   ],
   "references": [
@@ -92,7 +97,9 @@
     "dai2026desi",
     "sahni2003braneworld",
     "mishra2025desi",
-    "csaki2000thick"
+    "csaki2000thick",
+    "karch2001",
+    "kaloper2005"
   ],
   "coordinates": [
     {

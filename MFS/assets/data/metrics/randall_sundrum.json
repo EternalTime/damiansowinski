@@ -92,6 +92,11 @@
       "text": "Set the wall moving past a black hole, with matter on it and a curved space if it likes, and those who live on it see their universe expand [kraus1999, ida2000]."
     },
     {
+      "id": "karch_randall",
+      "kind": "generalisation",
+      "text": "The same wall with its tension below the critical one, which is anti-de Sitter space of four dimensions. Its warp factor falls, reaches a least value, and grows toward the boundary, and its graviton has a small mass [karch2001]."
+    },
+    {
       "id": "early_braneworlds",
       "kind": "programme",
       "text": "Earlier localization constructions include Akama's vortex, a scalar domain wall, and Visser's electric geometry [akama1983pregeometry, rubakov1983, visser1985]."
@@ -157,6 +162,7 @@
     "singh2006",
     "kraus1999",
     "ida2000",
+    "karch2001",
     "akama1983pregeometry",
     "visser1985",
     "dewolfe2000",

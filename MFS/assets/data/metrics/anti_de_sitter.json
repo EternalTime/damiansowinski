@@ -89,6 +89,11 @@
       "text": "Two pieces of anti-de Sitter space of five dimensions joined mirror to mirror along a flat wall, which keeps gravity four dimensional beside a fifth dimension of infinite size [randall1999b]."
     },
     {
+      "id": "karch_randall",
+      "kind": "composite",
+      "text": "Two pieces of anti-de Sitter space of five dimensions, each the mirror image of the other, joined along a wall that is anti-de Sitter space of four, which keeps half of the boundary on each side and gives the graviton a small mass [karch2001]."
+    },
+    {
       "id": "coleman_de_luccia",
       "kind": "composite",
       "text": "A bubble of anti-de Sitter space growing in a vacuum of higher energy. Seen from inside it is an open universe that falls back on itself after a time $\\pi L/c$ [coleman1980]."
@@ -310,6 +315,7 @@
     "aminneborg1996",
     "mann1997",
     "randall1999b",
+    "karch2001",
     "coleman1980",
     "siklos1985",
     "podolsky1998",

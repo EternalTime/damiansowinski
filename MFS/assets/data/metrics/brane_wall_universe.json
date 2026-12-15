@@ -40,6 +40,11 @@
       "text": "Randall and Sundrum's wall at rest: no black hole, $\\mu = 0$, a flat space on the wall, $k = 0$, and no matter beside the tension, so that $a$ is a constant [kraus1999]."
     },
     {
+      "id": "karch_randall",
+      "kind": "special_case",
+      "text": "Kraus's wall with no black hole, $\\mu = 0$, a space of negative curvature, $k = -1$, no matter, and a tension below the critical one, whose scale factor then follows the open slicing of anti-de Sitter space of four dimensions [karch2020mismatched]."
+    },
+    {
       "id": "frw",
       "kind": "family",
       "text": "The universe on the wall: the metric it carries is Friedmann's, $-c^2d\\tau^2 + a^2d\\Sigma_k^2$, with a Friedmann equation that gains a term in $\\rho^2$ and one in $\\mu/a^4$ [kraus1999, binetruy2000brane]."
@@ -108,6 +113,7 @@
     "binetruy2000nonconventional",
     "mukohyama2000",
     "shiromizu2000",
+    "karch2020mismatched",
     "visser1989nuclphysb",
     "singh2006",
     "chamblin2001",

@@ -100,6 +100,11 @@
       "id": "thick_walls",
       "kind": "family",
       "text": "Smooth walls of scalar field one dimension up. Their limit of zero thickness is Randall and Sundrum's wall [dewolfe2000]."
+    },
+    {
+      "id": "karch_randall",
+      "kind": "family",
+      "text": "A wall one dimension up whose tension is below the critical one, so that it is anti-de Sitter space of four dimensions inside anti-de Sitter space of five [karch2001]."
     }
   ],
   "references": [
@@ -116,7 +121,8 @@
     "anber2008",
     "emparan2009plasma",
     "hennigar2026solitons",
-    "dewolfe2000"
+    "dewolfe2000",
+    "karch2001"
   ],
   "coordinates": [
     {

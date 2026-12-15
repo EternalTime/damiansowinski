@@ -72,6 +72,11 @@
       "id": "self_tuning_walls",
       "kind": "family",
       "text": "A flat wall with a free massless scalar beside it, whose fifth dimension ends at a naked singularity on each side. Steven S. Gubser allowed a curvature singularity only when it is the limit of regular black holes at finite temperature, and these walls fail that test, since a horizon forces a free scalar to be constant [gubser2000]."
+    },
+    {
+      "id": "karch_randall",
+      "kind": "family",
+      "text": "A wall of zero thickness whose tension is below the critical one, itself anti-de Sitter space of four dimensions, whose dual is a conformal field theory on half of the boundary [karch2001]."
     }
   ],
   "references": [
@@ -93,7 +98,8 @@
     "deddo2024",
     "lukas1999universe",
     "kumar2016probing",
-    "klebanovstrassler2000"
+    "klebanovstrassler2000",
+    "karch2001"
   ],
   "coordinates": [
     {

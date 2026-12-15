@@ -69,6 +69,11 @@
       "id": "linear_dilaton",
       "kind": "family",
       "text": "A dilaton that grows along a flat direction, the vacuum of string theory with a cosmological constant at tree level. Kachru, Schulz, and Silverstein noted that a wall might have such a profile along it, and with it a geometry that is not Poincaré invariant [kachru2000selftuning]."
+    },
+    {
+      "id": "karch_randall",
+      "kind": "family",
+      "text": "A wall with no scalar in the bulk, which at a tension below the critical one is anti-de Sitter space of four dimensions [karch2001]."
     }
   ],
   "references": [
@@ -90,7 +95,8 @@
     "cline2002nogo",
     "binetruy2002avoidance",
     "lacombe2022selftuning",
-    "seitz2022"
+    "seitz2022",
+    "karch2001"
   ],
   "coordinates": [
     {
