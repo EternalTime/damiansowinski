@@ -82,6 +82,11 @@
       "id": "hawking_turok_instanton",
       "kind": "family",
       "text": "The no-boundary proposal applied to a deformed 4-sphere cut through its poles, which continues to an infinite open universe [hawking1998open]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "family",
+      "text": "Bubbles of nothing. Tetsuya Shiromizu, Shinya Tomizawa, Yuki Uchida, and Shinji Mukohyama obtained an inflationary universe created from nothing whose space ends on a closed 2-brane, like the surface of the Kaluza-Klein bubble of nothing [shiromizu2005bubble]."
     }
   ],
   "references": [
@@ -98,7 +103,8 @@
     "bousso1996",
     "laflamme1987",
     "weinberg2007hm",
-    "hawking1998open"
+    "hawking1998open",
+    "shiromizu2005bubble"
   ],
   "coordinates": [
     {

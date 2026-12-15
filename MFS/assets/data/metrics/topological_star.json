@@ -80,6 +80,11 @@
       "id": "ads_soliton",
       "kind": "family",
       "text": "The same exchange of time and a circle done in anti-de Sitter space, where it needs no flux: the planar black hole's horizon becomes a tip where the circle closes [horowitz1998]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "family",
+      "text": "Bubbles of nothing that expand, made from black holes by continuing their time and an angle. With no magnetic flux the topological star is a static bubble of nothing, which is unstable [bah2021]."
     }
   ],
   "references": [

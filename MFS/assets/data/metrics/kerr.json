@@ -291,6 +291,11 @@
       "id": "rotating_neutron_star_exterior",
       "kind": "generalisation",
       "text": "A spinning star with a magnetic dipole and a free mass quadrupole moment, which has Kerr's metric among its members [manko2000neutron]. Below the extreme spin that member needs an imaginary value of the quadrupole parameter [pappas2013allpurpose]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "dual",
+      "text": "With its time, its polar angle, and its rotation parameter continued, its horizon becomes a bubble of nothing, smooth only when a step around its circle is joined to a turn about the axis [aharony2002bubbles]."
     }
   ],
   "references": [
@@ -376,7 +381,8 @@
     "reuter2011",
     "schutzhold2002",
     "manko2000neutron",
-    "pappas2013allpurpose"
+    "pappas2013allpurpose",
+    "aharony2002bubbles"
   ],
   "coordinates": [
     {

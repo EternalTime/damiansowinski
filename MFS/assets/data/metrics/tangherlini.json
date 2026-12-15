@@ -115,6 +115,11 @@
       "id": "generalized_weyl",
       "kind": "family",
       "text": "In five dimensions this hole is a generalised Weyl solution, one finite rod for time between two half lines for the angles, and in six or more it has too few commuting Killing vectors to be one [emparan2002weyl]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "dual",
+      "text": "With its time continued to a circle and an angle of its 3-sphere to a time, its horizon becomes Edward Witten's bubble of nothing, the expanding end of space through which the vacuum of Kaluza and Klein's theory can decay [dowker1995]."
     }
   ],
   "references": [
@@ -149,7 +154,8 @@
     "gauntlett1999",
     "behrndt1999",
     "kol2005topology",
-    "emparan2002weyl"
+    "emparan2002weyl",
+    "dowker1995"
   ],
   "coordinates": [
     {

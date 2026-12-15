@@ -282,6 +282,11 @@
       "id": "fuzzball",
       "kind": "family",
       "text": "Anti-de Sitter space of three dimensions times a 3-sphere is the core of the circular geometry of D1 and D5 branes at its largest spin [maldacena2002]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "family",
+      "text": "The bubble of anti-de Sitter space, an expanding bubble of nothing that is locally anti-de Sitter space far from its wall, with a boundary that is de Sitter space of three dimensions times a circle [balasubramanian2002nothing]."
     }
   ],
   "references": [
@@ -362,7 +367,8 @@
     "pretorius2000",
     "garfinkle2001",
     "gremm2000thick",
-    "maldacena2002"
+    "maldacena2002",
+    "balasubramanian2002nothing"
   ],
   "coordinates": [
     {

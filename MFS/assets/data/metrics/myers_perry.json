@@ -92,6 +92,11 @@
       "id": "generalized_weyl",
       "kind": "family",
       "text": "Troels Harmark wrote this hole with rods: a finite rod for its horizon, in the direction that contains its two angular velocities, between two half lines for its two angles [harmark2004]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "dual",
+      "text": "With the time, the rotation parameter, and an angle of the black hole of five dimensions with one rotation continued, its horizon becomes Edward Witten's bubble of nothing deformed by the rotation [dowker1995]."
     }
   ],
   "references": [

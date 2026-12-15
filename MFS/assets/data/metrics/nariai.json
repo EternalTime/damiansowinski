@@ -87,6 +87,11 @@
       "id": "cahen_wallach",
       "kind": "family",
       "text": "The Lorentzian symmetric spaces that do not split into a product. This one is a product of two symmetric pieces, de Sitter space of two dimensions and a sphere [figueroa2003maximally]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "family",
+      "text": "Expanding bubbles of nothing. Marco Astorino, Roberto Emparan, and Adriano Viganò regard Nariai's solution as containing an expanding circular bubble of nothing [astorino2022bubbles]."
     }
   ],
   "references": [
@@ -110,7 +115,8 @@
     "ruban1969",
     "krasinski2001ruban",
     "freund1980",
-    "figueroa2003maximally"
+    "figueroa2003maximally",
+    "astorino2022bubbles"
   ],
   "coordinates": [
     {

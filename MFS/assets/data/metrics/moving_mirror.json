@@ -45,6 +45,11 @@
       "id": "witten_black_hole",
       "kind": "family",
       "text": "The other solvable model of Hawking's radiation in two dimensions, a black hole that forms from a pulse of matter and radiates at a temperature that is the same for every mass [callan1992]. The mirror of Carlitz and Willey radiates at one temperature at every time [carlitz1987, good2016]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "family",
+      "text": "The Kerr bubble of nothing, whose Bogoliubov coefficients have the same form as those of a mirror moving with constant proper acceleration [aharony2002bubbles]."
     }
   ],
   "references": [
@@ -62,7 +67,8 @@
     "hawking1976",
     "wilson2011",
     "chen2017",
-    "callan1992"
+    "callan1992",
+    "aharony2002bubbles"
   ],
   "coordinates": [
     {

@@ -71,6 +71,11 @@
       "id": "klebanov_strassler",
       "kind": "family",
       "text": "A throat of ten dimensions that ends smoothly, with no horizon, where a 2-sphere shrinks to a point. The gauge theory dual to it confines [klebanovstrassler2000]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "family",
+      "text": "Bubbles of nothing made by the same exchange of a time with a circle, applied to the spherical black hole of anti-de Sitter space with an angle continued as well, so that the bubble expands [birmingham2002bubbles, balasubramanian2002nothing]."
     }
   ],
   "references": [
@@ -97,7 +102,9 @@
     "bannister1987",
     "sarioglu2009comment",
     "bonnor2008second",
-    "klebanovstrassler2000"
+    "klebanovstrassler2000",
+    "birmingham2002bubbles",
+    "balasubramanian2002nothing"
   ],
   "coordinates": [
     {

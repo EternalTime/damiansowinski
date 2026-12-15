@@ -166,6 +166,11 @@
       "id": "fuzzball",
       "kind": "family",
       "text": "Near the curve of a fuzzball the circle of the D1 and D5 branes shrinks as this monopole's circle does at its core, and the geometry is smooth there [lunin2002smooth]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "family",
+      "text": "Bubbles of nothing. Reduced along a circle that also turns about the axis, the bubble of the Kerr instanton of five dimensions is a monopole and an antimonopole accelerating apart [dowker1995]."
     }
   ],
   "references": [

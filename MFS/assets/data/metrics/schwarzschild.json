@@ -599,6 +599,11 @@
       "id": "generalized_weyl",
       "kind": "family",
       "text": "Its time and its angle around an axis are two potentials of thin rods in flat space, and with a flat time added its Euclidean section is a static Kaluza-Klein bubble [emparan2002weyl]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "dual",
+      "text": "With its time continued to a circle and its polar angle to a time, its horizon becomes a bubble of nothing expanding through flat spacetime of three dimensions times a circle [aharony2002bubbles]."
     }
   ],
   "references": [
@@ -758,7 +763,8 @@
     "schutzhold2002",
     "nucamendi2001alternative",
     "alvi2000",
-    "emparan2002weyl"
+    "emparan2002weyl",
+    "aharony2002bubbles"
   ],
   "coordinates": [
     {

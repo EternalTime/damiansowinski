@@ -133,6 +133,11 @@
       "id": "ads_big_crunch",
       "kind": "family",
       "text": "A collapse in anti-de Sitter space with no horizon around it. Its singularity reaches the boundary at the global time $\\pi L/2c$ [hertog2004crunch]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "dual",
+      "text": "With its time continued to a circle and an angle to a time, its horizon becomes a bubble whose wall sweeps out de Sitter space. The small and the large black hole at one temperature become two bubbles for one length of the circle [balasubramanian2002nothing, birmingham2002bubbles]."
     }
   ],
   "references": [
@@ -175,7 +180,9 @@
     "cai2002constant",
     "behrndt1999",
     "emparan2000branes2",
-    "hertog2004crunch"
+    "hertog2004crunch",
+    "balasubramanian2002nothing",
+    "birmingham2002bubbles"
   ],
   "coordinates": [
     {

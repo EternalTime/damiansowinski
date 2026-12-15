@@ -107,6 +107,11 @@
       "id": "generalized_weyl",
       "kind": "limit_source",
       "text": "The black hole of five dimensions in the throat of a static Kaluza-Klein bubble becomes this string wrapped on the circle in the limit where its horizon \"swallows the throat of the bubble\" [emparan2002weyl]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "dual",
+      "text": "With its time and its circle exchanged, the black string becomes a static bubble of nothing, which Kaluza-Klein space at a finite temperature can nucleate [brown2014hot]."
     }
   ],
   "references": [
@@ -142,7 +147,8 @@
     "emparan2000branes2",
     "kol2005topology",
     "kol2003conical",
-    "emparan2002weyl"
+    "emparan2002weyl",
+    "brown2014hot"
   ],
   "coordinates": [
     {

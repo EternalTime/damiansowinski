@@ -229,6 +229,11 @@
       "id": "rg_improved_black_hole",
       "kind": "limit_source",
       "text": "Schwarzschild's hole with a running Newton's constant, whose core is de Sitter's. As $m \\to \\infty$ the whole metric becomes de Sitter's static one [bonanno2000]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "composite",
+      "text": "Bubbles of nothing, whose walls sweep out de Sitter space of three dimensions as they expand [aharony2002bubbles]."
     }
   ],
   "references": [
@@ -289,7 +294,8 @@
     "deffayet2001cosmology",
     "deffayet2002accelerated",
     "kamenshchik2001alternative",
-    "bonanno2000"
+    "bonanno2000",
+    "aharony2002bubbles"
   ],
   "coordinates": [
     {

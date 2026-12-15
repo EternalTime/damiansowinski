@@ -66,6 +66,11 @@
       "id": "brout_englert_gunzig",
       "kind": "generalisation",
       "text": "Milne's universe with matter created inside it. A constant density of created particles turns its linear expansion into the hyperbolic sine of de Sitter space [gott1983]."
+    },
+    {
+      "id": "black_hole_bubbles",
+      "kind": "family",
+      "text": "The Kerr bubble of nothing, around which space expands in proportion to proper time at late times, as Milne's universe does [aharony2002bubbles]."
     }
   ],
   "references": [
@@ -99,7 +104,8 @@
     "ellis1974",
     "bah2021",
     "devega1994linear",
-    "gott1983"
+    "gott1983",
+    "aharony2002bubbles"
   ],
   "coordinates": [
     {
