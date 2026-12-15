@@ -62,6 +62,11 @@
       "id": "kaluza_klein_black_hole",
       "kind": "family",
       "text": "Charged black holes seen from four dimensions in a five dimensional vacuum geometry with a compact circle [horowitz2012]."
+    },
+    {
+      "id": "kol_cone",
+      "kind": "family",
+      "text": "The pinch where an uncharged hole on a circle, grown until its poles meet, turns into a lumpy black string, at a cone over two spheres [kol2006caged]."
     }
   ],
   "references": [

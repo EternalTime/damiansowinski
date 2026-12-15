@@ -97,6 +97,11 @@
       "id": "brane_black_holes",
       "kind": "family",
       "text": "Black strings stretched between two walls in anti-de Sitter space of four dimensions, which at large masses have more entropy than black holes localized on one wall [emparan2000branes2]."
+    },
+    {
+      "id": "kol_cone",
+      "kind": "family",
+      "text": "Barak Kol's cone over two spheres, the geometry at the waist of the most lumpy strings, where the horizon pinches and the string turns into a black hole on its circle [kol2005topology, kol2003conical]."
     }
   ],
   "references": [
@@ -129,7 +134,9 @@
     "horowitzmaeda2002",
     "myers1987compact",
     "horne1992black",
-    "emparan2000branes2"
+    "emparan2000branes2",
+    "kol2005topology",
+    "kol2003conical"
   ],
   "coordinates": [
     {

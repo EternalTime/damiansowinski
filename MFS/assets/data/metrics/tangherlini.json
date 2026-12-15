@@ -105,6 +105,11 @@
       "id": "stu_black_holes",
       "kind": "generalisation",
       "text": "Its hole in five dimensions with three charges and a negative cosmological constant, a black hole of gauged supergravity [behrndt1999]."
+    },
+    {
+      "id": "kol_cone",
+      "kind": "family",
+      "text": "Tangherlini's hole on a circle, grown until its poles meet around it, reaches a cone over two spheres, where it turns into a lumpy black string [kol2005topology]."
     }
   ],
   "references": [
@@ -137,7 +142,8 @@
     "banados1994",
     "clement2004",
     "gauntlett1999",
-    "behrndt1999"
+    "behrndt1999",
+    "kol2005topology"
   ],
   "coordinates": [
     {
