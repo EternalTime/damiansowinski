@@ -1495,6 +1495,18 @@ Vacuum spacetimes of $D$ dimensions with $D - 2$ commuting Killing vectors ortho
 - chart Ring Coordinates, a Hole in the Throat: coordinates $(t, x, y, \phi, \psi)$, $$ds^2 = -\dfrac{1 - \mu x}{1 - \mu y}c^2dt^2 + \dfrac{1 - y}{A^2\left(x - y\right)^3}\left(\dfrac{\left(1 - y\right)\left(1 - \mu y\right)}{1 - x^2}dx^2 + \dfrac{1 - \mu x}{-1 - y}dy^2\right) + \dfrac{2\left(1 - \mu\right)\left(1 - x\right)\left(1 - \mu y\right)}{A^2\left(1 - y\right)\left(1 - \mu x\right)}d\phi^2 + \dfrac{2\left(1 + x\right)\left(1 - y\right)^2\left(-1 - y\right)\left(1 - \mu x\right)\left(1 - \mu y\right)}{\left(1 + \mu\right)A^2\left(x - y\right)^4}d\psi^2$$
 - chart Ring Coordinates, a String Loop, Six Dimensions: coordinates $(t, x, y, \chi, \psi, \phi)$, $$ds^2 = -\dfrac{1 - \mu x}{1 - \mu y}c^2dt^2 + \dfrac{1}{A^2\left(x - y\right)^2}\left(\dfrac{\left(1 - y\right)\left(1 - \mu y\right)}{1 - x^2}dx^2 + \dfrac{1 - \mu x}{-1 - y}dy^2\right) + \dfrac{2\left(1 - \mu\right)\left(1 - x\right)\left(1 - \mu y\right)}{A^2\left(1 - y\right)\left(1 - \mu x\right)}d\chi^2 + \dfrac{2\left(y^2 - 1\right)\left(1 - \mu x\right)}{A^2\left(x - y\right)^2}d\psi^2 + \dfrac{2\left(1 + x\right)\left(1 - y\right)\left(1 - \mu y\right)}{A^2\left(x - y\right)^2}d\phi^2$$
 
+### Generalized Schwarzschild-Tangherlini Black Holes
+
+Static vacuum black holes of six or more dimensions whose horizon is an Einstein space other than the round sphere, such as a product of two spheres, whose charged form Gary Gibbons and David Wiltshire wrote in 1987. Gibbons and Sean A. Hartnoll showed in 2002 that such a hole is unstable when the Lichnerowicz operator of its horizon has an eigenvalue below a critical value, as it has for every product of spheres below eleven dimensions.
+
+- id: `einstein_base_black_holes`
+- tags: vacuum, static, stationary, black hole, horizon, event horizon, coordinate singularity, curvature singularity, horizon topology, instability, black hole uniqueness, black hole entropy, higher dimensions, six-dimensional, seven-dimensional, exact solution, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,\ldots,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/einstein_base_black_holes.json
+- chart Two 2-Spheres, Six Dimensions: coordinates $(t, r, \theta, \phi, \alpha, \beta)$, $$ds^2 = -\left(1 - \dfrac{r_h^3}{r^3}\right)c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{r_h^3}{r^3}} + \dfrac{r^2}{3}\left(d\theta^2 + \sin^2\theta\,d\phi^2 + d\alpha^2 + \sin^2\alpha\,d\beta^2\right)$$
+- chart 3-Sphere and 2-Sphere, Seven Dimensions: coordinates $(t, r, \chi, \theta, \phi, \alpha, \beta)$, $$ds^2 = -\left(1 - \dfrac{r_h^4}{r^4}\right)c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{r_h^4}{r^4}} + \dfrac{r^2}{2}\left(d\chi^2 + \sin^2\chi\,d\theta^2 + \sin^2\chi\sin^2\theta\,d\phi^2\right) + \dfrac{r^2}{4}\left(d\alpha^2 + \sin^2\alpha\,d\beta^2\right)$$
+- chart $T^{1,1}$, Seven Dimensions: coordinates $(t, r, \theta, \phi, \alpha, \beta, \psi)$, $$ds^2 = -\left(1 - \dfrac{r_h^4}{r^4}\right)c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{r_h^4}{r^4}} + r^2\left(\dfrac{1}{6}\left(d\theta^2 + \sin^2\theta\,d\phi^2 + d\alpha^2 + \sin^2\alpha\,d\beta^2\right) + \dfrac{1}{9}\left(d\psi - \cos\theta\,d\phi - \cos\alpha\,d\beta\right)^2\right)$$
+
 ### Davis-Ray Ghost Neutrinos
 
 A current of neutrinos along one axis of Abraham Taub's static plane symmetric vacuum, which Talmadge M. Davis and John R. Ray found in 1974. The neutrinos carry no energy or momentum, so the geometry around them is that of empty space, with a timelike singularity on one side.

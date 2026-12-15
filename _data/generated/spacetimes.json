@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 303,
+  "count": 304,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -14027,6 +14027,11 @@
           "id": "dimensionally_continued",
           "kind": "family",
           "text": "Black holes of Lovelock's theory with every coefficient tied to one length. In five dimensions that theory is this one with a negative cosmological constant tuned to the Gauss-Bonnet coupling, where the two roots of the field equations share one anti-de Sitter vacuum [nozawa2006, aviles2026]."
+        },
+        {
+          "id": "einstein_base_black_holes",
+          "kind": "family",
+          "text": "Black holes of Einstein's theory whose horizon is any Einstein space of four or more dimensions. Gustavo Dotti and Reinaldo J. Gleiser found in 2005 that the Gauss-Bonnet term allows such a horizon only under a condition on its Weyl tensor [dotti2005obstructions]."
         }
       ],
       "references": [
@@ -14054,7 +14059,8 @@
         "wiltshire1988",
         "bueno2025regular",
         "nozawa2006",
-        "aviles2026"
+        "aviles2026",
+        "dotti2005obstructions"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/boulware_deser.json",
@@ -17878,6 +17884,11 @@
           "id": "spacelike_branes",
           "kind": "family",
           "text": "The S0-brane without charge, a brane that exists for one moment of time, which is the interior of Schwarzschild's black hole continued in its polar angle alone, with the sign of its metric changed [burgess2002cosmological]."
+        },
+        {
+          "id": "einstein_base_black_holes",
+          "kind": "dual",
+          "text": "Its sphere replaced by an Einstein space that continues to a Lorentzian metric, the bubble of a black hole whose horizon is that space [gibbons2002gravitational]."
         }
       ],
       "references": [
@@ -17900,7 +17911,8 @@
         "ookouchi2025singular",
         "astorino2026kerr",
         "gautam2026semilinear",
-        "burgess2002cosmological"
+        "burgess2002cosmological",
+        "gibbons2002gravitational"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/black_hole_bubbles.json",
@@ -35858,6 +35870,11 @@
           "id": "kowalski_glikman",
           "kind": "limit",
           "text": "The Penrose limit along a light ray with motion on the 7-sphere. Its two transverse frequencies are inversely proportional to the curvature radii of the two factors [blau2002penrose]."
+        },
+        {
+          "id": "einstein_base_black_holes",
+          "kind": "family",
+          "text": "Black holes whose horizon is an Einstein space. Gary Gibbons, Sean A. Hartnoll, and Christopher Pope showed in 2003 that they are stable under the same bound on the Lichnerowicz operator of that space as anti-de Sitter space times it [gibbons2003bohm]."
         }
       ],
       "references": [
@@ -35880,7 +35897,8 @@
         "randall1999b",
         "nariai1950",
         "lin2004",
-        "blau2002penrose"
+        "blau2002penrose",
+        "gibbons2003bohm"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/freund_rubin.json",
@@ -39040,6 +39058,383 @@
           ],
           "ricci_scalar": "R = 0",
           "kretschmann": "K = \\dfrac{A^4\\left(y - x\\right)^4\\left(9\\mu^6\\,x^4\\,y^4 - 6\\mu^6\\,x^3\\,y^4 - 30\\mu^5\\,x^3\\,y^4 + 3\\mu^6\\,x^2\\,y^4 + 8\\mu^5\\,x^2\\,y^4 + 43\\mu^4\\,x^2\\,y^4 + 10\\mu^6\\,x\\,y^4 - 16\\mu^5\\,x\\,y^4 - 8\\mu^4\\,x\\,y^4 - 22\\mu^3\\,x\\,y^4 + 9\\mu^6\\,y^4 - 10\\mu^5\\,y^4 - 5\\mu^4\\,y^4 + 6\\mu^3\\,y^4 + 9\\mu^2\\,y^4 - 18\\mu^6\\,x^4\\,y^3 - 18\\mu^5\\,x^4\\,y^3 + 14\\mu^6\\,x^3\\,y^3 + 76\\mu^5\\,x^3\\,y^3 + 54\\mu^4\\,x^3\\,y^3 + 28\\mu^6\\,x^2\\,y^3 - 98\\mu^5\\,x^2\\,y^3 - 92\\mu^4\\,x^2\\,y^3 - 54\\mu^3\\,x^2\\,y^3 - 6\\mu^6\\,x\\,y^3 - 68\\mu^5\\,x\\,y^3 + 178\\mu^4\\,x\\,y^3 + 40\\mu^3\\,x\\,y^3 - 18\\mu^6\\,y^3 - 12\\mu^5\\,y^3 + 76\\mu^4\\,y^3 - 58\\mu^3\\,y^3 - 24\\mu^2\\,y^3 + 9\\mu^6\\,x^4\\,y^2 + 36\\mu^5\\,x^4\\,y^2 + 9\\mu^4\\,x^4\\,y^2 - 14\\mu^6\\,x^3\\,y^2 - 56\\mu^5\\,x^3\\,y^2 - 122\\mu^4\\,x^3\\,y^2 - 24\\mu^3\\,x^3\\,y^2 + 20\\mu^6\\,x^2\\,y^2 - 18\\mu^5\\,x^2\\,y^2 + 200\\mu^4\\,x^2\\,y^2 + 102\\mu^3\\,x^2\\,y^2 + 20\\mu^2\\,x^2\\,y^2 - 6\\mu^6\\,x\\,y^2 - 24\\mu^5\\,x\\,y^2 + 82\\mu^4\\,x\\,y^2 - 292\\mu^3\\,x\\,y^2 + 20\\mu^2\\,x\\,y^2 + 4\\mu\\,x\\,y^2 + 9\\mu^6\\,y^2 + 42\\mu^5\\,y^2 - 5\\mu^4\\,y^2 - 122\\mu^3\\,y^2 + 130\\mu^2\\,y^2 - 18\\mu^5\\,x^4\\,y - 18\\mu^4\\,x^4\\,y + 6\\mu^6\\,x^3\\,y + 16\\mu^5\\,x^3\\,y + 70\\mu^4\\,x^3\\,y + 52\\mu^3\\,x^3\\,y - 24\\mu^6\\,x^2\\,y - 42\\mu^5\\,x^2\\,y + 52\\mu^4\\,x^2\\,y - 166\\mu^3\\,x^2\\,y - 36\\mu^2\\,x^2\\,y + 2\\mu^6\\,x\\,y + 56\\mu^5\\,x\\,y + 50\\mu^4\\,x\\,y - 156\\mu^3\\,x\\,y + 208\\mu^2\\,x\\,y - 16\\mu\\,x\\,y - 20\\mu^5\\,y - 50\\mu^4\\,y + 22\\mu^3\\,y + 124\\mu^2\\,y - 112\\mu\\,y + 9\\mu^4\\,x^4 - 6\\mu^5\\,x^3 - 2\\mu^4\\,x^3 - 28\\mu^3\\,x^3 + 9\\mu^6\\,x^2 + 6\\mu^5\\,x^2 + 13\\mu^4\\,x^2 - 26\\mu^3\\,x^2 + 52\\mu^2\\,x^2 - 20\\mu^5\\,x - 14\\mu^4\\,x - 2\\mu^3\\,x + 60\\mu^2\\,x - 60\\mu\\,x + 20\\mu^4 + 8\\mu^3 - 23\\mu^2 - 32\\mu + 36\\right)}{2\\left(y - 1\\right)^4\\left(\\mu\\,x - 1\\right)^4\\left(\\mu\\,y - 1\\right)^4}"
+        }
+      ]
+    },
+    {
+      "id": "einstein_base_black_holes",
+      "name": "Generalized Schwarzschild-Tangherlini Black Holes",
+      "short_name": "Generalized Tangherlini",
+      "description": "Static vacuum black holes of six or more dimensions whose horizon is an Einstein space other than the round sphere, such as a product of two spheres, whose charged form Gary Gibbons and David Wiltshire wrote in 1987. Gibbons and Sean A. Hartnoll showed in 2002 that such a hole is unstable when the Lichnerowicz operator of its horizon has an eigenvalue below a critical value, as it has for every product of spheres below eleven dimensions.",
+      "tags": [
+        "vacuum",
+        "static",
+        "stationary",
+        "black hole",
+        "horizon",
+        "event horizon",
+        "coordinate singularity",
+        "curvature singularity",
+        "horizon topology",
+        "instability",
+        "black hole uniqueness",
+        "black hole entropy",
+        "higher dimensions",
+        "six-dimensional",
+        "seven-dimensional",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,\\ldots,+)",
+      "convention": "Each member solves the vacuum Einstein equations, $R_{\\mu\\nu} = 0$, with the Ricci tensor the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. We keep factors of $c$ explicit.",
+      "related": [
+        {
+          "id": "tangherlini",
+          "kind": "special_case",
+          "text": "The member whose base is the round sphere, the only one that is asymptotically flat [gibbons2002]. Its hole is stable against the perturbations of the base that make a product of spheres unstable [gibbons2002gravitational]."
+        },
+        {
+          "id": "kol_cone",
+          "kind": "family",
+          "text": "The cone over two spheres, which Barak Kol proposed in a preprint of 2002 as the geometry where a black hole and a black string merge [kol2005topology]. The cone and these holes share the mode that swells one sphere and shrinks the other, unstable on the cone below ten dimensions and on a hole whose base is a product of spheres below eleven [kol2005topology, gibbons2002gravitational]."
+        },
+        {
+          "id": "topological_black_hole",
+          "kind": "family",
+          "text": "The horizon replaced in four dimensions with a negative cosmological constant, where it is a surface of constant curvature, flat or hyperbolic as well as round [gibbons2002gravitational]."
+        },
+        {
+          "id": "schwarzschild_ads",
+          "kind": "family",
+          "text": "The round hole with a negative cosmological constant. With an Einstein base in place of its sphere, a small hole has the same instability bound as in flat space, and a large one is unstable only for a very negative eigenvalue [hartnoll2003instability]."
+        },
+        {
+          "id": "klebanov_witten",
+          "kind": "family",
+          "text": "Anti-de Sitter space of five dimensions times $T^{1,1}$. As a horizon, $T^{1,1}$ is the only space $T^{pq}$ whose hole is stable, the same one that is stable in the throat [gibbons2002gravitational, gubser2002interesting]."
+        },
+        {
+          "id": "freund_rubin",
+          "kind": "family",
+          "text": "Anti-de Sitter space times a 7-sphere. With any Einstein space in place of the sphere, its stability bound on the Lichnerowicz operator is the bound for these holes [gibbons2003bohm]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "dual",
+          "text": "With its time made a circle and the base continued to a Lorentzian metric, the hole becomes a bubble of nothing whose wall is that Lorentzian base [gibbons2002gravitational]."
+        },
+        {
+          "id": "boulware_deser",
+          "kind": "family",
+          "text": "The round hole of Einstein-Gauss-Bonnet gravity in five dimensions. In that theory an Einstein horizon needs a constant contraction of the square of its Weyl tensor, which no Böhm metric of odd dimension has [dotti2005obstructions]."
+        }
+      ],
+      "references": [
+        "gibbons2002gravitational",
+        "kodama2004master",
+        "gibbonswiltshire1987",
+        "bohm1998inhomogeneous",
+        "gibbons2003bohm",
+        "birmingham1999",
+        "gibbons2002",
+        "dewolfe2002stability",
+        "kol2005topology",
+        "gubser2002interesting",
+        "hartnoll2003instability",
+        "gibbons2004properties",
+        "dotti2005obstructions",
+        "ray2015birkhoff",
+        "ohashi2015lovelock",
+        "horowitz2022infinity",
+        "verger2026instability",
+        "nifa2026negative"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/einstein_base_black_holes.json",
+      "charts": [
+        {
+          "id": "six",
+          "name": "Two 2-Spheres, Six Dimensions",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\alpha",
+            "\\beta"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (r_h, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\alpha \\in [0, \\pi]",
+            "\\beta \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_h",
+              "description": "Horizon radius, a positive length"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi, \\alpha, \\beta)$ in $D = 6$, with $t$ having dimensions of time and $(\\theta, \\phi)$ and $(\\alpha, \\beta)$ the angles of the two 2-spheres. The base, the product of two 2-spheres of radius $1/\\sqrt{3}$, has Ricci tensor $3$ times its metric. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{r_h^3}{r^3}\\right)c^2dt^2 + \\dfrac{dr^2}{1 - \\dfrac{r_h^3}{r^3}} + \\dfrac{r^2}{3}\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2 + d\\alpha^2 + \\sin^2\\alpha\\,d\\beta^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(1 - \\dfrac{r_h^3}{r^3}\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\left(1 - \\dfrac{r_h^3}{r^3}\\right)^{-1}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r^2}{3}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{r^2}{3}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{r^2\\sin^2\\theta}{3}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\beta"
+              ],
+              "value": "\\dfrac{r^2\\sin^2\\alpha}{3}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{240r_h^6}{r^{10}} + \\dfrac{48}{r^4}"
+        },
+        {
+          "id": "seven_product",
+          "name": "3-Sphere and 2-Sphere, Seven Dimensions",
+          "coordinates": [
+            "t",
+            "r",
+            "\\chi",
+            "\\theta",
+            "\\phi",
+            "\\alpha",
+            "\\beta"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (r_h, \\infty)",
+            "\\chi \\in [0, \\pi]",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\alpha \\in [0, \\pi]",
+            "\\beta \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_h",
+              "description": "Horizon radius, a positive length"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\chi, \\theta, \\phi, \\alpha, \\beta)$ in $D = 7$, with $t$ having dimensions of time, $(\\chi, \\theta, \\phi)$ the angles of the 3-sphere, and $(\\alpha, \\beta)$ those of the 2-sphere. The base, the product of a 3-sphere of radius $1/\\sqrt{2}$ and a 2-sphere of radius $1/2$, has Ricci tensor $4$ times its metric. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{r_h^4}{r^4}\\right)c^2dt^2 + \\dfrac{dr^2}{1 - \\dfrac{r_h^4}{r^4}} + \\dfrac{r^2}{2}\\left(d\\chi^2 + \\sin^2\\chi\\,d\\theta^2 + \\sin^2\\chi\\sin^2\\theta\\,d\\phi^2\\right) + \\dfrac{r^2}{4}\\left(d\\alpha^2 + \\sin^2\\alpha\\,d\\beta^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(1 - \\dfrac{r_h^4}{r^4}\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\left(1 - \\dfrac{r_h^4}{r^4}\\right)^{-1}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{r^2}{2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r^2\\sin^2\\chi}{2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{r^2\\sin^2\\chi\\sin^2\\theta}{2}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{r^2}{4}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\beta"
+              ],
+              "value": "\\dfrac{r^2\\sin^2\\alpha}{4}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{600r_h^8}{r^{12}} + \\dfrac{72}{r^4}"
+        },
+        {
+          "id": "seven_t11",
+          "name": "$T^{1,1}$, Seven Dimensions",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\alpha",
+            "\\beta",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (r_h, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\alpha \\in [0, \\pi]",
+            "\\beta \\in [0, 2\\pi)",
+            "\\psi \\in [0, 4\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_h",
+              "description": "Horizon radius, a positive length"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi, \\alpha, \\beta, \\psi)$ in $D = 7$, with $t$ having dimensions of time, $(\\theta, \\phi)$ and $(\\alpha, \\beta)$ the angles of two 2-spheres, and $\\psi$ the angle around the circle over them. The base is $T^{1,1}$, a circle bundle over the product of two 2-spheres, with Ricci tensor $4$ times its metric. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{r_h^4}{r^4}\\right)c^2dt^2 + \\dfrac{dr^2}{1 - \\dfrac{r_h^4}{r^4}} + r^2\\left(\\dfrac{1}{6}\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2 + d\\alpha^2 + \\sin^2\\alpha\\,d\\beta^2\\right) + \\dfrac{1}{9}\\left(d\\psi - \\cos\\theta\\,d\\phi - \\cos\\alpha\\,d\\beta\\right)^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(1 - \\dfrac{r_h^4}{r^4}\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\left(1 - \\dfrac{r_h^4}{r^4}\\right)^{-1}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r^2}{6}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{r^2}{6}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{r^2\\left(\\sin^2\\theta + 2\\right)}{18}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\beta"
+              ],
+              "value": "\\dfrac{r^2\\cos\\alpha\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\phi"
+              ],
+              "value": "\\dfrac{r^2\\cos\\alpha\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{r^2\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{r^2\\cos\\theta}{9}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\beta"
+              ],
+              "value": "\\dfrac{r^2\\left(\\sin^2\\alpha + 2\\right)}{18}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{r^2\\cos\\alpha}{9}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\beta"
+              ],
+              "value": "-\\dfrac{r^2\\cos\\alpha}{9}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{r^2}{9}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{600r_h^8}{r^{12}} + \\dfrac{96}{r^4}"
         }
       ]
     },
@@ -57760,6 +58155,11 @@
           "id": "kol_cone",
           "kind": "family",
           "text": "A Ricci flat cone over two 2-spheres, where a black string on a circle pinches into a black hole, modelled on the conifold transition [kol2005topology]."
+        },
+        {
+          "id": "einstein_base_black_holes",
+          "kind": "family",
+          "text": "Black holes of seven dimensions can have $T^{1,1}$ for their horizon, and among the spaces $T^{pq}$ only the hole on this one is stable [gibbons2002gravitational]."
         }
       ],
       "references": [
@@ -57792,7 +58192,8 @@
         "amariti2026grey",
         "deddo2026giants",
         "klebanovstrassler2000",
-        "kol2005topology"
+        "kol2005topology",
+        "gibbons2002gravitational"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/klebanov_witten.json",
@@ -58218,6 +58619,11 @@
           "id": "klebanov_witten",
           "kind": "family",
           "text": "Another Ricci flat cone over a product of spheres, the conifold over $T^{1,1}$, a circle bundle over two 2-spheres. Kol modelled the merger on the conifold transition, in which one sphere or the other shrinks to a point [kol2005topology, kol2006caged]."
+        },
+        {
+          "id": "einstein_base_black_holes",
+          "kind": "family",
+          "text": "Black holes whose horizon is an Einstein space other than the round sphere. The cone and these holes share the mode that swells one sphere and shrinks the other, unstable on the cone below ten dimensions and on a hole whose base is a product of spheres below eleven [kol2005topology, gibbons2002gravitational]."
         }
       ],
       "references": [
@@ -87726,6 +88132,11 @@
           "id": "black_hole_bubbles",
           "kind": "dual",
           "text": "With its time continued to a circle and an angle to a time, its horizon becomes a bubble whose wall sweeps out de Sitter space. The small and the large black hole at one temperature become two bubbles for one length of the circle [balasubramanian2002nothing, birmingham2002bubbles]."
+        },
+        {
+          "id": "einstein_base_black_holes",
+          "kind": "family",
+          "text": "The black hole of six or more dimensions whose horizon is any Einstein space, without the cosmological constant. A product of spheres for its horizon makes it unstable below eleven dimensions [gibbons2002gravitational]."
         }
       ],
       "references": [
@@ -87770,7 +88181,8 @@
         "emparan2000branes2",
         "hertog2004crunch",
         "balasubramanian2002nothing",
-        "birmingham2002bubbles"
+        "birmingham2002bubbles",
+        "gibbons2002gravitational"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild_ads.json",
@@ -88422,6 +88834,11 @@
           "id": "black_hole_bubbles",
           "kind": "dual",
           "text": "With its time continued to a circle and an angle of its 3-sphere to a time, its horizon becomes Edward Witten's bubble of nothing, the expanding end of space through which the vacuum of Kaluza and Klein's theory can decay [dowker1995]."
+        },
+        {
+          "id": "einstein_base_black_holes",
+          "kind": "generalisation",
+          "text": "Its round sphere replaced by any Einstein space of the same Ricci curvature, such as a product of two spheres [gibbonswiltshire1987]. The hole is then not asymptotically flat, and with a product of spheres below eleven dimensions it is unstable [gibbons2002, gibbons2002gravitational]."
         }
       ],
       "references": [
@@ -88457,7 +88874,9 @@
         "behrndt1999",
         "kol2005topology",
         "emparan2002weyl",
-        "dowker1995"
+        "dowker1995",
+        "gibbonswiltshire1987",
+        "gibbons2002gravitational"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/tangherlini.json",
@@ -102356,6 +102775,11 @@
           "id": "mtz_black_holes",
           "kind": "family",
           "text": "A hyperbolic black hole of anti-de Sitter space dressed in a scalar field. Below the temperature $\\hbar c/(2\\pi k_B L)$ the hyperbolic hole here acquires that field [martinez2004]."
+        },
+        {
+          "id": "einstein_base_black_holes",
+          "kind": "family",
+          "text": "In six or more dimensions the horizon can be any Einstein space, such as a product of two spheres. Gary Gibbons and Sean A. Hartnoll found in 2002 such a hole unstable when the Lichnerowicz operator of its horizon has a low enough eigenvalue [gibbons2002gravitational]."
         }
       ],
       "references": [
@@ -102398,7 +102822,8 @@
         "holst1997",
         "behrndt1999",
         "martinez2004",
-        "kumar2016probing"
+        "kumar2016probing",
+        "gibbons2002gravitational"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/topological_black_hole.json",

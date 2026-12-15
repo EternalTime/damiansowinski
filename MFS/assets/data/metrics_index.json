@@ -1214,7 +1214,7 @@
       "idealized model",
       "alternative theories of gravity"
     ],
-    "version": "bd08039b61568bc2",
+    "version": "4c37ad323152b12f",
     "diagrams": "aad81dc2048a0547",
     "conformal": "235a9c07b83bc763",
     "embedding": "d857ba18e7d9066a",
@@ -1562,7 +1562,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "146fce0ace050f84",
+    "version": "15468738db64d81c",
     "diagrams": "5907ba3676203128",
     "conformal": "1ac02c3325f697e1",
     "embedding": "f147132d51ca44f6",
@@ -3049,7 +3049,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "05834dcc4e2efda8",
+    "version": "c7c7099852c37ee4",
     "diagrams": "5e0c638643e61027",
     "conformal": "fdaf25d52bb0d79a",
     "embedding": "c496b535987be512"
@@ -3249,6 +3249,36 @@
     "conformal": "601cb2e9d223bc32",
     "embedding": "18a33a8feb03abb4",
     "curvature": "45e0bfb5c4da362c"
+  },
+  {
+    "id": "einstein_base_black_holes",
+    "name": "Generalized Tangherlini",
+    "tags": [
+      "vacuum",
+      "static",
+      "stationary",
+      "black hole",
+      "horizon",
+      "event horizon",
+      "coordinate singularity",
+      "curvature singularity",
+      "horizon topology",
+      "instability",
+      "black hole uniqueness",
+      "black hole entropy",
+      "higher dimensions",
+      "six-dimensional",
+      "seven-dimensional",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "dcb8755299c12ea1",
+    "diagrams": "f20c6b2e4967eb2f",
+    "conformal": "7bf0da60d0430df2",
+    "embedding": "0500af97782e8504",
+    "curvature": "c5a160f62e1d7ac3"
   },
   {
     "id": "ghost_neutrinos",
@@ -4919,7 +4949,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "977e7b754325d4c6",
+    "version": "4ffd677dc1d3034b",
     "diagrams": "990c8f303900f750",
     "conformal": "a4d672cb360c0ce0",
     "embedding": "ec43b4fdedcaee5d",
@@ -4992,7 +5022,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "16950e28bbe2b0eb",
+    "version": "8f5825a13acba51b",
     "diagrams": "15cc879f4aed90b0",
     "embedding": "28cb1ba86ac8e801",
     "curvature": "6c314398179b0740"
@@ -7625,7 +7655,7 @@
       "idealized model",
       "Einstein space"
     ],
-    "version": "3fd6936f1c1a7097",
+    "version": "8a1624fc57b9d799",
     "diagrams": "1fc6612302f13cf4",
     "conformal": "01527c3f93dbe1c9",
     "embedding": "d3f0fd120a6d665b"
@@ -7692,7 +7722,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "149109c2da3ac0e3",
+    "version": "ea459a067657e639",
     "diagrams": "5e6f09418e784399",
     "conformal": "94cab2e957646c35",
     "embedding": "68458b3281a24534"
@@ -8795,7 +8825,7 @@
       "Einstein space",
       "torus"
     ],
-    "version": "8012311e90925d1f",
+    "version": "e8108a50112dfe5a",
     "diagrams": "70598c77af726b80",
     "conformal": "6872f29e07f595c3",
     "embedding": "930f06c7003fad35"

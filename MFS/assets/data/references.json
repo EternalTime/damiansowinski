@@ -1,5 +1,5 @@
 {
-  "version": "d9c86363b9eb70b7",
+  "version": "0db7b7bf2bd3c9e1",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -58106,6 +58106,185 @@
         "eprint": "2610.22506",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/2610.22506"
+      }
+    },
+    "kodama2004master": {
+      "type": "article",
+      "fields": {
+        "title": "Master Equations for Perturbations of Generalised Static Black Holes with Charge in Higher Dimensions",
+        "author": "Kodama, H. and Ishibashi, A.",
+        "journal": "Progress of Theoretical Physics",
+        "volume": "111",
+        "number": "1",
+        "pages": "29--73",
+        "year": "2004",
+        "doi": "10.1143/PTP.111.29",
+        "eprint": "hep-th/0308128",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1143/PTP.111.29"
+      }
+    },
+    "gibbons2003bohm": {
+      "type": "article",
+      "fields": {
+        "title": "{Bohm} and {Einstein-Sasaki} metrics, black holes, and cosmological event horizons",
+        "author": "Gibbons, G. W. and Hartnoll, Sean A. and Pope, C. N.",
+        "journal": "Physical Review D",
+        "volume": "67",
+        "number": "8",
+        "pages": "084024",
+        "year": "2003",
+        "doi": "10.1103/PhysRevD.67.084024",
+        "eprint": "hep-th/0208031",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.67.084024"
+      }
+    },
+    "dotti2005obstructions": {
+      "type": "article",
+      "fields": {
+        "title": "Obstructions on the horizon geometry from string theory corrections to {Einstein} gravity",
+        "author": "Dotti, Gustavo and Gleiser, Reinaldo J.",
+        "journal": "Physics Letters B",
+        "volume": "627",
+        "number": "1-4",
+        "pages": "174--179",
+        "year": "2005",
+        "doi": "10.1016/j.physletb.2005.08.110",
+        "eprint": "hep-th/0508118",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2005.08.110"
+      }
+    },
+    "gubser2002interesting": {
+      "type": "article",
+      "fields": {
+        "title": "Some interesting violations of the {Breitenlohner-Freedman} bound",
+        "author": "Gubser, Steven S. and Mitra, Indrajit",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "07",
+        "pages": "044",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/07/044",
+        "eprint": "hep-th/0108239",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/07/044"
+      }
+    },
+    "hartnoll2003instability": {
+      "type": "article",
+      "fields": {
+        "title": "Instability of generalised {AdS} black holes and thermal field theory",
+        "author": "Hartnoll, Sean A.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2003",
+        "number": "08",
+        "pages": "019",
+        "year": "2003",
+        "doi": "10.1088/1126-6708/2003/08/019",
+        "eprint": "hep-th/0305001",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2003/08/019"
+      }
+    },
+    "ray2015birkhoff": {
+      "type": "article",
+      "fields": {
+        "title": "{Birkhoff's} theorem in {Lovelock} gravity for general base manifolds",
+        "author": "Ray, Sourya",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "32",
+        "number": "19",
+        "pages": "195022",
+        "year": "2015",
+        "doi": "10.1088/0264-9381/32/19/195022",
+        "eprint": "1505.03830",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/32/19/195022"
+      }
+    },
+    "horowitz2022infinity": {
+      "type": "article",
+      "fields": {
+        "title": "An infinity of black holes",
+        "author": "Horowitz, Gary T. and Wang, Diandian and Ye, Xiaohua",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "39",
+        "number": "22",
+        "pages": "225014",
+        "year": "2022",
+        "doi": "10.1088/1361-6382/ac994b",
+        "eprint": "2206.08944",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/ac994b"
+      }
+    },
+    "verger2026instability": {
+      "type": "misc",
+      "fields": {
+        "title": "Instability of {Böhm's} {Einstein} metrics",
+        "author": "Verger, Guillaume",
+        "year": "2026",
+        "eprint": "2608.25865",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2608.25865"
+      }
+    },
+    "nifa2026negative": {
+      "type": "misc",
+      "fields": {
+        "title": "Negative {Lichnerowicz} modes on {Einstein} warped products and spheres",
+        "author": "Nifa, Anass",
+        "year": "2026",
+        "doi": "10.33774/coe-2026-zbjv8",
+        "url": "https://doi.org/10.33774/coe-2026-zbjv8"
+      }
+    },
+    "bohm1998inhomogeneous": {
+      "type": "article",
+      "fields": {
+        "title": "Inhomogeneous {Einstein} metrics on low-dimensional spheres and other low-dimensional spaces",
+        "author": "Böhm, Christoph",
+        "journal": "Inventiones Mathematicae",
+        "volume": "134",
+        "number": "1",
+        "pages": "145--176",
+        "year": "1998",
+        "doi": "10.1007/s002220050261",
+        "url": "https://doi.org/10.1007/s002220050261"
+      }
+    },
+    "gibbons2004properties": {
+      "type": "article",
+      "fields": {
+        "title": "Properties of some five-dimensional {Einstein} metrics",
+        "author": "Gibbons, Gary W. and Hartnoll, Sean A. and Yasui, Yukinori",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "21",
+        "number": "19",
+        "pages": "4697--4730",
+        "year": "2004",
+        "doi": "10.1088/0264-9381/21/19/014",
+        "eprint": "hep-th/0407030",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/21/19/014"
+      }
+    },
+    "ohashi2015lovelock": {
+      "type": "article",
+      "fields": {
+        "title": "Lovelock black holes with a nonconstant curvature horizon",
+        "author": "Ohashi, Seiju and Nozawa, Masato",
+        "journal": "Physical Review D",
+        "volume": "92",
+        "number": "6",
+        "pages": "064020",
+        "year": "2015",
+        "doi": "10.1103/PhysRevD.92.064020",
+        "eprint": "1507.04496",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.92.064020"
       }
     }
   }
