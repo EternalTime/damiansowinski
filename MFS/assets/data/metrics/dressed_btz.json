@@ -84,6 +84,11 @@
       "id": "ads_big_crunch",
       "kind": "family",
       "text": "A big crunch of four dimensions whose scalar field is conformally coupled once the metric is rescaled, as this black hole's is in three [papadimitriou2007]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "generalisation",
+      "text": "This black hole as the member $\\nu = 0$ of a family found by Marc Henneaux, Cristián Martínez, Ricardo Troncoso, and Jorge Zanelli in 2002, written there with a minimally coupled field [henneaux2002]."
     }
   ],
   "references": [

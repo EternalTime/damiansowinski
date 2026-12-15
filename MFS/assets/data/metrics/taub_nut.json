@@ -126,6 +126,11 @@
       "id": "bmpv",
       "kind": "family",
       "text": "A spinning hole of five dimensions whose region of closed timelike curves is similar to the outer reaches of Lorentzian Taub-NUT [gibbons1999susy]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "family",
+      "text": "Black holes dressed in a conformally coupled scalar field; with a NUT parameter over a hyperbolic base in anti-de Sitter space they rotate with no closed timelike curves [bardoux2014]."
     }
   ],
   "references": [
@@ -163,7 +168,8 @@
     "gibbonsmanton1995",
     "tong2005",
     "klebanovwitten1998",
-    "gibbons1999susy"
+    "gibbons1999susy",
+    "bardoux2014"
   ],
   "coordinates": [
     {

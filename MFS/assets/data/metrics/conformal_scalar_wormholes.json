@@ -74,6 +74,11 @@
       "id": "ads_big_crunch",
       "kind": "family",
       "text": "A big crunch in anti-de Sitter space. Rescaled, its scalar field has the coupling $1/6$ and a quartic potential, and its metric is that of anti-de Sitter space [deharo2007]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "family",
+      "text": "Black holes of a conformally coupled scalar field with a cosmological constant and a quartic self interaction. As $\\Lambda \\to 0$ the de Sitter one becomes the geometry of this class at $b = 0$ [martinez2003]."
     }
   ],
   "references": [
@@ -91,7 +96,8 @@
     "willenborg2018",
     "cisterna2023",
     "vidal2026",
-    "deharo2007"
+    "deharo2007",
+    "martinez2003"
   ],
   "coordinates": [
     {

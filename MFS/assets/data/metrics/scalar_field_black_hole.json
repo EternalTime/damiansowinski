@@ -61,6 +61,11 @@
       "id": "dressed_btz",
       "kind": "family",
       "text": "A black hole of three dimensions with a scalar field that is finite on its horizon and falls off far away. The field is conformally coupled, and the hole needs a negative cosmological constant [martinez1996]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "family",
+      "text": "Black holes with scalar fields regular on and outside the horizon that fall off far away, which need a cosmological constant [martinez2003, martinez2004]."
     }
   ],
   "references": [
@@ -78,7 +83,9 @@
     "barrientos2025free",
     "stelea2025",
     "barrientos2026",
-    "martinez1996"
+    "martinez1996",
+    "martinez2003",
+    "martinez2004"
   ],
   "coordinates": [
     {

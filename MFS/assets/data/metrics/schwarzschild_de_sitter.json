@@ -88,6 +88,11 @@
       "id": "generalised_vaidya",
       "kind": "generalisation",
       "text": "Kottler's black hole with the mass inside each sphere free to depend on null time and on the radius. Anzhong Wang and Yumei Wu found the cosmological constant in the term $\\Lambda r^3/6$ of that mass [wang1999generalized]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "family",
+      "text": "A black hole of de Sitter space dressed in a conformally coupled scalar field; at each mass its theory has this hole as well [martinez2003]."
     }
   ],
   "references": [
@@ -113,7 +118,8 @@
     "akcay2011",
     "kiselev2003",
     "hotta1993",
-    "wang1999generalized"
+    "wang1999generalized",
+    "martinez2003"
   ],
   "coordinates": [
     {

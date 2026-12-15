@@ -97,6 +97,11 @@
       "id": "btz",
       "kind": "family",
       "text": "The black hole of three dimensions. As $z_0 \\to 0$ the correlators of the dual theory come to resemble those of this hole [kumar2016quasinormal]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "family",
+      "text": "Black holes dressed in a scalar field regular on and outside the horizon. Martínez, Troncoso, and Zanelli gave a hyperbolic one the scalar field and the potential that this crunch has in closed form [martinez2004]."
     }
   ],
   "references": [

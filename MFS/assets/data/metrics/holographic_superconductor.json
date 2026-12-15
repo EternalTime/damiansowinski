@@ -72,6 +72,11 @@
       "id": "topological_black_hole",
       "kind": "family",
       "text": "The black holes of anti-de Sitter space with flat horizons. Given a charge and a charged scalar field, the flat one acquires charged scalar hair below a critical temperature and becomes the black hole of the holographic superconductor [hartnoll2008holographic]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "family",
+      "text": "A hyperbolic black hole of anti-de Sitter space with an exact scalar field, on which George Koutsoumbas, Eleftherios Papantonopoulos, and George Siopsis built a gapless superconductor [koutsoumbas2009]."
     }
   ],
   "references": [
@@ -98,7 +103,8 @@
     "zhao2026interior",
     "li2026timelike",
     "liu2026critical",
-    "poisson1989"
+    "poisson1989",
+    "koutsoumbas2009"
   ],
   "coordinates": [
     {

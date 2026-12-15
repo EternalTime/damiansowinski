@@ -143,6 +143,11 @@
       "id": "ads_big_crunch",
       "kind": "family",
       "text": "A big crunch with the scalar field and the potential that Martínez, Troncoso, and Zanelli gave a hyperbolic hole in 2004 [martinez2004, kumar2016probing]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "family",
+      "text": "A hyperbolic black hole of anti-de Sitter space dressed in a scalar field. Below the temperature $\\hbar c/(2\\pi k_B L)$ the hyperbolic hole here acquires that field [martinez2004]."
     }
   ],
   "references": [

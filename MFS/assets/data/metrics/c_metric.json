@@ -141,6 +141,11 @@
       "id": "brane_black_holes",
       "kind": "family",
       "text": "Its anti-de Sitter version cut along $x = 0$ and glued to a copy of itself, so that a wall takes the place of the cosmic string and holds the black hole [emparan2000branes]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "family",
+      "text": "Black holes dressed in a conformally coupled scalar field, which accelerate in the charged C-metric with mass equal to charge [charmousis2009cmetric]."
     }
   ],
   "references": [
@@ -178,7 +183,8 @@
     "strominger2017superrotations",
     "astorino2022removal",
     "appels2020",
-    "emparan2000branes"
+    "emparan2000branes",
+    "charmousis2009cmetric"
   ],
   "coordinates": [
     {

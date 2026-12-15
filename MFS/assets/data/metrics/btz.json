@@ -211,6 +211,11 @@
       "id": "fuzzball",
       "kind": "family",
       "text": "The BTZ hole of zero mass times a 3-sphere is the region near the horizon of zero area of D1 and D5 branes wound on a circle [skenderis2008]."
+    },
+    {
+      "id": "mtz_black_holes",
+      "kind": "family",
+      "text": "Black holes of three dimensions dressed in a scalar field regular everywhere, whose constant $B$ fixes the mass and the field; at $B = 0$ they are this hole with zero mass [henneaux2002]."
     }
   ],
   "references": [
@@ -260,7 +265,8 @@
     "kamenshchik2000branes",
     "kumar2016quasinormal",
     "pretorius2000",
-    "skenderis2008"
+    "skenderis2008",
+    "henneaux2002"
   ],
   "coordinates": [
     {
