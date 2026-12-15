@@ -19482,5 +19482,8 @@ _fuzzball_drawings.register_curvature(sys.modules[__name__])
 import karch_randall_drawings as _karch_randall_drawings
 _karch_randall_drawings.register_curvature(sys.modules[__name__])
 
+import generalized_weyl_drawings as _generalized_weyl_drawings
+_generalized_weyl_drawings.register_curvature(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())

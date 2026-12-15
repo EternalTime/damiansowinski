@@ -5387,3 +5387,6 @@ _fuzzball_drawings.register_slices(sys.modules[__name__])
 
 import karch_randall_drawings as _karch_randall_drawings  # noqa: E402
 _karch_randall_drawings.register_slices(sys.modules[__name__])
+
+import generalized_weyl_drawings as _generalized_weyl_drawings  # noqa: E402
+_generalized_weyl_drawings.register_slices(sys.modules[__name__])

@@ -19630,6 +19630,9 @@ _fuzzball_drawings.register_null(sys.modules[__name__])
 import karch_randall_drawings as _karch_randall_drawings
 _karch_randall_drawings.register_null(sys.modules[__name__])
 
+import generalized_weyl_drawings as _generalized_weyl_drawings
+_generalized_weyl_drawings.register_null(sys.modules[__name__])
+
 import klebanov_strassler_drawings as _klebanov_strassler_drawings
 _klebanov_strassler_drawings.register_null(sys.modules[__name__])
 
