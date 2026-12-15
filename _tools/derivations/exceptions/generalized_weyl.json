@@ -1,0 +1,34 @@
+{
+  "hidden": [
+    {
+      "reason": "The loop of black string of six dimensions is another spacetime than the two holes on a bubble and the hole in the throat whose moments the embedding diagram draws.",
+      "drawings": [
+        "generalized_weyl/six/axis"
+      ]
+    }
+  ],
+  "hidden_views": [
+    {
+      "reason": "The hole in the throat of a bubble is another spacetime than the two holes on a bubble that these drawings show.",
+      "drawings": {
+        "generalized_weyl/weyl/bubble": [
+          "throat"
+        ],
+        "conformal generalized_weyl/bubble": [
+          "throat"
+        ]
+      }
+    },
+    {
+      "reason": "The two holes on a bubble are another spacetime than the hole in the throat that these drawings show.",
+      "drawings": {
+        "generalized_weyl/throat/bubble": [
+          "bubble"
+        ],
+        "conformal generalized_weyl/throat": [
+          "bubble"
+        ]
+      }
+    }
+  ]
+}
