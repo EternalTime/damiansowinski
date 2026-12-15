@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 309,
+  "count": 310,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -4555,6 +4555,11 @@
           "id": "zipoy_voorhees",
           "kind": "family",
           "text": "The Weyl field of a rod on the axis. Bach's other field of 1922 is built from two such rods [antoci2001]."
+        },
+        {
+          "id": "bumpy_black_holes",
+          "kind": "family",
+          "text": "Schwarzschild's black hole with the potential of a ring about its equator added, to first order in the ring's mass. With points of opposite mass at the poles the ring changes the quadrupole moment and leaves the total mass unchanged [collins2004bumpy]."
         }
       ],
       "references": [
@@ -4568,7 +4573,8 @@
         "dafonseca2005",
         "scott1986a",
         "semerak1999",
-        "basovnik2016"
+        "basovnik2016",
+        "collins2004bumpy"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bach_weyl_ring.json",
@@ -19064,6 +19070,284 @@
       ]
     },
     {
+      "id": "bumpy_black_holes",
+      "name": "Bumpy Black Holes",
+      "short_name": "Bumpy Black Holes",
+      "description": "Black holes given a multipole moment off the value of Kerr's family, as perturbations that solve the vacuum field equations to first order in a small parameter. Nathan A. Collins and Scott A. Hughes added to the static hole the potentials of point masses near its poles and of a ring about its equator in 2004, and Kostas Glampedakis and Stanislav Babak added to Kerr's metric a quadrupole deviation $\\epsilon$ in 2006; each contains a naked singularity.",
+      "tags": [
+        "static",
+        "stationary",
+        "axisymmetric",
+        "rotating",
+        "black hole",
+        "rotating black hole",
+        "Weyl class",
+        "harmonic function",
+        "quadrupole",
+        "approximate solution",
+        "prolate spheroidal coordinates",
+        "asymptotically flat",
+        "mass",
+        "angular momentum",
+        "horizon",
+        "naked singularity",
+        "curvature singularity",
+        "conical singularity",
+        "closed timelike curves",
+        "Petrov type I",
+        "no-hair theorem",
+        "black hole shadow",
+        "quasinormal modes",
+        "tests of general relativity",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "The mass enters as the length $m = GM/c^2$ and the spin as the length $a = J/(Mc)$, and we keep factors of $c$ explicit. The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "schwarzschild",
+          "kind": "special_case",
+          "text": "The static black hole that Collins and Hughes perturbed; with $\\mu = 0$ the bumpy hole is Schwarzschild's [collins2004bumpy]."
+        },
+        {
+          "id": "kerr",
+          "kind": "special_case",
+          "text": "With $\\epsilon = 0$ the quasi-Kerr metric is Kerr's, whose multipole moments obey $M_l + iS_l = m(ia)^l$ [glampedakis2006quasikerr, collins2004bumpy]."
+        },
+        {
+          "id": "hartle_thorne",
+          "kind": "family",
+          "text": "The field outside a slowly rotating star, whose quadrupole terms Glampedakis and Babak added to Kerr's metric; at $a = 0$ the quasi-Kerr metric is that exterior of a static star with its quadrupole set by $\\epsilon$ [glampedakis2006quasikerr]."
+        },
+        {
+          "id": "curzon_chazy",
+          "kind": "family",
+          "text": "Newton's potential of a point mass in the static axisymmetric class; Collins and Hughes placed one such point near each pole of the black hole as a bump, a naked singularity [collins2004bumpy]."
+        },
+        {
+          "id": "bach_weyl_ring",
+          "kind": "family",
+          "text": "Newton's potential of a hoop in the static axisymmetric class; Collins and Hughes placed such a ring about the equator of the black hole as a bump, and with points of opposite mass at the poles it changes the quadrupole moment alone in the weak field [collins2004bumpy]."
+        },
+        {
+          "id": "erez_rosen",
+          "kind": "family",
+          "text": "An exact static quadrupole on Schwarzschild's metric with a naked singularity at the horizon surface; the bumpy holes perturb the same metric to first order in their small parameter [collins2004bumpy, vigeland2010bumpy]."
+        },
+        {
+          "id": "distorted_schwarzschild",
+          "kind": "family",
+          "text": "Schwarzschild's hole in the quadrupole field of distant matter; the bumpy holes have their perturbing masses close to the hole [collins2004bumpy]."
+        }
+      ],
+      "references": [
+        "collins2004bumpy",
+        "kerr1963",
+        "ryan1995",
+        "glampedakis2006quasikerr",
+        "hartlethorne1968",
+        "barack2007",
+        "johannsen2010quasikerr",
+        "vigeland2010bumpy",
+        "vigeland2010multipole",
+        "vigeland2011alternative",
+        "johannsen2011metric",
+        "johannsen2013",
+        "manko1992",
+        "gair2008exact",
+        "apostolatos2009",
+        "rezzolla2014",
+        "konoplya2016",
+        "psaltis2012raytracing",
+        "broderick2014",
+        "johannsen2016eht",
+        "weller2025",
+        "li2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bumpy_black_holes.json",
+      "charts": [
+        {
+          "id": "point_masses",
+          "name": "Point Masses at the Poles",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (2m, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = b + m,\\ \\theta = 0, \\pi \\;\\text{(the point masses)}",
+            "\\theta = 0, \\pi,\\ 2m < r < b + m \\;\\text{(the axis between the horizon and each point mass, with a strut)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "m",
+              "description": "Mass of the black hole as a length, $m = GM/c^2$"
+            },
+            {
+              "symbol": "\\mu",
+              "description": "Mass of the two point masses together, as a length, half of it at each"
+            },
+            {
+              "symbol": "b",
+              "description": "Distance parameter of the point masses, at $r = b + m$ on the axis, with $b > m$"
+            },
+            {
+              "symbol": "\\kappa = \\dfrac{2m}{b^2 - m^2}",
+              "description": "Coefficient in the part of Weyl's second function linear in $\\mu$; that part vanishes at infinity"
+            },
+            {
+              "symbol": "D_1 = \\sqrt{r^2 - 2mr + b^2 + m^2\\cos^2\\theta - 2b\\left(r - m\\right)\\cos\\theta}",
+              "description": "Distance in Weyl's coordinates from the point mass at $\\theta = 0$"
+            },
+            {
+              "symbol": "D_2 = \\sqrt{r^2 - 2mr + b^2 + m^2\\cos^2\\theta + 2b\\left(r - m\\right)\\cos\\theta}",
+              "description": "Distance in Weyl's coordinates from the point mass at $\\theta = \\pi$"
+            }
+          ],
+          "convention": "We use the Schwarzschild coordinates $(t, r, \\theta, \\phi)$ of the unperturbed hole, with $t$ having dimensions of time, and count $\\mu$ as first order. The metric solves the vacuum field equations of general relativity to first order in $\\mu$, and the connection and curvature are expanded through that order. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -e^{-\\mu/D_1 - \\mu/D_2}\\left(1 - \\dfrac{2m}{r}\\right)c^2dt^2 + e^{\\mu\\left(\\dfrac{1 + \\kappa\\left(r - m - b\\cos\\theta\\right)}{D_1} + \\dfrac{1 + \\kappa\\left(r - m + b\\cos\\theta\\right)}{D_2} - 2\\kappa\\right)}\\left(\\dfrac{dr^2}{1 - \\dfrac{2m}{r}} + r^2d\\theta^2\\right) + e^{\\mu/D_1 + \\mu/D_2}r^2\\sin^2\\theta\\,d\\phi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-e^{-\\mu/D_1 - \\mu/D_2}\\left(1 - \\dfrac{2m}{r}\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{e^{\\mu\\left(\\dfrac{1 + \\kappa\\left(r - m - b\\cos\\theta\\right)}{D_1} + \\dfrac{1 + \\kappa\\left(r - m + b\\cos\\theta\\right)}{D_2} - 2\\kappa\\right)}}{1 - \\dfrac{2m}{r}}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2e^{\\mu\\left(\\dfrac{1 + \\kappa\\left(r - m - b\\cos\\theta\\right)}{D_1} + \\dfrac{1 + \\kappa\\left(r - m + b\\cos\\theta\\right)}{D_2} - 2\\kappa\\right)}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta\\,e^{\\mu/D_1 + \\mu/D_2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{48m^2}{r^6} - \\mu\\left(\\dfrac{384m^3}{r^6\\left(m + b\\right)\\left(m - b\\right)} - \\dfrac{48m\\left(5r\\,m^2 - r\\,b^2 - 8m^3 + 2m^2\\,b\\cos\\theta + 4m\\,b^2 + 2b^3\\cos\\theta\\right)}{D_2\\,r^6\\left(m + b\\right)\\left(m - b\\right)} + \\dfrac{24m\\left(7r\\,m^2\\cos^2\\theta - r\\,m^2 - 11r\\,b^2\\cos^2\\theta + 5r\\,b^2 - 4m^3\\cos^2\\theta - 10m^2\\,b\\cos^3\\theta + 14m^2\\,b\\cos\\theta + 8m\\,b^2\\cos^2\\theta - 4m\\,b^2 + 6b^3\\cos^3\\theta - 10b^3\\cos\\theta\\right)}{D_2^3\\,r^6} + \\dfrac{72m\\left(m + b\\right)\\left(m - b\\right)\\left(r\\,m^2\\cos^2\\theta + 2r\\,m\\,b\\cos\\theta - 4r\\,b^2\\cos^2\\theta + r\\,b^2 - 2m^2\\,b\\cos^3\\theta + 4m\\,b^2\\cos^2\\theta - 2b^3\\cos\\theta\\right)\\sin^2\\theta}{D_2^5\\,r^6} - \\dfrac{48m\\left(5r\\,m^2 - r\\,b^2 - 8m^3 - 2m^2\\,b\\cos\\theta + 4m\\,b^2 - 2b^3\\cos\\theta\\right)}{D_1\\,r^6\\left(m + b\\right)\\left(m - b\\right)} + \\dfrac{24m\\left(7r\\,m^2\\cos^2\\theta - r\\,m^2 - 11r\\,b^2\\cos^2\\theta + 5r\\,b^2 - 4m^3\\cos^2\\theta + 10m^2\\,b\\cos^3\\theta - 14m^2\\,b\\cos\\theta + 8m\\,b^2\\cos^2\\theta - 4m\\,b^2 - 6b^3\\cos^3\\theta + 10b^3\\cos\\theta\\right)}{D_1^3\\,r^6} + \\dfrac{72m\\left(m + b\\right)\\left(m - b\\right)\\left(r\\,m^2\\cos^2\\theta - 2r\\,m\\,b\\cos\\theta - 4r\\,b^2\\cos^2\\theta + r\\,b^2 + 2m^2\\,b\\cos^3\\theta + 4m\\,b^2\\cos^2\\theta + 2b^3\\cos\\theta\\right)\\sin^2\\theta}{D_1^5\\,r^6}\\right)"
+        },
+        {
+          "id": "quasi_kerr",
+          "name": "Quasi-Kerr",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (2m, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = 2m \\;\\text{(curvature singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "m",
+              "description": "Mass of the black hole as a length, $m = GM/c^2$"
+            },
+            {
+              "symbol": "a",
+              "description": "Spin per unit mass, $a = J/(Mc)$ with $J$ the angular momentum, a length"
+            },
+            {
+              "symbol": "\\epsilon",
+              "description": "Departure of the quadrupole moment from Kerr's, $Q = -ma^2 - \\epsilon m^3$, a pure number"
+            },
+            {
+              "symbol": "\\Sigma = r^2 + a^2\\cos^2\\theta",
+              "description": "Kerr's $\\Sigma$, positive on the chart"
+            },
+            {
+              "symbol": "\\Delta = r^2 - 2mr + a^2",
+              "description": "Kerr's $\\Delta$"
+            },
+            {
+              "symbol": "L = \\ln\\left(\\dfrac{r}{r - 2m}\\right)",
+              "description": "The logarithm in Glampedakis and Babak's two radial functions"
+            },
+            {
+              "symbol": "F_1 = -\\dfrac{5\\left(r - m\\right)\\left(2m^2 + 6mr - 3r^2\\right)}{8mr\\left(r - 2m\\right)} - \\dfrac{15r\\left(r - 2m\\right)}{16m^2}L",
+              "description": "Radial function of the departure in $g_{tt}$ and $g_{rr}$"
+            },
+            {
+              "symbol": "F_2 = \\dfrac{5\\left(2m^2 - 3mr - 3r^2\\right)}{8mr} + \\dfrac{15\\left(r^2 - 2m^2\\right)}{16m^2}L",
+              "description": "Radial function of the departure in $g_{\\theta\\theta}$ and $g_{\\phi\\phi}$"
+            }
+          ],
+          "convention": "We use Boyer and Lindquist's coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time, and count $a$ as first order and $\\epsilon$ as second. The metric solves the vacuum field equations of general relativity through second order, and the connection and curvature are expanded through that order. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2mr}{\\Sigma}\\right)c^2dt^2 - \\dfrac{4amr\\sin^2\\theta}{\\Sigma}c\\,dt\\,d\\phi + \\dfrac{\\Sigma}{\\Delta}dr^2 + \\Sigma\\,d\\theta^2 + \\left(r^2 + a^2 + \\dfrac{2a^2mr\\sin^2\\theta}{\\Sigma}\\right)\\sin^2\\theta\\,d\\phi^2 - \\epsilon\\left(1 - 3\\cos^2\\theta\\right)\\left(\\left(1 - \\dfrac{2m}{r}\\right)F_1\\,c^2dt^2 + \\dfrac{F_1}{1 - \\dfrac{2m}{r}}dr^2 - r^2F_2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1 + \\dfrac{2mr}{\\Sigma} - \\epsilon\\left(1 - 3\\cos^2\\theta\\right)\\left(1 - \\dfrac{2m}{r}\\right)F_1"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{2amr\\sin^2\\theta}{\\Sigma}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-\\dfrac{2amr\\sin^2\\theta}{\\Sigma}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\Sigma}{\\Delta} - \\dfrac{\\epsilon\\left(1 - 3\\cos^2\\theta\\right)F_1}{1 - \\dfrac{2m}{r}}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\Sigma + \\epsilon\\,r^2\\left(1 - 3\\cos^2\\theta\\right)F_2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\left(r^2 + a^2 + \\dfrac{2a^2mr\\sin^2\\theta}{\\Sigma}\\right)\\sin^2\\theta + \\epsilon\\,r^2\\sin^2\\theta\\left(1 - 3\\cos^2\\theta\\right)F_2"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{48m^2}{r^6} - \\dfrac{1008a^2\\,m^2\\cos^2\\theta}{r^8} - \\dfrac{15\\epsilon\\left(3\\cos^2\\theta - 1\\right)\\left(3L\\,r^4 - 6m\\,r^3 - 6m^2\\,r^2 - 8m^3\\,r - 12m^4\\right)}{m\\,r^7}"
+        }
+      ]
+    },
+    {
       "id": "c_metric",
       "name": "C-Metric Accelerating Black Holes",
       "short_name": "C-Metric",
@@ -24519,6 +24803,11 @@
           "id": "generalized_weyl",
           "kind": "family",
           "text": "Roberto Emparan and Harvey S. Reall gave it as their example of a source other than a rod, one that leaves a naked singularity [emparan2002weyl]."
+        },
+        {
+          "id": "bumpy_black_holes",
+          "kind": "family",
+          "text": "Schwarzschild's black hole with the potential of a point mass added near each pole, to first order in that mass. Each point is a naked singularity of the Curzon type [collins2004bumpy, johannsen2013]."
         }
       ],
       "references": [
@@ -24549,7 +24838,9 @@
         "boshkayev2019",
         "doroshkevich1965",
         "semerak2016",
-        "emparan2002weyl"
+        "emparan2002weyl",
+        "collins2004bumpy",
+        "johannsen2013"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/curzon_chazy.json",
@@ -27627,6 +27918,11 @@
           "id": "alvi_binary",
           "kind": "family",
           "text": "A hole whose tide comes from a companion black hole on a circular orbit. The tide turns with the companion and has a magnetic part, to first order in its strength [alvi2000]."
+        },
+        {
+          "id": "bumpy_black_holes",
+          "kind": "family",
+          "text": "Schwarzschild's black hole with masses close to it, a point near each pole or a ring about the equator, added to first order in their mass. Each added mass is a naked singularity [collins2004bumpy]."
         }
       ],
       "references": [
@@ -27644,7 +27940,8 @@
         "abdolrahimi2015",
         "bicak2000",
         "herdeiro2025",
-        "alvi2000"
+        "alvi2000",
+        "collins2004bumpy"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/distorted_schwarzschild.json",
@@ -33290,6 +33587,11 @@
           "id": "rotating_neutron_star_exterior",
           "kind": "family",
           "text": "A spinning, magnetized star with a free mass quadrupole moment. Without spin and dipole it is static and keeps a quadrupole moment of at least a quarter of the cube of its mass, in geometric units, for a real quadrupole parameter [bertistergioulas2004]."
+        },
+        {
+          "id": "bumpy_black_holes",
+          "kind": "family",
+          "text": "Schwarzschild's black hole with a quadrupole moment added to first order, by a ring about its equator and points of opposite mass at its poles. Its naked singularities are at those added masses [collins2004bumpy]."
         }
       ],
       "references": [
@@ -33312,7 +33614,8 @@
         "quevedoparkes1989",
         "memmen2021",
         "bini2009",
-        "bertistergioulas2004"
+        "bertistergioulas2004",
+        "collins2004bumpy"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/erez_rosen.json",
@@ -45387,6 +45690,11 @@
           "id": "rotating_neutron_star_exterior",
           "kind": "family",
           "text": "An exact field outside a spinning, magnetized star with a free quadrupole moment. Emanuele Berti and Nikolaos Stergioulas recommended this metric for the slower rotation rates at which the exact field cannot be matched to numerical stars [bertistergioulas2004]."
+        },
+        {
+          "id": "bumpy_black_holes",
+          "kind": "family",
+          "text": "Kerr's metric with this exterior's quadrupole terms added in one number $\\epsilon$, to first order in $\\epsilon$ and with terms of order $\\epsilon a$ dropped. Without rotation it is this exterior with $q = \\epsilon m^2$ [glampedakis2006quasikerr]."
         }
       ],
       "references": [
@@ -45410,7 +45718,8 @@
         "boshkayev2019",
         "chinea1999kramer",
         "bini2009",
-        "bertistergioulas2004"
+        "bertistergioulas2004",
+        "glampedakis2006quasikerr"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/hartle_thorne.json",
@@ -55541,6 +55850,11 @@
           "id": "spacelike_branes",
           "kind": "dual",
           "text": "The twisted S0-brane, this black hole continued so that its spheres become hyperbolic planes, which has no horizon and no curvature singularity when its rotation parameter exceeds its mass parameter [wang2004twisting, tasinato2004regular]."
+        },
+        {
+          "id": "bumpy_black_holes",
+          "kind": "generalisation",
+          "text": "Kerr's metric with its quadrupole moment shifted off Kerr's value in proportion to a number $\\epsilon$, to first order in $\\epsilon$ and with terms of order $\\epsilon a$ dropped. At $\\epsilon = 0$ it is Kerr's metric, and for $\\epsilon \\neq 0$ it has a naked singularity [glampedakis2006quasikerr, johannsen2013]."
         }
       ],
       "references": [
@@ -55630,7 +55944,9 @@
         "aharony2002bubbles",
         "kar2025rotating",
         "wang2004twisting",
-        "tasinato2004regular"
+        "tasinato2004regular",
+        "glampedakis2006quasikerr",
+        "johannsen2013"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kerr.json",
@@ -89192,6 +89508,11 @@
           "id": "singular_plane_waves",
           "kind": "limit",
           "text": "The Penrose limit near $r = 0$ along a light ray falling into the singularity, a plane wave with frequency squares $6/25$ across the orbit and $-6/25$ within it, whatever the mass [blau2004penrose]."
+        },
+        {
+          "id": "bumpy_black_holes",
+          "kind": "generalisation",
+          "text": "Schwarzschild's black hole with the potentials of further masses added, a point near each pole or a ring about the equator, to first order in their mass $\\mu$. Each added mass is a naked singularity, and at $\\mu = 0$ the metric is Schwarzschild's [collins2004bumpy]."
         }
       ],
       "references": [
@@ -89356,7 +89677,8 @@
         "dadhich2002",
         "casadio2002",
         "burgess2002cosmological",
-        "blau2004penrose"
+        "blau2004penrose",
+        "collins2004bumpy"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",

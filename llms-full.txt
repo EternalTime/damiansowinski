@@ -831,6 +831,17 @@ A static star of perfect fluid in closed form whose density falls from the centr
 - full data: https://damiansowinski.com/MFS/assets/data/metrics/buchdahl_sphere.json
 - chart Isotropic (Buchdahl): coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\dfrac{\left(1 - f\right)^2}{\left(1 + f\right)^2}c^2dt^2 + \left(1 + f\right)^4\left(dr^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
 
+### Bumpy Black Holes
+
+Black holes given a multipole moment off the value of Kerr's family, as perturbations that solve the vacuum field equations to first order in a small parameter. Nathan A. Collins and Scott A. Hughes added to the static hole the potentials of point masses near its poles and of a ring about its equator in 2004, and Kostas Glampedakis and Stanislav Babak added to Kerr's metric a quadrupole deviation $\epsilon$ in 2006; each contains a naked singularity.
+
+- id: `bumpy_black_holes`
+- tags: static, stationary, axisymmetric, rotating, black hole, rotating black hole, Weyl class, harmonic function, quadrupole, approximate solution, prolate spheroidal coordinates, asymptotically flat, mass, angular momentum, horizon, naked singularity, curvature singularity, conical singularity, closed timelike curves, Petrov type I, no-hair theorem, black hole shadow, quasinormal modes, tests of general relativity, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/bumpy_black_holes.json
+- chart Point Masses at the Poles: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -e^{-\mu/D_1 - \mu/D_2}\left(1 - \dfrac{2m}{r}\right)c^2dt^2 + e^{\mu\left(\dfrac{1 + \kappa\left(r - m - b\cos\theta\right)}{D_1} + \dfrac{1 + \kappa\left(r - m + b\cos\theta\right)}{D_2} - 2\kappa\right)}\left(\dfrac{dr^2}{1 - \dfrac{2m}{r}} + r^2d\theta^2\right) + e^{\mu/D_1 + \mu/D_2}r^2\sin^2\theta\,d\phi^2$$
+- chart Quasi-Kerr: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{2mr}{\Sigma}\right)c^2dt^2 - \dfrac{4amr\sin^2\theta}{\Sigma}c\,dt\,d\phi + \dfrac{\Sigma}{\Delta}dr^2 + \Sigma\,d\theta^2 + \left(r^2 + a^2 + \dfrac{2a^2mr\sin^2\theta}{\Sigma}\right)\sin^2\theta\,d\phi^2 - \epsilon\left(1 - 3\cos^2\theta\right)\left(\left(1 - \dfrac{2m}{r}\right)F_1\,c^2dt^2 + \dfrac{F_1}{1 - \dfrac{2m}{r}}dr^2 - r^2F_2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+
 ### C-Metric Accelerating Black Holes
 
 An exact vacuum solution describing two black holes that accelerate away from each other, driven by a cosmic string or a strut along their axis of symmetry. With the acceleration set to zero it is the Schwarzschild black hole.

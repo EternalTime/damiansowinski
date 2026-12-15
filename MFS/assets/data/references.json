@@ -1,5 +1,5 @@
 {
-  "version": "3a1816d8a3380ac4",
+  "version": "5c3c1facfe720ca3",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -59837,6 +59837,317 @@
         "eprint": "2609.38318",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/2609.38318"
+      }
+    },
+    "collins2004bumpy": {
+      "type": "article",
+      "fields": {
+        "title": "Towards a formalism for mapping the spacetimes of massive compact objects: {B}umpy black holes and their orbits",
+        "author": "Collins, Nathan A. and Hughes, Scott A.",
+        "journal": "Physical Review D",
+        "volume": "69",
+        "number": "12",
+        "pages": "124022",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.69.124022",
+        "eprint": "gr-qc/0402063",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.69.124022"
+      }
+    },
+    "ryan1995": {
+      "type": "article",
+      "fields": {
+        "title": "Gravitational waves from the inspiral of a compact object into a massive, axisymmetric body with arbitrary multipole moments",
+        "author": "Ryan, Fintan D.",
+        "journal": "Physical Review D",
+        "volume": "52",
+        "number": "10",
+        "pages": "5707--5718",
+        "year": "1995",
+        "doi": "10.1103/PhysRevD.52.5707",
+        "url": "https://doi.org/10.1103/PhysRevD.52.5707"
+      }
+    },
+    "glampedakis2006quasikerr": {
+      "type": "article",
+      "fields": {
+        "title": "Mapping spacetimes with {LISA}: inspiral of a test body in a `quasi-{K}err' field",
+        "author": "Glampedakis, Kostas and Babak, Stanislav",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "23",
+        "number": "12",
+        "pages": "4167--4188",
+        "year": "2006",
+        "doi": "10.1088/0264-9381/23/12/013",
+        "eprint": "gr-qc/0510057",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/23/12/013"
+      }
+    },
+    "barack2007": {
+      "type": "article",
+      "fields": {
+        "title": "Using {LISA} extreme-mass-ratio inspiral sources to test off-{K}err deviations in the geometry of massive black holes",
+        "author": "Barack, Leor and Cutler, Curt",
+        "journal": "Physical Review D",
+        "volume": "75",
+        "number": "4",
+        "pages": "042003",
+        "year": "2007",
+        "doi": "10.1103/PhysRevD.75.042003",
+        "eprint": "gr-qc/0612029",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.75.042003"
+      }
+    },
+    "johannsen2010quasikerr": {
+      "type": "article",
+      "fields": {
+        "title": "Testing the no-hair theorem with observations in the electromagnetic spectrum. {I}. {P}roperties of a quasi-{K}err spacetime",
+        "author": "Johannsen, Tim and Psaltis, Dimitrios",
+        "journal": "The Astrophysical Journal",
+        "volume": "716",
+        "number": "1",
+        "pages": "187--197",
+        "year": "2010",
+        "doi": "10.1088/0004-637X/716/1/187",
+        "eprint": "1003.3415",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0004-637X/716/1/187"
+      }
+    },
+    "vigeland2010bumpy": {
+      "type": "article",
+      "fields": {
+        "title": "Spacetime and orbits of bumpy black holes",
+        "author": "Vigeland, Sarah J. and Hughes, Scott A.",
+        "journal": "Physical Review D",
+        "volume": "81",
+        "number": "2",
+        "pages": "024030",
+        "year": "2010",
+        "doi": "10.1103/PhysRevD.81.024030",
+        "eprint": "0911.1756",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.81.024030"
+      }
+    },
+    "vigeland2010multipole": {
+      "type": "article",
+      "fields": {
+        "title": "Multipole moments of bumpy black holes",
+        "author": "Vigeland, Sarah J.",
+        "journal": "Physical Review D",
+        "volume": "82",
+        "number": "10",
+        "pages": "104041",
+        "year": "2010",
+        "doi": "10.1103/PhysRevD.82.104041",
+        "eprint": "1008.1278",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.82.104041"
+      }
+    },
+    "vigeland2011alternative": {
+      "type": "article",
+      "fields": {
+        "title": "Bumpy black holes in alternative theories of gravity",
+        "author": "Vigeland, Sarah and Yunes, Nicolás and Stein, Leo C.",
+        "journal": "Physical Review D",
+        "volume": "83",
+        "number": "10",
+        "pages": "104027",
+        "year": "2011",
+        "doi": "10.1103/PhysRevD.83.104027",
+        "eprint": "1102.3706",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.83.104027"
+      }
+    },
+    "johannsen2011metric": {
+      "type": "article",
+      "fields": {
+        "title": "Metric for rapidly spinning black holes suitable for strong-field tests of the no-hair theorem",
+        "author": "Johannsen, Tim and Psaltis, Dimitrios",
+        "journal": "Physical Review D",
+        "volume": "83",
+        "number": "12",
+        "pages": "124015",
+        "year": "2011",
+        "doi": "10.1103/PhysRevD.83.124015",
+        "eprint": "1105.3191",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.83.124015"
+      }
+    },
+    "johannsen2013": {
+      "type": "article",
+      "fields": {
+        "title": "Systematic study of event horizons and pathologies of parametrically deformed {K}err spacetimes",
+        "author": "Johannsen, Tim",
+        "journal": "Physical Review D",
+        "volume": "87",
+        "number": "12",
+        "pages": "124017",
+        "year": "2013",
+        "doi": "10.1103/PhysRevD.87.124017",
+        "eprint": "1304.7786",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.87.124017"
+      }
+    },
+    "manko1992": {
+      "type": "article",
+      "fields": {
+        "title": "Generalizations of the {K}err and {K}err-{N}ewman metrics possessing an arbitrary set of mass-multipole moments",
+        "author": "Manko, V. S. and Novikov, I. D.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "9",
+        "number": "11",
+        "pages": "2477--2487",
+        "year": "1992",
+        "doi": "10.1088/0264-9381/9/11/013",
+        "url": "https://doi.org/10.1088/0264-9381/9/11/013"
+      }
+    },
+    "gair2008exact": {
+      "type": "article",
+      "fields": {
+        "title": "Observable properties of orbits in exact bumpy spacetimes",
+        "author": "Gair, Jonathan R. and Li, Chao and Mandel, Ilya",
+        "journal": "Physical Review D",
+        "volume": "77",
+        "number": "2",
+        "pages": "024035",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.77.024035",
+        "eprint": "0708.0628",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.77.024035"
+      }
+    },
+    "apostolatos2009": {
+      "type": "article",
+      "fields": {
+        "title": "How to observe a non-{K}err spacetime using gravitational waves",
+        "author": "Apostolatos, Theocharis A. and Lukes-Gerakopoulos, Georgios and Contopoulos, George",
+        "journal": "Physical Review Letters",
+        "volume": "103",
+        "number": "11",
+        "pages": "111101",
+        "year": "2009",
+        "doi": "10.1103/PhysRevLett.103.111101",
+        "eprint": "0906.0093",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.103.111101"
+      }
+    },
+    "rezzolla2014": {
+      "type": "article",
+      "fields": {
+        "title": "New parametrization for spherically symmetric black holes in metric theories of gravity",
+        "author": "Rezzolla, Luciano and Zhidenko, Alexander",
+        "journal": "Physical Review D",
+        "volume": "90",
+        "number": "8",
+        "pages": "084009",
+        "year": "2014",
+        "doi": "10.1103/PhysRevD.90.084009",
+        "eprint": "1407.3086",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.90.084009"
+      }
+    },
+    "konoplya2016": {
+      "type": "article",
+      "fields": {
+        "title": "General parametrization of axisymmetric black holes in metric theories of gravity",
+        "author": "Konoplya, Roman and Rezzolla, Luciano and Zhidenko, Alexander",
+        "journal": "Physical Review D",
+        "volume": "93",
+        "number": "6",
+        "pages": "064015",
+        "year": "2016",
+        "doi": "10.1103/PhysRevD.93.064015",
+        "eprint": "1602.02378",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.93.064015"
+      }
+    },
+    "psaltis2012raytracing": {
+      "type": "article",
+      "fields": {
+        "title": "A ray-tracing algorithm for spinning compact object spacetimes with arbitrary quadrupole moments. {I}. {Q}uasi-{K}err black holes",
+        "author": "Psaltis, Dimitrios and Johannsen, Tim",
+        "journal": "The Astrophysical Journal",
+        "volume": "745",
+        "number": "1",
+        "pages": "1",
+        "year": "2012",
+        "doi": "10.1088/0004-637X/745/1/1",
+        "eprint": "1011.4078",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0004-637X/745/1/1"
+      }
+    },
+    "broderick2014": {
+      "type": "article",
+      "fields": {
+        "title": "Testing the no-hair theorem with {E}vent {H}orizon {T}elescope observations of {S}agittarius {A}*",
+        "author": "Broderick, Avery E. and Johannsen, Tim and Loeb, Abraham and Psaltis, Dimitrios",
+        "journal": "The Astrophysical Journal",
+        "volume": "784",
+        "number": "1",
+        "pages": "7",
+        "year": "2014",
+        "doi": "10.1088/0004-637X/784/1/7",
+        "eprint": "1311.5564",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0004-637X/784/1/7"
+      }
+    },
+    "johannsen2016eht": {
+      "type": "article",
+      "fields": {
+        "title": "Testing general relativity with accretion-flow imaging of {Sgr A}*",
+        "author": "Johannsen, Tim and Wang, Carlos and Broderick, Avery E. and Doeleman, Sheperd S. and Fish, Vincent L. and Loeb, Abraham and Psaltis, Dimitrios",
+        "journal": "Physical Review Letters",
+        "volume": "117",
+        "number": "9",
+        "pages": "091101",
+        "year": "2016",
+        "doi": "10.1103/PhysRevLett.117.091101",
+        "eprint": "1608.03593",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.117.091101"
+      }
+    },
+    "weller2025": {
+      "type": "article",
+      "fields": {
+        "title": "Spectroscopy of bumpy {BHs}: {T}he nonrotating case",
+        "author": "Weller, Colin and Li, Dongjun and Chen, Yanbei",
+        "journal": "Physical Review D",
+        "volume": "111",
+        "number": "2",
+        "pages": "024064",
+        "year": "2025",
+        "doi": "10.1103/PhysRevD.111.024064",
+        "eprint": "2405.20934",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.111.024064"
+      }
+    },
+    "li2026": {
+      "type": "misc",
+      "fields": {
+        "title": "Measurability of quadrupole deviations from {K}err in binary black hole mergers",
+        "author": "Li, Song and Han, Wen-Biao",
+        "year": "2026",
+        "eprint": "2607.04762",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2607.04762"
       }
     }
   }
