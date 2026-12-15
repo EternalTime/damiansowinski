@@ -402,7 +402,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "5bf0d0ba85e8bd1d",
+    "version": "8c46a4bee5dc3c0b",
     "diagrams": "dc39e74fb4a6ab08",
     "conformal": "2c82e4a4cbbd723e",
     "embedding": "1fb20e5243003e57",
@@ -1317,7 +1317,7 @@
       "stationary",
       "Einstein space"
     ],
-    "version": "2ef1b2d2ea906e71",
+    "version": "48a557112503283f",
     "diagrams": "0a0c0f587fb3fbe7",
     "conformal": "7f1841b3402dea27",
     "embedding": "702bd806a5daf9e4",
@@ -2186,7 +2186,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "0e25489a59e45005",
+    "version": "79d823b88a4207a3",
     "diagrams": "703438847ca6a35b",
     "conformal": "34a5b31df0e26b9b",
     "embedding": "759b3c0dec35465e",
@@ -2622,7 +2622,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "79d99fefaa2debe6",
+    "version": "29a32648612fbd19",
     "diagrams": "8ed3da1d15c6836e",
     "conformal": "29a0a2bdfee14a28",
     "embedding": "5f6b7e20a1d2a9dd",
@@ -2679,7 +2679,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "2d6a9ce2a673162a",
+    "version": "70014deed441821a",
     "diagrams": "8393e9b253125f33",
     "conformal": "c45f19da93e85da3",
     "embedding": "626bd0932cbe6704",
@@ -3333,7 +3333,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "f8c7d03756acbe20",
+    "version": "7591760c72c5e0b3",
     "diagrams": "fa2f1e08173abce4",
     "conformal": "f6e3d96167454df0",
     "embedding": "0715fc5083d2df7a",
@@ -4533,7 +4533,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "1b20a8b720fcc989",
+    "version": "cbbc4212f5bfa770",
     "diagrams": "46c8aa74dccf2dc8",
     "conformal": "20eac56de27af9d3",
     "embedding": "48db04f9a5970be7",
@@ -6089,7 +6089,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "e930748beaa80c8e",
+    "version": "b6c752bdb8efc904",
     "diagrams": "1de01953e7c22d84",
     "conformal": "956949c7f4a96538",
     "embedding": "2fb2f35ad8d95922",
@@ -7092,7 +7092,7 @@
       "idealized model",
       "stationary"
     ],
-    "version": "2d8e91c362b96648",
+    "version": "0459ce27212f2e9f",
     "diagrams": "598394eb07802f5f",
     "conformal": "c88536bb72659ebe",
     "embedding": "69d23ef08a8a8c79"
@@ -7155,7 +7155,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "f0142ae1776d1631",
+    "version": "3648880e60cbee8c",
     "diagrams": "4565bff8ba921a42",
     "conformal": "40fb815a0f8a324b",
     "embedding": "1f6d4a7541295881",
@@ -7563,7 +7563,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "727824ab7dd3ff32",
+    "version": "d5f98f40c5c2eefe",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -7898,7 +7898,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "e1b855d7034fcd9c",
+    "version": "73704991e652d0d0",
     "diagrams": "b8aeabc297db5707",
     "conformal": "09d52a3611b8d1c6",
     "embedding": "bebff634dd864a50",
@@ -8447,7 +8447,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "9faf917a24461b24",
+    "version": "70f4f591fab81b3f",
     "diagrams": "f99505d95b083db0",
     "conformal": "577727a22f10c827",
     "embedding": "b79fedbd55cef742"
@@ -9020,6 +9020,39 @@
     "curvature": "ce357d6591b89d21"
   },
   {
+    "id": "zero_scalar_curvature_wormholes",
+    "name": "Vanishing Scalar Curvature",
+    "tags": [
+      "wormhole",
+      "traversable",
+      "naked singularity",
+      "black hole",
+      "regular black hole",
+      "braneworld",
+      "throat",
+      "no horizon",
+      "exotic matter",
+      "energy condition violation",
+      "static",
+      "stationary",
+      "spherically symmetric",
+      "asymptotically flat",
+      "black hole mimicker",
+      "echoes",
+      "quasinormal modes",
+      "black hole shadow",
+      "black hole evaporation",
+      "Flamm's paraboloid",
+      "Lorentzian",
+      "four-dimensional"
+    ],
+    "version": "6732c102944b36f5",
+    "diagrams": "e91d0d87e7b30cdb",
+    "conformal": "7da40e2219ce139d",
+    "embedding": "6b02c195a3656049",
+    "curvature": "384b60fe04ad96fc"
+  },
+  {
     "id": "cosmic_string",
     "name": "Vilenkin-Gott",
     "tags": [
@@ -9092,7 +9125,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "e788ac7b54567fde",
+    "version": "914d20cd9f2418b4",
     "diagrams": "d3c0cce1a6061334",
     "conformal": "651a421afaa54900",
     "embedding": "c9905ef896f1be24",

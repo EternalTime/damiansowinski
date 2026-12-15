@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 300,
+  "count": 301,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -5361,6 +5361,11 @@
           "id": "mtz_black_holes",
           "kind": "family",
           "text": "Black holes of a conformally coupled scalar field with a cosmological constant and a quartic self interaction. As $\\Lambda \\to 0$ the de Sitter one becomes the geometry of this class at $b = 0$ [martinez2003]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "Another class of static wormholes of vanishing scalar curvature, with Schwarzschild's space and a constant added to the square root of $-g_{tt}$ [dadhich2002]."
         }
       ],
       "references": [
@@ -5379,7 +5384,8 @@
         "cisterna2023",
         "vidal2026",
         "deharo2007",
-        "martinez2003"
+        "martinez2003",
+        "dadhich2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/conformal_scalar_wormholes.json",
@@ -14843,6 +14849,11 @@
           "id": "karch_randall",
           "kind": "family",
           "text": "A wall one dimension up whose tension is below the critical one, so that it is anti-de Sitter space of four dimensions inside anti-de Sitter space of five [karch2001]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "Black holes regular everywhere and wormholes that solve the vacuum equations on a brane with three dimensions of space [casadio2002, bronnikovkim2003]."
         }
       ],
       "references": [
@@ -14860,7 +14871,8 @@
         "emparan2009plasma",
         "hennigar2026solitons",
         "dewolfe2000",
-        "karch2001"
+        "karch2001",
+        "bronnikovkim2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/brane_black_holes.json",
@@ -24909,6 +24921,11 @@
           "id": "einstein_dirac_maxwell_wormhole",
           "kind": "family",
           "text": "The wormhole of an electric field and two massless Dirac fields, where the electric field carries all of the energy density and the Dirac fields only a radial tension and a tangential pressure [blazquez2021]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "Another wormhole with Schwarzschild's space and a changed $g_{tt}$, here with a constant added to the square root of $-g_{tt}$, which keeps the scalar curvature zero [dadhich2002]."
         }
       ],
       "references": [
@@ -24931,7 +24948,8 @@
         "ellis1973",
         "bronnikov1973",
         "simpson2019",
-        "blazquez2021"
+        "blazquez2021",
+        "dadhich2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/damour_solodukhin.json",
@@ -30804,6 +30822,11 @@
           "id": "ghost_neutrinos",
           "kind": "family",
           "text": "Massless spinors again, in Taub's static plane symmetric vacuum, carrying a current with no energy or momentum [davis1974]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "Wormholes of vanishing scalar curvature with Schwarzschild's $g_{tt}$ or Schwarzschild's space, from the same construction of Bronnikov and Kim [bronnikovkim2003]."
         }
       ],
       "references": [
@@ -31457,6 +31480,11 @@
           "id": "giddings_strominger",
           "kind": "family",
           "text": "Steven B. Giddings and Andrew Strominger's wormhole of 1988, two flat spaces of four dimensions with no time joined at a smallest 3-sphere that an axion's field holds open [giddings1988]. Cut at that 3-sphere, it describes a closed universe budding off flat space [giddings1988]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "generalisation",
+          "text": "The bridge with a constant added to the square root of $-g_{tt}$. Written in $u$, for $\\kappa \\neq 0$ its two sheets join at a throat with no horizon, with $\\kappa + \\lambda u/\\sqrt{u^2 + r_s}$ for the square root of $-g_{tt}$ on both [dadhich2002, casadio2002]."
         }
       ],
       "references": [
@@ -31495,7 +31523,9 @@
         "bowen1980",
         "cook2000",
         "hellaby1987",
-        "giddings1988"
+        "giddings1988",
+        "dadhich2002",
+        "casadio2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/einstein_rosen_bridge.json",
@@ -39638,6 +39668,11 @@
           "id": "flat_rotation_curve",
           "kind": "conformal",
           "text": "The monopole's metric times a power of the radius, with one speed for every circular orbit [dadhich1997isothermal]. Space there has a surplus of solid angle when the source is the scalar field of Matos, Guzmán, and Núñez [matos2000spherical]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "The self dual spacetimes of Dadhich and coauthors, with Schwarzschild's space and a constant added to the square root of $-g_{tt}$; Dadhich found this monopole as the dual of Schwarzschild's empty space [dadhich2000empty, dadhich2002]."
         }
       ],
       "references": [
@@ -39662,7 +39697,9 @@
         "wang1999generalized",
         "chamseddine1997",
         "dadhich1997isothermal",
-        "matos2000spherical"
+        "matos2000spherical",
+        "dadhich2000empty",
+        "dadhich2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/global_monopole.json",
@@ -53388,6 +53425,11 @@
           "id": "black_hole_bubbles",
           "kind": "dual",
           "text": "With its time, its polar angle, and its rotation parameter continued, its horizon becomes a bubble of nothing, smooth only when a step around its circle is joined to a turn about the axis [aharony2002bubbles]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "Static wormholes of vanishing scalar curvature whose spinning version by Kar, Jana, and Kar is Kerr's black hole at $\\kappa = 0$ [kar2025rotating]."
         }
       ],
       "references": [
@@ -53474,7 +53516,8 @@
         "schutzhold2002",
         "manko2000neutron",
         "pappas2013allpurpose",
-        "aharony2002bubbles"
+        "aharony2002bubbles",
+        "kar2025rotating"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kerr.json",
@@ -70411,6 +70454,11 @@
           "id": "conformal_scalar_wormholes",
           "kind": "family",
           "text": "Wormholes held open by a massless scalar field coupled to the curvature, a classical source that breaks the null energy condition [barcelo1999]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "special_case",
+          "text": "Wormholes of vanishing scalar curvature with $b = r_s$ and $e^{\\Phi} = \\kappa + \\lambda\\sqrt{1 - r_s/r}$, which Dadhich, Kar, Mukherjee, and Visser found in 2002 [dadhich2002]."
         }
       ],
       "references": [
@@ -70444,7 +70492,8 @@
         "maldacena2018",
         "giddings1988",
         "visser1997",
-        "barcelo1999"
+        "barcelo1999",
+        "dadhich2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/morris_thorne.json",
@@ -81949,6 +81998,11 @@
           "id": "self_tuning_walls",
           "kind": "limit_source",
           "text": "A flat wall for any tension, with a massless scalar in the bulk that diverges at a naked singularity a finite distance away on each side. With a negative cosmological constant in the bulk its warp factor is Randall and Sundrum's cut off at the singularity, and Randall and Sundrum's wall is its limit as the singularity recedes to infinity [kanti2000static, csaki2000general]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "Black holes and wormholes of vanishing scalar curvature that solve the vacuum equations on the wall [casadio2002, bronnikovkim2003]."
         }
       ],
       "references": [
@@ -81986,7 +82040,9 @@
         "giddings2002hierarchies",
         "gremm2000thick",
         "kanti2000static",
-        "csaki2000general"
+        "csaki2000general",
+        "casadio2002",
+        "bronnikovkim2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/randall_sundrum.json",
@@ -82848,6 +82904,11 @@
           "id": "mtz_black_holes",
           "kind": "family",
           "text": "A black hole of de Sitter space with a conformally coupled scalar field, whose geometry becomes this one at $r_q = r_s/2$ as $\\Lambda \\to 0$ [martinez2003]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "Other spacetimes whose stress has no trace, with Schwarzschild's space or Schwarzschild's $g_{tt}$. On a brane they are vacuum solutions, as the tidal charge black hole is [dadhich2000]."
         }
       ],
       "references": [
@@ -86901,6 +86962,11 @@
           "id": "black_hole_bubbles",
           "kind": "dual",
           "text": "With its time continued to a circle and its polar angle to a time, its horizon becomes a bubble of nothing expanding through flat spacetime of three dimensions times a circle [aharony2002bubbles]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "generalisation",
+          "text": "Schwarzschild's metric with a constant added to the square root of $-g_{tt}$, or with $g_{tt}$ kept and $g_{rr}$ changed, both of vanishing scalar curvature. The family with Schwarzschild's space contains naked singularities and wormholes, and the family with Schwarzschild's $g_{tt}$ regular black holes and wormholes [dadhich2002, casadio2002]."
         }
       ],
       "references": [
@@ -87061,7 +87127,9 @@
         "nucamendi2001alternative",
         "alvi2000",
         "emparan2002weyl",
-        "aharony2002bubbles"
+        "aharony2002bubbles",
+        "dadhich2002",
+        "casadio2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
@@ -90857,6 +90925,11 @@
           "id": "eye_of_the_storm",
           "kind": "programme",
           "text": "Simpson and Visser's rotating regular black hole, Kerr's metric with the mass written $me^{-\\ell/r}$. At its centre the curvature falls away to nothing across a disk [simpson2022eye]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "Another family that passes from black holes to wormholes through an extremal black hole at zero temperature, toward which Bolokhov and Konoplya argued both families evaporate [bolokhov2025]."
         }
       ],
       "references": [
@@ -90882,7 +90955,8 @@
         "caldwell2002",
         "caldwell2003",
         "ashtekar2006bounce",
-        "simpson2022eye"
+        "simpson2022eye",
+        "bolokhov2025"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/simpson_visser.json",
@@ -97424,6 +97498,11 @@
           "id": "thin_shell_wormhole",
           "kind": "family",
           "text": "Matt Visser's cut and paste wormhole. In the same year he showed, with flat space cut along a polyhedron, that a traveller can cross a wormhole and miss its exotic matter, which is what Teo wanted from rotation [visser1989prd, teo1998]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "Static wormholes of vanishing scalar curvature, which Kar, Jana, and Kar set spinning in 2025 with Kerr's black hole as a limit [kar2025rotating]."
         }
       ],
       "references": [
@@ -97438,7 +97517,8 @@
         "kleihaus2014",
         "harko2009",
         "nedkova2013",
-        "shaikh2018"
+        "shaikh2018",
+        "kar2025rotating"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/teo_wormhole.json",
@@ -105351,6 +105431,547 @@
       ]
     },
     {
+      "id": "zero_scalar_curvature_wormholes",
+      "name": "Spacetimes of Vanishing Scalar Curvature",
+      "short_name": "Vanishing Scalar Curvature",
+      "description": "Two families of static, spherically symmetric spacetimes with vanishing scalar curvature, each keeping half of Schwarzschild's metric. Naresh Dadhich, Sayan Kar, Sailajananda Mukherjee, and Matt Visser kept Schwarzschild's space and added a constant to the square root of $-g_{tt}$, and their family contains Schwarzschild's black hole, naked singularities, and traversable wormholes whose two ends have clocks running at different rates. Roberto Casadio, Alessandro Fabbri, and Lorenzo Mazzacurati kept Schwarzschild's $g_{tt}$, and their family contains black holes regular everywhere and symmetric wormholes; on a brane in five dimensions both families are vacuum solutions.",
+      "tags": [
+        "wormhole",
+        "traversable",
+        "naked singularity",
+        "black hole",
+        "regular black hole",
+        "braneworld",
+        "throat",
+        "no horizon",
+        "exotic matter",
+        "energy condition violation",
+        "static",
+        "stationary",
+        "spherically symmetric",
+        "asymptotically flat",
+        "black hole mimicker",
+        "echoes",
+        "quasinormal modes",
+        "black hole shadow",
+        "black hole evaporation",
+        "Flamm's paraboloid",
+        "Lorentzian",
+        "four-dimensional"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "Both families solve $R = 0$, and on a brane they solve the vacuum equations $G_{\\mu\\nu} = -\\mathcal{E}_{\\mu\\nu}$ with a traceless projected Weyl tensor $\\mathcal{E}_{\\mu\\nu}$ of the bulk. We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "schwarzschild",
+          "kind": "special_case",
+          "text": "Schwarzschild's black hole, the member $\\kappa = 0$ of the family with Schwarzschild's space and the member $r_0 = 3r_s/4$ of the family with Schwarzschild's $g_{tt}$ [dadhich2002, casadio2002]."
+        },
+        {
+          "id": "morris_thorne",
+          "kind": "generalisation",
+          "text": "The general static wormhole a traveller could cross, with any redshift function $\\Phi$ and shape function $b$. The wormholes with Schwarzschild's space have $b = r_s$ and $e^{\\Phi} = \\kappa + \\lambda\\sqrt{1 - r_s/r}$ [dadhich2002]."
+        },
+        {
+          "id": "einstein_rosen_bridge",
+          "kind": "special_case",
+          "text": "Einstein and Rosen's bridge of 1935, Schwarzschild's exterior taken twice and joined at its horizon. Written with $r = r_s + x^2$, the member $\\kappa = 0$ of the family with Schwarzschild's space is the neutral bridge, and for $\\kappa \\neq 0$ the two sheets join at a throat with no horizon [dadhich2002, casadio2002]."
+        },
+        {
+          "id": "damour_solodukhin",
+          "kind": "family",
+          "text": "Another wormhole with Schwarzschild's space and a changed $g_{tt}$. Damour and Solodukhin add a small constant to $-g_{tt}$ itself [damour2007], and their scalar curvature is not zero."
+        },
+        {
+          "id": "einstein_dirac_maxwell_wormhole",
+          "kind": "family",
+          "text": "Bronnikov and Kim's wormhole with the $g_{tt}$ of the extreme Reissner-Nordström black hole, from the same solution of $R = 0$ [bronnikovkim2003]."
+        },
+        {
+          "id": "conformal_scalar_wormholes",
+          "kind": "family",
+          "text": "Barceló and Visser's wormholes of a conformally coupled scalar field, another class with $R = 0$. Dadhich, Kar, Mukherjee, and Visser named them among the classical systems that violate every energy condition [dadhich2002]."
+        },
+        {
+          "id": "brane_black_holes",
+          "kind": "family",
+          "text": "Black holes on a brane. Dadhich, Maartens, Papadopoulos, and Rezania found the tidal charge black hole there, and noted that a stationary solution with a traceless stress is a vacuum solution on the brane [dadhich2000]."
+        },
+        {
+          "id": "rn_metric",
+          "kind": "family",
+          "text": "Reissner and Nordström's black hole, whose stress also has no trace. On a brane its electric charge becomes a tidal charge from the fifth dimension [dadhich2000]."
+        },
+        {
+          "id": "randall_sundrum",
+          "kind": "family",
+          "text": "The wall in anti-de Sitter space of five dimensions on which both families are vacuum solutions, with the projected Weyl tensor of the bulk as their stress [dadhich2000, bronnikovkim2003]."
+        },
+        {
+          "id": "global_monopole",
+          "kind": "family",
+          "text": "Schwarzschild's black hole with the charge of a global monopole, which Dadhich found as the dual of empty space under the exchange of the Ricci and Einstein tensors [dadhich2000empty]."
+        },
+        {
+          "id": "thin_shell_wormhole",
+          "kind": "family",
+          "text": "Visser's wormhole, with all of its matter in a thin shell. Visser, Kar, and Dadhich joined a piece of the wormhole with Schwarzschild's space to Schwarzschild's exterior with such a shell at the join [visser2003small]."
+        },
+        {
+          "id": "simpson_visser",
+          "kind": "family",
+          "text": "Another family that passes from black holes to wormholes through an extremal black hole at zero temperature. Bolokhov and Konoplya argued that black holes of either family evaporate toward that state [bolokhov2025]."
+        },
+        {
+          "id": "kerr",
+          "kind": "family",
+          "text": "Kerr's black hole, the spinning wormhole of Kar, Jana, and Kar at $\\kappa = 0$ [kar2025rotating]."
+        },
+        {
+          "id": "teo_wormhole",
+          "kind": "family",
+          "text": "Teo's rotating wormhole. Kar, Jana, and Kar set the wormhole with Schwarzschild's space spinning another way, with Kerr's black hole as its limit $\\kappa = 0$ [kar2025rotating]."
+        }
+      ],
+      "references": [
+        "dadhich2000empty",
+        "dadhich2002",
+        "goenner1980",
+        "kar2025rotating",
+        "dadhich2000",
+        "casadio2002",
+        "bronnikovkim2003",
+        "germani2001",
+        "agnese2002",
+        "cataldo2002",
+        "visser2003small",
+        "gregory2004",
+        "nandi2006",
+        "kar2015",
+        "aneesh2018",
+        "banerjee2022shadow",
+        "biswas2022",
+        "bronnikovkonoplya2020",
+        "bolokhov2025",
+        "pappas2025",
+        "lutfuoglu2026",
+        "damour2007"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/zero_scalar_curvature_wormholes.json",
+      "charts": [
+        {
+          "id": "space_areal",
+          "name": "Schwarzschild's Space, Areal Radius",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [r_s, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_s \\;\\text{(the throat, for } \\kappa \\neq 0\\text{; the horizon, for } \\kappa = 0\\text{)}",
+            "r = \\dfrac{\\lambda^2r_s}{\\lambda^2 - \\kappa^2} \\;\\text{(a naked singularity, for } -1 < \\kappa/\\lambda < 0\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_s",
+              "description": "Schwarzschild radius of Schwarzschild's metric, whose space the family keeps, a positive length; the areal radius of the throat, or of the horizon at $\\kappa = 0$"
+            },
+            {
+              "symbol": "\\kappa",
+              "description": "Dimensionless constant; at $\\kappa = 0$ the metric is Schwarzschild's, and for $|\\kappa| > |\\lambda|$ the metric is a wormhole"
+            },
+            {
+              "symbol": "\\lambda",
+              "description": "Dimensionless constant; at $\\lambda = 0$ the metric is the spatial Schwarzschild wormhole with $g_{tt} = -1$"
+            }
+          ],
+          "convention": "In the family with Schwarzschild's space, we use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, on the side where $-g_{tt}$ tends to $(\\kappa + \\lambda)^2$ far away; the other side is this chart with $\\lambda \\to -\\lambda$. The constants $\\kappa$ and $\\lambda$ are pure numbers with $\\kappa^2 + \\lambda^2 > 0$. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(\\kappa + \\lambda\\sqrt{1 - \\dfrac{r_s}{r}}\\right)^2c^2dt^2 + \\dfrac{dr^2}{1 - \\dfrac{r_s}{r}} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\kappa^2\\,r + 2\\kappa\\,\\lambda\\,\\sqrt{r}\\sqrt{r - r_s} + \\lambda^2\\,r - \\lambda^2\\,r_s}{r}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r}{r - r_s}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{6r_s^2}{r^6}\\left(1 + \\dfrac{\\lambda^2\\left(r - r_s\\right)}{\\left(\\kappa\\sqrt{r} + \\lambda\\sqrt{r - r_s}\\right)^2}\\right)"
+        },
+        {
+          "id": "space_isotropic",
+          "name": "Schwarzschild's Space, Isotropic",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\rho = r_s/4 \\;\\text{(the throat)}",
+            "\\rho \\to 0 \\;\\text{(the far end of the other side)}",
+            "\\rho = \\dfrac{r_s\\left(\\lambda - \\kappa\\right)}{4\\left(\\lambda + \\kappa\\right)}\\;\\text{(a naked singularity, for } 0 < |\\kappa| < |\\lambda|\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_s",
+              "description": "Schwarzschild radius of Schwarzschild's metric, whose space the family keeps, a positive length; the areal radius of the throat, or of the horizon at $\\kappa = 0$"
+            },
+            {
+              "symbol": "\\kappa",
+              "description": "Dimensionless constant; at $\\kappa = 0$ the metric is Schwarzschild's, and for $|\\kappa| > |\\lambda|$ the metric is a wormhole"
+            },
+            {
+              "symbol": "\\lambda",
+              "description": "Dimensionless constant; at $\\lambda = 0$ the metric is the spatial Schwarzschild wormhole with $g_{tt} = -1$"
+            },
+            {
+              "symbol": "r = \\rho\\left(1 + \\dfrac{r_s}{4\\rho}\\right)^2",
+              "description": "Areal radius"
+            }
+          ],
+          "convention": "In the family with Schwarzschild's space, we use coordinates $(t, \\rho, \\theta, \\phi)$, with $t$ having dimensions of time and $\\rho$ the isotropic radius, so $\\rho > r_s/4$ is the side where $-g_{tt}$ tends to $(\\kappa + \\lambda)^2$ far away and $\\rho < r_s/4$ the other side. The constants $\\kappa$ and $\\lambda$ are pure numbers with $\\kappa^2 + \\lambda^2 > 0$. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(\\kappa + \\lambda\\,\\dfrac{4\\rho - r_s}{4\\rho + r_s}\\right)^2c^2dt^2 + \\left(1 + \\dfrac{r_s}{4\\rho}\\right)^4\\left(d\\rho^2 + \\rho^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\left(4\\left(\\kappa + \\lambda\\right)\\rho + \\left(\\kappa - \\lambda\\right)r_s\\right)^2}{\\left(4\\rho + r_s\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "\\dfrac{\\left(4\\rho + r_s\\right)^4}{256\\rho^4}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\left(4\\rho + r_s\\right)^4}{256\\rho^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\left(4\\rho + r_s\\right)^4\\sin^2\\theta}{256\\rho^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{6r_s^2}{r^6}\\left(1 + \\dfrac{\\lambda^2\\left(4\\rho - r_s\\right)^2}{\\left(4\\left(\\kappa + \\lambda\\right)\\rho + \\left(\\kappa - \\lambda\\right)r_s\\right)^2}\\right)"
+        },
+        {
+          "id": "space_throat",
+          "name": "Schwarzschild's Space, Through the Throat",
+          "coordinates": [
+            "t",
+            "x",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "x = 0 \\;\\text{(the throat)}",
+            "\\kappa\\sqrt{x^2 + r_s} + \\lambda x = 0\\;\\text{(a naked singularity, for } 0 < |\\kappa| < |\\lambda|\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_s",
+              "description": "Schwarzschild radius of Schwarzschild's metric, whose space the family keeps, a positive length; the areal radius of the throat, or of the horizon at $\\kappa = 0$"
+            },
+            {
+              "symbol": "\\kappa",
+              "description": "Dimensionless constant; at $\\kappa = 0$ the metric is Schwarzschild's, and for $|\\kappa| > |\\lambda|$ the metric is a wormhole"
+            },
+            {
+              "symbol": "\\lambda",
+              "description": "Dimensionless constant; at $\\lambda = 0$ the metric is the spatial Schwarzschild wormhole with $g_{tt} = -1$"
+            },
+            {
+              "symbol": "r = x^2 + r_s",
+              "description": "Areal radius"
+            }
+          ],
+          "convention": "In the family with Schwarzschild's space, we use coordinates $(t, x, \\theta, \\phi)$, with $t$ having dimensions of time and $x$ the square root of a length, positive on the side where $-g_{tt}$ tends to $(\\kappa + \\lambda)^2$ far away and negative on the other. The constants $\\kappa$ and $\\lambda$ are pure numbers with $\\kappa^2 + \\lambda^2 > 0$. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(\\kappa + \\dfrac{\\lambda x}{\\sqrt{x^2 + r_s}}\\right)^2c^2dt^2 + 4\\left(x^2 + r_s\\right)dx^2 + \\left(x^2 + r_s\\right)^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\kappa^2\\,x^2 + \\kappa^2\\,r_s + 2\\kappa\\,\\lambda\\,x\\,\\sqrt{x^2 + r_s} + \\lambda^2\\,x^2}{x^2 + r_s}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "4x^2 + 4r_s"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\left(x^2 + r_s\\right)^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\left(x^2 + r_s\\right)^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{6r_s^2}{r^6}\\left(1 + \\dfrac{\\lambda^2x^2}{\\left(\\kappa\\sqrt{x^2 + r_s} + \\lambda x\\right)^2}\\right)"
+        },
+        {
+          "id": "space_compact",
+          "name": "Schwarzschild's Space, Compact",
+          "coordinates": [
+            "t",
+            "v",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "v \\in (-1, 1)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "v = 0 \\;\\text{(the throat)}",
+            "v \\to \\pm 1 \\;\\text{(the two far ends)}",
+            "v = -\\kappa/\\lambda\\;\\text{(a naked singularity, for } 0 < |\\kappa| < |\\lambda|\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_s",
+              "description": "Schwarzschild radius of Schwarzschild's metric, whose space the family keeps, a positive length; the areal radius of the throat, or of the horizon at $\\kappa = 0$"
+            },
+            {
+              "symbol": "\\kappa",
+              "description": "Dimensionless constant; at $\\kappa = 0$ the metric is Schwarzschild's, and for $|\\kappa| > |\\lambda|$ the metric is a wormhole"
+            },
+            {
+              "symbol": "\\lambda",
+              "description": "Dimensionless constant; at $\\lambda = 0$ the metric is the spatial Schwarzschild wormhole with $g_{tt} = -1$"
+            },
+            {
+              "symbol": "r = \\dfrac{r_s}{1 - v^2}",
+              "description": "Areal radius"
+            }
+          ],
+          "convention": "In the family with Schwarzschild's space, we use coordinates $(t, v, \\theta, \\phi)$, with $t$ having dimensions of time and $v$ dimensionless, $v = \\sqrt{1 - r_s/r}$ on the side where $-g_{tt}$ tends to $(\\kappa + \\lambda)^2$ far away and $v = -\\sqrt{1 - r_s/r}$ on the other. The constants $\\kappa$ and $\\lambda$ are pure numbers with $\\kappa^2 + \\lambda^2 > 0$. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(\\kappa + \\lambda v\\right)^2c^2dt^2 + \\dfrac{4r_s^2\\,dv^2}{\\left(1 - v^2\\right)^4} + \\dfrac{r_s^2}{\\left(1 - v^2\\right)^2}\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(\\kappa + \\lambda\\,v\\right)^2"
+            },
+            {
+              "indices": [
+                "v",
+                "v"
+              ],
+              "value": "\\dfrac{4r_s^2}{\\left(1 - v^2\\right)^4}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r_s^2}{\\left(1 - v^2\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{r_s^2\\sin^2\\theta}{\\left(1 - v^2\\right)^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{6r_s^2}{r^6}\\left(1 + \\dfrac{\\lambda^2v^2}{\\left(\\kappa + \\lambda v\\right)^2}\\right)"
+        },
+        {
+          "id": "lapse_areal",
+          "name": "Schwarzschild's $g_{tt}$, Areal Radius",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [r_0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r_0 \\ge 3r_s/4",
+            "r = r_s \\;\\text{(the horizon, for } r_0 < r_s\\text{)}",
+            "r = r_0 \\;\\text{(the throat, for } r_0 > r_s\\text{; the smallest sphere, inside the horizon, for } 3r_s/4 < r_0 < r_s\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_s",
+              "description": "Schwarzschild radius of Schwarzschild's metric, whose $g_{tt}$ the family keeps, a positive length; the areal radius of the horizon for $r_0 \\le r_s$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "A length; at $r_0 = 3r_s/4$ the metric is Schwarzschild's, for $3r_s/4 < r_0 < r_s$ a black hole regular everywhere, at $r_0 = r_s$ an extremal black hole, and for $r_0 > r_s$ a symmetric wormhole with its throat at $r = r_0$"
+            }
+          ],
+          "convention": "In the family with Schwarzschild's $g_{tt}$, we use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the areal radius, on one side of the sphere $r = r_0$. The constant $r_0$ is a length, $r_0 \\ge 3r_s/4$. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{r_s}{r}\\right)c^2dt^2 + \\dfrac{\\left(1 - \\dfrac{3r_s}{4r}\\right)dr^2}{\\left(1 - \\dfrac{r_s}{r}\\right)\\left(1 - \\dfrac{r_0}{r}\\right)} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r - r_s}{r}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r\\left(4r - 3r_s\\right)}{4\\left(r - r_0\\right)\\left(r - r_s\\right)}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{64r_0^2\\left(24r^4 - 88r^3r_s + 150r^2r_s^2 - 108r\\,r_s^3 + 27r_s^4\\right) + 192r\\,r_0\\,r_s\\left(4r^3 - 28r^2r_s + 30r\\,r_s^2 - 9r_s^3\\right) + 24r^2r_s^2\\left(68r^2 - 84r\\,r_s + 27r_s^2\\right)}{r^6\\left(4r - 3r_s\\right)^4}"
+        },
+        {
+          "id": "lapse_throat",
+          "name": "Schwarzschild's $g_{tt}$, Through the Throat",
+          "coordinates": [
+            "t",
+            "y",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r_0 > 3r_s/4",
+            "y = 0 \\;\\text{(the throat, for } r_0 > r_s\\text{)}",
+            "y = \\pm\\sqrt{r_s - r_0} \\;\\text{(the horizons, for } r_0 < r_s\\text{)}",
+            "y = 0 \\;\\text{(the double horizon, for } r_0 = r_s\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_s",
+              "description": "Schwarzschild radius of Schwarzschild's metric, whose $g_{tt}$ the family keeps, a positive length; the areal radius of the horizon for $r_0 \\le r_s$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "A length; at $r_0 = 3r_s/4$ the metric is Schwarzschild's, for $3r_s/4 < r_0 < r_s$ a black hole regular everywhere, at $r_0 = r_s$ an extremal black hole, and for $r_0 > r_s$ a symmetric wormhole with its throat at $r = r_0$"
+            },
+            {
+              "symbol": "r = y^2 + r_0",
+              "description": "Areal radius"
+            }
+          ],
+          "convention": "In the family with Schwarzschild's $g_{tt}$, we use coordinates $(t, y, \\theta, \\phi)$, with $t$ having dimensions of time and $y$ the square root of a length, changing sign at $y = 0$. The constant $r_0$ is a length, $r_0 > 3r_s/4$. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\dfrac{y^2 + r_0 - r_s}{y^2 + r_0}c^2dt^2 + \\dfrac{\\left(y^2 + r_0\\right)\\left(4y^2 + 4r_0 - 3r_s\\right)}{y^2 + r_0 - r_s}dy^2 + \\left(y^2 + r_0\\right)^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{y^2 + r_0 - r_s}{y^2 + r_0}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{\\left(y^2 + r_0\\right)\\left(4y^2 + 4r_0 - 3r_s\\right)}{y^2 + r_0 - r_s}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\left(y^2 + r_0\\right)^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\left(y^2 + r_0\\right)^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{64r_0^2\\left(24r^4 - 88r^3r_s + 150r^2r_s^2 - 108r\\,r_s^3 + 27r_s^4\\right) + 192r\\,r_0\\,r_s\\left(4r^3 - 28r^2r_s + 30r\\,r_s^2 - 9r_s^3\\right) + 24r^2r_s^2\\left(68r^2 - 84r\\,r_s + 27r_s^2\\right)}{r^6\\left(4r - 3r_s\\right)^4}"
+        }
+      ]
+    },
+    {
       "id": "cosmic_string",
       "name": "Vilenkin-Gott Cosmic String",
       "short_name": "Vilenkin-Gott",
@@ -106111,6 +106732,11 @@
           "id": "conformal_scalar_wormholes",
           "kind": "family",
           "text": "Wormholes of a conformally coupled scalar field, which Barceló and Visser proposed to join to two outer regions with two thin shells of ordinary matter [barcelo1999]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "A smooth wormhole of vanishing scalar curvature, a piece of which Visser, Kar, and Dadhich joined to Schwarzschild's exterior with a thin shell [visser2003small]."
         }
       ],
       "references": [
@@ -106141,7 +106767,8 @@
         "israel1970",
         "schein1996",
         "visser1997",
-        "barcelo1999"
+        "barcelo1999",
+        "visser2003small"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/thin_shell_wormhole.json",

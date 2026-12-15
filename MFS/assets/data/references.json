@@ -1,5 +1,5 @@
 {
-  "version": "b5b8d93e87eb2a7d",
+  "version": "7f66cec2b29e6d36",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -57217,6 +57217,270 @@
         "eprint": "2402.04503",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1103/PhysRevD.109.084039"
+      }
+    },
+    "dadhich2000empty": {
+      "type": "article",
+      "fields": {
+        "title": "Spherically symmetric empty space and its dual in general relativity",
+        "author": "Dadhich, Naresh",
+        "journal": "Current Science",
+        "volume": "78",
+        "pages": "1118",
+        "year": "2000",
+        "eprint": "gr-qc/0003018",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/gr-qc/0003018"
+      }
+    },
+    "dadhich2002": {
+      "type": "article",
+      "fields": {
+        "title": "$R=0$ spacetimes and self-dual Lorentzian wormholes",
+        "author": "Dadhich, Naresh and Kar, Sayan and Mukherjee, Sailajananda and Visser, Matt",
+        "journal": "Physical Review D",
+        "volume": "65",
+        "number": "6",
+        "pages": "064004",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.65.064004",
+        "eprint": "gr-qc/0109069",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.65.064004"
+      }
+    },
+    "germani2001": {
+      "type": "article",
+      "fields": {
+        "title": "Stars in the braneworld",
+        "author": "Germani, Cristiano and Maartens, Roy",
+        "journal": "Physical Review D",
+        "volume": "64",
+        "number": "12",
+        "pages": "124010",
+        "year": "2001",
+        "doi": "10.1103/PhysRevD.64.124010",
+        "eprint": "hep-th/0107011",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.64.124010"
+      }
+    },
+    "agnese2002": {
+      "type": "article",
+      "fields": {
+        "title": "Traceless stress-energy and traversable wormholes",
+        "author": "Agnese, A. G. and La Camera, M.",
+        "journal": "Il Nuovo Cimento B",
+        "volume": "117",
+        "pages": "647--652",
+        "year": "2002",
+        "eprint": "gr-qc/0203067",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/gr-qc/0203067"
+      }
+    },
+    "visser2003small": {
+      "type": "article",
+      "fields": {
+        "title": "Traversable Wormholes with Arbitrarily Small Energy Condition Violations",
+        "author": "Visser, Matt and Kar, Sayan and Dadhich, Naresh",
+        "journal": "Physical Review Letters",
+        "volume": "90",
+        "number": "20",
+        "pages": "201102",
+        "year": "2003",
+        "doi": "10.1103/PhysRevLett.90.201102",
+        "eprint": "gr-qc/0301003",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.90.201102"
+      }
+    },
+    "goenner1980": {
+      "type": "article",
+      "fields": {
+        "title": "Spherically symmetric space--times with vanishing curvature scalar",
+        "author": "Goenner, Hubert and Havas, Peter",
+        "journal": "Journal of Mathematical Physics",
+        "volume": "21",
+        "number": "5",
+        "pages": "1159--1167",
+        "year": "1980",
+        "doi": "10.1063/1.524540",
+        "url": "https://doi.org/10.1063/1.524540"
+      }
+    },
+    "kar2025rotating": {
+      "type": "article",
+      "fields": {
+        "title": "New rotating Lorentzian wormhole spacetime",
+        "author": "Kar, Anjan and Jana, Soumya and Kar, Sayan",
+        "journal": "Physical Review D",
+        "volume": "111",
+        "number": "6",
+        "pages": "064010",
+        "year": "2025",
+        "doi": "10.1103/PhysRevD.111.064010",
+        "eprint": "2411.09202",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.111.064010"
+      }
+    },
+    "banerjee2022shadow": {
+      "type": "article",
+      "fields": {
+        "title": "Hunting extra dimensions in the shadow of Sgr A*",
+        "author": "Banerjee, Indrani and Chakraborty, Sumanta and SenGupta, Soumitra",
+        "journal": "Physical Review D",
+        "volume": "106",
+        "number": "8",
+        "pages": "084051",
+        "year": "2022",
+        "doi": "10.1103/PhysRevD.106.084051",
+        "eprint": "2207.09003",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.106.084051"
+      }
+    },
+    "bolokhov2025": {
+      "type": "article",
+      "fields": {
+        "title": "Circumventing quantum gravity: Black holes evaporating into macroscopic wormholes",
+        "author": "Bolokhov, S. V. and Konoplya, R. A.",
+        "journal": "Physical Review D",
+        "volume": "111",
+        "number": "6",
+        "pages": "064007",
+        "year": "2025",
+        "doi": "10.1103/PhysRevD.111.064007",
+        "eprint": "2410.10419",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.111.064007"
+      }
+    },
+    "lutfuoglu2026": {
+      "type": "article",
+      "fields": {
+        "title": "Two types of quasinormal modes of Casadio-Fabbri-Mazzacurati brane-world black holes",
+        "author": "L\\\"utf\\\"uo\\u{g}lu, Bekir Can and Murodov, Sardor and Abdullaev, Mardon and Rayimbaev, Javlon and Akhmedov, Munisbek and Matyoqubov, Muhammad",
+        "journal": "Nuclear Physics B",
+        "volume": "1029",
+        "pages": "117537",
+        "year": "2026",
+        "doi": "10.1016/j.nuclphysb.2026.117537",
+        "eprint": "2602.11001",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.nuclphysb.2026.117537"
+      }
+    },
+    "cataldo2002": {
+      "type": "article",
+      "fields": {
+        "title": "Self-dual Lorentzian wormholes in $n$-dimensional Einstein gravity",
+        "author": "Cataldo, Mauricio and Salgado, Patricio and Minning, Paul",
+        "journal": "Physical Review D",
+        "volume": "66",
+        "number": "12",
+        "pages": "124008",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.66.124008",
+        "eprint": "hep-th/0210142",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.66.124008"
+      }
+    },
+    "gregory2004": {
+      "type": "article",
+      "fields": {
+        "title": "Observing braneworld black holes",
+        "author": "Gregory, Ruth and Whisker, Richard and Beckwith, Kris and Done, Chris",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2004",
+        "number": "10",
+        "pages": "013",
+        "year": "2004",
+        "doi": "10.1088/1475-7516/2004/10/013",
+        "eprint": "hep-th/0406252",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2004/10/013"
+      }
+    },
+    "nandi2006": {
+      "type": "article",
+      "fields": {
+        "title": "Gravitational lensing by wormholes",
+        "author": "Nandi, Kamal K. and Zhang, Yuan-Zhong and Zakharov, Alexander V.",
+        "journal": "Physical Review D",
+        "volume": "74",
+        "number": "2",
+        "pages": "024020",
+        "year": "2006",
+        "doi": "10.1103/PhysRevD.74.024020",
+        "eprint": "gr-qc/0602062",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.74.024020"
+      }
+    },
+    "kar2015": {
+      "type": "article",
+      "fields": {
+        "title": "Can extra dimensional effects allow wormholes without exotic matter?",
+        "author": "Kar, Sayan and Lahiri, Sayantani and SenGupta, Soumitra",
+        "journal": "Physics Letters B",
+        "volume": "750",
+        "pages": "319--324",
+        "year": "2015",
+        "doi": "10.1016/j.physletb.2015.09.039",
+        "eprint": "1505.06831",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2015.09.039"
+      }
+    },
+    "aneesh2018": {
+      "type": "article",
+      "fields": {
+        "title": "Gravitational waves from quasinormal modes of a class of Lorentzian wormholes",
+        "author": "Aneesh, S. and Bose, Sukanta and Kar, Sayan",
+        "journal": "Physical Review D",
+        "volume": "97",
+        "number": "12",
+        "pages": "124004",
+        "year": "2018",
+        "doi": "10.1103/PhysRevD.97.124004",
+        "eprint": "1803.10204",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.97.124004"
+      }
+    },
+    "biswas2022": {
+      "type": "article",
+      "fields": {
+        "title": "Echoes from braneworld wormholes",
+        "author": "Biswas, Shauvik and Rahman, Mostafizur and Chakraborty, Sumanta",
+        "journal": "Physical Review D",
+        "volume": "106",
+        "number": "12",
+        "pages": "124003",
+        "year": "2022",
+        "doi": "10.1103/PhysRevD.106.124003",
+        "eprint": "2205.14743",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.106.124003"
+      }
+    },
+    "pappas2025": {
+      "type": "article",
+      "fields": {
+        "title": "On the uplift of 4D wormholes in braneworld models and their 5D structure",
+        "author": "Pappas, Thomas D. and Nakas, Theodoros",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2025",
+        "number": "12",
+        "pages": "090",
+        "year": "2025",
+        "doi": "10.1007/JHEP12(2025)090",
+        "eprint": "2412.19773",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP12(2025)090"
       }
     }
   }

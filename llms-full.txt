@@ -3805,6 +3805,21 @@ Miguel Alcubierre's warp bubble with the space inside it expanded by a large fac
 - chart Comoving Spherical: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -c^2dt^2 + B^2\left(dr^2 + r^2d\theta^2 + r^2\sin^2\theta\,d\phi^2\right)$$
 - chart Proper Radial Distance: coordinates $(t, l, \theta, \phi)$, $$ds^2 = -c^2dt^2 + dl^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 
+### Spacetimes of Vanishing Scalar Curvature
+
+Two families of static, spherically symmetric spacetimes with vanishing scalar curvature, each keeping half of Schwarzschild's metric. Naresh Dadhich, Sayan Kar, Sailajananda Mukherjee, and Matt Visser kept Schwarzschild's space and added a constant to the square root of $-g_{tt}$, and their family contains Schwarzschild's black hole, naked singularities, and traversable wormholes whose two ends have clocks running at different rates. Roberto Casadio, Alessandro Fabbri, and Lorenzo Mazzacurati kept Schwarzschild's $g_{tt}$, and their family contains black holes regular everywhere and symmetric wormholes; on a brane in five dimensions both families are vacuum solutions.
+
+- id: `zero_scalar_curvature_wormholes`
+- tags: wormhole, traversable, naked singularity, black hole, regular black hole, braneworld, throat, no horizon, exotic matter, energy condition violation, static, stationary, spherically symmetric, asymptotically flat, black hole mimicker, echoes, quasinormal modes, black hole shadow, black hole evaporation, Flamm's paraboloid, Lorentzian, four-dimensional
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/zero_scalar_curvature_wormholes.json
+- chart Schwarzschild's Space, Areal Radius: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(\kappa + \lambda\sqrt{1 - \dfrac{r_s}{r}}\right)^2c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{r_s}{r}} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Schwarzschild's Space, Isotropic: coordinates $(t, \rho, \theta, \phi)$, $$ds^2 = -\left(\kappa + \lambda\,\dfrac{4\rho - r_s}{4\rho + r_s}\right)^2c^2dt^2 + \left(1 + \dfrac{r_s}{4\rho}\right)^4\left(d\rho^2 + \rho^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+- chart Schwarzschild's Space, Through the Throat: coordinates $(t, x, \theta, \phi)$, $$ds^2 = -\left(\kappa + \dfrac{\lambda x}{\sqrt{x^2 + r_s}}\right)^2c^2dt^2 + 4\left(x^2 + r_s\right)dx^2 + \left(x^2 + r_s\right)^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Schwarzschild's Space, Compact: coordinates $(t, v, \theta, \phi)$, $$ds^2 = -\left(\kappa + \lambda v\right)^2c^2dt^2 + \dfrac{4r_s^2\,dv^2}{\left(1 - v^2\right)^4} + \dfrac{r_s^2}{\left(1 - v^2\right)^2}\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Schwarzschild's $g_{tt}$, Areal Radius: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{r_s}{r}\right)c^2dt^2 + \dfrac{\left(1 - \dfrac{3r_s}{4r}\right)dr^2}{\left(1 - \dfrac{r_s}{r}\right)\left(1 - \dfrac{r_0}{r}\right)} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Schwarzschild's $g_{tt}$, Through the Throat: coordinates $(t, y, \theta, \phi)$, $$ds^2 = -\dfrac{y^2 + r_0 - r_s}{y^2 + r_0}c^2dt^2 + \dfrac{\left(y^2 + r_0\right)\left(4y^2 + 4r_0 - 3r_s\right)}{y^2 + r_0 - r_s}dy^2 + \left(y^2 + r_0\right)^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+
 ### Vilenkin-Gott Cosmic String
 
 The conical spacetime around an infinitely thin, straight topological defect, locally flat but with an angular deficit set by the string's tension. It produces no local gravity yet causes global lensing and double images.
