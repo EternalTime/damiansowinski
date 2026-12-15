@@ -3142,6 +3142,12 @@ RATES = {
 # Reader.vanishes_by_squares.
 SQUARED = {("alvi_binary", "corotating")}
 
+# Systems of SQUARED whose published values are written through the squares themselves, a power of a root
+# in a coefficient written by its radicand, so that a value equals sympy's only by those squares: each
+# is compared with sympy's by their difference, tested for zero as surface() tests it. Every other
+# system compares the two written out apart. Only the systems named here.
+DIFFERENCED = set()
+
 
 # Systems whose radius is bound to a held name by a relation the system states, as H^2 = r(H + B)
 # binds the radius r of Henneaux, Martinez, Troncoso and Zanelli's frame of minimal coupling to H:
@@ -5245,6 +5251,8 @@ def compare_block(report, reader, where, published, computed, variance, coords, 
         expected = _at(computed, index) * c ** variance_weight(variance, coords, index, time_coords)
         if agree_held(reader, value, expected):
             continue
+        if getattr(reader, "differenced", False) and norm(reader.surface(value - expected)) == 0:
+            continue
         value = reader.surface(value)
         expected = reader.surface(expected)
         if norm(value - expected) != 0:
@@ -5300,6 +5308,8 @@ def compare_scalar(report, reader, where, published, computed):
         report.disagree(where, f"published as {published.strip()} carries a term beyond the order kept")
     if away is None and agree_held(reader, value, computed):
         return
+    if away is None and getattr(reader, "differenced", False) and norm(reader.surface(value - computed)) == 0:
+        return
     value = reader.surface(value)
     computed = reader.surface(computed)
     if away is not None:
@@ -5344,6 +5354,9 @@ def compare_geodesics(report, reader, where, published, gamma, coords, time_coor
         )
         if agree_held(reader, held, expected) or agree_held(reader, held, -expected):
             continue
+        if getattr(reader, "differenced", False) and (norm(reader.surface(held - expected)) == 0
+                                                     or norm(reader.surface(held + expected)) == 0):
+            continue
         residual = reader.surface(held)
         expected = reader.surface(expected)
         if norm(residual - expected) != 0 and norm(residual + expected) != 0:
@@ -5381,6 +5394,7 @@ def check_system(report, metric_id, entry, seconds, dimensions_only=False):
     except LatexError as error:
         report.skip(where, f"parameters unreadable: {error}")
         return
+    reader.differenced = (metric_id, entry["id"]) in DIFFERENCED
     c = reader.c
     try:
         dimensions = Dimensions(reader, declared)
