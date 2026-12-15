@@ -477,6 +477,10 @@ REGIONS = {
 WHOLE = {("brane_wall_universe", "gaussian_normal")}
 
 OVERRULED = {
+    ("karch_randall", "spherically symmetric"): (
+        False, "the one-sided global chart writes all of anti-de Sitter space on its 3-spheres of psi, theta and phi, "
+               "and the wall sinh(chi) cos(psi) = sinh(r_0/L) cuts each of them, leaving the rotations of the 2-spheres "
+               "of theta and phi alone; every other chart of the wall has those 2-spheres or none"),
     ("rotation_halts", "three-dimensional"): (
         False, "The intrinsic metric of the material junction has three coordinates; "
                "both bulk regions of the spacetime have four dimensions."),

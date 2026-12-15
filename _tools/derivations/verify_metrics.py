@@ -5739,6 +5739,11 @@ import self_tuning_walls as _self_tuning_walls
 DIMENSIONS.update(_self_tuning_walls.DIMENSIONS)
 HELD.update(_self_tuning_walls.HELD)
 RATES.update(_self_tuning_walls.RATES)
+
+import karch_randall as _karch_randall
+DIMENSIONS.update(_karch_randall.DIMENSIONS)
+HELD.update(_karch_randall.HELD)
+
 import rotating_neutron_star_exterior as _rotating_neutron_star_exterior
 DIMENSIONS.update(_rotating_neutron_star_exterior.DIMENSIONS)
 
