@@ -1,5 +1,5 @@
 {
-  "version": "0cfa32b0bf36a548",
+  "version": "93eb3bd1e42b4951",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -58797,6 +58797,410 @@
         "eprint": "1005.4175",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1103/PhysRevD.82.124027"
+      }
+    },
+    "blau2002limits": {
+      "type": "article",
+      "fields": {
+        "title": "Penrose limits, supergravity and brane dynamics",
+        "author": "Blau, Matthias and Figueroa-O'Farrill, José and Papadopoulos, George",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "19",
+        "number": "18",
+        "pages": "4753--4805",
+        "year": "2002",
+        "doi": "10.1088/0264-9381/19/18/310",
+        "eprint": "hep-th/0202111",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/19/18/310"
+      }
+    },
+    "fuji2002branes": {
+      "type": "article",
+      "fields": {
+        "title": "Penrose limit and string theories on various brane backgrounds",
+        "author": "Fuji, Hiroyuki and Ito, Katsushi and Sekino, Yasuhiro",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "11",
+        "pages": "005",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/11/005",
+        "eprint": "hep-th/0209004",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/11/005"
+      }
+    },
+    "ryang2003branes": {
+      "type": "article",
+      "fields": {
+        "title": "Penrose limits of branes and marginal intersecting branes",
+        "author": "Ryang, Shijong",
+        "journal": "Physics Letters B",
+        "volume": "555",
+        "number": "1-2",
+        "pages": "107--116",
+        "year": "2003",
+        "doi": "10.1016/S0370-2693(03)00041-8",
+        "eprint": "hep-th/0209218",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(03)00041-8"
+      }
+    },
+    "marolf2003singularity": {
+      "type": "article",
+      "fields": {
+        "title": "On the singularity structure and stability of plane waves",
+        "author": "Marolf, Donald and Pando Zayas, Leopoldo A.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2003",
+        "number": "01",
+        "pages": "076",
+        "year": "2003",
+        "doi": "10.1088/1126-6708/2003/01/076",
+        "eprint": "hep-th/0210309",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2003/01/076"
+      }
+    },
+    "papadopoulos2003solvable": {
+      "type": "article",
+      "fields": {
+        "title": "Solvable model of strings in a time-dependent plane-wave background",
+        "author": "Papadopoulos, G. and Russo, J. G. and Tseytlin, A. A.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "20",
+        "number": "5",
+        "pages": "969--1016",
+        "year": "2003",
+        "doi": "10.1088/0264-9381/20/5/313",
+        "eprint": "hep-th/0211289",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/20/5/313"
+      }
+    },
+    "kunze2003tduality": {
+      "type": "article",
+      "fields": {
+        "title": "{T}-duality and Penrose limits of spatially homogeneous and inhomogeneous cosmologies",
+        "author": "Kunze, Kerstin E.",
+        "journal": "Physical Review D",
+        "volume": "68",
+        "number": "6",
+        "pages": "063517",
+        "year": "2003",
+        "doi": "10.1103/PhysRevD.68.063517",
+        "eprint": "gr-qc/0303038",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.68.063517"
+      }
+    },
+    "blau2004penrose": {
+      "type": "article",
+      "fields": {
+        "title": "Penrose limits and spacetime singularities",
+        "author": "Blau, M. and Borunda, M. and O'Loughlin, M. and Papadopoulos, G.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "21",
+        "number": "7",
+        "pages": "L43--L49",
+        "year": "2004",
+        "doi": "10.1088/0264-9381/21/7/L02",
+        "eprint": "hep-th/0312029",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/21/7/L02"
+      }
+    },
+    "blau2004universality": {
+      "type": "article",
+      "fields": {
+        "title": "The universality of Penrose limits near space-time singularities",
+        "author": "Blau, M. and Borunda, M. and O'Loughlin, M. and Papadopoulos, G.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "07",
+        "pages": "068",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/07/068",
+        "eprint": "hep-th/0403252",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/07/068"
+      }
+    },
+    "papadopoulos2004powerlaw": {
+      "type": "article",
+      "fields": {
+        "title": "Power-law singularities in string theory and {M}-theory",
+        "author": "Papadopoulos, G.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "21",
+        "number": "22",
+        "pages": "5097--5119",
+        "year": "2004",
+        "doi": "10.1088/0264-9381/21/22/006",
+        "eprint": "hep-th/0404172",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/21/22/006"
+      }
+    },
+    "kunze2005behavior": {
+      "type": "article",
+      "fields": {
+        "title": "Behavior of curvature and matter in the Penrose limit",
+        "author": "Kunze, Kerstin E.",
+        "journal": "Physical Review D",
+        "volume": "71",
+        "number": "6",
+        "pages": "063518",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.71.063518",
+        "eprint": "gr-qc/0411115",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.71.063518"
+      }
+    },
+    "blau2005hagedorn": {
+      "type": "article",
+      "fields": {
+        "title": "On the Hagedorn behaviour of singular scale-invariant plane waves",
+        "author": "Blau, Matthias and Borunda, Monica and O'Loughlin, Martin",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2005",
+        "number": "10",
+        "pages": "047",
+        "year": "2005",
+        "doi": "10.1088/1126-6708/2005/10/047",
+        "eprint": "hep-th/0412228",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2005/10/047"
+      }
+    },
+    "blau2008dlcq": {
+      "type": "article",
+      "fields": {
+        "title": "{DLCQ} and plane wave matrix {B}ig {B}ang models",
+        "author": "Blau, Matthias and O'Loughlin, Martin",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2008",
+        "number": "09",
+        "pages": "097",
+        "year": "2008",
+        "doi": "10.1088/1126-6708/2008/09/097",
+        "eprint": "0806.3255",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2008/09/097"
+      }
+    },
+    "craps2009strings": {
+      "type": "article",
+      "fields": {
+        "title": "Can free strings propagate across plane wave singularities?",
+        "author": "Craps, Ben and De Roo, Frederik and Evnin, Oleg",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2009",
+        "number": "03",
+        "pages": "105",
+        "year": "2009",
+        "doi": "10.1088/1126-6708/2009/03/105",
+        "eprint": "0812.2900",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2009/03/105"
+      }
+    },
+    "dumitrescu2010lorentz": {
+      "type": "article",
+      "fields": {
+        "title": "G{\\'e}om{\\'e}tries Lorentziennes de dimension 3 : classification et compl{\\'e}tude",
+        "author": "Dumitrescu, Sorin and Zeghib, Abdelghani",
+        "journal": "Geometriae Dedicata",
+        "volume": "149",
+        "number": "1",
+        "pages": "243--273",
+        "year": "2010",
+        "doi": "10.1007/s10711-010-9480-0",
+        "eprint": "math/0703846",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s10711-010-9480-0"
+      }
+    },
+    "floresalfonso2024thurston": {
+      "type": "article",
+      "fields": {
+        "title": "Gravitational waves from Thurston geometries",
+        "author": "Flores-Alfonso, Daniel and Lopez-Monsalvo, Cesar S. and Maceda, Marco",
+        "journal": "Physical Review D",
+        "volume": "110",
+        "number": "2",
+        "pages": "024063",
+        "year": "2024",
+        "doi": "10.1103/PhysRevD.110.024063",
+        "eprint": "2311.12985",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.110.024063"
+      }
+    },
+    "narayan2011null2": {
+      "type": "article",
+      "fields": {
+        "title": "Null cosmological singularities and free strings: {II}",
+        "author": "Narayan, K.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2011",
+        "number": "01",
+        "pages": "145",
+        "year": "2011",
+        "doi": "10.1007/JHEP01(2011)145",
+        "eprint": "1012.0113",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP01(2011)145"
+      }
+    },
+    "mathur2015penrose": {
+      "type": "article",
+      "fields": {
+        "title": "Penrose limits and non-relativistic geometries",
+        "author": "Mathur, Abhishek and Srivastava, Yogesh K.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "32",
+        "number": "23",
+        "pages": "235024",
+        "year": "2015",
+        "doi": "10.1088/0264-9381/32/23/235024",
+        "eprint": "1506.01690",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/32/23/235024"
+      }
+    },
+    "holland2024sachs2": {
+      "type": "misc",
+      "fields": {
+        "title": "Sachs equations and plane waves {II}: Isometries and conformal isometries",
+        "author": "Holland, Jonathan and Sparling, George",
+        "year": "2024",
+        "eprint": "2405.12748",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2405.12748",
+        "note": "Preprint"
+      }
+    },
+    "hanounah2025homogeneous": {
+      "type": "article",
+      "fields": {
+        "title": "On homogeneous plane waves",
+        "author": "Hanounah, Malek and Mehidi, Lilia and Zeghib, Abdelghani",
+        "journal": "Journal of Mathematical Physics",
+        "volume": "66",
+        "number": "5",
+        "pages": "052501",
+        "year": "2025",
+        "doi": "10.1063/5.0214986",
+        "eprint": "2311.07459",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1063/5.0214986"
+      }
+    },
+    "allout2026homogeneous": {
+      "type": "article",
+      "fields": {
+        "title": "On homogeneous 3-dimensional spacetimes: focus on plane waves",
+        "author": "Allout, S. and Belkacem, A. and Zeghib, A.",
+        "journal": "Geometriae Dedicata",
+        "volume": "220",
+        "number": "1",
+        "pages": "2",
+        "year": "2026",
+        "doi": "10.1007/s10711-025-01052-z",
+        "eprint": "2210.11439",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s10711-025-01052-z"
+      }
+    },
+    "guven2000": {
+      "type": "article",
+      "fields": {
+        "title": "Plane wave limits and {T}-duality",
+        "author": "G{\\\"u}ven, R.",
+        "journal": "Physics Letters B",
+        "volume": "482",
+        "number": "1-3",
+        "pages": "255--263",
+        "year": "2000",
+        "doi": "10.1016/S0370-2693(00)00517-7",
+        "eprint": "hep-th/0005061",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(00)00517-7"
+      }
+    },
+    "horowitz1990singularities": {
+      "type": "article",
+      "fields": {
+        "title": "Spacetime singularities in string theory",
+        "author": "Horowitz, Gary T. and Steif, Alan R.",
+        "journal": "Physical Review Letters",
+        "volume": "64",
+        "number": "3",
+        "pages": "260--263",
+        "year": "1990",
+        "doi": "10.1103/PhysRevLett.64.260",
+        "url": "https://doi.org/10.1103/PhysRevLett.64.260"
+      }
+    },
+    "horowitz1990strong": {
+      "type": "article",
+      "fields": {
+        "title": "Strings in strong gravitational fields",
+        "author": "Horowitz, Gary T. and Steif, Alan R.",
+        "journal": "Physical Review D",
+        "volume": "42",
+        "number": "6",
+        "pages": "1950--1959",
+        "year": "1990",
+        "doi": "10.1103/PhysRevD.42.1950",
+        "url": "https://doi.org/10.1103/PhysRevD.42.1950"
+      }
+    },
+    "devega1990singularities": {
+      "type": "article",
+      "fields": {
+        "title": "Space time singularities in string theory and string propagation through gravitational shock waves",
+        "author": "de Vega, H. J. and S{\\'a}nchez, N.",
+        "journal": "Physical Review Letters",
+        "volume": "65",
+        "number": "12",
+        "pages": "1517",
+        "year": "1990",
+        "doi": "10.1103/PhysRevLett.65.1517",
+        "url": "https://doi.org/10.1103/PhysRevLett.65.1517"
+      }
+    },
+    "devega1992strings": {
+      "type": "article",
+      "fields": {
+        "title": "Strings falling into spacetime singularities",
+        "author": "de Vega, H. J. and S{\\'a}nchez, N.",
+        "journal": "Physical Review D",
+        "volume": "45",
+        "number": "8",
+        "pages": "2783--2793",
+        "year": "1992",
+        "doi": "10.1103/PhysRevD.45.2783",
+        "url": "https://doi.org/10.1103/PhysRevD.45.2783"
+      }
+    },
+    "sanchez2003synthesis": {
+      "type": "article",
+      "fields": {
+        "title": "Classical and quantum strings in plane waves, shock waves and space-time singularities: synthesis and new results",
+        "author": "Sanchez, Norma G.",
+        "journal": "International Journal of Modern Physics A",
+        "volume": "18",
+        "number": "26",
+        "pages": "4797--4809",
+        "year": "2003",
+        "doi": "10.1142/S0217751X03015787",
+        "eprint": "hep-th/0302214",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1142/S0217751X03015787"
       }
     }
   }

@@ -1682,7 +1682,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "30306e8b2a30cdd9",
+    "version": "e2e2098c07e6486b",
     "diagrams": "07c29806c64a38dc",
     "conformal": "e9b1dc4aed6a0a12",
     "embedding": "de42a4c092d5d323"
@@ -3072,7 +3072,7 @@
       "conformally flat",
       "spherically symmetric"
     ],
-    "version": "f241e93e189a660a",
+    "version": "9c75c571e44634ca",
     "diagrams": "8ba167a0fd9be7b3",
     "conformal": "8eae1f29962efe8c",
     "embedding": "36a4b8cf07813dbb"
@@ -4463,7 +4463,7 @@
       "BKL",
       "homogeneous"
     ],
-    "version": "28945bcd7e7efe1f",
+    "version": "0b661923c65f9d91",
     "diagrams": "a84952c23e2fa052",
     "embedding": "e2698f474fe29ce2"
   },
@@ -5230,7 +5230,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "86700ec9e3de508b",
+    "version": "3fcec0ac71c68539",
     "diagrams": "652793375fdb6141",
     "embedding": "aa93f3cc510fade8"
   },
@@ -5354,7 +5354,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "27c16c3e2fa9e96b",
+    "version": "d4c86c9bf1644c0f",
     "diagrams": "3cadca845845269d",
     "conformal": "5a36ce41d9009dbd",
     "embedding": "656d0335e0edddde"
@@ -5835,7 +5835,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "fab99aafe8eef25d",
+    "version": "fbca0fcb39f5fbf6",
     "diagrams": "bd7d5856e23baa9e",
     "conformal": "6e8ff72887f4535c",
     "embedding": "7f912752b70715b6"
@@ -6999,7 +6999,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "47db27c26fd75174",
+    "version": "687bac9af92e1e4d",
     "diagrams": "6e432dbfef4f0d7d",
     "embedding": "c2fea606320f23bc"
   },
@@ -7631,7 +7631,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "994e89fda35dbe43",
+    "version": "68b4217dd6d58f88",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -7971,6 +7971,35 @@
     "conformal": "09d52a3611b8d1c6",
     "embedding": "bebff634dd864a50",
     "curvature": "6af7b095e9a8141d"
+  },
+  {
+    "id": "singular_plane_waves",
+    "name": "Singular Plane Waves",
+    "tags": [
+      "plane wave",
+      "pp-wave",
+      "homogeneous",
+      "null singularity",
+      "curvature singularity",
+      "vanishing scalar invariants",
+      "null Killing vector",
+      "null dust",
+      "gravitational wave",
+      "string theory",
+      "supergravity",
+      "dilaton",
+      "higher dimensions",
+      "time-dependent",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "b937cee8d4253e0b",
+    "diagrams": "cfe4159c6e7f2d25",
+    "conformal": "af76cb3518852a39",
+    "embedding": "6e380fb0f02637ff"
   },
   {
     "id": "skyrmion_hair",
@@ -9269,7 +9298,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "a106e5b07c7a3b8c",
+    "version": "2871b30ac4abe090",
     "diagrams": "8662e7b3212b2d34"
   },
   {
