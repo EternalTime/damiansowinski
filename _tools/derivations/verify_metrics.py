@@ -5732,6 +5732,12 @@ DIMENSIONS.update(_chaplygin_gas.DIMENSIONS)
 HELD.update(_chaplygin_gas.HELD)
 RATES.update(_chaplygin_gas.RATES)
 
+import mtz_black_holes as _mtz_black_holes
+DIMENSIONS.update(_mtz_black_holes.DIMENSIONS)
+HELD.update(_mtz_black_holes.HELD)
+RATES.update(_mtz_black_holes.RATES)
+BOUND.update(_mtz_black_holes.BOUND)
+
 import rg_improved_black_hole as _rg_improved_black_hole
 DIMENSIONS.update(_rg_improved_black_hole.DIMENSIONS)
 
