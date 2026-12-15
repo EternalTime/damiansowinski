@@ -5426,3 +5426,6 @@ _janus_drawings.register_slices(sys.modules[__name__])
 
 import bumpy_black_holes_drawings as _bumpy_black_holes_drawings  # noqa: E402
 _bumpy_black_holes_drawings.register_slices(sys.modules[__name__])
+
+import black_rings_drawings as _black_rings_drawings  # noqa: E402
+_black_rings_drawings.register_slices(sys.modules[__name__])

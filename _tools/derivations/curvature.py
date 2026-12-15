@@ -19510,6 +19510,9 @@ _janus_drawings.register_curvature(sys.modules[__name__])
 import bumpy_black_holes_drawings as _bumpy_black_holes_drawings
 _bumpy_black_holes_drawings.register_curvature(sys.modules[__name__])
 
+import black_rings_drawings as _black_rings_drawings
+_black_rings_drawings.register_curvature(sys.modules[__name__])
+
 
 if __name__ == "__main__":
     sys.exit(main())

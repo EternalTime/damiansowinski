@@ -1,0 +1,11 @@
+{
+  "hidden": [
+    {
+      "reason": "The dipole ring and the supersymmetric ring are other members of the family than the ring whose 2-sphere spins, whose equator is embedded.",
+      "drawings": [
+        "black_rings/dipole/outside",
+        "black_rings/supersymmetric/outside"
+      ]
+    }
+  ]
+}
