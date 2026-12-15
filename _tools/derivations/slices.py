@@ -5213,6 +5213,9 @@ _stringy_cosmic_strings_drawings.register_slices(sys.modules[__name__])
 import klebanov_witten_drawings as _klebanov_witten_drawings
 _klebanov_witten_drawings.register_slices(sys.modules[__name__])
 
+import kol_cone_drawings as _kol_cone_drawings  # noqa: E402
+_kol_cone_drawings.register_slices(sys.modules[__name__])
+
 import rotation_halts_drawings as _rotation_halts_drawings
 _rotation_halts_drawings.register_slices(sys.modules[__name__])
 

@@ -1,0 +1,16 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The cone of six dimensions is another member of the family than the cone of five dimensions that this plane draws.",
+      "drawings": {
+        "kol_cone/lorentzian_five/radial": ["six"]
+      }
+    },
+    {
+      "reason": "The cone of five dimensions is another member of the family than the cone of six dimensions that this plane draws.",
+      "drawings": {
+        "kol_cone/lorentzian_six/radial": ["five"]
+      }
+    }
+  ]
+}
