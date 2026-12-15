@@ -5571,6 +5571,9 @@ _three_dim_black_string.register_dimensions(sys.modules[__name__])
 import klebanov_witten as _klebanov_witten
 DIMENSIONS.update(_klebanov_witten.DIMENSIONS)
 
+import kol_cone as _kol_cone
+DIMENSIONS.update(_kol_cone.DIMENSIONS)
+
 import wiggly_string as _wiggly_string
 DIMENSIONS.update(_wiggly_string.DIMENSIONS)
 

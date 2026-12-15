@@ -24,7 +24,7 @@ poincare_dodecahedral, black_to_white_hole, big_rip, kerr_scalar_hair, bubbling_
 maximally_supersymmetric_plane_wave, kodama_kink, bardeen_perturbations, holographic_superconductor, eye_of_the_storm,
 buchdahl_sphere, ozsvath_dust, kerr_disc_source, cahen_wallach, stu_black_holes, heterotic_m_theory_wall, dgp_wall,
 chaplygin_gas, rg_improved_black_hole, klebanov_strassler, critical_collapse_3d, sound_horizons, self_tuning_walls,
-rotating_neutron_star_exterior, alvi_binary, fuzzball and karch_randall, and Godel's cylindrical chart.
+rotating_neutron_star_exterior, alvi_binary, fuzzball, karch_randall and kol_cone, and Godel's cylindrical chart.
 
     .venv.noindex/bin/python _tools/derivations/print_charts.py [--metric <id>]... [--budget <seconds>]
     .venv.noindex/bin/python _tools/derivations/verify_metrics.py --system <id>/<system>
@@ -37715,6 +37715,9 @@ CHARTS["global_texture"] = gt.chart_spec
 
 import alvi_binary as alvi_binary  # noqa: E402
 CHARTS["alvi_binary"] = [lambda s=s: alvi_binary.chart_spec(s) for s in alvi_binary.SYSTEMS]
+
+import kol_cone as _kol_cone  # noqa: E402
+CHARTS[_kol_cone.METRIC] = [lambda s=s: _kol_cone.chart_spec(s) for s in _kol_cone.SYSTEMS]
 
 
 def main():
