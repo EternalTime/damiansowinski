@@ -278,6 +278,11 @@
       "id": "zero_scalar_curvature_wormholes",
       "kind": "family",
       "text": "Other spacetimes whose stress has no trace, with Schwarzschild's space or Schwarzschild's $g_{tt}$. On a brane they are vacuum solutions, as the tidal charge black hole is [dadhich2000]."
+    },
+    {
+      "id": "spacelike_branes",
+      "kind": "dual",
+      "text": "The S0-brane of Einstein-Maxwell theory, a brane that exists for one moment of time, which is this black hole at zero mass and imaginary charge, continued so that its spheres become hyperbolic planes [buchel2002tachyon, wang2004twisting]."
     }
   ],
   "references": [
@@ -344,7 +349,9 @@
     "denef2000supergravity",
     "ferrara1995",
     "corley1999",
-    "martinez2003"
+    "martinez2003",
+    "buchel2002tachyon",
+    "wang2004twisting"
   ],
   "coordinates": [
     {

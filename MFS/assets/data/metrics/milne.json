@@ -71,6 +71,11 @@
       "id": "black_hole_bubbles",
       "kind": "family",
       "text": "The Kerr bubble of nothing, around which space expands in proportion to proper time at late times, as Milne's universe does [aharony2002bubbles]."
+    },
+    {
+      "id": "spacelike_branes",
+      "kind": "family",
+      "text": "The S0-brane of Michael Gutperle and Andrew Strominger, a brane that exists for one moment of time, which at late times tends to Milne's universe of three dimensions beside a flat line along the brane [gutperle2002spacelike]."
     }
   ],
   "references": [
@@ -105,7 +110,8 @@
     "bah2021",
     "devega1994linear",
     "gott1983",
-    "aharony2002bubbles"
+    "aharony2002bubbles",
+    "gutperle2002spacelike"
   ],
   "coordinates": [
     {

@@ -60,6 +60,11 @@
       "id": "flat_rotation_curve",
       "kind": "family",
       "text": "A static halo of a scalar field with an exponential potential of the opposite sign, negative [matos2000spherical]."
+    },
+    {
+      "id": "spacelike_branes",
+      "kind": "family",
+      "text": "The universe of Paul Townsend and Mattias N. R. Wohlfarth, in which the volume of the internal space is a scalar field of four dimensions that climbs an exponential potential, stops, and rolls back, and which accelerates while the potential energy dominates [emparan_garriga2003]."
     }
   ],
   "coordinates": [

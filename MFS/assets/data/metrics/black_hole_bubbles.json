@@ -116,6 +116,11 @@
       "id": "universe_from_nothing",
       "kind": "family",
       "text": "A universe created from nothing by an instanton. Tetsuya Shiromizu, Shinya Tomizawa, Yuki Uchida, and Shinji Mukohyama created in the same way an inflationary universe whose space ends on a brane, like a bubble of nothing [shiromizu2005bubble]."
+    },
+    {
+      "id": "spacelike_branes",
+      "kind": "family",
+      "text": "The S0-brane without charge, a brane that exists for one moment of time, which is the interior of Schwarzschild's black hole continued in its polar angle alone, with the sign of its metric changed [burgess2002cosmological]."
     }
   ],
   "references": [
@@ -137,7 +142,8 @@
     "tomizawa2024expanding",
     "ookouchi2025singular",
     "astorino2026kerr",
-    "gautam2026semilinear"
+    "gautam2026semilinear",
+    "burgess2002cosmological"
   ],
   "coordinates": [
     {

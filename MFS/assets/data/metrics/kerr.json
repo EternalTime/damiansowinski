@@ -301,6 +301,11 @@
       "id": "zero_scalar_curvature_wormholes",
       "kind": "family",
       "text": "Static wormholes of vanishing scalar curvature whose spinning version by Kar, Jana, and Kar is Kerr's black hole at $\\kappa = 0$ [kar2025rotating]."
+    },
+    {
+      "id": "spacelike_branes",
+      "kind": "dual",
+      "text": "The twisted S0-brane, this black hole continued so that its spheres become hyperbolic planes, which has no horizon and no curvature singularity when its rotation parameter exceeds its mass parameter [wang2004twisting, tasinato2004regular]."
     }
   ],
   "references": [
@@ -388,7 +393,9 @@
     "manko2000neutron",
     "pappas2013allpurpose",
     "aharony2002bubbles",
-    "kar2025rotating"
+    "kar2025rotating",
+    "wang2004twisting",
+    "tasinato2004regular"
   ],
   "coordinates": [
     {

@@ -117,6 +117,11 @@
       "id": "waves_in_friedmann",
       "kind": "family",
       "text": "A vacuum Kasner universe is one background of the waves with distinct fronts of Georgii A. Alekseev and Jerry B. Griffiths, who gave complete solutions for it and for the flat and open Friedmann universes of stiff fluid [alekseev1995]."
+    },
+    {
+      "id": "spacelike_branes",
+      "kind": "family",
+      "text": "The universe of Paul Townsend and Mattias N. R. Wohlfarth, a vacuum that is a Kasner universe when its extra dimensions are a torus, and whose four large dimensions accelerate for a while when they are a compact hyperbolic manifold of changing size [townsend2003accelerating]."
     }
   ],
   "references": [
@@ -145,7 +150,8 @@
     "bedran1997",
     "chyba1985",
     "gasperini2003prebigbang",
-    "alekseev1995"
+    "alekseev1995",
+    "townsend2003accelerating"
   ],
   "coordinates": [
     {

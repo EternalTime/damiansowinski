@@ -125,6 +125,11 @@
       "id": "fuzzball",
       "kind": "family",
       "text": "D1 and D5 branes wound on a circle make a throat of anti-de Sitter space of three dimensions times a 3-sphere, and their geometries with a wave end that throat in a cap [lunin2002]."
+    },
+    {
+      "id": "spacelike_branes",
+      "kind": "family",
+      "text": "The SD-brane, a D-brane whose time obeys a Dirichlet boundary condition and which exists for one moment of time, with a Ramond-Ramond charge of the kind the three-brane has [gutperle2002spacelike]."
     }
   ],
   "references": [
@@ -152,7 +157,8 @@
     "cvetic1999embed",
     "gauntlett2004deformation",
     "klebanovstrassler2000",
-    "lunin2002"
+    "lunin2002",
+    "gutperle2002spacelike"
   ],
   "coordinates": [
     {
