@@ -5420,3 +5420,6 @@ _singular_plane_waves_drawings.register_slices(sys.modules[__name__])
 
 import football_extra_dimensions_drawings as _football_extra_dimensions_drawings  # noqa: E402
 _football_extra_dimensions_drawings.register_slices(sys.modules[__name__])
+
+import janus_drawings as _janus_drawings  # noqa: E402
+_janus_drawings.register_slices(sys.modules[__name__])

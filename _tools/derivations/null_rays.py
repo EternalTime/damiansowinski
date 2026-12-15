@@ -19684,6 +19684,8 @@ _singular_plane_waves_drawings.register_null(sys.modules[__name__])
 import football_extra_dimensions_drawings as _football_extra_dimensions_drawings
 _football_extra_dimensions_drawings.register_null(sys.modules[__name__])
 
+import janus_drawings as _janus_drawings
+_janus_drawings.register_null(sys.modules[__name__])
 
 if __name__ == "__main__":
     sys.exit(main())

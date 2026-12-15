@@ -1,0 +1,14 @@
+{
+  "hidden": [
+    {
+      "reason": "The views of the solution of five dimensions, of the Poincaré and global slices and of the static black hole draw other spacetimes than the black hole changing in time, whose moment is embedded.",
+      "drawings": [
+        "janus/five_dimensions/tu",
+        "janus/poincare/tx",
+        "janus/global/tr",
+        "janus/static_black_hole/tw",
+        "conformal janus/global"
+      ]
+    }
+  ]
+}
