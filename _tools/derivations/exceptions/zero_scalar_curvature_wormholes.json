@@ -1,0 +1,53 @@
+{
+  "hidden": [
+    {
+      "reason": "The areal chart of the family with Schwarzschild's space is drawn at the member kappa = -1/2, lambda = 1, with a naked singularity at r = 4r_s/3 on this side of the throat, another member than the wormhole kappa = 2, lambda = 1 whose moment t = 0 is embedded.",
+      "drawings": [
+        "zero_scalar_curvature_wormholes/space_areal/radial"
+      ]
+    },
+    {
+      "reason": "The black hole r_0 = 7r_s/8 is another member of the family with Schwarzschild's g_tt than the wormhole r_0 = 3r_s/2 whose moment t = 0 is embedded.",
+      "drawings": [
+        "zero_scalar_curvature_wormholes/lapse_areal/radial",
+        "conformal zero_scalar_curvature_wormholes/hole"
+      ]
+    }
+  ],
+  "hidden_views": [
+    {
+      "reason": "The wormhole r_0 = 3r_s/2 of the family with Schwarzschild's g_tt is another spacetime than the wormhole kappa = 2, lambda = 1 of the family with Schwarzschild's space that these drawings show.",
+      "drawings": {
+        "zero_scalar_curvature_wormholes/space_isotropic/radial": [
+          "lapse"
+        ],
+        "zero_scalar_curvature_wormholes/space_throat/radial": [
+          "lapse"
+        ],
+        "zero_scalar_curvature_wormholes/space_compact/radial": [
+          "lapse"
+        ],
+        "conformal zero_scalar_curvature_wormholes/space_throat": [
+          "lapse"
+        ],
+        "conformal zero_scalar_curvature_wormholes/space_isotropic": [
+          "lapse"
+        ],
+        "conformal zero_scalar_curvature_wormholes/space_compact": [
+          "lapse"
+        ]
+      }
+    },
+    {
+      "reason": "The wormhole kappa = 2, lambda = 1 of the family with Schwarzschild's space is another spacetime than the wormhole r_0 = 3r_s/2 of the family with Schwarzschild's g_tt that these drawings show.",
+      "drawings": {
+        "zero_scalar_curvature_wormholes/lapse_throat/radial": [
+          "space"
+        ],
+        "conformal zero_scalar_curvature_wormholes/lapse_throat": [
+          "space"
+        ]
+      }
+    }
+  ]
+}
