@@ -93,6 +93,11 @@
       "id": "naked_black_holes",
       "kind": "generalisation",
       "text": "The four dimensional metric of the charged hole with the coupling $\\sqrt{3}$ of the dilaton freed to any strength $a$. Close to extremality and with a large horizon these black holes are naked [horowitz1997naked]."
+    },
+    {
+      "id": "generalized_weyl",
+      "kind": "family",
+      "text": "On a Kaluza-Klein bubble, where the circle closes, a neutral black hole of five dimensions can be larger than the circle at infinity [elvang2003bubbles]."
     }
   ],
   "references": [
@@ -117,7 +122,8 @@
     "myers1987compact",
     "kallosh1995white",
     "ortin1996",
-    "horowitz1997naked"
+    "horowitz1997naked",
+    "elvang2003bubbles"
   ],
   "coordinates": [
     {

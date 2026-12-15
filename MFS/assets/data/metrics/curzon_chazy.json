@@ -76,6 +76,11 @@
       "id": "counter_rotating_discs",
       "kind": "composite",
       "text": "A displaced cut and reflection join two regions of the Curzon field across a disc of counter rotating matter [bicak1993]."
+    },
+    {
+      "id": "generalized_weyl",
+      "kind": "family",
+      "text": "Roberto Emparan and Harvey S. Reall gave it as their example of a source other than a rod, one that leaves a naked singularity [emparan2002weyl]."
     }
   ],
   "references": [
@@ -105,7 +110,8 @@
     "emparanteo2001",
     "boshkayev2019",
     "doroshkevich1965",
-    "semerak2016"
+    "semerak2016",
+    "emparan2002weyl"
   ],
   "coordinates": [
     {

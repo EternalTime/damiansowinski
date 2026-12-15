@@ -102,6 +102,11 @@
       "id": "rotating_neutron_star_exterior",
       "kind": "generalisation",
       "text": "A spinning, magnetized star with a free mass quadrupole moment. With no spin, no dipole, and no extra quadrupole it is the member with $\\delta = 2$ [manko2000neutron]."
+    },
+    {
+      "id": "generalized_weyl",
+      "kind": "family",
+      "text": "Roberto Emparan and Harvey S. Reall built their solutions of more dimensions from rods of one half per unit length alone, Schwarzschild's value [emparan2002weyl]."
     }
   ],
   "references": [
@@ -132,7 +137,8 @@
     "astorino2022swirling",
     "boshkayev2012qm",
     "benachour2026",
-    "manko2000neutron"
+    "manko2000neutron",
+    "emparan2002weyl"
   ],
   "coordinates": [
     {

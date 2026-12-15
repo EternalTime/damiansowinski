@@ -87,6 +87,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "A charged hole of anti-de Sitter space that spins equally in two planes. It is supersymmetric, and its size fixes its charge and its spin [gutowski2004]."
+    },
+    {
+      "id": "generalized_weyl",
+      "kind": "family",
+      "text": "Troels Harmark wrote this hole with rods: a finite rod for its horizon, in the direction that contains its two angular velocities, between two half lines for its two angles [harmark2004]."
     }
   ],
   "references": [
@@ -115,7 +120,8 @@
     "dowker1995",
     "breckenridge1997",
     "gauntlett1999",
-    "gutowski2004"
+    "gutowski2004",
+    "harmark2004"
   ],
   "coordinates": [
     {

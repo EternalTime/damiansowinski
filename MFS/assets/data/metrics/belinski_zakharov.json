@@ -77,6 +77,11 @@
       "id": "string_cylindrical_waves",
       "kind": "family",
       "text": "A cylindrical soliton family around a string contains Xanthopoulos's waves [kleidis2010]."
+    },
+    {
+      "id": "generalized_weyl",
+      "kind": "family",
+      "text": "Shinya Tomizawa, Hideo Iguchi, and Takashi Mishima used this method to set two black holes on a Kaluza-Klein bubble rotating in the same sense [tomizawa2008bubbles]."
     }
   ],
   "references": [
@@ -98,7 +103,8 @@
     "pomeransky2006",
     "elvang2007",
     "tomizawa2014",
-    "kleidis2010"
+    "kleidis2010",
+    "tomizawa2008bubbles"
   ],
   "coordinates": [
     {

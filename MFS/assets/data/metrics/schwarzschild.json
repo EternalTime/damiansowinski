@@ -594,6 +594,11 @@
       "id": "alvi_binary",
       "kind": "composite",
       "text": "Two of these holes on a circular orbit, each distorted by the other's tide and joined to a post-Newtonian field between them [alvi2000]."
+    },
+    {
+      "id": "generalized_weyl",
+      "kind": "family",
+      "text": "Its time and its angle around an axis are two potentials of thin rods in flat space, and with a flat time added its Euclidean section is a static Kaluza-Klein bubble [emparan2002weyl]."
     }
   ],
   "references": [
@@ -752,7 +757,8 @@
     "bonanno2000",
     "schutzhold2002",
     "nucamendi2001alternative",
-    "alvi2000"
+    "alvi2000",
+    "emparan2002weyl"
   ],
   "coordinates": [
     {

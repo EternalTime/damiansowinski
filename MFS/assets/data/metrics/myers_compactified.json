@@ -67,6 +67,11 @@
       "id": "kol_cone",
       "kind": "family",
       "text": "The pinch where an uncharged hole on a circle, grown until its poles meet, turns into a lumpy black string, at a cone over two spheres [kol2006caged]."
+    },
+    {
+      "id": "generalized_weyl",
+      "kind": "family",
+      "text": "On a Kaluza-Klein bubble neutral black holes of five dimensions can also be larger than the circle at infinity [elvang2003bubbles]."
     }
   ],
   "references": [
@@ -87,7 +92,8 @@
     "myers1986",
     "kastor1993",
     "horowitz2012",
-    "grossperry1983"
+    "grossperry1983",
+    "elvang2003bubbles"
   ],
   "coordinates": [
     {

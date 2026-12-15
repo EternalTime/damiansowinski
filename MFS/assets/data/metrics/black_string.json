@@ -102,6 +102,11 @@
       "id": "kol_cone",
       "kind": "family",
       "text": "Barak Kol's cone over two spheres, the geometry at the waist of the most lumpy strings, where the horizon pinches and the string turns into a black hole on its circle [kol2005topology, kol2003conical]."
+    },
+    {
+      "id": "generalized_weyl",
+      "kind": "limit_source",
+      "text": "The black hole of five dimensions in the throat of a static Kaluza-Klein bubble becomes this string wrapped on the circle in the limit where its horizon \"swallows the throat of the bubble\" [emparan2002weyl]."
     }
   ],
   "references": [
@@ -136,7 +141,8 @@
     "horne1992black",
     "emparan2000branes2",
     "kol2005topology",
-    "kol2003conical"
+    "kol2003conical",
+    "emparan2002weyl"
   ],
   "coordinates": [
     {

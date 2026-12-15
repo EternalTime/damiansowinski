@@ -110,6 +110,11 @@
       "id": "kol_cone",
       "kind": "family",
       "text": "Tangherlini's hole on a circle, grown until its poles meet around it, reaches a cone over two spheres, where it turns into a lumpy black string [kol2005topology]."
+    },
+    {
+      "id": "generalized_weyl",
+      "kind": "family",
+      "text": "In five dimensions this hole is a generalised Weyl solution, one finite rod for time between two half lines for the angles, and in six or more it has too few commuting Killing vectors to be one [emparan2002weyl]."
     }
   ],
   "references": [
@@ -143,7 +148,8 @@
     "clement2004",
     "gauntlett1999",
     "behrndt1999",
-    "kol2005topology"
+    "kol2005topology",
+    "emparan2002weyl"
   ],
   "coordinates": [
     {
