@@ -130,6 +130,11 @@
       "id": "spacelike_branes",
       "kind": "family",
       "text": "The SD-brane, a D-brane whose time obeys a Dirichlet boundary condition and which exists for one moment of time, with a Ramond-Ramond charge of the kind the three-brane has [gutperle2002spacelike]."
+    },
+    {
+      "id": "janus",
+      "kind": "family",
+      "text": "A deformation of the throat in which the dilaton changes across slices of anti-de Sitter space of four dimensions, so that the dual gauge theory has a different coupling on each half of the boundary [bak2003]."
     }
   ],
   "references": [
@@ -158,7 +163,8 @@
     "gauntlett2004deformation",
     "klebanovstrassler2000",
     "lunin2002",
-    "gutperle2002spacelike"
+    "gutperle2002spacelike",
+    "bak2003"
   ],
   "coordinates": [
     {

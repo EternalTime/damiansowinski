@@ -292,6 +292,11 @@
       "id": "warped_ads_black_holes",
       "kind": "family",
       "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of this space stretched along a spacelike fibre [anninos2009]."
+    },
+    {
+      "id": "janus",
+      "kind": "generalisation",
+      "text": "Anti-de Sitter space with a dilaton that changes across its slices of anti-de Sitter space of one dimension fewer, dual to a gauge theory whose coupling differs between two halves of the boundary. With a constant dilaton it is this space [bak2003, freedman2004]."
     }
   ],
   "references": [
@@ -374,7 +379,9 @@
     "gremm2000thick",
     "maldacena2002",
     "balasubramanian2002nothing",
-    "anninos2009"
+    "anninos2009",
+    "bak2003",
+    "freedman2004"
   ],
   "coordinates": [
     {

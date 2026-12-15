@@ -90,6 +90,11 @@
       "id": "karch_randall",
       "kind": "family",
       "text": "A wall of zero thickness whose slices are anti-de Sitter space of four dimensions, with a tension below Randall and Sundrum's and a warp factor that falls, reaches a least value, and grows toward the boundary [karch2001]."
+    },
+    {
+      "id": "janus",
+      "kind": "family",
+      "text": "A smooth wall made by the massless dilaton of type IIB supergravity, sliced by copies of anti-de Sitter space of four dimensions. In the words of Dongsu Bak, Michael Gutperle, and Shinji Hirano it is \"more like a (very thick) domain wall\" [bak2003]."
     }
   ],
   "references": [
@@ -111,7 +116,8 @@
     "jia2026spectral",
     "emparan2001thick",
     "kehagias2002selftuning",
-    "karch2001"
+    "karch2001",
+    "bak2003"
   ],
   "coordinates": [
     {

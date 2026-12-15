@@ -81,6 +81,11 @@
       "id": "dgp_wall",
       "kind": "family",
       "text": "A wall in flat space of five dimensions, on which a curvature term in the wall's own action keeps gravity four dimensional up to a crossover length. On this wall a bound graviton of small mass keeps it four dimensional between $L$ and $\\ell^3/L^2$ [kaloper2005]."
+    },
+    {
+      "id": "janus",
+      "kind": "family",
+      "text": "Anti-de Sitter space of five dimensions sliced by copies of anti-de Sitter space of four, with a dilaton that changes from slice to slice and no brane. Its dual gauge theory has a different coupling on each half of the boundary [bak2003]."
     }
   ],
   "references": [
@@ -114,7 +119,8 @@
     "geng2020massive",
     "wang2002thick",
     "emparan2020qbtz",
-    "emparan2000branes"
+    "emparan2000branes",
+    "bak2003"
   ],
   "coordinates": [
     {

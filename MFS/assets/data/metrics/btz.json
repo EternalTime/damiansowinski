@@ -221,6 +221,11 @@
       "id": "warped_ads_black_holes",
       "kind": "generalisation",
       "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of anti-de Sitter space stretched along a spacelike fibre. With no stretching they are this black hole in a rotating frame [anninos2009]."
+    },
+    {
+      "id": "janus",
+      "kind": "generalisation",
+      "text": "Black holes of anti-de Sitter space of three dimensions with a dilaton that changes across slices of anti-de Sitter space of two dimensions. With a constant dilaton each of them is this black hole [bak2021, kawamoto2025]."
     }
   ],
   "references": [
@@ -271,7 +276,9 @@
     "kumar2016quasinormal",
     "pretorius2000",
     "skenderis2008",
-    "henneaux2002"
+    "henneaux2002",
+    "bak2021",
+    "kawamoto2025"
   ],
   "coordinates": [
     {
