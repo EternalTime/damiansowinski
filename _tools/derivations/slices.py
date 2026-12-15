@@ -5390,3 +5390,6 @@ _karch_randall_drawings.register_slices(sys.modules[__name__])
 
 import generalized_weyl_drawings as _generalized_weyl_drawings  # noqa: E402
 _generalized_weyl_drawings.register_slices(sys.modules[__name__])
+
+import black_hole_bubbles_drawings as _black_hole_bubbles_drawings  # noqa: E402
+_black_hole_bubbles_drawings.register_slices(sys.modules[__name__])

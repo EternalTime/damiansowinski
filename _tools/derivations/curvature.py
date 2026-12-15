@@ -19485,5 +19485,8 @@ _karch_randall_drawings.register_curvature(sys.modules[__name__])
 import generalized_weyl_drawings as _generalized_weyl_drawings
 _generalized_weyl_drawings.register_curvature(sys.modules[__name__])
 
+import black_hole_bubbles_drawings as _black_hole_bubbles_drawings
+_black_hole_bubbles_drawings.register_curvature(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())
