@@ -79,6 +79,11 @@
       "id": "mtz_black_holes",
       "kind": "family",
       "text": "Black holes of a conformally coupled scalar field with a cosmological constant and a quartic self interaction. As $\\Lambda \\to 0$ the de Sitter one becomes the geometry of this class at $b = 0$ [martinez2003]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "Another class of static wormholes of vanishing scalar curvature, with Schwarzschild's space and a constant added to the square root of $-g_{tt}$ [dadhich2002]."
     }
   ],
   "references": [
@@ -97,7 +102,8 @@
     "cisterna2023",
     "vidal2026",
     "deharo2007",
-    "martinez2003"
+    "martinez2003",
+    "dadhich2002"
   ],
   "coordinates": [
     {

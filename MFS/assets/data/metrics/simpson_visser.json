@@ -97,6 +97,11 @@
       "id": "eye_of_the_storm",
       "kind": "programme",
       "text": "Simpson and Visser's rotating regular black hole, Kerr's metric with the mass written $me^{-\\ell/r}$. At its centre the curvature falls away to nothing across a disk [simpson2022eye]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "Another family that passes from black holes to wormholes through an extremal black hole at zero temperature, toward which Bolokhov and Konoplya argued both families evaporate [bolokhov2025]."
     }
   ],
   "references": [
@@ -122,7 +127,8 @@
     "caldwell2002",
     "caldwell2003",
     "ashtekar2006bounce",
-    "simpson2022eye"
+    "simpson2022eye",
+    "bolokhov2025"
   ],
   "coordinates": [
     {

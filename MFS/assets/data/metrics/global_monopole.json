@@ -74,6 +74,11 @@
       "id": "flat_rotation_curve",
       "kind": "conformal",
       "text": "The monopole's metric times a power of the radius, with one speed for every circular orbit [dadhich1997isothermal]. Space there has a surplus of solid angle when the source is the scalar field of Matos, Guzmán, and Núñez [matos2000spherical]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "The self dual spacetimes of Dadhich and coauthors, with Schwarzschild's space and a constant added to the square root of $-g_{tt}$; Dadhich found this monopole as the dual of Schwarzschild's empty space [dadhich2000empty, dadhich2002]."
     }
   ],
   "references": [
@@ -98,7 +103,9 @@
     "wang1999generalized",
     "chamseddine1997",
     "dadhich1997isothermal",
-    "matos2000spherical"
+    "matos2000spherical",
+    "dadhich2000empty",
+    "dadhich2002"
   ],
   "coordinates": [
     {

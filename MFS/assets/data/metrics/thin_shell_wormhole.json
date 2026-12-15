@@ -2750,6 +2750,11 @@
       "id": "conformal_scalar_wormholes",
       "kind": "family",
       "text": "Wormholes of a conformally coupled scalar field, which Barceló and Visser proposed to join to two outer regions with two thin shells of ordinary matter [barcelo1999]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "A smooth wormhole of vanishing scalar curvature, a piece of which Visser, Kar, and Dadhich joined to Schwarzschild's exterior with a thin shell [visser2003small]."
     }
   ],
   "references": [
@@ -2780,6 +2785,7 @@
     "israel1970",
     "schein1996",
     "visser1997",
-    "barcelo1999"
+    "barcelo1999",
+    "visser2003small"
   ]
 }

@@ -68,6 +68,11 @@
       "id": "einstein_dirac_maxwell_wormhole",
       "kind": "family",
       "text": "The wormhole of an electric field and two massless Dirac fields, where the electric field carries all of the energy density and the Dirac fields only a radial tension and a tangential pressure [blazquez2021]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "Another wormhole with Schwarzschild's space and a changed $g_{tt}$, here with a constant added to the square root of $-g_{tt}$, which keeps the scalar curvature zero [dadhich2002]."
     }
   ],
   "references": [
@@ -90,7 +95,8 @@
     "ellis1973",
     "bronnikov1973",
     "simpson2019",
-    "blazquez2021"
+    "blazquez2021",
+    "dadhich2002"
   ],
   "coordinates": [
     {

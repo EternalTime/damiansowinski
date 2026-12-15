@@ -61,6 +61,11 @@
       "id": "ghost_neutrinos",
       "kind": "family",
       "text": "Massless spinors again, in Taub's static plane symmetric vacuum, carrying a current with no energy or momentum [davis1974]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "Wormholes of vanishing scalar curvature with Schwarzschild's $g_{tt}$ or Schwarzschild's space, from the same construction of Bronnikov and Kim [bronnikovkim2003]."
     }
   ],
   "references": [

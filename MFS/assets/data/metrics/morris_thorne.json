@@ -122,6 +122,11 @@
       "id": "conformal_scalar_wormholes",
       "kind": "family",
       "text": "Wormholes held open by a massless scalar field coupled to the curvature, a classical source that breaks the null energy condition [barcelo1999]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "special_case",
+      "text": "Wormholes of vanishing scalar curvature with $b = r_s$ and $e^{\\Phi} = \\kappa + \\lambda\\sqrt{1 - r_s/r}$, which Dadhich, Kar, Mukherjee, and Visser found in 2002 [dadhich2002]."
     }
   ],
   "references": [
@@ -155,7 +160,8 @@
     "maldacena2018",
     "giddings1988",
     "visser1997",
-    "barcelo1999"
+    "barcelo1999",
+    "dadhich2002"
   ],
   "coordinates": [
     {

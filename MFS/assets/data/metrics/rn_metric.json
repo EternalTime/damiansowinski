@@ -273,6 +273,11 @@
       "id": "mtz_black_holes",
       "kind": "family",
       "text": "A black hole of de Sitter space with a conformally coupled scalar field, whose geometry becomes this one at $r_q = r_s/2$ as $\\Lambda \\to 0$ [martinez2003]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "Other spacetimes whose stress has no trace, with Schwarzschild's space or Schwarzschild's $g_{tt}$. On a brane they are vacuum solutions, as the tidal charge black hole is [dadhich2000]."
     }
   ],
   "references": [

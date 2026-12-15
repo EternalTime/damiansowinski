@@ -135,6 +135,11 @@
       "id": "self_tuning_walls",
       "kind": "limit_source",
       "text": "A flat wall for any tension, with a massless scalar in the bulk that diverges at a naked singularity a finite distance away on each side. With a negative cosmological constant in the bulk its warp factor is Randall and Sundrum's cut off at the singularity, and Randall and Sundrum's wall is its limit as the singularity recedes to infinity [kanti2000static, csaki2000general]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "Black holes and wormholes of vanishing scalar curvature that solve the vacuum equations on the wall [casadio2002, bronnikovkim2003]."
     }
   ],
   "references": [
@@ -172,7 +177,9 @@
     "giddings2002hierarchies",
     "gremm2000thick",
     "kanti2000static",
-    "csaki2000general"
+    "csaki2000general",
+    "casadio2002",
+    "bronnikovkim2003"
   ],
   "coordinates": [
     {

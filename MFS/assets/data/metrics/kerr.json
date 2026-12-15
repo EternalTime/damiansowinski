@@ -296,6 +296,11 @@
       "id": "black_hole_bubbles",
       "kind": "dual",
       "text": "With its time, its polar angle, and its rotation parameter continued, its horizon becomes a bubble of nothing, smooth only when a step around its circle is joined to a turn about the axis [aharony2002bubbles]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "Static wormholes of vanishing scalar curvature whose spinning version by Kar, Jana, and Kar is Kerr's black hole at $\\kappa = 0$ [kar2025rotating]."
     }
   ],
   "references": [
@@ -382,7 +387,8 @@
     "schutzhold2002",
     "manko2000neutron",
     "pappas2013allpurpose",
-    "aharony2002bubbles"
+    "aharony2002bubbles",
+    "kar2025rotating"
   ],
   "coordinates": [
     {

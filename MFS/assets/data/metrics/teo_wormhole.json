@@ -43,6 +43,11 @@
       "id": "thin_shell_wormhole",
       "kind": "family",
       "text": "Matt Visser's cut and paste wormhole. In the same year he showed, with flat space cut along a polyhedron, that a traveller can cross a wormhole and miss its exotic matter, which is what Teo wanted from rotation [visser1989prd, teo1998]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "family",
+      "text": "Static wormholes of vanishing scalar curvature, which Kar, Jana, and Kar set spinning in 2025 with Kerr's black hole as a limit [kar2025rotating]."
     }
   ],
   "references": [
@@ -57,7 +62,8 @@
     "kleihaus2014",
     "harko2009",
     "nedkova2013",
-    "shaikh2018"
+    "shaikh2018",
+    "kar2025rotating"
   ],
   "coordinates": [
     {

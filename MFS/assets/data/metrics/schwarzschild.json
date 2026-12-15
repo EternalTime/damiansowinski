@@ -604,6 +604,11 @@
       "id": "black_hole_bubbles",
       "kind": "dual",
       "text": "With its time continued to a circle and its polar angle to a time, its horizon becomes a bubble of nothing expanding through flat spacetime of three dimensions times a circle [aharony2002bubbles]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "generalisation",
+      "text": "Schwarzschild's metric with a constant added to the square root of $-g_{tt}$, or with $g_{tt}$ kept and $g_{rr}$ changed, both of vanishing scalar curvature. The family with Schwarzschild's space contains naked singularities and wormholes, and the family with Schwarzschild's $g_{tt}$ regular black holes and wormholes [dadhich2002, casadio2002]."
     }
   ],
   "references": [
@@ -764,7 +769,9 @@
     "nucamendi2001alternative",
     "alvi2000",
     "emparan2002weyl",
-    "aharony2002bubbles"
+    "aharony2002bubbles",
+    "dadhich2002",
+    "casadio2002"
   ],
   "coordinates": [
     {

@@ -131,6 +131,11 @@
       "id": "giddings_strominger",
       "kind": "family",
       "text": "Steven B. Giddings and Andrew Strominger's wormhole of 1988, two flat spaces of four dimensions with no time joined at a smallest 3-sphere that an axion's field holds open [giddings1988]. Cut at that 3-sphere, it describes a closed universe budding off flat space [giddings1988]."
+    },
+    {
+      "id": "zero_scalar_curvature_wormholes",
+      "kind": "generalisation",
+      "text": "The bridge with a constant added to the square root of $-g_{tt}$. Written in $u$, for $\\kappa \\neq 0$ its two sheets join at a throat with no horizon, with $\\kappa + \\lambda u/\\sqrt{u^2 + r_s}$ for the square root of $-g_{tt}$ on both [dadhich2002, casadio2002]."
     }
   ],
   "references": [
@@ -169,7 +174,9 @@
     "bowen1980",
     "cook2000",
     "hellaby1987",
-    "giddings1988"
+    "giddings1988",
+    "dadhich2002",
+    "casadio2002"
   ],
   "coordinates": [
     {
