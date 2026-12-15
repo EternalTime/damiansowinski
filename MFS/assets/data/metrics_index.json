@@ -126,7 +126,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "6b668a2076e31fa2",
+    "version": "588170b99d2e707d",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -1317,7 +1317,7 @@
       "stationary",
       "Einstein space"
     ],
-    "version": "588325fa528aeffd",
+    "version": "2ef1b2d2ea906e71",
     "diagrams": "0a0c0f587fb3fbe7",
     "conformal": "7f1841b3402dea27",
     "embedding": "702bd806a5daf9e4",
@@ -1353,7 +1353,7 @@
       "five-dimensional",
       "idealized model"
     ],
-    "version": "7e06969711d2ee68",
+    "version": "befd89097da7e7fa",
     "diagrams": "16913809b57177fb",
     "conformal": "ce3ca95a4083e894",
     "embedding": "bedfefcf30c45163",
@@ -2242,7 +2242,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "7e6f2af9a2ff1716",
+    "version": "9ced1f0f32700435",
     "diagrams": "6bf71379e15c3216",
     "conformal": "d15796fbaa9c226b",
     "embedding": "a9a7607abfcfdaa7"
@@ -3809,7 +3809,7 @@
       "stationary",
       "conformally flat"
     ],
-    "version": "31808bfabb6649a1",
+    "version": "4e1304c321b5aeea",
     "diagrams": "d06eb1ad90def94c",
     "conformal": "f1c3c868d9a562cf",
     "embedding": "8a5dcbc8852398b8",
@@ -4261,6 +4261,40 @@
     "conformal": "3d575283a2bd08b9",
     "embedding": "7e661e3124d380aa",
     "curvature": "a1cb8ecf5f7b33f0"
+  },
+  {
+    "id": "karch_randall",
+    "name": "Karch-Randall",
+    "tags": [
+      "braneworld",
+      "brane",
+      "domain wall",
+      "thin shell",
+      "higher dimensions",
+      "five-dimensional",
+      "anti-de Sitter",
+      "de Sitter",
+      "negative cosmological constant",
+      "cosmological constant",
+      "reflection symmetry",
+      "junction conditions",
+      "static",
+      "conformally flat",
+      "horizon",
+      "AdS/CFT",
+      "holography",
+      "string theory",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model",
+      "stationary"
+    ],
+    "version": "ad25306fa01f1b54",
+    "diagrams": "6f9c20de0311d0c0",
+    "conformal": "261bc37c73a96c2d",
+    "embedding": "870376a082a189e6",
+    "curvature": "8bb0c145d27662f6"
   },
   {
     "id": "kasner",
@@ -6800,7 +6834,7 @@
       "stationary",
       "three-dimensional"
     ],
-    "version": "62536780cc171ac3",
+    "version": "b87b925ee908a962",
     "diagrams": "9e27900d07c618e4",
     "conformal": "d6fb25d433fbd21a",
     "embedding": "aa11b776d61eb469"
@@ -6887,7 +6921,7 @@
       "idealized model",
       "stationary"
     ],
-    "version": "081cb31738838ed1",
+    "version": "2d8e91c362b96648",
     "diagrams": "598394eb07802f5f",
     "conformal": "c88536bb72659ebe",
     "embedding": "69d23ef08a8a8c79"
@@ -7523,7 +7557,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "719cfd3033972dd8",
+    "version": "059be3453fb7403d",
     "diagrams": "26b6cae75e025121",
     "conformal": "b6c843c2ecae3294",
     "embedding": "74bb59bcd4ffd832",
@@ -8291,7 +8325,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "95055bdb34eba883",
+    "version": "b875b83ea85c61fe",
     "diagrams": "d73246b5d9341646",
     "conformal": "e318b3131146a327",
     "embedding": "8fb0ba19fb8571c9",
@@ -8861,7 +8895,7 @@
       "spherically symmetric",
       "black hole pair creation"
     ],
-    "version": "d85c168ac6ef53ea",
+    "version": "587b96a89fac93e9",
     "diagrams": "89350711900d66d8",
     "conformal": "4d7dd21af4c45eda",
     "embedding": "93b27ed492458d6f"

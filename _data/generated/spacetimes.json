@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 295,
+  "count": 296,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -1798,6 +1798,11 @@
           "text": "Two pieces of anti-de Sitter space of five dimensions joined mirror to mirror along a flat wall, which keeps gravity four dimensional beside a fifth dimension of infinite size [randall1999b]."
         },
         {
+          "id": "karch_randall",
+          "kind": "composite",
+          "text": "Two pieces of anti-de Sitter space of five dimensions, each the mirror image of the other, joined along a wall that is anti-de Sitter space of four, which keeps half of the boundary on each side and gives the graviton a small mass [karch2001]."
+        },
+        {
           "id": "coleman_de_luccia",
           "kind": "composite",
           "text": "A bubble of anti-de Sitter space growing in a vacuum of higher energy. Seen from inside it is an open universe that falls back on itself after a time $\\pi L/c$ [coleman1980]."
@@ -2019,6 +2024,7 @@
         "aminneborg1996",
         "mann1997",
         "randall1999b",
+        "karch2001",
         "coleman1980",
         "siklos1985",
         "podolsky1998",
@@ -14777,6 +14783,11 @@
           "id": "thick_walls",
           "kind": "family",
           "text": "Smooth walls of scalar field one dimension up. Their limit of zero thickness is Randall and Sundrum's wall [dewolfe2000]."
+        },
+        {
+          "id": "karch_randall",
+          "kind": "family",
+          "text": "A wall one dimension up whose tension is below the critical one, so that it is anti-de Sitter space of four dimensions inside anti-de Sitter space of five [karch2001]."
         }
       ],
       "references": [
@@ -14793,7 +14804,8 @@
         "anber2008",
         "emparan2009plasma",
         "hennigar2026solitons",
-        "dewolfe2000"
+        "dewolfe2000",
+        "karch2001"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/brane_black_holes.json",
@@ -15068,6 +15080,11 @@
           "text": "Randall and Sundrum's wall at rest: no black hole, $\\mu = 0$, a flat space on the wall, $k = 0$, and no matter beside the tension, so that $a$ is a constant [kraus1999]."
         },
         {
+          "id": "karch_randall",
+          "kind": "special_case",
+          "text": "Kraus's wall with no black hole, $\\mu = 0$, a space of negative curvature, $k = -1$, no matter, and a tension below the critical one, whose scale factor then follows the open slicing of anti-de Sitter space of four dimensions [karch2020mismatched]."
+        },
+        {
           "id": "frw",
           "kind": "family",
           "text": "The universe on the wall: the metric it carries is Friedmann's, $-c^2d\\tau^2 + a^2d\\Sigma_k^2$, with a Friedmann equation that gains a term in $\\rho^2$ and one in $\\mu/a^4$ [kraus1999, binetruy2000brane]."
@@ -15136,6 +15153,7 @@
         "binetruy2000nonconventional",
         "mukohyama2000",
         "shiromizu2000",
+        "karch2020mismatched",
         "visser1989nuclphysb",
         "singh2006",
         "chamblin2001",
@@ -25407,6 +25425,11 @@
           "id": "thick_walls",
           "kind": "family",
           "text": "Walls whose warp factor falls off fast enough on both sides to bind a massless graviton, with no curvature term in the action of the wall [csaki2000thick]."
+        },
+        {
+          "id": "karch_randall",
+          "kind": "family",
+          "text": "A wall in anti-de Sitter space of five dimensions with a tension below the critical one, on which a bound graviton of small mass keeps gravity four dimensional over a finite range [karch2001, kaloper2005]."
         }
       ],
       "references": [
@@ -25426,7 +25449,9 @@
         "dai2026desi",
         "sahni2003braneworld",
         "mishra2025desi",
-        "csaki2000thick"
+        "csaki2000thick",
+        "karch2001",
+        "kaloper2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/dgp_wall.json",
@@ -45301,6 +45326,11 @@
           "id": "self_tuning_walls",
           "kind": "family",
           "text": "A flat wall with a free massless scalar beside it, whose fifth dimension ends at a naked singularity on each side. Steven S. Gubser allowed a curvature singularity only when it is the limit of regular black holes at finite temperature, and these walls fail that test, since a horizon forces a free scalar to be constant [gubser2000]."
+        },
+        {
+          "id": "karch_randall",
+          "kind": "family",
+          "text": "A wall of zero thickness whose tension is below the critical one, itself anti-de Sitter space of four dimensions, whose dual is a conformal field theory on half of the boundary [karch2001]."
         }
       ],
       "references": [
@@ -45322,7 +45352,8 @@
         "deddo2024",
         "lukas1999universe",
         "kumar2016probing",
-        "klebanovstrassler2000"
+        "klebanovstrassler2000",
+        "karch2001"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/holographic_rg_flow.json",
@@ -50236,6 +50267,528 @@
           ],
           "ricci_scalar": "R = \\dfrac{1}{b_0^2\\left(1 + \\left(\\eta + \\kappa\\right)\\tan\\eta\\right)\\cos^4\\eta}",
           "kretschmann": "K = \\dfrac{12\\left(\\eta + \\kappa\\right)^2\\,\\tan^6\\eta + 24\\left(\\eta + \\kappa\\right)^2\\,\\tan^4\\eta + 12\\left(\\eta + \\kappa\\right)^2\\,\\tan^2\\eta + 24\\left(\\eta + \\kappa\\right)\\tan^5\\eta + 40\\left(\\eta + \\kappa\\right)\\tan^3\\eta + 16\\left(\\eta + \\kappa\\right)\\tan\\eta + 12\\tan^4\\eta + 16\\tan^2\\eta + 7}{b_0^4\\left(1 + \\left(\\eta + \\kappa\\right)\\tan\\eta\\right)^2\\cos^8\\eta}"
+        }
+      ]
+    },
+    {
+      "id": "karch_randall",
+      "name": "Karch-Randall Wall",
+      "short_name": "Karch-Randall",
+      "description": "A wall with three dimensions of space in anti-de Sitter space of five dimensions, with a tension below Randall and Sundrum's and itself anti-de Sitter space of four dimensions, found by Andreas Karch and Lisa Randall in 2001. Away from the wall its warp factor falls, reaches its least value a distance $r_0$ away, and grows toward the boundary, so the space beside the wall keeps half of that boundary and its graviton has a small mass.",
+      "tags": [
+        "braneworld",
+        "brane",
+        "domain wall",
+        "thin shell",
+        "higher dimensions",
+        "five-dimensional",
+        "anti-de Sitter",
+        "de Sitter",
+        "negative cosmological constant",
+        "cosmological constant",
+        "reflection symmetry",
+        "junction conditions",
+        "static",
+        "conformally flat",
+        "horizon",
+        "AdS/CFT",
+        "holography",
+        "string theory",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model",
+        "stationary"
+      ],
+      "signature": "(-,+,+,+,+)",
+      "convention": "We keep factors of $c$ explicit, the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$, $\\delta$ is the Dirac delta, and $G_5$ is Newton's constant in five dimensions.",
+      "related": [
+        {
+          "id": "randall_sundrum",
+          "kind": "special_case",
+          "text": "The wall at its critical tension, flat, with a warp factor that falls on both sides out to the horizons. As $r_0$ grows without bound the horospheric chart here becomes their proper distance chart, with $k = 1/L$ [karch2001]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "piece",
+          "text": "Each side of the wall is a piece of anti-de Sitter space of five dimensions, sliced into copies of anti-de Sitter space of four and cut along one of them [karch2001]."
+        },
+        {
+          "id": "brane_wall_universe",
+          "kind": "generalisation",
+          "text": "The wall with matter on it, moving past a black hole, so that those on the wall see their universe expand. With no black hole, no matter, a space of negative curvature on the wall and a tension below the critical one, its scale factor is $\\ell\\sin(ct/\\ell)$, and the wall is this one in other coordinates [karch2020mismatched]."
+        },
+        {
+          "id": "domain_wall",
+          "kind": "family",
+          "text": "A thin wall with flat space on both sides, which accelerates as a bubble. Between regions of anti-de Sitter space a wall of zero thickness can stay at rest curved like anti-de Sitter space itself, as this one does [cvetic2000]."
+        },
+        {
+          "id": "thick_walls",
+          "kind": "family",
+          "text": "Walls of scalar field with a thickness, in anti-de Sitter space of five dimensions. One of their charts slices the space into copies of anti-de Sitter space of four dimensions [wang2002thick], as this wall's charts do."
+        },
+        {
+          "id": "holographic_rg_flow",
+          "kind": "family",
+          "text": "Thick walls of scalar field in anti-de Sitter space of five dimensions, the flows of the renormalization group of holography. DeWolfe, Freedman, Gubser, and Karch wrote their equations of first order in the article that also gave this wall's warp factor [dewolfe2000]."
+        },
+        {
+          "id": "quantum_btz",
+          "kind": "family",
+          "text": "A wall of the same kind one dimension down, with two dimensions of space, curved like anti-de Sitter space in anti-de Sitter space of four dimensions, and holding a black hole [emparan2020qbtz]."
+        },
+        {
+          "id": "brane_black_holes",
+          "kind": "family",
+          "text": "Walls of zero thickness one dimension down, in anti-de Sitter space of four dimensions, holding black holes in closed form [emparan2000branes]."
+        },
+        {
+          "id": "self_tuning_walls",
+          "kind": "family",
+          "text": "Flat walls of any tension, held flat by a massless scalar in the bulk that diverges a finite distance away. With no scalar, a wall with a tension below the critical one is anti-de Sitter space of four dimensions, as here [karch2001]."
+        },
+        {
+          "id": "dgp_wall",
+          "kind": "family",
+          "text": "A wall in flat space of five dimensions, on which a curvature term in the wall's own action keeps gravity four dimensional up to a crossover length. On this wall a bound graviton of small mass keeps it four dimensional between $L$ and $\\ell^3/L^2$ [kaloper2005]."
+        }
+      ],
+      "references": [
+        "randall1999b",
+        "karch2001",
+        "karch2020mismatched",
+        "kaloper1999",
+        "dewolfe2000",
+        "cvetic2000",
+        "karch2001open",
+        "miemiec2001",
+        "schwartz2001",
+        "porrati2001",
+        "kogan2001",
+        "dilkes2001",
+        "karch2001absence",
+        "kaloper2005",
+        "geng2026covariant",
+        "karch2001string",
+        "dewolfe2002",
+        "bousso2002",
+        "porrati2002",
+        "porrati2002higgs",
+        "aharony2003",
+        "duff2004",
+        "tanaka2009",
+        "tanahashi2010",
+        "azeyanagi2008",
+        "takayanagi2011",
+        "almheiri2020islands",
+        "geng2020massive",
+        "wang2002thick",
+        "emparan2020qbtz",
+        "emparan2000branes"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/karch_randall.json",
+      "charts": [
+        {
+          "id": "global",
+          "name": "Global Anti-de Sitter Slices",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\theta",
+            "\\phi",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in [0, \\pi/2)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r \\in (-\\infty, \\infty)",
+            "r = 0 \\;\\text{(the wall)}",
+            "\\rho \\to \\pi/2, \\; |r| \\to \\infty \\;\\text{(the boundary)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of the anti-de Sitter space on each side of the wall, a length, where $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Proper distance from the wall to the least value of the warp factor, a length"
+            },
+            {
+              "symbol": "\\ell = L\\cosh(r_0/L)",
+              "description": "Radius of the wall, which is anti-de Sitter space of four dimensions, a length"
+            },
+            {
+              "symbol": "a = \\dfrac{\\cosh((r_0 - |r|)/L)}{\\cosh(r_0/L)}",
+              "description": "Warp factor, a pure number, 1 on the wall, with $\\partial_ra = -\\mathrm{sgn}(r)\\,Ta/L$"
+            },
+            {
+              "symbol": "T = \\tanh((r_0 - |r|)/L)",
+              "description": "Pure number, $\\tanh(r_0/L)$ on the wall, with $\\partial_rT = -\\mathrm{sgn}(r)\\left(1 - T^2\\right)/L$ and $a^2\\left(1 - T^2\\right) = L^2/\\ell^2$"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\rho, \\theta, \\phi, r)$, with $t$ the proper time of an observer at rest on the wall at $\\rho = 0$, $\\rho$, $\\theta$, and $\\phi$ angles on the slices of constant $r$, and $r$ the proper distance from the wall, with $\\mathrm{sgn}(r)$ its sign, and take components in the chart $x^0 = ct$. On each side the metric solves $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$, and on the wall the delta in $G_{\\mu\\nu}$ along it is $-(8\\pi G_5/c^4)\\sigma g_{\\mu\\nu}\\delta(r)$, with the tension $\\sigma = 3c^4\\tanh(r_0/L)/(4\\pi G_5L)$ [karch2001]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{a^2}{\\cos^2\\rho}\\left(-c^2dt^2 + \\ell^2\\left(d\\rho^2 + \\sin^2\\rho\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{a^2}{\\cos^2\\rho}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "\\dfrac{\\ell^2\\,a^2}{\\cos^2\\rho}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "-\\dfrac{\\ell^2\\,a^2\\sin^2\\rho}{\\left(\\sin\\rho + 1\\right)\\left(\\sin\\rho - 1\\right)}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{\\ell^2\\,a^2\\sin^2\\rho\\sin^2\\theta}{\\left(\\sin\\rho + 1\\right)\\left(\\sin\\rho - 1\\right)}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = -\\left(\\dfrac{20}{L^2} - \\dfrac{16T\\,\\delta(r)}{L}\\right)",
+          "kretschmann": "K = \\dfrac{40}{L^4} \\;\\text{for}\\; r \\neq 0"
+        },
+        {
+          "id": "horospheric",
+          "name": "Horospheric Anti-de Sitter Slices",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "r \\in (-\\infty, \\infty)",
+            "r = 0 \\;\\text{(the wall)}",
+            "|r| \\to \\infty \\;\\text{(the boundary)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of the anti-de Sitter space on each side of the wall, a length, where $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Proper distance from the wall to the least value of the warp factor, a length"
+            },
+            {
+              "symbol": "\\ell = L\\cosh(r_0/L)",
+              "description": "Radius of the wall, which is anti-de Sitter space of four dimensions, a length"
+            },
+            {
+              "symbol": "a = \\dfrac{\\cosh((r_0 - |r|)/L)}{\\cosh(r_0/L)}",
+              "description": "Warp factor, a pure number, 1 on the wall, with $\\partial_ra = -\\mathrm{sgn}(r)\\,Ta/L$"
+            },
+            {
+              "symbol": "T = \\tanh((r_0 - |r|)/L)",
+              "description": "Pure number, $\\tanh(r_0/L)$ on the wall, with $\\partial_rT = -\\mathrm{sgn}(r)\\left(1 - T^2\\right)/L$ and $a^2\\left(1 - T^2\\right) = L^2/\\ell^2$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, r)$, with $t$ having dimensions of time, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $r$ the proper distance from the wall, with $\\mathrm{sgn}(r)$ its sign, and take components in the chart $x^0 = ct$. On each side the metric solves $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$, and on the wall the delta in $G_{\\mu\\nu}$ along it is $-(8\\pi G_5/c^4)\\sigma g_{\\mu\\nu}\\delta(r)$, with the tension $\\sigma = 3c^4\\tanh(r_0/L)/(4\\pi G_5L)$ [karch2001]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = a^2\\left(e^{2x_3/\\ell}\\left(-c^2dt^2 + dx_1^2 + dx_2^2\\right) + dx_3^2\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-a^2e^{2x_3/\\ell}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "a^2e^{2x_3/\\ell}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "a^2e^{2x_3/\\ell}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = -\\left(\\dfrac{20}{L^2} - \\dfrac{16T\\,\\delta(r)}{L}\\right)",
+          "kretschmann": "K = \\dfrac{40}{L^4} \\;\\text{for}\\; r \\neq 0"
+        },
+        {
+          "id": "de_sitter",
+          "name": "De Sitter Slices",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "x_3",
+            "r"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "r \\in (-r_0, r_0)",
+            "r = 0 \\;\\text{(the wall)}",
+            "r = \\pm r_0 \\;\\text{(the horizons)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of the anti-de Sitter space on each side of the wall, a length, where $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Proper distance from the wall to each horizon, a length"
+            },
+            {
+              "symbol": "H = \\dfrac{c}{L\\sinh(r_0/L)}",
+              "description": "Rate of expansion of the wall, which is de Sitter space of four dimensions of radius $L\\sinh(r_0/L)$, an inverse time"
+            },
+            {
+              "symbol": "a = \\dfrac{\\sinh((r_0 - |r|)/L)}{\\sinh(r_0/L)}",
+              "description": "Warp factor, a pure number, 1 on the wall and 0 at the horizons, with $\\partial_ra = -\\mathrm{sgn}(r)\\,Ca/L$"
+            },
+            {
+              "symbol": "C = \\coth((r_0 - |r|)/L)",
+              "description": "Pure number, $\\coth(r_0/L)$ on the wall, with $\\partial_rC = \\mathrm{sgn}(r)\\left(C^2 - 1\\right)/L$ and $a^2\\left(C^2 - 1\\right) = L^2H^2/c^2$"
+            },
+            {
+              "symbol": "b = e^{Ht}",
+              "description": "Scale factor of the slices, a pure number, 1 at $t = 0$, with $\\partial_tb = Hb$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, x_3, r)$, with $t$ the proper time of an observer at rest on the wall, $x_1$, $x_2$, and $x_3$ lengths along the wall, and $r$ the proper distance from the wall, with $\\mathrm{sgn}(r)$ its sign, and take components in the chart $x^0 = ct$. On each side the metric solves $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$, and on the wall the delta in $G_{\\mu\\nu}$ along it is $-(8\\pi G_5/c^4)\\sigma g_{\\mu\\nu}\\delta(r)$, with the tension $\\sigma = 3c^4\\coth(r_0/L)/(4\\pi G_5L)$ [karch2001]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = a^2\\left(-c^2dt^2 + b^2\\left(dx_1^2 + dx_2^2 + dx_3^2\\right)\\right) + dr^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-a^2"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "a^2\\,b^2"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "a^2\\,b^2"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "a^2\\,b^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "1"
+            }
+          ],
+          "ricci_scalar": "R = -\\left(\\dfrac{20}{L^2} - \\dfrac{16C\\,\\delta(r)}{L}\\right)",
+          "kretschmann": "K = \\dfrac{40}{L^4} \\;\\text{for}\\; r \\neq 0"
+        },
+        {
+          "id": "poincare_one_side",
+          "name": "Poincaré, One Side",
+          "coordinates": [
+            "t",
+            "x_1",
+            "x_2",
+            "w",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "z \\in (0, \\infty)",
+            "w \\in (-\\infty, z\\sinh(r_0/L)]",
+            "w = z\\sinh(r_0/L) \\;\\text{(the wall)}",
+            "z \\to 0, \\; w < 0 \\;\\text{(the half of the boundary kept)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of the anti-de Sitter space on each side of the wall, a length, where $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Proper distance from the wall to the least value of the warp factor, a length"
+            }
+          ],
+          "convention": "We use coordinates $(t, x_1, x_2, w, z)$ on one side of the wall, with $t$ having dimensions of time and $x_1$, $x_2$, $w$, and $z$ lengths, the wall being the surface $w = z\\sinh(r_0/L)$, where this side meets its mirror image, and take components in the chart $x^0 = ct$. The metric solves $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$ [karch2001open]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = \\dfrac{L^2}{z^2}\\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dw^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{L^2}{z^2}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "\\dfrac{L^2}{z^2}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "\\dfrac{L^2}{z^2}"
+            },
+            {
+              "indices": [
+                "w",
+                "w"
+              ],
+              "value": "\\dfrac{L^2}{z^2}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{L^2}{z^2}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{20}{L^2}",
+          "kretschmann": "K = \\dfrac{40}{L^4}"
+        },
+        {
+          "id": "global_one_side",
+          "name": "Global, One Side",
+          "coordinates": [
+            "t",
+            "\\chi",
+            "\\psi",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\chi \\in [0, \\infty)",
+            "\\psi \\in [0, \\pi]",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\sinh\\chi\\cos\\psi \\le \\sinh(r_0/L)",
+            "\\sinh\\chi\\cos\\psi = \\sinh(r_0/L) \\;\\text{(the wall)}",
+            "\\chi \\to \\infty, \\; \\psi > \\pi/2 \\;\\text{(the half of the boundary kept)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Radius of the anti-de Sitter space on each side of the wall, a length, where $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Proper distance from the wall to the least value of the warp factor, a length"
+            },
+            {
+              "symbol": "\\ell = L\\cosh(r_0/L)",
+              "description": "Radius of the wall, which is anti-de Sitter space of four dimensions, a length"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\chi, \\psi, \\theta, \\phi)$ on one side of the wall, with $t$ the time of the global chart, $\\chi$ a radius and $\\psi$, $\\theta$, and $\\phi$ angles, the wall being the surface $\\sinh\\chi\\cos\\psi = \\sinh(r_0/L)$, where this side meets its mirror image, and take components in the chart $x^0 = ct$. The metric solves $R_{\\mu\\nu} = -(4/L^2)g_{\\mu\\nu}$ [karch2001]. A dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = L^2\\left(-\\dfrac{\\cosh^2\\chi}{\\ell^2}c^2dt^2 + d\\chi^2 + \\sinh^2\\chi\\left(d\\psi^2 + \\sin^2\\psi\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{L^2\\left(e^{2\\chi} + 1\\right)^2e^{-2\\chi}}{4\\ell^2}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "L^2"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{L^2\\left(e^{\\chi} + 1\\right)^2\\left(e^{\\chi} - 1\\right)^2e^{-2\\chi}}{4}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{L^2\\left(e^{\\chi} + 1\\right)^2\\left(e^{\\chi} - 1\\right)^2e^{-2\\chi}\\sin^2\\psi}{4}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{L^2\\left(e^{\\chi} + 1\\right)^2\\left(e^{\\chi} - 1\\right)^2e^{-2\\chi}\\sin^2\\psi\\sin^2\\theta}{4}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{20}{L^2}",
+          "kretschmann": "K = \\dfrac{40}{L^4}"
         }
       ]
     },
@@ -78204,6 +78757,11 @@
           "id": "brane_black_holes",
           "kind": "family",
           "text": "The spacetime this metric is read from, the C-metric of anti-de Sitter space cut along $x = 0$ and glued to a copy of itself, with the black hole on the wall [emparan2000branes2]."
+        },
+        {
+          "id": "karch_randall",
+          "kind": "family",
+          "text": "The wall of this kind in anti-de Sitter space of five dimensions, with three dimensions of space and no black hole, whose warp factor reaches a least value and grows toward the boundary [karch2001]."
         }
       ],
       "references": [
@@ -79331,6 +79889,11 @@
           "text": "Set the wall moving past a black hole, with matter on it and a curved space if it likes, and those who live on it see their universe expand [kraus1999, ida2000]."
         },
         {
+          "id": "karch_randall",
+          "kind": "generalisation",
+          "text": "The same wall with its tension below the critical one, which is anti-de Sitter space of four dimensions. Its warp factor falls, reaches a least value, and grows toward the boundary, and its graviton has a small mass [karch2001]."
+        },
+        {
           "id": "early_braneworlds",
           "kind": "programme",
           "text": "Earlier localization constructions include Akama's vortex, a scalar domain wall, and Visser's electric geometry [akama1983pregeometry, rubakov1983, visser1985]."
@@ -79396,6 +79959,7 @@
         "singh2006",
         "kraus1999",
         "ida2000",
+        "karch2001",
         "akama1983pregeometry",
         "visser1985",
         "dewolfe2000",
@@ -86028,6 +86592,11 @@
           "id": "linear_dilaton",
           "kind": "family",
           "text": "A dilaton that grows along a flat direction, the vacuum of string theory with a cosmological constant at tree level. Kachru, Schulz, and Silverstein noted that a wall might have such a profile along it, and with it a geometry that is not Poincaré invariant [kachru2000selftuning]."
+        },
+        {
+          "id": "karch_randall",
+          "kind": "family",
+          "text": "A wall with no scalar in the bulk, which at a tension below the critical one is anti-de Sitter space of four dimensions [karch2001]."
         }
       ],
       "references": [
@@ -86049,7 +86618,8 @@
         "cline2002nogo",
         "binetruy2002avoidance",
         "lacombe2022selftuning",
-        "seitz2022"
+        "seitz2022",
+        "karch2001"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/self_tuning_walls.json",
@@ -95467,6 +96037,11 @@
           "id": "self_tuning_walls",
           "kind": "family",
           "text": "Walls of zero thickness that stay flat for any tension, with a massless scalar that diverges at a naked singularity on each side. Alexandros Kehagias and Kyriakos Tamvakis made a thick wall self tuning, its width set by the vacuum energy on it and its warp factor Gremm's [kehagias2002selftuning, gremm2000thick]."
+        },
+        {
+          "id": "karch_randall",
+          "kind": "family",
+          "text": "A wall of zero thickness whose slices are anti-de Sitter space of four dimensions, with a tension below Randall and Sundrum's and a warp factor that falls, reaches a least value, and grows toward the boundary [karch2001]."
         }
       ],
       "references": [
@@ -95487,7 +96062,8 @@
         "tan2025double",
         "jia2026spectral",
         "emparan2001thick",
-        "kehagias2002selftuning"
+        "kehagias2002selftuning",
+        "karch2001"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/thick_walls.json",
@@ -103023,6 +103599,11 @@
           "text": "A wall with three dimensions of space in anti-de Sitter space of five, flat and at rest because its tension is tuned to the cosmological constant on either side [randall1999a, cvetic1997]."
         },
         {
+          "id": "karch_randall",
+          "kind": "family",
+          "text": "A wall with three dimensions of space between two regions of anti-de Sitter space of five, with a tension below the critical one, which stays at rest as anti-de Sitter space of four [karch2001]."
+        },
+        {
           "id": "coleman_de_luccia",
           "kind": "family",
           "text": "A wall between two vacua of different energy, the skin of a bubble of new vacuum. It rides a hyperboloid too [coleman1980]."
@@ -103080,6 +103661,7 @@
         "saikawa2017",
         "harari1990",
         "randall1999a",
+        "karch2001",
         "coleman1980",
         "kraus1999",
         "rubakov1983",

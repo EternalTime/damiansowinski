@@ -1894,6 +1894,20 @@ The spatially homogeneous, anisotropic cosmologies outside Bianchi's classificat
 - chart Vacuum (Schwarzschild Interior): coordinates $(T, r, \theta, \phi)$, $$ds^2 = -\dfrac{dT^2}{\dfrac{r_s}{T} - 1} + \left(\dfrac{r_s}{T} - 1\right)dr^2 + T^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 - chart Dust, Parametric Time: coordinates $(\eta, r, \theta, \phi)$, $$ds^2 = b_0^2\cos^4\eta\left(-4\,d\eta^2 + d\theta^2 + \sin^2\theta\,d\phi^2\right) + \left(1 + \left(\eta + \kappa\right)\tan\eta\right)^2dr^2$$
 
+### Karch-Randall Wall
+
+A wall with three dimensions of space in anti-de Sitter space of five dimensions, with a tension below Randall and Sundrum's and itself anti-de Sitter space of four dimensions, found by Andreas Karch and Lisa Randall in 2001. Away from the wall its warp factor falls, reaches its least value a distance $r_0$ away, and grows toward the boundary, so the space beside the wall keeps half of that boundary and its graviton has a small mass.
+
+- id: `karch_randall`
+- tags: braneworld, brane, domain wall, thin shell, higher dimensions, five-dimensional, anti-de Sitter, de Sitter, negative cosmological constant, cosmological constant, reflection symmetry, junction conditions, static, conformally flat, horizon, AdS/CFT, holography, string theory, exact solution, Lorentzian, Einstein equations, idealized model, stationary
+- signature: (-,+,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/karch_randall.json
+- chart Global Anti-de Sitter Slices: coordinates $(t, \rho, \theta, \phi, r)$, $$ds^2 = \dfrac{a^2}{\cos^2\rho}\left(-c^2dt^2 + \ell^2\left(d\rho^2 + \sin^2\rho\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)\right) + dr^2$$
+- chart Horospheric Anti-de Sitter Slices: coordinates $(t, x_1, x_2, x_3, r)$, $$ds^2 = a^2\left(e^{2x_3/\ell}\left(-c^2dt^2 + dx_1^2 + dx_2^2\right) + dx_3^2\right) + dr^2$$
+- chart De Sitter Slices: coordinates $(t, x_1, x_2, x_3, r)$, $$ds^2 = a^2\left(-c^2dt^2 + b^2\left(dx_1^2 + dx_2^2 + dx_3^2\right)\right) + dr^2$$
+- chart Poincaré, One Side: coordinates $(t, x_1, x_2, w, z)$, $$ds^2 = \dfrac{L^2}{z^2}\left(-c^2dt^2 + dx_1^2 + dx_2^2 + dw^2 + dz^2\right)$$
+- chart Global, One Side: coordinates $(t, \chi, \psi, \theta, \phi)$, $$ds^2 = L^2\left(-\dfrac{\cosh^2\chi}{\ell^2}c^2dt^2 + d\chi^2 + \sinh^2\chi\left(d\psi^2 + \sin^2\psi\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)\right)$$
+
 ### Kasner Anisotropic Vacuum Cosmology
 
 An anisotropic vacuum cosmology that expands along some axes while contracting along another, with expansion exponents constrained by two algebraic relations. It is a key building block of the chaotic approach to cosmological singularities.

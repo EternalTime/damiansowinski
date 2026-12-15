@@ -1,5 +1,5 @@
 {
-  "version": "10ba504afd247315",
+  "version": "0c1b4b0a036cb7ee",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -55844,6 +55844,406 @@
         "eprint": "hep-th/0404006",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1088/1126-6708/2004/04/054"
+      }
+    },
+    "karch2020mismatched": {
+      "type": "article",
+      "fields": {
+        "title": "Geometries with mismatched branes",
+        "author": "Karch, Andreas and Randall, Lisa",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2020",
+        "number": "9",
+        "pages": "166",
+        "year": "2020",
+        "doi": "10.1007/JHEP09(2020)166",
+        "eprint": "2006.10061",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP09(2020)166"
+      }
+    },
+    "kaloper1999": {
+      "type": "article",
+      "fields": {
+        "title": "Bent domain walls as braneworlds",
+        "author": "Kaloper, Nemanja",
+        "journal": "Physical Review D",
+        "volume": "60",
+        "number": "12",
+        "pages": "123506",
+        "year": "1999",
+        "doi": "10.1103/PhysRevD.60.123506",
+        "eprint": "hep-th/9905210",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.60.123506"
+      }
+    },
+    "cvetic2000": {
+      "type": "article",
+      "fields": {
+        "title": "Vacuum domain walls in {$D$} dimensions: Local and global space-time structure",
+        "author": "Cveti{\\v{c}}, Mirjam and Wang, Jing",
+        "journal": "Physical Review D",
+        "volume": "61",
+        "number": "12",
+        "pages": "124020",
+        "year": "2000",
+        "doi": "10.1103/PhysRevD.61.124020",
+        "eprint": "hep-th/9912187",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.61.124020"
+      }
+    },
+    "karch2001open": {
+      "type": "article",
+      "fields": {
+        "title": "Open and closed string interpretation of {SUSY} {CFT}'s on branes with boundaries",
+        "author": "Karch, Andreas and Randall, Lisa",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2001",
+        "number": "06",
+        "pages": "063",
+        "year": "2001",
+        "doi": "10.1088/1126-6708/2001/06/063",
+        "eprint": "hep-th/0105132",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2001/06/063"
+      }
+    },
+    "miemiec2001": {
+      "type": "article",
+      "fields": {
+        "title": "A Power Law for the Lowest Eigenvalue in Localized Massive Gravity",
+        "author": "Miemiec, Andr{\\'e}",
+        "journal": "Fortschritte der Physik",
+        "volume": "49",
+        "number": "7",
+        "pages": "747--755",
+        "year": "2001",
+        "doi": "10.1002/1521-3978(200107)49:7<747::AID-PROP747>3.0.CO;2-T",
+        "eprint": "hep-th/0011160",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1002/1521-3978(200107)49:7<747::AID-PROP747>3.0.CO;2-T"
+      }
+    },
+    "schwartz2001": {
+      "type": "article",
+      "fields": {
+        "title": "The emergence of localized gravity",
+        "author": "Schwartz, Matthew D.",
+        "journal": "Physics Letters B",
+        "volume": "502",
+        "number": "1-4",
+        "pages": "223--228",
+        "year": "2001",
+        "doi": "10.1016/S0370-2693(01)00152-6",
+        "eprint": "hep-th/0011177",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(01)00152-6"
+      }
+    },
+    "porrati2001": {
+      "type": "article",
+      "fields": {
+        "title": "No van {Dam}--{Veltman}--{Zakharov} discontinuity in {AdS} space",
+        "author": "Porrati, M.",
+        "journal": "Physics Letters B",
+        "volume": "498",
+        "number": "1-2",
+        "pages": "92--96",
+        "year": "2001",
+        "doi": "10.1016/S0370-2693(00)01380-0",
+        "eprint": "hep-th/0011152",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(00)01380-0"
+      }
+    },
+    "kogan2001": {
+      "type": "article",
+      "fields": {
+        "title": "The {$m \\to 0$} limit for massive graviton in {$dS_4$} and {$AdS_4$}: How to circumvent the van {Dam}--{Veltman}--{Zakharov} discontinuity",
+        "author": "Kogan, Ian I. and Mouslopoulos, Stavros and Papazoglou, Antonios",
+        "journal": "Physics Letters B",
+        "volume": "503",
+        "number": "1-2",
+        "pages": "173--180",
+        "year": "2001",
+        "doi": "10.1016/S0370-2693(01)00209-X",
+        "eprint": "hep-th/0011138",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(01)00209-X"
+      }
+    },
+    "dilkes2001": {
+      "type": "article",
+      "fields": {
+        "title": "Quantum Discontinuity between Zero and Infinitesimal Graviton Mass with a $\\Lambda$ Term",
+        "author": "Dilkes, F. A. and Duff, M. J. and Liu, James T. and Sati, H.",
+        "journal": "Physical Review Letters",
+        "volume": "87",
+        "number": "4",
+        "pages": "041301",
+        "year": "2001",
+        "doi": "10.1103/PhysRevLett.87.041301",
+        "eprint": "hep-th/0102093",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.87.041301"
+      }
+    },
+    "karch2001absence": {
+      "type": "article",
+      "fields": {
+        "title": "Absence of a {VVDZ} discontinuity in {$AdS_{AdS}$}",
+        "author": "Karch, Andreas and Katz, Emanuel and Randall, Lisa",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2001",
+        "number": "12",
+        "pages": "016",
+        "year": "2001",
+        "doi": "10.1088/1126-6708/2001/12/016",
+        "eprint": "hep-th/0106261",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2001/12/016"
+      }
+    },
+    "kaloper2005": {
+      "type": "article",
+      "fields": {
+        "title": "Locally localized gravity: the inside story",
+        "author": "Kaloper, Nemanja and Sorbo, Lorenzo",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2005",
+        "number": "08",
+        "pages": "070",
+        "year": "2005",
+        "doi": "10.1088/1126-6708/2005/08/070",
+        "eprint": "hep-th/0507191",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2005/08/070"
+      }
+    },
+    "geng2026covariant": {
+      "type": "article",
+      "fields": {
+        "title": "Covariant locally localized gravity and {vDVZ} continuity",
+        "author": "Geng, Hao and Merz, Moritz and Randall, Lisa",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2026",
+        "number": "11",
+        "pages": "149",
+        "year": "2026",
+        "doi": "10.1007/JHEP11(2026)149",
+        "eprint": "2604.28194",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP11(2026)149"
+      }
+    },
+    "karch2001string": {
+      "type": "article",
+      "fields": {
+        "title": "Localized Gravity in String Theory",
+        "author": "Karch, Andreas and Randall, Lisa",
+        "journal": "Physical Review Letters",
+        "volume": "87",
+        "number": "6",
+        "pages": "061601",
+        "year": "2001",
+        "doi": "10.1103/PhysRevLett.87.061601",
+        "eprint": "hep-th/0105108",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.87.061601"
+      }
+    },
+    "dewolfe2002": {
+      "type": "article",
+      "fields": {
+        "title": "Holography and defect conformal field theories",
+        "author": "DeWolfe, Oliver and Freedman, Daniel Z. and Ooguri, Hirosi",
+        "journal": "Physical Review D",
+        "volume": "66",
+        "number": "2",
+        "pages": "025009",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.66.025009",
+        "eprint": "hep-th/0111135",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.66.025009"
+      }
+    },
+    "bousso2002": {
+      "type": "article",
+      "fields": {
+        "title": "Holographic Domains of Anti-de {Sitter} Space",
+        "author": "Bousso, Raphael and Randall, Lisa",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "04",
+        "pages": "057",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/04/057",
+        "eprint": "hep-th/0112080",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/04/057"
+      }
+    },
+    "porrati2002": {
+      "type": "article",
+      "fields": {
+        "title": "Mass and gauge invariance: Holography for the {Karch}-{Randall} model",
+        "author": "Porrati, M.",
+        "journal": "Physical Review D",
+        "volume": "65",
+        "number": "4",
+        "pages": "044015",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.65.044015",
+        "eprint": "hep-th/0109017",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.65.044015"
+      }
+    },
+    "porrati2002higgs": {
+      "type": "article",
+      "fields": {
+        "title": "Higgs Phenomenon for 4-{D} Gravity in Anti de {Sitter} Space",
+        "author": "Porrati, Massimo",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "04",
+        "pages": "058",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/04/058",
+        "eprint": "hep-th/0112166",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/04/058"
+      }
+    },
+    "aharony2003": {
+      "type": "article",
+      "fields": {
+        "title": "Defect conformal field theory and locally localized gravity",
+        "author": "Aharony, Ofer and DeWolfe, Oliver and Freedman, Daniel Z. and Karch, Andreas",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2003",
+        "number": "07",
+        "pages": "030",
+        "year": "2003",
+        "doi": "10.1088/1126-6708/2003/07/030",
+        "eprint": "hep-th/0303249",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2003/07/030"
+      }
+    },
+    "duff2004": {
+      "type": "article",
+      "fields": {
+        "title": "Complementarity of the {Maldacena} and {Karch}-{Randall} pictures",
+        "author": "Duff, M. J. and Liu, James T. and Sati, H.",
+        "journal": "Physical Review D",
+        "volume": "69",
+        "number": "8",
+        "pages": "085012",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.69.085012",
+        "eprint": "hep-th/0207003",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.69.085012"
+      }
+    },
+    "tanaka2009": {
+      "type": "article",
+      "fields": {
+        "title": "Connection between Classical Black Hole Evaporation Conjecture and Floating Black Holes",
+        "author": "Tanaka, T.",
+        "journal": "Progress of Theoretical Physics",
+        "volume": "121",
+        "number": "5",
+        "pages": "1133--1140",
+        "year": "2009",
+        "doi": "10.1143/PTP.121.1133",
+        "eprint": "0709.3674",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1143/PTP.121.1133"
+      }
+    },
+    "tanahashi2010": {
+      "type": "article",
+      "fields": {
+        "title": "Floating Black Hole in the {Karch}-{Randall} Model and Its Holographic Dual",
+        "author": "Tanahashi, N. and Tanaka, T.",
+        "journal": "Progress of Theoretical Physics",
+        "volume": "123",
+        "number": "2",
+        "pages": "369--392",
+        "year": "2010",
+        "doi": "10.1143/PTP.123.369",
+        "eprint": "0910.5303",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1143/PTP.123.369"
+      }
+    },
+    "azeyanagi2008": {
+      "type": "article",
+      "fields": {
+        "title": "Holographic calculation of boundary entropy",
+        "author": "Azeyanagi, Tatsuo and Karch, Andreas and Takayanagi, Tadashi and Thompson, Ethan G.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2008",
+        "number": "03",
+        "pages": "054",
+        "year": "2008",
+        "doi": "10.1088/1126-6708/2008/03/054",
+        "eprint": "0712.1850",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2008/03/054"
+      }
+    },
+    "takayanagi2011": {
+      "type": "article",
+      "fields": {
+        "title": "Holographic Dual of a Boundary Conformal Field Theory",
+        "author": "Takayanagi, Tadashi",
+        "journal": "Physical Review Letters",
+        "volume": "107",
+        "number": "10",
+        "pages": "101602",
+        "year": "2011",
+        "doi": "10.1103/PhysRevLett.107.101602",
+        "eprint": "1105.5165",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.107.101602"
+      }
+    },
+    "almheiri2020islands": {
+      "type": "article",
+      "fields": {
+        "title": "Entanglement islands in higher dimensions",
+        "author": "Almheiri, Ahmed and Mahajan, Raghu and Santos, Jorge E.",
+        "journal": "SciPost Physics",
+        "volume": "9",
+        "number": "1",
+        "pages": "001",
+        "year": "2020",
+        "doi": "10.21468/SciPostPhys.9.1.001",
+        "eprint": "1911.09666",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.21468/SciPostPhys.9.1.001"
+      }
+    },
+    "geng2020massive": {
+      "type": "article",
+      "fields": {
+        "title": "Massive islands",
+        "author": "Geng, Hao and Karch, Andreas",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2020",
+        "number": "9",
+        "pages": "121",
+        "year": "2020",
+        "doi": "10.1007/JHEP09(2020)121",
+        "eprint": "2006.02438",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP09(2020)121"
       }
     }
   }
