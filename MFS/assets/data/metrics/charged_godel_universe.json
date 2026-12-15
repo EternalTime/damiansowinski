@@ -47,7 +47,7 @@
     "rigid rotation",
     "cosmological constant"
   ],
-  "signature": "(-+++)",
+  "signature": "(-,+,+,+)",
   "convention": "We keep $c$ explicit; the vorticity $\\omega$ has dimensions of inverse length. The Ricci tensor is $R_{\\mu\\nu}=R^\\alpha{}_{\\mu\\alpha\\nu}$.",
   "coordinates": [
     {
