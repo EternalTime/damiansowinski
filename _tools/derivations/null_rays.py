@@ -19657,6 +19657,8 @@ _mtz_black_holes_drawings.register_null(sys.modules[__name__])
 
 import zero_scalar_curvature_wormholes_drawings as _zero_scalar_curvature_wormholes_drawings
 _zero_scalar_curvature_wormholes_drawings.register_null(sys.modules[__name__])
+import einstein_base_black_holes_drawings as _einstein_base_black_holes_drawings
+_einstein_base_black_holes_drawings.register_null(sys.modules[__name__])
 
 import vsi_spacetimes_drawings as _vsi_spacetimes_drawings
 _vsi_spacetimes_drawings.register_null(sys.modules[__name__])
