@@ -5835,5 +5835,10 @@ DIMENSIONS.update(_singular_plane_waves.DIMENSIONS)
 HELD.update(_singular_plane_waves.HELD)
 RATES.update(_singular_plane_waves.RATES)
 
+import football_extra_dimensions as _football_extra_dimensions
+DIMENSIONS.update(_football_extra_dimensions.DIMENSIONS)
+HELD.update(_football_extra_dimensions.HELD)
+RATES.update(_football_extra_dimensions.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())

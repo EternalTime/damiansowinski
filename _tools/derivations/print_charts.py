@@ -26,7 +26,7 @@ buchdahl_sphere, ozsvath_dust, kerr_disc_source, cahen_wallach, stu_black_holes,
 chaplygin_gas, rg_improved_black_hole, klebanov_strassler, critical_collapse_3d, sound_horizons, self_tuning_walls,
 rotating_neutron_star_exterior, alvi_binary, fuzzball, karch_randall, kol_cone, generalized_weyl, black_hole_bubbles,
 mtz_black_holes, zero_scalar_curvature_wormholes, vsi_spacetimes, spacelike_branes, einstein_base_black_holes, godel_black_hole_5d,
-warped_ads_black_holes and singular_plane_waves, and Godel's cylindrical chart.
+warped_ads_black_holes, singular_plane_waves and football_extra_dimensions, and Godel's cylindrical chart.
 
     .venv.noindex/bin/python _tools/derivations/print_charts.py [--metric <id>]... [--budget <seconds>]
     .venv.noindex/bin/python _tools/derivations/verify_metrics.py --system <id>/<system>
@@ -38025,6 +38025,9 @@ _warped_ads_black_holes.register(sys.modules[__name__])
 
 import singular_plane_waves as _singular_plane_waves
 _singular_plane_waves.register(sys.modules[__name__])
+
+import football_extra_dimensions as _football_extra_dimensions
+_football_extra_dimensions.register(sys.modules[__name__])
 
 
 if __name__ == "__main__":
