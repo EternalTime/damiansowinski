@@ -15919,6 +15919,10 @@ def settings(spec, entry):
             shown = str(value)
         elif spec.metric == "myers_compactified" and plain == "L":
             shown = sp.latex(value / sp.sqrt(number(spec.params["mu"]))) + r"\sqrt{\mu}"
+        # The planes of the spacetimes whose invariants all vanish are drawn in units of a length l, which their
+        # captions name: x = 1 there is x = l. Petrov's chart is in pure numbers and keeps x = 1.
+        elif spec.metric == "vsi_spacetimes" and spec.system != "petrov" and plain == "x" and value == 1:
+            shown = r"\ell"
         parts.append(f"${names[plain]} = {shown}$")
     return ", ".join(parts)
 
@@ -19650,6 +19654,9 @@ _mtz_black_holes_drawings.register_null(sys.modules[__name__])
 
 import zero_scalar_curvature_wormholes_drawings as _zero_scalar_curvature_wormholes_drawings
 _zero_scalar_curvature_wormholes_drawings.register_null(sys.modules[__name__])
+
+import vsi_spacetimes_drawings as _vsi_spacetimes_drawings
+_vsi_spacetimes_drawings.register_null(sys.modules[__name__])
 
 if __name__ == "__main__":
     sys.exit(main())

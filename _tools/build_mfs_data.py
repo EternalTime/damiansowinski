@@ -1521,7 +1521,10 @@ def check_texts(metrics, diagrams, conformal, embedding, curvature):
 # The spacetimes drawn without an embedding diagram, which _tools/derivations/embedding.py names
 # in its own NOT_DRAWN; the tests hold the two equal. Every other spacetime has a file.
 # A compact flat torus has no smooth isometric immersion in Euclidean three-space.
-WITHOUT_EMBEDDING = frozenset({"lentz", "hauser_wave", "torus_universe_2plus1", "koutras_mcintosh", "roman_ring"})
+# Every wave front of the spacetimes whose curvature invariants all vanish is a flat plane, and the class
+# singles out no slice of constant time (vsi_spacetimes.md).
+WITHOUT_EMBEDDING = frozenset({"lentz", "hauser_wave", "torus_universe_2plus1", "koutras_mcintosh", "roman_ring",
+                               "vsi_spacetimes"})
 
 
 def embedding_problems(metrics, embedding):
