@@ -32612,6 +32612,8 @@ _vsi_spacetimes_drawings.register_conformal(sys.modules[__name__])
 # Godel's does, so the future of every event is the whole spacetime (godel_black_hole_5d.md).
 NOT_DRAWN.add("godel_black_hole_5d")
 
+import warped_ads_black_holes_drawings as _warped_ads_black_holes_drawings
+_warped_ads_black_holes_drawings.register_conformal(sys.modules[__name__])
 
 if __name__ == "__main__":
     sys.exit(main())

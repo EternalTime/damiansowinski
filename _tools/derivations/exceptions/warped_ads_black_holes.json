@@ -1,0 +1,13 @@
+{
+  "hidden": [
+    {
+      "reason": "The views of Bouchareb and Clément's chart, the self dual solution, the null warped hole and the Gödel black hole draw other holes than the one of the Schwarzschild view, whose moment is embedded.",
+      "drawings": [
+        "warped_ads_black_holes/bouchareb_clement/hole",
+        "warped_ads_black_holes/self_dual/hole",
+        "warped_ads_black_holes/null_warped/hole",
+        "warped_ads_black_holes/godel/hole"
+      ]
+    }
+  ]
+}

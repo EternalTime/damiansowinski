@@ -23034,6 +23034,8 @@ _vsi_spacetimes_drawings.register_embedding(sys.modules[__name__])
 import godel_black_hole_5d_drawings as _godel_black_hole_5d_drawings
 _godel_black_hole_5d_drawings.register_embedding(sys.modules[__name__])
 
+import warped_ads_black_holes_drawings as _warped_ads_black_holes_drawings
+_warped_ads_black_holes_drawings.register_embedding(sys.modules[__name__])
 
 if __name__ == "__main__":
     sys.exit(main())
