@@ -5402,3 +5402,6 @@ _black_hole_bubbles_drawings.register_slices(sys.modules[__name__])
 
 import zero_scalar_curvature_wormholes_drawings as _zero_scalar_curvature_wormholes_drawings  # noqa: E402
 _zero_scalar_curvature_wormholes_drawings.register_slices(sys.modules[__name__])
+
+import spacelike_branes_drawings as _spacelike_branes_drawings  # noqa: E402
+_spacelike_branes_drawings.register_slices(sys.modules[__name__])

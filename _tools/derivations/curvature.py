@@ -19493,5 +19493,8 @@ _mtz_black_holes_drawings.register_curvature(sys.modules[__name__])
 import zero_scalar_curvature_wormholes_drawings as _zero_scalar_curvature_wormholes_drawings
 _zero_scalar_curvature_wormholes_drawings.register_curvature(sys.modules[__name__])
 
+import spacelike_branes_drawings as _spacelike_branes_drawings
+_spacelike_branes_drawings.register_curvature(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())

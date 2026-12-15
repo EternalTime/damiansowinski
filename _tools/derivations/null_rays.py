@@ -19640,6 +19640,9 @@ _generalized_weyl_drawings.register_null(sys.modules[__name__])
 import black_hole_bubbles_drawings as _black_hole_bubbles_drawings
 _black_hole_bubbles_drawings.register_null(sys.modules[__name__])
 
+import spacelike_branes_drawings as _spacelike_branes_drawings
+_spacelike_branes_drawings.register_null(sys.modules[__name__])
+
 import klebanov_strassler_drawings as _klebanov_strassler_drawings
 _klebanov_strassler_drawings.register_null(sys.modules[__name__])
 

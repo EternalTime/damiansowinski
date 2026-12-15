@@ -4611,6 +4611,10 @@ class Slices(unittest.TestCase):
                 return (lambda X: 0.0), [0.0]
             return (lambda X: 0.0), list(self.reach(surface))
 
+        if key.startswith("spacelike_branes/"):
+            # The one moment of the S0-brane, tau = 2 tau_0 at Q = tau_0 = 1: the line tau = 2 across its plane
+            # of tau and chi, and rho = Q tau/tau_0 = 2 across the plane of rho and chi.
+            return (lambda X: 2.0), list(self.reach(surface))
         if key.startswith("nappi_witten/"):
             chart = key.split("/")[1]
             level = {"cosmological": math.pi/4, "bang_regular": 1.0, "invariant": 0.5}[chart]
@@ -6396,6 +6400,15 @@ class Slices(unittest.TestCase):
                             tp, tq = math.tan((T-X)/2), math.tan((T+X)/2)
                             scale = 1 + tp*tp + tq*tq
                             self.assertLess(abs((tp+tq)/2+1), 2e-4*scale, where)
+                            self.assertLessEqual(lo-2e-4*scale, (tq-tp)/2, where)
+                            self.assertLessEqual((tq-tp)/2, hi+2e-4*scale, where)
+                    elif metric_id == "spacelike_branes":
+                        # The S0-brane's moment tau = 2 tau_0 is T = arccosh(2), carried by p, q = arctan(T -+ chi).
+                        lo, hi = self.reach(surface)
+                        for X, T in points:
+                            tp, tq = math.tan((T-X)/2), math.tan((T+X)/2)
+                            scale = 1 + tp*tp + tq*tq
+                            self.assertLess(abs((tp+tq)/2-math.acosh(2.0)), 2e-4*scale, where)
                             self.assertLessEqual(lo-2e-4*scale, (tq-tp)/2, where)
                             self.assertLessEqual((tq-tp)/2, hi+2e-4*scale, where)
                     elif metric_id == "exponential_scalar_universes":
