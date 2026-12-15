@@ -1,0 +1,14 @@
+{
+  "hidden": [
+    {
+      "reason": "The Kerr bubbles of four and five dimensions and the bubbles of anti-de Sitter space of four and five dimensions are other spacetimes than Witten's bubble, whose moment is embedded.",
+      "drawings": [
+        "black_hole_bubbles/kerr/radial",
+        "black_hole_bubbles/kerr_milne/radial",
+        "black_hole_bubbles/kerr_five/radial",
+        "black_hole_bubbles/ads_five/radial",
+        "black_hole_bubbles/ads_four/radial"
+      ]
+    }
+  ]
+}
