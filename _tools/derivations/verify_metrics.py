@@ -5794,6 +5794,9 @@ DIMENSIONS.update(_spacelike_branes.DIMENSIONS)
 HELD.update(_spacelike_branes.HELD)
 RATES.update(_spacelike_branes.RATES)
 
+import warped_ads_black_holes as _warped_ads_black_holes
+DIMENSIONS.update(_warped_ads_black_holes.DIMENSIONS)
+
 import rotating_neutron_star_exterior as _rotating_neutron_star_exterior
 DIMENSIONS.update(_rotating_neutron_star_exterior.DIMENSIONS)
 
