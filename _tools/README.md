@@ -31,7 +31,7 @@ It runs that page's checks in order and stops at the first that fails, naming th
 The search list finds a spacetime by its tags, so a tag has to be on every spacetime it is true of.
 On 2 October 2026 the captain typed "conformally flat" and got three spacetimes where sixteen are, because every tag was written by hand.
 
-Eight tags are now decided by the metric and never written by hand: `vacuum` (Ricci = 0), `Einstein space` (Ricci = k g with k a constant that is not zero), `conformally flat` (Weyl = 0, in three dimensions Cotton = 0, and in two always), `flat` (Riemann = 0), `stationary`, `static`, `spherically symmetric`, and the dimension, `two-dimensional` to `six-dimensional`, `ten-dimensional` and `eleven-dimensional`.
+Eight tags are now decided by the metric and never written by hand: `vacuum` (Ricci = 0), `Einstein space` (Ricci = k g with k a constant that is not zero), `conformally flat` (Weyl = 0, in three dimensions Cotton = 0, and in two always), `flat` (Riemann = 0), `stationary`, `static`, `spherically symmetric`, and the dimension, `two-dimensional` to `seven-dimensional`, `ten-dimensional` and `eleven-dimensional`.
 An Einstein space also carries `cosmological constant`, and `positive` or `negative cosmological constant` where its parameters fix the sign, which other spacetimes may carry by hand.
 After writing or editing a chart, compute its facts, which needs sympy and takes seconds for one spacetime:
 
