@@ -3143,6 +3143,14 @@ RATES = {
 SQUARED = {("alvi_binary", "corotating")}
 
 
+# Systems whose radius is bound to a held name by a relation the system states, as H^2 = r(H + B)
+# binds the radius r of Henneaux, Martinez, Troncoso and Zanelli's frame of minimal coupling to H:
+# each coordinate named here is replaced on both sides of a comparison by what it is bound to, every
+# other held name is written out, and a value written in the bound name alone then compares; see
+# Reader.bind. No other system is touched.
+BOUND = {}
+
+
 # The non-rotating conformal Schwarzschild family, in geometrized length coordinates.
 for _chart, _time, _radial in (("conformal", r"\eta", "r"), ("cosmic", "t", "r"),
                               ("areal", "t", "R"), ("isotropic", r"\eta", r"\sigma"),
@@ -4132,7 +4140,7 @@ class Reader:
     """
 
     def __init__(self, coords, parameters, time_coords=frozenset(), relations=None, kept=None, held=(),
-                 rates=None, pulse=False, squares=False):
+                 rates=None, pulse=False, squares=False, bound=None):
         self.coords = list(coords)
         # A system in IMPULSES reads its delta as a smooth pulse, which surface() takes to its limit.
         self.pulse = pulse
@@ -4254,6 +4262,16 @@ class Reader:
                 if not (root.is_Pow and root.exp == sp.Rational(1, 2)):
                     raise LatexError(f"{function} is in SQUARED and its definition is no square root")
                 self.squares[function] = root.base
+        # A coordinate bound to held names, as BOUND declares it: the names the binding keeps stand as
+        # symbols of their own, so that replacing the coordinate leaves their arguments alone.
+        self.bound, self.kept = {}, {}
+        for name, text in (bound or {}).items():
+            value = self(text)
+            for function in value.atoms(sp.core.function.AppliedUndef):
+                if function not in self.held:
+                    raise LatexError(f"{name} is bound to {function}, which is not a held name")
+                self.kept[function] = sp.Symbol("bound_" + function.func.__name__, real=True)
+            self.bound[self.symbol[name]] = value
         self.relations = {}
         for name, value in (relations or {}).items():
             if name not in self.parameters:
@@ -4297,6 +4315,8 @@ class Reader:
         """The expression on the surface the entry's constrained parameters live on, and to
         the order the system keeps."""
         expression = expression.subs(self.relations)
+        if self.bound:
+            return self.bind(expression)
         if self.rates:
             # A system kept to an order whose held names have rates, as Alvi's near zone is, is cut too.
             written = norm(self.by_rates(expression))
@@ -4305,6 +4325,18 @@ class Reader:
         expression = expression.subs(self.held).doit() if self.held else expression
         expression = on_the_shock(expression) if self.pulse else expression
         return self.truncated(expression) if self.order else expression
+
+    def bind(self, expression):
+        """The expression with every derivative written by the declared rates, every held name the
+        binding does not keep written out, the kept names as symbols, and each bound coordinate
+        replaced by what BOUND binds it to, in canonical form: two values that agree on the relation
+        agree here as rational functions of the kept names."""
+        written = self.by_rates(expression) if self.rates else expression
+        others = {f: e for f, e in self.held.items() if f not in self.kept}
+        for _ in range(2):
+            written = written.subs(others).doit()
+        bound = {x: value.xreplace(self.kept) for x, value in self.bound.items()}
+        return norm(written.xreplace(self.kept).subs(bound))
 
     def written(self, expression):
         """The expression with its held names written out one at a time: each held name and each
@@ -5344,7 +5376,8 @@ def check_system(report, metric_id, entry, seconds, dimensions_only=False):
     try:
         reader = Reader(coords, parameters, declaration, relations, ORDERS.get((metric_id, entry["id"])),
                         HELD.get((metric_id, entry["id"]), ()), RATES.get((metric_id, entry["id"])),
-                        (metric_id, entry["id"]) in IMPULSES, (metric_id, entry["id"]) in SQUARED)
+                        (metric_id, entry["id"]) in IMPULSES, (metric_id, entry["id"]) in SQUARED,
+                        BOUND.get((metric_id, entry["id"])))
     except LatexError as error:
         report.skip(where, f"parameters unreadable: {error}")
         return
