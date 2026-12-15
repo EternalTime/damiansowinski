@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 305,
+  "count": 306,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -1996,6 +1996,11 @@
           "id": "black_hole_bubbles",
           "kind": "family",
           "text": "The bubble of anti-de Sitter space, an expanding bubble of nothing that is locally anti-de Sitter space far from its wall, with a boundary that is de Sitter space of three dimensions times a circle [balasubramanian2002nothing]."
+        },
+        {
+          "id": "warped_ads_black_holes",
+          "kind": "family",
+          "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of this space stretched along a spacelike fibre [anninos2009]."
         }
       ],
       "references": [
@@ -2077,7 +2082,8 @@
         "garfinkle2001",
         "gremm2000thick",
         "maldacena2002",
-        "balasubramanian2002nothing"
+        "balasubramanian2002nothing",
+        "anninos2009"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -5003,6 +5009,11 @@
           "id": "mtz_black_holes",
           "kind": "family",
           "text": "Black holes of three dimensions dressed in a scalar field regular everywhere, whose constant $B$ fixes the mass and the field; at $B = 0$ they are this hole with zero mass [henneaux2002]."
+        },
+        {
+          "id": "warped_ads_black_holes",
+          "kind": "generalisation",
+          "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of anti-de Sitter space stretched along a spacelike fibre. With no stretching they are this black hole in a rotating frame [anninos2009]."
         }
       ],
       "references": [
@@ -41266,6 +41277,11 @@
           "id": "godel_black_hole_5d",
           "kind": "family",
           "text": "A black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in a maximally supersymmetric analogue of this universe, homogeneous and rotating, with closed timelike curves through every point [gimon2003, gauntlett2003]."
+        },
+        {
+          "id": "warped_ads_black_holes",
+          "kind": "family",
+          "text": "Black holes of gravity in three dimensions. Squashed, and with a Maxwell field and a Chern-Simons term, they are the black holes of a universe of this type in three dimensions [banados2006godel, compere2009semi]."
         }
       ],
       "references": [
@@ -41302,7 +41318,9 @@
         "wylleman2010",
         "gauntlett2003",
         "gibbons1999susy",
-        "gimon2003"
+        "gimon2003",
+        "banados2006godel",
+        "compere2009semi"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/godel.json",
@@ -48181,6 +48199,11 @@
           "id": "anti_de_sitter",
           "kind": "limit",
           "text": "In the limit $|Q| \\to M$ with $r$, $t$, and $x$ rescaled, the string becomes anti-de Sitter space of three dimensions with a constant dilaton, the ungauged model on $SL(2,\\mathbb{R})$ [horne1992black]."
+        },
+        {
+          "id": "warped_ads_black_holes",
+          "kind": "family",
+          "text": "Black holes of gravity in three dimensions. An orbifold of a marginal deformation of the Wess-Zumino-Witten model on $SL(2,\\mathbb{R})$ makes their squashed members backgrounds of string theory [compere2008godel]."
         }
       ],
       "references": [
@@ -48225,7 +48248,8 @@
         "asrat2025strings",
         "detournay2025asymptotic",
         "li2026spectra",
-        "horowitz1991"
+        "horowitz1991",
+        "compere2008godel"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/three_dim_black_string.json",
@@ -74813,6 +74837,11 @@
           "id": "gutowski_reall",
           "kind": "family",
           "text": "A supersymmetric hole of anti-de Sitter space in five dimensions. The region next to its horizon is homogeneous, a squashed 3-sphere fibred over anti-de Sitter space of two dimensions [gutowski2004]."
+        },
+        {
+          "id": "warped_ads_black_holes",
+          "kind": "family",
+          "text": "Black holes of gravity in three dimensions with a mass for the graviton, quotients of warped anti-de Sitter space. Each slice of this throat at constant polar angle is the self dual solution found near the horizon of one of them close to extremality [detournay2025photon]."
         }
       ],
       "references": [
@@ -74832,7 +74861,8 @@
         "bengtsson2006",
         "maldacena2018",
         "gauntlett1999",
-        "gutowski2004"
+        "gutowski2004",
+        "detournay2025photon"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/near_horizon_extreme_kerr.json",
@@ -109202,6 +109232,11 @@
           "id": "spinning_string",
           "kind": "family",
           "text": "The spinning particle of gravity in three dimensions, drawn out along a line into a string. Its closed timelike curves wind close about the source, and this universe's lie beyond a fixed distance from every point [reboucas2009]."
+        },
+        {
+          "id": "warped_ads_black_holes",
+          "kind": "family",
+          "text": "Black holes made by identifying points of the spacelike stretched space, also obtained from this universe by analytic continuation [anninos2009, moussa2003]."
         }
       ],
       "references": [
@@ -110007,6 +110042,466 @@
           ],
           "ricci_scalar": "R = \\dfrac{6b^2\\,F - 4}{R_0^2\\,b^2}",
           "kretschmann": "K = \\dfrac{4\\left(3b^4\\,F^2\\sin^4 X + 3b^4\\,F^2 - 6b^4\\,F - 2b^2\\,F\\sin^2 X - 2b^2\\,F\\sin^4 X + 3b^4 + 2b^2\\sin^2 X + \\sin^4 X\\right)\\csc^4 X}{R_0^4\\,b^4}"
+        }
+      ]
+    },
+    {
+      "id": "warped_ads_black_holes",
+      "name": "Warped Anti-de Sitter Black Holes",
+      "short_name": "Warped Anti-de Sitter Black Holes",
+      "description": "Black holes of gravity in three dimensions with a mass for the graviton, made by identifying points of anti-de Sitter space stretched along a spacelike fibre, and outside them no observer stays at rest. Squashed along that fibre and with a Maxwell field, the same geometries are black holes in a rotating universe whose distant circles are closed timelike curves.",
+      "tags": [
+        "alternative theories of gravity",
+        "2+1 dimensional gravity",
+        "lower-dimensional gravity",
+        "three-dimensional",
+        "black hole",
+        "warped anti-de Sitter",
+        "anti-de Sitter",
+        "negative cosmological constant",
+        "exact solution",
+        "Lorentzian",
+        "idealized model",
+        "stationary",
+        "rotating",
+        "event horizon",
+        "inner horizon",
+        "ergoregion",
+        "closed timelike curves",
+        "black hole thermodynamics",
+        "black hole entropy",
+        "Hawking temperature",
+        "holography",
+        "string theory",
+        "Einstein-Maxwell"
+      ],
+      "signature": "(-,+,+)",
+      "convention": "We keep factors of $c$ explicit, take components in the chart $x^0 = ct$, write a dot in the geodesic equations for a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$, and take the Ricci tensor as the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "vuorio_warped_ads",
+          "kind": "family",
+          "text": "Vuorio's universe and the warped anti-de Sitter spaces of topologically massive gravity. Identifying points of the spacelike stretched space makes these black holes, and continuing Vuorio's universe analytically gives them too [anninos2009, moussa2003]."
+        },
+        {
+          "id": "btz",
+          "kind": "special_case",
+          "text": "The black hole of anti-de Sitter space of three dimensions. At $\\nu^2 = 1$ these black holes are the BTZ black hole in a rotating frame [anninos2009]."
+        },
+        {
+          "id": "godel",
+          "kind": "family",
+          "text": "Kurt Gödel's rotating universe of dust. With a Maxwell field and a Chern-Simons term, a universe of its type in three dimensions contains black holes, the squashed members of this family [banados2006godel, compere2009semi]."
+        },
+        {
+          "id": "near_horizon_extreme_kerr",
+          "kind": "family",
+          "text": "The throat of the extreme Kerr black hole. Each of its slices of constant polar angle is a self dual solution of this family, and the same solution is the region near the horizon of one of these black holes close to extremality [detournay2025photon]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "family",
+          "text": "Anti-de Sitter space of three dimensions, the member of the warped family with no stretching. At $\\nu^2 = 1$ these black holes are quotients of it [anninos2009]."
+        },
+        {
+          "id": "three_dim_black_string",
+          "kind": "family",
+          "text": "The black string of three dimensions, built from the Wess-Zumino-Witten model on $SL(2,\\mathbb{R})$. An orbifold of a marginal deformation of that model makes the squashed members of this family backgrounds of string theory [compere2008godel]."
+        }
+      ],
+      "references": [
+        "moussa2003",
+        "nutku1993",
+        "gurses1994",
+        "vuorio1985",
+        "bouchareb2007",
+        "detournay2005deformed",
+        "banados2006godel",
+        "moussa2008",
+        "compere2008godel",
+        "anninos2009",
+        "compere2009semi",
+        "chen2009qnm",
+        "chen2009qnm2",
+        "clement2009nmg",
+        "blagojevic2009",
+        "anninos2009stability",
+        "detournay2012wcft",
+        "ferreira2013stability",
+        "kapec2023photon",
+        "detournay2025photon",
+        "hristov2026",
+        "chen2010selfdual"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/warped_ads_black_holes.json",
+      "charts": [
+        {
+          "id": "schwarzschild",
+          "name": "Schwarzschild Coordinates",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (-\\infty, \\infty)",
+            "\\theta \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{and}\\; r = r_- \\;\\text{(the horizons)}",
+            "r\\left(3(\\nu^2 - 1)r + (\\nu^2 + 3)(r_+ + r_-) - 4\\nu\\sqrt{(\\nu^2 + 3)r_+r_-}\\right) < 0 \\;\\text{(the circles of constant } t, r \\text{ are closed timelike curves)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\nu",
+              "description": "Warp factor, dimensionless: anti-de Sitter space of three dimensions stretched along a spacelike fibre for $\\nu^2 > 1$ and squashed for $\\nu^2 < 1$; in topologically massive gravity $\\nu = \\mu\\ell/3$, with $\\mu$ the mass of the graviton"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "A length, with Ricci scalar $R = -6/\\ell^2$; in topologically massive gravity the cosmological constant is $\\Lambda = -1/\\ell^2$"
+            },
+            {
+              "symbol": "r_+",
+              "description": "Outer horizon, dimensionless, with $r_+ \\ge r_- \\ge 0$"
+            },
+            {
+              "symbol": "r_-",
+              "description": "Inner horizon, dimensionless"
+            }
+          ],
+          "convention": "We use the coordinates $(t, r, \\theta)$ of Anninos, Li, Padi, Song, and Strominger, with $t$ having dimensions of time, $r$ dimensionless, and $\\theta$ periodic in $2\\pi$. The metric solves topologically massive gravity, $G_{\\mu\\nu} - g_{\\mu\\nu}/\\ell^2 + (\\ell/(3\\nu))\\,C_{\\mu\\nu} = 0$, with the Cotton tensor $C_{\\mu\\nu} = \\epsilon_\\mu{}^{\\alpha\\beta}\\nabla_\\alpha(R_{\\beta\\nu} - Rg_{\\beta\\nu}/4)$ and $\\epsilon^{t\\theta r} = 1/\\sqrt{-g}$. It covers every sign of $\\nu^2 - 1$: at $\\nu^2 = 1$ the metric is the BTZ black hole in a rotating frame, for $\\nu^2 > 1$ the closed timelike curves are circles of constant $t$ and $r$ between $r = 0$ and a radius no larger than $r_-$, behind the inner horizon, and for $\\nu^2 < 1$ they are those circles at large $r$.",
+          "line_element": "ds^2 = c^2dt^2 + \\ell\\left(2\\nu r - \\sqrt{(\\nu^2 + 3)r_+r_-}\\right)c\\,dt\\,d\\theta + \\dfrac{\\ell^2r}{4}\\left(3(\\nu^2 - 1)r + (\\nu^2 + 3)(r_+ + r_-) - 4\\nu\\sqrt{(\\nu^2 + 3)r_+r_-}\\right)d\\theta^2 + \\dfrac{\\ell^2\\,dr^2}{(\\nu^2 + 3)(r - r_+)(r - r_-)}",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "t",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\ell\\left(2\\nu\\,r - \\sqrt{r_+}\\sqrt{r_-}\\sqrt{\\nu^2 + 3}\\right)}{2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "t"
+              ],
+              "value": "\\dfrac{\\ell\\left(2\\nu\\,r - \\sqrt{r_+}\\sqrt{r_-}\\sqrt{\\nu^2 + 3}\\right)}{2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\ell^2}{\\left(\\nu^2 + 3\\right)\\left(r_+ - r\\right)\\left(r_- - r\\right)}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{\\ell^2\\,r\\left(\\nu^2\\,r_+ + \\nu^2\\,r_- + 3\\nu^2\\,r - 4\\nu\\,\\sqrt{r_+}\\sqrt{r_-}\\sqrt{\\nu^2 + 3} + 3r_+ + 3r_- - 3r\\right)}{4}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{12\\left(2\\nu^4 - 4\\nu^2 + 3\\right)}{\\ell^4}"
+        },
+        {
+          "id": "bouchareb_clement",
+          "name": "Bouchareb-Clément",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in (-\\infty, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\rho = \\pm\\rho_0 \\;\\text{(the horizons)}",
+            "\\rho^2 + 2\\omega\\rho + \\dfrac{3(\\nu^2 - 1)\\omega^2}{4\\nu^2} + \\dfrac{(\\nu^2 + 3)\\rho_0^2}{3(\\nu^2 - 1)} < 0 \\;\\text{(the circles of constant } t, \\rho \\text{ are closed timelike curves)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\nu",
+              "description": "Warp factor, dimensionless: anti-de Sitter space of three dimensions stretched along a spacelike fibre for $\\nu^2 > 1$ and squashed for $\\nu^2 < 1$; in topologically massive gravity $\\nu = \\mu\\ell/3$, with $\\mu$ the mass of the graviton"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "A length, with Ricci scalar $R = -6/\\ell^2$; in topologically massive gravity the cosmological constant is $\\Lambda = -1/\\ell^2$"
+            },
+            {
+              "symbol": "\\rho_0",
+              "description": "Horizon parameter, dimensionless, $\\rho_0 > 0$"
+            },
+            {
+              "symbol": "\\omega",
+              "description": "Dimensionless constant that with $\\rho_0$ fixes the mass and the angular momentum; the black hole is regular for $\\omega > -2\\nu\\rho_0/\\sqrt{3(\\nu^2 - 1)}$ [bouchareb2007]"
+            }
+          ],
+          "convention": "We use the coordinates $(t, \\rho, \\phi)$ of Bouchareb and Clément as Anninos and coauthors write them, with $t$ having dimensions of time, $\\rho$ dimensionless, and $\\phi$ periodic in $2\\pi$. The metric solves topologically massive gravity, $G_{\\mu\\nu} - g_{\\mu\\nu}/\\ell^2 + (\\ell/(3\\nu))\\,C_{\\mu\\nu} = 0$, with the Cotton tensor $C_{\\mu\\nu} = \\epsilon_\\mu{}^{\\alpha\\beta}\\nabla_\\alpha(R_{\\beta\\nu} - Rg_{\\beta\\nu}/4)$ and $\\epsilon^{t\\rho\\phi} = 1/\\sqrt{-g}$. It covers $\\nu^2 > 1$, and for $\\omega > 2\\nu\\rho_0/\\sqrt{3(\\nu^2 - 1)}$ the circles of constant $t$ and $\\rho$ in a band inside the inner horizon $\\rho = -\\rho_0$ are closed timelike curves.",
+          "line_element": "ds^2 = \\dfrac{3(\\nu^2 - 1)}{4\\nu^2}c^2dt^2 - \\dfrac{\\ell\\left(4\\nu^2\\rho + 3(\\nu^2 - 1)\\omega\\right)}{2\\nu^2}c\\,dt\\,d\\phi + \\ell^2\\left(\\rho^2 + 2\\omega\\rho + \\dfrac{3(\\nu^2 - 1)\\omega^2}{4\\nu^2} + \\dfrac{(\\nu^2 + 3)\\rho_0^2}{3(\\nu^2 - 1)}\\right)d\\phi^2 + \\dfrac{\\ell^2\\,d\\rho^2}{(\\nu^2 + 3)(\\rho^2 - \\rho_0^2)}",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "\\dfrac{3\\left(\\nu + 1\\right)\\left(\\nu - 1\\right)}{4\\nu^2}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\ell\\left(3\\omega - 4\\nu^2\\,\\rho - 3\\nu^2\\,\\omega\\right)}{4\\nu^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "\\dfrac{\\ell\\left(3\\omega - 4\\nu^2\\,\\rho - 3\\nu^2\\,\\omega\\right)}{4\\nu^2}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "-\\dfrac{\\ell^2}{\\left(\\nu^2 + 3\\right)\\left(\\rho_0 + \\rho\\right)\\left(\\rho_0 - \\rho\\right)}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\ell^2\\left(4\\nu^4\\,\\rho_0^2 + 9\\nu^4\\,\\omega^2 + 24\\nu^4\\,\\omega\\,\\rho + 12\\nu^4\\,\\rho^2 + 12\\nu^2\\,\\rho_0^2 - 18\\nu^2\\,\\omega^2 - 24\\nu^2\\,\\omega\\,\\rho - 12\\nu^2\\,\\rho^2 + 9\\omega^2\\right)}{12\\nu^2\\left(\\nu + 1\\right)\\left(\\nu - 1\\right)}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{12\\left(2\\nu^4 - 4\\nu^2 + 3\\right)}{\\ell^4}"
+        },
+        {
+          "id": "self_dual",
+          "name": "Self dual",
+          "coordinates": [
+            "t",
+            "x",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "x = x_+ \\;\\text{and}\\; x = x_- \\;\\text{(the Killing horizons)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\nu",
+              "description": "Warp factor, dimensionless: anti-de Sitter space of three dimensions stretched along a spacelike fibre for $\\nu^2 > 1$ and squashed for $\\nu^2 < 1$; in topologically massive gravity $\\nu = \\mu\\ell/3$, with $\\mu$ the mass of the graviton"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "A length, with Ricci scalar $R = -6/\\ell^2$; in topologically massive gravity the cosmological constant is $\\Lambda = -1/\\ell^2$"
+            },
+            {
+              "symbol": "x_+",
+              "description": "Outer Killing horizon, dimensionless, with $x_+ > x_-$"
+            },
+            {
+              "symbol": "x_-",
+              "description": "Inner Killing horizon, dimensionless"
+            },
+            {
+              "symbol": "\\alpha",
+              "description": "Dimensionless constant: the circles of constant $t$ and $x$ have proper length $4\\pi\\nu\\alpha\\ell/(\\nu^2 + 3)$"
+            }
+          ],
+          "convention": "We use the coordinates $(t, x, \\phi)$ of Bin Chen and Bo Ning [chen2010selfdual], with $t$ having dimensions of time, $x$ dimensionless, and $\\phi$ periodic in $2\\pi$. The metric solves topologically massive gravity, $G_{\\mu\\nu} - g_{\\mu\\nu}/\\ell^2 + (\\ell/(3\\nu))\\,C_{\\mu\\nu} = 0$, with the Cotton tensor $C_{\\mu\\nu} = \\epsilon_\\mu{}^{\\alpha\\beta}\\nabla_\\alpha(R_{\\beta\\nu} - Rg_{\\beta\\nu}/4)$ and $\\epsilon^{tx\\phi} = 1/\\sqrt{-g}$. It covers $\\nu^2 > 1$, where the circles of constant $t$ and $x$ are spacelike everywhere and the solution has no naked closed timelike curves [chen2010selfdual].",
+          "line_element": "ds^2 = \\dfrac{1}{\\nu^2 + 3}\\left(-(x - x_+)(x - x_-)c^2dt^2 + \\dfrac{\\ell^2\\,dx^2}{(x - x_+)(x - x_-)} + \\dfrac{4\\nu^2}{\\nu^2 + 3}\\left(\\alpha\\ell\\,d\\phi + \\left(x - \\dfrac{x_+ + x_-}{2}\\right)c\\,dt\\right)^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "\\dfrac{\\nu^2\\,x_+^2 + \\nu^2\\,x_+\\,x_- - 3\\nu^2\\,x_+\\,x + \\nu^2\\,x_-^2 - 3\\nu^2\\,x_-\\,x + 3\\nu^2\\,x^2 - 3x_+\\,x_- + 3x_+\\,x + 3x_-\\,x - 3x^2}{\\left(\\nu^2 + 3\\right)^2}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "\\dfrac{2\\nu^2\\,\\ell\\,\\alpha\\left(2x - x_- - x_+\\right)}{\\left(\\nu^2 + 3\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "\\dfrac{2\\nu^2\\,\\ell\\,\\alpha\\left(2x - x_- - x_+\\right)}{\\left(\\nu^2 + 3\\right)^2}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{\\ell^2}{\\left(\\nu^2 + 3\\right)\\left(x_+ - x\\right)\\left(x_- - x\\right)}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{4\\nu^2\\,\\ell^2\\,\\alpha^2}{\\left(\\nu^2 + 3\\right)^2}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{12\\left(2\\nu^4 - 4\\nu^2 + 3\\right)}{\\ell^4}"
+        },
+        {
+          "id": "null_warped",
+          "name": "Null warped",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (-\\infty, \\infty)",
+            "\\theta \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(the horizon)}",
+            "r^2 + r + a^2 < 0 \\;\\text{(the circles of constant } t, r \\text{ are closed timelike curves)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\ell",
+              "description": "A length, with Ricci scalar $R = -6/\\ell^2$; in topologically massive gravity the cosmological constant is $\\Lambda = -1/\\ell^2$"
+            },
+            {
+              "symbol": "a",
+              "description": "Dimensionless constant, $0 < a < 1/2$ [chen2009qnm2]"
+            }
+          ],
+          "convention": "We use the coordinates $(t, r, \\theta)$ of Anninos and coauthors for the null warped black hole, with $t$ having dimensions of time, $r$ dimensionless, and $\\theta$ periodic in $2\\pi$. The metric solves topologically massive gravity at $\\nu = 1$, $G_{\\mu\\nu} - g_{\\mu\\nu}/\\ell^2 + (\\ell/3)\\,C_{\\mu\\nu} = 0$, with the Cotton tensor $C_{\\mu\\nu} = \\epsilon_\\mu{}^{\\alpha\\beta}\\nabla_\\alpha(R_{\\beta\\nu} - Rg_{\\beta\\nu}/4)$ and $\\epsilon^{tr\\theta} = 1/\\sqrt{-g}$. It covers $\\nu^2 = 1$ alone, and the closed timelike curves are circles of constant $t$ and $r$ where $r^2 + r + a^2 < 0$, at negative $r$ behind the horizon $r = 0$.",
+          "line_element": "ds^2 = -2\\ell r\\,c\\,dt\\,d\\theta + \\ell^2\\left(r^2 + r + a^2\\right)d\\theta^2 + \\dfrac{\\ell^2\\,dr^2}{4r^2}",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "\\theta"
+              ],
+              "value": "-\\ell\\,r"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "t"
+              ],
+              "value": "-\\ell\\,r"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\ell^2}{4r^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\ell^2\\left(a^2 + r^2 + r\\right)"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{12}{\\ell^4}"
+        },
+        {
+          "id": "godel",
+          "name": "Gödel black hole",
+          "coordinates": [
+            "t",
+            "r",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (-\\infty, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\dfrac{(\\nu^2 + 3)r^2}{\\ell^2} - \\dfrac{8GMr}{c^2} + \\dfrac{4GJ\\ell}{\\nu c^3} = 0 \\;\\text{(the horizons)}",
+            "\\dfrac{8GMr}{c^2} - \\dfrac{3(1 - \\nu^2)r^2}{\\ell^2} - \\dfrac{4GJ\\ell}{\\nu c^3} < 0 \\;\\text{(the circles of constant } t, r \\text{ are closed timelike curves)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\nu",
+              "description": "Warp factor, dimensionless: anti-de Sitter space of three dimensions stretched along a spacelike fibre for $\\nu^2 > 1$ and squashed for $\\nu^2 < 1$; in topologically massive gravity $\\nu = \\mu\\ell/3$, with $\\mu$ the mass of the graviton"
+            },
+            {
+              "symbol": "\\ell",
+              "description": "A length, with Ricci scalar $R = -6/\\ell^2$; in topologically massive gravity the cosmological constant is $\\Lambda = -1/\\ell^2$"
+            },
+            {
+              "symbol": "G",
+              "description": "Newton's constant in three dimensions"
+            },
+            {
+              "symbol": "M",
+              "description": "Constant of integration, a mass, that with $J$ fixes the mass and the angular momentum of the black hole [banados2006godel]"
+            },
+            {
+              "symbol": "J",
+              "description": "Constant of integration, an angular momentum [banados2006godel]"
+            }
+          ],
+          "convention": "We use the coordinates $(t, r, \\phi)$ of Bañados, Barnich, Compère, and Gomberoff [banados2006godel], with $t$ having dimensions of time, $r$ dimensions of area, and $\\phi$ periodic in $2\\pi$. The metric and the gauge field $A = (\\sqrt{6(1 - \\nu^2)}\\,r/\\ell + A_0)\\,d\\phi$, with $A_0$ a constant, solve Einstein-Maxwell-Chern-Simons theory, $G_{\\mu\\nu} - (3 - \\nu^2)g_{\\mu\\nu}/(2\\ell^2) = \\tfrac{1}{2}F_{\\mu\\alpha}F_\\nu{}^\\alpha - \\tfrac{1}{8}g_{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}$ and $\\nabla_\\nu F^{\\mu\\nu} = (\\nu/\\ell)\\,\\epsilon^{\\mu\\nu\\rho}F_{\\nu\\rho}$, with $\\epsilon^{tr\\phi} = 1/\\sqrt{-g}$. It covers $\\nu^2 < 1$, the squashed black holes, and the circles of constant $t$ and $r$ are closed timelike curves where $g_{\\phi\\phi} < 0$, at large $r$ outside the horizons.",
+          "line_element": "ds^2 = c^2dt^2 - \\dfrac{4\\nu r}{\\ell}c\\,dt\\,d\\phi + \\left(\\dfrac{8GMr}{c^2} - \\dfrac{3(1 - \\nu^2)r^2}{\\ell^2} - \\dfrac{4GJ\\ell}{\\nu c^3}\\right)d\\phi^2 + \\dfrac{dr^2}{\\dfrac{(\\nu^2 + 3)r^2}{\\ell^2} - \\dfrac{8GMr}{c^2} + \\dfrac{4GJ\\ell}{\\nu c^3}}",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{2\\nu\\,r}{\\ell}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-\\dfrac{2\\nu\\,r}{\\ell}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\nu\\,\\ell^2\\,c^3}{\\nu^3\\,c^3\\,r^2 - 8\\nu\\,\\ell^2\\,G\\,M\\,c\\,r + 3\\nu\\,c^3\\,r^2 + 4\\ell^3\\,G\\,J}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{3\\nu^3\\,c^3\\,r^2 + 8\\nu\\,\\ell^2\\,G\\,M\\,c\\,r - 3\\nu\\,c^3\\,r^2 - 4\\ell^3\\,G\\,J}{\\nu\\,\\ell^2\\,c^3}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{12\\left(2\\nu^4 - 4\\nu^2 + 3\\right)}{\\ell^4}"
         }
       ]
     },

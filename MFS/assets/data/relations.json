@@ -131,6 +131,7 @@
     ["anti_de_sitter", "three_dim_black_string"],
     ["anti_de_sitter", "topological_black_hole"],
     ["anti_de_sitter", "vuorio_warped_ads"],
+    ["anti_de_sitter", "warped_ads_black_holes"],
     ["atiyah_hitchin", "eguchi_hanson"],
     ["atiyah_hitchin", "gravitational_instantons"],
     ["atiyah_hitchin", "kaluza_klein_monopole"],
@@ -454,6 +455,7 @@
     ["btz", "three_dim_black_string"],
     ["btz", "topological_black_hole"],
     ["btz", "vuorio_warped_ads"],
+    ["btz", "warped_ads_black_holes"],
     ["btz", "witten_black_hole"],
     ["btz_multi_holes_wormholes", "btz_shock_wave"],
     ["btz_multi_holes_wormholes", "constant_curvature_black_hole"],
@@ -949,6 +951,7 @@
     ["godel", "stockum_dust"],
     ["godel", "swirling_universe_black_hole"],
     ["godel", "vuorio_warped_ads"],
+    ["godel", "warped_ads_black_holes"],
     ["godel_black_hole_5d", "myers_perry"],
     ["godel_black_hole_5d", "pp_wave"],
     ["godel_black_hole_5d", "som_raychaudhuri"],
@@ -1409,6 +1412,7 @@
     ["natario", "unruh_acoustic_hole"],
     ["near_horizon_extreme_kerr", "neugebauer_meinel"],
     ["near_horizon_extreme_kerr", "vuorio_warped_ads"],
+    ["near_horizon_extreme_kerr", "warped_ads_black_holes"],
     ["neugebauer_meinel", "oppenheimer_snyder"],
     ["neugebauer_meinel", "stockum_dust"],
     ["newman_tamburino", "robinson_trautman"],
@@ -1586,6 +1590,7 @@
     ["thin_shell_wormhole", "wormhole_time_machine"],
     ["thin_shell_wormhole", "zero_scalar_curvature_wormholes"],
     ["three_brane_throat", "topological_black_hole"],
+    ["three_dim_black_string", "warped_ads_black_holes"],
     ["three_dim_black_string", "witten_black_hole"],
     ["tippett_tsang", "wormhole_time_machine"],
     ["tolman_bondi", "tolman_vii"],
@@ -1595,6 +1600,7 @@
     ["tolman_vii", "tov"],
     ["tov", "vaidya"],
     ["vaidya", "vaidya_patel_kerr"],
-    ["vaidya", "white_hole"]
+    ["vaidya", "white_hole"],
+    ["vuorio_warped_ads", "warped_ads_black_holes"]
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": "50867f16e6baf3d9",
+  "version": "0cfa32b0bf36a548",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -58540,6 +58540,263 @@
         "eprint": "1801.02250",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/1801.02250"
+      }
+    },
+    "bouchareb2007": {
+      "type": "article",
+      "fields": {
+        "title": "Black hole mass and angular momentum in topologically massive gravity",
+        "author": "Bouchareb, Adel and Cl\\'ement, G\\'erard",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "24",
+        "number": "22",
+        "pages": "5581--5594",
+        "year": "2007",
+        "doi": "10.1088/0264-9381/24/22/018",
+        "eprint": "0706.0263",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/24/22/018"
+      }
+    },
+    "banados2006godel": {
+      "type": "article",
+      "fields": {
+        "title": "Three-dimensional origin of {G}\\\"odel spacetimes and black holes",
+        "author": "Ba\\~nados, M\\'aximo and Barnich, Glenn and Comp\\`ere, Geoffrey and Gomberoff, Andr\\'es",
+        "journal": "Physical Review D",
+        "volume": "73",
+        "number": "4",
+        "pages": "044006",
+        "year": "2006",
+        "doi": "10.1103/PhysRevD.73.044006",
+        "eprint": "hep-th/0512105",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.73.044006"
+      }
+    },
+    "moussa2008": {
+      "type": "article",
+      "fields": {
+        "title": "Three-dimensional {Chern-Simons} black holes",
+        "author": "Ait Moussa, Karim and Cl\\'ement, G\\'erard and Guennoune, Hakim and Leygnac, C\\'edric",
+        "journal": "Physical Review D",
+        "volume": "78",
+        "number": "6",
+        "pages": "064065",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.78.064065",
+        "eprint": "0807.4241",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.78.064065"
+      }
+    },
+    "compere2008godel": {
+      "type": "article",
+      "fields": {
+        "title": "Supersymmetric {G}\\\"odel and warped black holes in string theory",
+        "author": "Comp\\`ere, Geoffrey and Romo, Mauricio and Detournay, St\\'ephane",
+        "journal": "Physical Review D",
+        "volume": "78",
+        "number": "10",
+        "pages": "104030",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.78.104030",
+        "eprint": "0808.1912",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.78.104030"
+      }
+    },
+    "compere2009semi": {
+      "type": "article",
+      "fields": {
+        "title": "Semi-classical central charge in topologically massive gravity",
+        "author": "Comp\\`ere, Geoffrey and Detournay, St\\'ephane",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "26",
+        "number": "1",
+        "pages": "012001",
+        "year": "2009",
+        "doi": "10.1088/0264-9381/26/1/012001",
+        "eprint": "0808.1911",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/26/1/012001",
+        "note": "Erratum: Class. Quantum Grav. 26, 139801 (2009), doi:10.1088/0264-9381/26/13/139801"
+      }
+    },
+    "chen2009qnm": {
+      "type": "article",
+      "fields": {
+        "title": "Quasinormal modes of warped {AdS}$_3$ black holes and warped {AdS/CFT} correspondence",
+        "author": "Chen, Bin and Xu, Zhi-bo",
+        "journal": "Physics Letters B",
+        "volume": "675",
+        "number": "2",
+        "pages": "246--251",
+        "year": "2009",
+        "doi": "10.1016/j.physletb.2009.04.008",
+        "eprint": "0901.3588",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2009.04.008"
+      }
+    },
+    "chen2009qnm2": {
+      "type": "article",
+      "fields": {
+        "title": "Quasi-normal modes of warped black holes and warped {AdS/CFT} correspondence",
+        "author": "Chen, Bin and Xu, Zhi-bo",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2009",
+        "number": "11",
+        "pages": "091",
+        "year": "2009",
+        "doi": "10.1088/1126-6708/2009/11/091",
+        "eprint": "0908.0057",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2009/11/091"
+      }
+    },
+    "clement2009nmg": {
+      "type": "article",
+      "fields": {
+        "title": "Warped {AdS}$_3$ black holes in new massive gravity",
+        "author": "Cl\\'ement, G\\'erard",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "26",
+        "number": "10",
+        "pages": "105015",
+        "year": "2009",
+        "doi": "10.1088/0264-9381/26/10/105015",
+        "eprint": "0902.4634",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/26/10/105015"
+      }
+    },
+    "blagojevic2009": {
+      "type": "article",
+      "fields": {
+        "title": "Asymptotic structure of topologically massive gravity in spacelike stretched {AdS} sector",
+        "author": "Blagojevi\\'c, M. and Cvetkovi\\'c, B.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2009",
+        "number": "09",
+        "pages": "006",
+        "year": "2009",
+        "doi": "10.1088/1126-6708/2009/09/006",
+        "eprint": "0907.0950",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2009/09/006"
+      }
+    },
+    "anninos2009stability": {
+      "type": "article",
+      "fields": {
+        "title": "Stability of warped {AdS}$_3$ vacua of topologically massive gravity",
+        "author": "Anninos, Dionysios and Esole, Mboyo and Guica, Monica",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2009",
+        "number": "10",
+        "pages": "083",
+        "year": "2009",
+        "doi": "10.1088/1126-6708/2009/10/083",
+        "eprint": "0905.2612",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2009/10/083"
+      }
+    },
+    "detournay2012wcft": {
+      "type": "article",
+      "fields": {
+        "title": "Warped conformal field theory",
+        "author": "Detournay, St\\'ephane and Hartman, Thomas and Hofman, Diego M.",
+        "journal": "Physical Review D",
+        "volume": "86",
+        "number": "12",
+        "pages": "124018",
+        "year": "2012",
+        "doi": "10.1103/PhysRevD.86.124018",
+        "eprint": "1210.0539",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.86.124018"
+      }
+    },
+    "kapec2023photon": {
+      "type": "article",
+      "fields": {
+        "title": "Photon rings around warped black holes",
+        "author": "Kapec, Daniel and Lupsasca, Alexandru and Strominger, Andrew",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "40",
+        "number": "9",
+        "pages": "095006",
+        "year": "2023",
+        "doi": "10.1088/1361-6382/acc164",
+        "eprint": "2211.01674",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/acc164"
+      }
+    },
+    "detournay2025photon": {
+      "type": "article",
+      "fields": {
+        "title": "Photon rings in a holographic toy model",
+        "author": "Detournay, St\\'ephane and Kanuri, Sahaja and Lupsasca, Alexandru and Spindel, Philippe and Vandermiers, Quentin and Wutte, Raphaela",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2025",
+        "number": "10",
+        "pages": "229",
+        "year": "2025",
+        "doi": "10.1007/JHEP10(2025)229",
+        "eprint": "2506.07989",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP10(2025)229"
+      }
+    },
+    "hristov2026": {
+      "type": "article",
+      "fields": {
+        "title": "Warped {AdS}$_3$ black hole thermodynamics and the charged {Cardy} formula",
+        "author": "Hristov, Kiril and Pozzi, Riccardo Giordana",
+        "journal": "SciPost Physics Core",
+        "volume": "9",
+        "number": "2",
+        "pages": "039",
+        "year": "2026",
+        "doi": "10.21468/SciPostPhysCore.9.2.039",
+        "eprint": "2407.07150",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.21468/SciPostPhysCore.9.2.039"
+      }
+    },
+    "ferreira2013stability": {
+      "type": "article",
+      "fields": {
+        "title": "Stability of warped {AdS}$_3$ black holes in topologically massive gravity under scalar perturbations",
+        "author": "Ferreira, Hugo R. C.",
+        "journal": "Physical Review D",
+        "volume": "87",
+        "number": "12",
+        "pages": "124013",
+        "year": "2013",
+        "doi": "10.1103/PhysRevD.87.124013",
+        "eprint": "1304.6131",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.87.124013"
+      }
+    },
+    "chen2010selfdual": {
+      "type": "article",
+      "fields": {
+        "title": "Self-dual warped {AdS}$_3$ black holes",
+        "author": "Chen, Bin and Ning, Bo",
+        "journal": "Physical Review D",
+        "volume": "82",
+        "number": "12",
+        "pages": "124027",
+        "year": "2010",
+        "doi": "10.1103/PhysRevD.82.124027",
+        "eprint": "1005.4175",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.82.124027"
       }
     }
   }

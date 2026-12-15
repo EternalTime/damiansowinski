@@ -126,7 +126,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "8a309eb2145425f0",
+    "version": "c8744201da034de8",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -371,7 +371,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "5f3bfeba6baf50a0",
+    "version": "2c6f69512d8c01a5",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -3449,7 +3449,7 @@
       "idealized model",
       "negative cosmological constant"
     ],
-    "version": "3dbf971dc8ca6a32",
+    "version": "2096321f1cdf2588",
     "diagrams": "7bf82d9d4b9ce74d",
     "embedding": "05f185c5abaada89"
   },
@@ -4039,7 +4039,7 @@
       "stationary",
       "three-dimensional"
     ],
-    "version": "9aca682f051d27a1",
+    "version": "3dc2dc770e2fbbf6",
     "diagrams": "a813c1a7b8ce30a4",
     "conformal": "7d5ec2ca81e0334c",
     "embedding": "53e6489a108d3120",
@@ -6459,7 +6459,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "3ca4823ad113790a",
+    "version": "4baf449aa7c35383",
     "diagrams": "762c153757fcd27b",
     "conformal": "ad18bb59a6c85dec",
     "embedding": "7667dd747e7d1a4d",
@@ -9291,7 +9291,7 @@
       "stationary",
       "three-dimensional"
     ],
-    "version": "97e03938819c0ae3",
+    "version": "29e892bce19ce226",
     "diagrams": "1476c16dd7ea6faa",
     "embedding": "a6761334705f0bac"
   },
@@ -9319,6 +9319,38 @@
     "version": "7d98fbae6cb58856",
     "diagrams": "7d4e79254c15cf2f",
     "embedding": "0bbd48dbcc626017"
+  },
+  {
+    "id": "warped_ads_black_holes",
+    "name": "Warped Anti-de Sitter Black Holes",
+    "tags": [
+      "alternative theories of gravity",
+      "2+1 dimensional gravity",
+      "lower-dimensional gravity",
+      "three-dimensional",
+      "black hole",
+      "warped anti-de Sitter",
+      "anti-de Sitter",
+      "negative cosmological constant",
+      "exact solution",
+      "Lorentzian",
+      "idealized model",
+      "stationary",
+      "rotating",
+      "event horizon",
+      "inner horizon",
+      "ergoregion",
+      "closed timelike curves",
+      "black hole thermodynamics",
+      "black hole entropy",
+      "Hawking temperature",
+      "holography",
+      "string theory",
+      "Einstein-Maxwell"
+    ],
+    "version": "6df97338c97c4d5a",
+    "diagrams": "8a1fb89ab42541b7",
+    "embedding": "cf278a3fc3de05b3"
   },
   {
     "id": "waves_in_friedmann",

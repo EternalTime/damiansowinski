@@ -3933,6 +3933,20 @@ A rigidly rotating body of perfect fluid in closed form, its energy density and 
 - chart Mars's Ingoing: coordinates $(v, y, z, \phi)$, $$ds^2 = -\dfrac{V - U}{v_1 + v_2}\left(dv + v_1 d\phi\right)^2 + 2\left(dy - U d\phi\right)\left(dv + v_1 d\phi\right) + \left(v_1 + v_2\right)\left(\dfrac{dz^2}{U} + U d\phi^2\right)$$
 - chart Whittaker's Static Limit: coordinates $(t, X, \theta, \phi)$, $$ds^2 = -F\,c^2dt^2 + R_0^2\left(\dfrac{dX^2}{F} + \sin^2 X\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
 
+### Warped Anti-de Sitter Black Holes
+
+Black holes of gravity in three dimensions with a mass for the graviton, made by identifying points of anti-de Sitter space stretched along a spacelike fibre, and outside them no observer stays at rest. Squashed along that fibre and with a Maxwell field, the same geometries are black holes in a rotating universe whose distant circles are closed timelike curves.
+
+- id: `warped_ads_black_holes`
+- tags: alternative theories of gravity, 2+1 dimensional gravity, lower-dimensional gravity, three-dimensional, black hole, warped anti-de Sitter, anti-de Sitter, negative cosmological constant, exact solution, Lorentzian, idealized model, stationary, rotating, event horizon, inner horizon, ergoregion, closed timelike curves, black hole thermodynamics, black hole entropy, Hawking temperature, holography, string theory, Einstein-Maxwell
+- signature: (-,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/warped_ads_black_holes.json
+- chart Schwarzschild Coordinates: coordinates $(t, r, \theta)$, $$ds^2 = c^2dt^2 + \ell\left(2\nu r - \sqrt{(\nu^2 + 3)r_+r_-}\right)c\,dt\,d\theta + \dfrac{\ell^2r}{4}\left(3(\nu^2 - 1)r + (\nu^2 + 3)(r_+ + r_-) - 4\nu\sqrt{(\nu^2 + 3)r_+r_-}\right)d\theta^2 + \dfrac{\ell^2\,dr^2}{(\nu^2 + 3)(r - r_+)(r - r_-)}$$
+- chart Bouchareb-Clément: coordinates $(t, \rho, \phi)$, $$ds^2 = \dfrac{3(\nu^2 - 1)}{4\nu^2}c^2dt^2 - \dfrac{\ell\left(4\nu^2\rho + 3(\nu^2 - 1)\omega\right)}{2\nu^2}c\,dt\,d\phi + \ell^2\left(\rho^2 + 2\omega\rho + \dfrac{3(\nu^2 - 1)\omega^2}{4\nu^2} + \dfrac{(\nu^2 + 3)\rho_0^2}{3(\nu^2 - 1)}\right)d\phi^2 + \dfrac{\ell^2\,d\rho^2}{(\nu^2 + 3)(\rho^2 - \rho_0^2)}$$
+- chart Self dual: coordinates $(t, x, \phi)$, $$ds^2 = \dfrac{1}{\nu^2 + 3}\left(-(x - x_+)(x - x_-)c^2dt^2 + \dfrac{\ell^2\,dx^2}{(x - x_+)(x - x_-)} + \dfrac{4\nu^2}{\nu^2 + 3}\left(\alpha\ell\,d\phi + \left(x - \dfrac{x_+ + x_-}{2}\right)c\,dt\right)^2\right)$$
+- chart Null warped: coordinates $(t, r, \theta)$, $$ds^2 = -2\ell r\,c\,dt\,d\theta + \ell^2\left(r^2 + r + a^2\right)d\theta^2 + \dfrac{\ell^2\,dr^2}{4r^2}$$
+- chart Gödel black hole: coordinates $(t, r, \phi)$, $$ds^2 = c^2dt^2 - \dfrac{4\nu r}{\ell}c\,dt\,d\phi + \left(\dfrac{8GMr}{c^2} - \dfrac{3(1 - \nu^2)r^2}{\ell^2} - \dfrac{4GJ\ell}{\nu c^3}\right)d\phi^2 + \dfrac{dr^2}{\dfrac{(\nu^2 + 3)r^2}{\ell^2} - \dfrac{8GMr}{c^2} + \dfrac{4GJ\ell}{\nu c^3}}$$
+
 ### Gravitational Waves in Friedmann Universes
 
 Exact gravitational waves with distinct fronts running into Friedmann universes filled with a stiff fluid, $p = \rho$, found by Jiří Bičák and Jerry B. Griffiths in 1994 and 1996. The fronts are planes or cylinders in the open and flat universes and tori in the closed one, and each wave is partly reflected, so the field behind its front is algebraically general.
