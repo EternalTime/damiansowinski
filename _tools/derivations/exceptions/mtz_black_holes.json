@@ -1,0 +1,44 @@
+{
+  "hidden": [
+    {
+      "reason": "The hyperbolic hole has no embedding diagram: each leaf of constant t and r is a hyperbolic plane, and its moments are not drawn as surfaces.",
+      "drawings": [
+        "mtz_black_holes/hyperbolic/radial",
+        "mtz_black_holes/hyperbolic_conformal/radial",
+        "conformal mtz_black_holes/hyperbolic",
+        "conformal mtz_black_holes/hyperbolic_conformal"
+      ]
+    },
+    {
+      "reason": "The metric of minimal coupling in three dimensions is another metric than the one of conformal coupling whose moment t = 0 is embedded.",
+      "drawings": [
+        "mtz_black_holes/three_dimensional/radial",
+        "conformal mtz_black_holes/three_dimensional"
+      ]
+    }
+  ],
+  "hidden_views": [
+    {
+      "reason": "The family of three dimensions is another spacetime than the de Sitter hole these drawings show.",
+      "drawings": {
+        "mtz_black_holes/de_sitter/radial": [
+          "three"
+        ],
+        "conformal mtz_black_holes/de_sitter": [
+          "three"
+        ]
+      }
+    },
+    {
+      "reason": "The de Sitter hole is another spacetime than the family of three dimensions these drawings show.",
+      "drawings": {
+        "mtz_black_holes/three_dimensional_conformal/radial": [
+          "de_sitter"
+        ],
+        "conformal mtz_black_holes/three_dimensional_conformal": [
+          "de_sitter"
+        ]
+      }
+    }
+  ]
+}

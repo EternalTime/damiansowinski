@@ -23017,6 +23017,9 @@ _critical_collapse_3d_drawings.register_embedding(sys.modules[__name__])
 import sound_horizons_drawings as _sound_horizons_drawings
 _sound_horizons_drawings.register_embedding(sys.modules[__name__])
 
+import mtz_black_holes_drawings as _mtz_black_holes_drawings
+_mtz_black_holes_drawings.register_embedding(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())
 

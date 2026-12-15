@@ -19487,6 +19487,8 @@ _generalized_weyl_drawings.register_curvature(sys.modules[__name__])
 
 import black_hole_bubbles_drawings as _black_hole_bubbles_drawings
 _black_hole_bubbles_drawings.register_curvature(sys.modules[__name__])
+import mtz_black_holes_drawings as _mtz_black_holes_drawings
+_mtz_black_holes_drawings.register_curvature(sys.modules[__name__])
 
 if __name__ == "__main__":
     sys.exit(main())

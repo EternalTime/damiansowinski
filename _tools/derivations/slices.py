@@ -5336,6 +5336,12 @@ FLAT.update(_conformal_scalar_wormholes_drawings.slice_table(sys.modules[__name_
 FLAT_METRICS.add(_conformal_scalar_wormholes_drawings.METRIC)
 HIDDEN.update(_conformal_scalar_wormholes_drawings.HIDDEN)
 
+import mtz_black_holes_drawings as _mtz_black_holes_drawings  # noqa: E402
+FLAT.update(_mtz_black_holes_drawings.slice_table(sys.modules[__name__]))
+FLAT_METRICS.add(_mtz_black_holes_drawings.METRIC)
+HIDDEN.update(_mtz_black_holes_drawings.HIDDEN)
+HIDDEN.update(_mtz_black_holes_drawings.HIDDEN_CONFORMAL)
+
 import heterotic_m_theory_wall_drawings as _heterotic_m_theory_wall_drawings  # noqa: E402
 _heterotic_m_theory_wall_drawings.register_slices(sys.modules[__name__])
 
