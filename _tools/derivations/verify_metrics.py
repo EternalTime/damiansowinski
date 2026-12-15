@@ -5817,5 +5817,10 @@ DIMENSIONS.update(_vsi_spacetimes.DIMENSIONS)
 HELD.update(_vsi_spacetimes.HELD)
 RATES.update(_vsi_spacetimes.RATES)
 
+import einstein_base_black_holes as _einstein_base_black_holes
+DIMENSIONS.update(_einstein_base_black_holes.DIMENSIONS)
+HELD.update(_einstein_base_black_holes.HELD)
+RATES.update(_einstein_base_black_holes.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
