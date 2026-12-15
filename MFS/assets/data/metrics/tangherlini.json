@@ -120,6 +120,11 @@
       "id": "black_hole_bubbles",
       "kind": "dual",
       "text": "With its time continued to a circle and an angle of its 3-sphere to a time, its horizon becomes Edward Witten's bubble of nothing, the expanding end of space through which the vacuum of Kaluza and Klein's theory can decay [dowker1995]."
+    },
+    {
+      "id": "einstein_base_black_holes",
+      "kind": "generalisation",
+      "text": "Its round sphere replaced by any Einstein space of the same Ricci curvature, such as a product of two spheres [gibbonswiltshire1987]. The hole is then not asymptotically flat, and with a product of spheres below eleven dimensions it is unstable [gibbons2002, gibbons2002gravitational]."
     }
   ],
   "references": [
@@ -155,7 +160,9 @@
     "behrndt1999",
     "kol2005topology",
     "emparan2002weyl",
-    "dowker1995"
+    "dowker1995",
+    "gibbonswiltshire1987",
+    "gibbons2002gravitational"
   ],
   "coordinates": [
     {

@@ -138,6 +138,11 @@
       "id": "black_hole_bubbles",
       "kind": "dual",
       "text": "With its time continued to a circle and an angle to a time, its horizon becomes a bubble whose wall sweeps out de Sitter space. The small and the large black hole at one temperature become two bubbles for one length of the circle [balasubramanian2002nothing, birmingham2002bubbles]."
+    },
+    {
+      "id": "einstein_base_black_holes",
+      "kind": "family",
+      "text": "The black hole of six or more dimensions whose horizon is any Einstein space, without the cosmological constant. A product of spheres for its horizon makes it unstable below eleven dimensions [gibbons2002gravitational]."
     }
   ],
   "references": [
@@ -182,7 +187,8 @@
     "emparan2000branes2",
     "hertog2004crunch",
     "balasubramanian2002nothing",
-    "birmingham2002bubbles"
+    "birmingham2002bubbles",
+    "gibbons2002gravitational"
   ],
   "coordinates": [
     {

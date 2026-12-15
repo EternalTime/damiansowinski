@@ -56,6 +56,11 @@
       "id": "kol_cone",
       "kind": "family",
       "text": "A Ricci flat cone over two 2-spheres, where a black string on a circle pinches into a black hole, modelled on the conifold transition [kol2005topology]."
+    },
+    {
+      "id": "einstein_base_black_holes",
+      "kind": "family",
+      "text": "Black holes of seven dimensions can have $T^{1,1}$ for their horizon, and among the spaces $T^{pq}$ only the hole on this one is stable [gibbons2002gravitational]."
     }
   ],
   "references": [
@@ -88,7 +93,8 @@
     "amariti2026grey",
     "deddo2026giants",
     "klebanovstrassler2000",
-    "kol2005topology"
+    "kol2005topology",
+    "gibbons2002gravitational"
   ],
   "coordinates": [
     {

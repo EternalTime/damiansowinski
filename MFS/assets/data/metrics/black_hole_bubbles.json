@@ -121,6 +121,11 @@
       "id": "spacelike_branes",
       "kind": "family",
       "text": "The S0-brane without charge, a brane that exists for one moment of time, which is the interior of Schwarzschild's black hole continued in its polar angle alone, with the sign of its metric changed [burgess2002cosmological]."
+    },
+    {
+      "id": "einstein_base_black_holes",
+      "kind": "dual",
+      "text": "Its sphere replaced by an Einstein space that continues to a Lorentzian metric, the bubble of a black hole whose horizon is that space [gibbons2002gravitational]."
     }
   ],
   "references": [
@@ -143,7 +148,8 @@
     "ookouchi2025singular",
     "astorino2026kerr",
     "gautam2026semilinear",
-    "burgess2002cosmological"
+    "burgess2002cosmological",
+    "gibbons2002gravitational"
   ],
   "coordinates": [
     {

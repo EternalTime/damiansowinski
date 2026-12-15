@@ -148,6 +148,11 @@
       "id": "mtz_black_holes",
       "kind": "family",
       "text": "A hyperbolic black hole of anti-de Sitter space dressed in a scalar field. Below the temperature $\\hbar c/(2\\pi k_B L)$ the hyperbolic hole here acquires that field [martinez2004]."
+    },
+    {
+      "id": "einstein_base_black_holes",
+      "kind": "family",
+      "text": "In six or more dimensions the horizon can be any Einstein space, such as a product of two spheres. Gary Gibbons and Sean A. Hartnoll found in 2002 such a hole unstable when the Lichnerowicz operator of its horizon has a low enough eigenvalue [gibbons2002gravitational]."
     }
   ],
   "references": [
@@ -190,7 +195,8 @@
     "holst1997",
     "behrndt1999",
     "martinez2004",
-    "kumar2016probing"
+    "kumar2016probing",
+    "gibbons2002gravitational"
   ],
   "coordinates": [
     {

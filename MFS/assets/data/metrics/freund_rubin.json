@@ -90,6 +90,11 @@
       "id": "kowalski_glikman",
       "kind": "limit",
       "text": "The Penrose limit along a light ray with motion on the 7-sphere. Its two transverse frequencies are inversely proportional to the curvature radii of the two factors [blau2002penrose]."
+    },
+    {
+      "id": "einstein_base_black_holes",
+      "kind": "family",
+      "text": "Black holes whose horizon is an Einstein space. Gary Gibbons, Sean A. Hartnoll, and Christopher Pope showed in 2003 that they are stable under the same bound on the Lichnerowicz operator of that space as anti-de Sitter space times it [gibbons2003bohm]."
     }
   ],
   "references": [
@@ -112,7 +117,8 @@
     "randall1999b",
     "nariai1950",
     "lin2004",
-    "blau2002penrose"
+    "blau2002penrose",
+    "gibbons2003bohm"
   ],
   "coordinates": [
     {

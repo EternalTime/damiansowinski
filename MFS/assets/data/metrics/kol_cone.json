@@ -54,6 +54,11 @@
       "id": "klebanov_witten",
       "kind": "family",
       "text": "Another Ricci flat cone over a product of spheres, the conifold over $T^{1,1}$, a circle bundle over two 2-spheres. Kol modelled the merger on the conifold transition, in which one sphere or the other shrinks to a point [kol2005topology, kol2006caged]."
+    },
+    {
+      "id": "einstein_base_black_holes",
+      "kind": "family",
+      "text": "Black holes whose horizon is an Einstein space other than the round sphere. The cone and these holes share the mode that swells one sphere and shrinks the other, unstable on the cone below ten dimensions and on a hole whose base is a product of spheres below eleven [kol2005topology, gibbons2002gravitational]."
     }
   ],
   "references": [
