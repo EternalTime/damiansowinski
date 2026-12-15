@@ -1,0 +1,11 @@
+{
+  "hidden": [
+    {
+      "reason": "The rotating and charged holes are other members of the family than the static hole whose moment is embedded.",
+      "drawings": [
+        "godel_black_hole_5d/rotating/radial",
+        "godel_black_hole_5d/charged/radial"
+      ]
+    }
+  ]
+}

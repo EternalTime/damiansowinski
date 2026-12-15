@@ -19498,5 +19498,9 @@ _einstein_base_black_holes_drawings.register_curvature(sys.modules[__name__])
 import spacelike_branes_drawings as _spacelike_branes_drawings
 _spacelike_branes_drawings.register_curvature(sys.modules[__name__])
 
+import godel_black_hole_5d_drawings as _godel_black_hole_5d_drawings
+_godel_black_hole_5d_drawings.register_curvature(sys.modules[__name__])
+
+
 if __name__ == "__main__":
     sys.exit(main())

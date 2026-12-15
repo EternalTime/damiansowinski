@@ -32608,5 +32608,10 @@ _einstein_base_black_holes_drawings.register_conformal(sys.modules[__name__])
 import vsi_spacetimes_drawings as _vsi_spacetimes_drawings
 _vsi_spacetimes_drawings.register_conformal(sys.modules[__name__])
 
+# The universe of the Gimon-Hashimoto black hole has a closed timelike curve through every event, as
+# Godel's does, so the future of every event is the whole spacetime (godel_black_hole_5d.md).
+NOT_DRAWN.add("godel_black_hole_5d")
+
+
 if __name__ == "__main__":
     sys.exit(main())

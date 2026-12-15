@@ -5408,3 +5408,6 @@ _spacelike_branes_drawings.register_slices(sys.modules[__name__])
 
 import einstein_base_black_holes_drawings as _einstein_base_black_holes_drawings  # noqa: E402
 _einstein_base_black_holes_drawings.register_slices(sys.modules[__name__])
+
+import godel_black_hole_5d_drawings as _godel_black_hole_5d_drawings  # noqa: E402
+_godel_black_hole_5d_drawings.register_slices(sys.modules[__name__])
