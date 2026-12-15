@@ -72,6 +72,11 @@
       "id": "alvi_binary",
       "kind": "family",
       "text": "A hole whose tide comes from a companion black hole on a circular orbit. The tide turns with the companion and has a magnetic part, to first order in its strength [alvi2000]."
+    },
+    {
+      "id": "bumpy_black_holes",
+      "kind": "family",
+      "text": "Schwarzschild's black hole with masses close to it, a point near each pole or a ring about the equator, added to first order in their mass. Each added mass is a naked singularity [collins2004bumpy]."
     }
   ],
   "references": [
@@ -89,7 +94,8 @@
     "abdolrahimi2015",
     "bicak2000",
     "herdeiro2025",
-    "alvi2000"
+    "alvi2000",
+    "collins2004bumpy"
   ],
   "coordinates": [
     {

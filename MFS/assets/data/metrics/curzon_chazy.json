@@ -81,6 +81,11 @@
       "id": "generalized_weyl",
       "kind": "family",
       "text": "Roberto Emparan and Harvey S. Reall gave it as their example of a source other than a rod, one that leaves a naked singularity [emparan2002weyl]."
+    },
+    {
+      "id": "bumpy_black_holes",
+      "kind": "family",
+      "text": "Schwarzschild's black hole with the potential of a point mass added near each pole, to first order in that mass. Each point is a naked singularity of the Curzon type [collins2004bumpy, johannsen2013]."
     }
   ],
   "references": [
@@ -111,7 +116,9 @@
     "boshkayev2019",
     "doroshkevich1965",
     "semerak2016",
-    "emparan2002weyl"
+    "emparan2002weyl",
+    "collins2004bumpy",
+    "johannsen2013"
   ],
   "coordinates": [
     {

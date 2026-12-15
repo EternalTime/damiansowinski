@@ -73,6 +73,11 @@
       "id": "rotating_neutron_star_exterior",
       "kind": "family",
       "text": "A spinning, magnetized star with a free mass quadrupole moment. Without spin and dipole it is static and keeps a quadrupole moment of at least a quarter of the cube of its mass, in geometric units, for a real quadrupole parameter [bertistergioulas2004]."
+    },
+    {
+      "id": "bumpy_black_holes",
+      "kind": "family",
+      "text": "Schwarzschild's black hole with a quadrupole moment added to first order, by a ring about its equator and points of opposite mass at its poles. Its naked singularities are at those added masses [collins2004bumpy]."
     }
   ],
   "references": [
@@ -95,7 +100,8 @@
     "quevedoparkes1989",
     "memmen2021",
     "bini2009",
-    "bertistergioulas2004"
+    "bertistergioulas2004",
+    "collins2004bumpy"
   ],
   "coordinates": [
     {

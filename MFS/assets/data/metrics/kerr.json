@@ -306,6 +306,11 @@
       "id": "spacelike_branes",
       "kind": "dual",
       "text": "The twisted S0-brane, this black hole continued so that its spheres become hyperbolic planes, which has no horizon and no curvature singularity when its rotation parameter exceeds its mass parameter [wang2004twisting, tasinato2004regular]."
+    },
+    {
+      "id": "bumpy_black_holes",
+      "kind": "generalisation",
+      "text": "Kerr's metric with its quadrupole moment shifted off Kerr's value in proportion to a number $\\epsilon$, to first order in $\\epsilon$ and with terms of order $\\epsilon a$ dropped. At $\\epsilon = 0$ it is Kerr's metric, and for $\\epsilon \\neq 0$ it has a naked singularity [glampedakis2006quasikerr, johannsen2013]."
     }
   ],
   "references": [
@@ -395,7 +400,9 @@
     "aharony2002bubbles",
     "kar2025rotating",
     "wang2004twisting",
-    "tasinato2004regular"
+    "tasinato2004regular",
+    "glampedakis2006quasikerr",
+    "johannsen2013"
   ],
   "coordinates": [
     {

@@ -62,6 +62,11 @@
       "id": "zipoy_voorhees",
       "kind": "family",
       "text": "The Weyl field of a rod on the axis. Bach's other field of 1922 is built from two such rods [antoci2001]."
+    },
+    {
+      "id": "bumpy_black_holes",
+      "kind": "family",
+      "text": "Schwarzschild's black hole with the potential of a ring about its equator added, to first order in the ring's mass. With points of opposite mass at the poles the ring changes the quadrupole moment and leaves the total mass unchanged [collins2004bumpy]."
     }
   ],
   "references": [
@@ -75,7 +80,8 @@
     "dafonseca2005",
     "scott1986a",
     "semerak1999",
-    "basovnik2016"
+    "basovnik2016",
+    "collins2004bumpy"
   ],
   "coordinates": [
     {

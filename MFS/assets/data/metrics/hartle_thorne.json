@@ -77,6 +77,11 @@
       "id": "rotating_neutron_star_exterior",
       "kind": "family",
       "text": "An exact field outside a spinning, magnetized star with a free quadrupole moment. Emanuele Berti and Nikolaos Stergioulas recommended this metric for the slower rotation rates at which the exact field cannot be matched to numerical stars [bertistergioulas2004]."
+    },
+    {
+      "id": "bumpy_black_holes",
+      "kind": "family",
+      "text": "Kerr's metric with this exterior's quadrupole terms added in one number $\\epsilon$, to first order in $\\epsilon$ and with terms of order $\\epsilon a$ dropped. Without rotation it is this exterior with $q = \\epsilon m^2$ [glampedakis2006quasikerr]."
     }
   ],
   "references": [
@@ -100,7 +105,8 @@
     "boshkayev2019",
     "chinea1999kramer",
     "bini2009",
-    "bertistergioulas2004"
+    "bertistergioulas2004",
+    "glampedakis2006quasikerr"
   ],
   "coordinates": [
     {

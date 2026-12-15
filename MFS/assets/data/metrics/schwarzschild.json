@@ -619,6 +619,11 @@
       "id": "singular_plane_waves",
       "kind": "limit",
       "text": "The Penrose limit near $r = 0$ along a light ray falling into the singularity, a plane wave with frequency squares $6/25$ across the orbit and $-6/25$ within it, whatever the mass [blau2004penrose]."
+    },
+    {
+      "id": "bumpy_black_holes",
+      "kind": "generalisation",
+      "text": "Schwarzschild's black hole with the potentials of further masses added, a point near each pole or a ring about the equator, to first order in their mass $\\mu$. Each added mass is a naked singularity, and at $\\mu = 0$ the metric is Schwarzschild's [collins2004bumpy]."
     }
   ],
   "references": [
@@ -783,7 +788,8 @@
     "dadhich2002",
     "casadio2002",
     "burgess2002cosmological",
-    "blau2004penrose"
+    "blau2004penrose",
+    "collins2004bumpy"
   ],
   "coordinates": [
     {
