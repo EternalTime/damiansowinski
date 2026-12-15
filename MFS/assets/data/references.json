@@ -1,5 +1,5 @@
 {
-  "version": "1a6eff429020b47a",
+  "version": "2aa804092ba612eb",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -56543,6 +56543,225 @@
         "eprint": "2610.02305",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/2610.02305"
+      }
+    },
+    "emparan2002weyl": {
+      "type": "article",
+      "fields": {
+        "title": "Generalized {Weyl} solutions",
+        "author": "Emparan, Roberto and Reall, Harvey S.",
+        "journal": "Physical Review D",
+        "volume": "65",
+        "number": "8",
+        "pages": "084025",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.65.084025",
+        "eprint": "hep-th/0110258",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.65.084025"
+      }
+    },
+    "elvang2005sequences": {
+      "type": "article",
+      "fields": {
+        "title": "Sequences of Bubbles and Holes: New Phases of {Kaluza-Klein} Black Holes",
+        "author": "Elvang, Henriette and Harmark, Troels and Obers, Niels A.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2005",
+        "number": "01",
+        "pages": "003",
+        "year": "2005",
+        "doi": "10.1088/1126-6708/2005/01/003",
+        "eprint": "hep-th/0407050",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2005/01/003"
+      }
+    },
+    "harmark2004": {
+      "type": "article",
+      "fields": {
+        "title": "Stationary and axisymmetric solutions of higher-dimensional general relativity",
+        "author": "Harmark, Troels",
+        "journal": "Physical Review D",
+        "volume": "70",
+        "number": "12",
+        "pages": "124002",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.70.124002",
+        "eprint": "hep-th/0408141",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.70.124002"
+      }
+    },
+    "elvang2003bubbles": {
+      "type": "article",
+      "fields": {
+        "title": "When black holes meet {Kaluza-Klein} bubbles",
+        "author": "Elvang, Henriette and Horowitz, Gary T.",
+        "journal": "Physical Review D",
+        "volume": "67",
+        "number": "4",
+        "pages": "044015",
+        "year": "2003",
+        "doi": "10.1103/PhysRevD.67.044015",
+        "eprint": "hep-th/0210303",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.67.044015"
+      }
+    },
+    "hollands2008": {
+      "type": "article",
+      "fields": {
+        "title": "Uniqueness Theorem for 5-Dimensional Black Holes with Two Axial {Killing} Fields",
+        "author": "Hollands, Stefan and Yazadjiev, Stoytcho",
+        "journal": "Communications in Mathematical Physics",
+        "volume": "283",
+        "number": "3",
+        "pages": "749--768",
+        "year": "2008",
+        "doi": "10.1007/s00220-008-0516-3",
+        "eprint": "0707.2775",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s00220-008-0516-3"
+      }
+    },
+    "tomizawa2008bubbles": {
+      "type": "article",
+      "fields": {
+        "title": "Rotating black holes on {Kaluza-Klein} bubbles",
+        "author": "Tomizawa, Shinya and Iguchi, Hideo and Mishima, Takashi",
+        "journal": "Physical Review D",
+        "volume": "78",
+        "number": "8",
+        "pages": "084001",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.78.084001",
+        "eprint": "hep-th/0702207",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.78.084001"
+      }
+    },
+    "tomizawa2024expanding": {
+      "type": "article",
+      "fields": {
+        "title": "Static equilibrium of multi--black holes in expanding bubbles in five dimensions",
+        "author": "Tomizawa, Shinya and Suzuki, Ryotaku",
+        "journal": "Physical Review D",
+        "volume": "109",
+        "number": "10",
+        "pages": "104067",
+        "year": "2024",
+        "doi": "10.1103/PhysRevD.109.104067",
+        "eprint": "2403.16723",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.109.104067"
+      }
+    },
+    "pomeransky2006ring": {
+      "type": "misc",
+      "fields": {
+        "title": "Black ring with two angular momenta",
+        "author": "Pomeransky, Andrei A. and Sen'kov, R. A.",
+        "year": "2006",
+        "eprint": "hep-th/0612005",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/hep-th/0612005"
+      }
+    },
+    "harmark2007instabilities": {
+      "type": "article",
+      "fields": {
+        "title": "Instabilities of black strings and branes",
+        "author": "Harmark, Troels and Niarchos, Vasilis and Obers, Niels A.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "24",
+        "number": "8",
+        "pages": "R1--R90",
+        "year": "2007",
+        "doi": "10.1088/0264-9381/24/8/R01",
+        "eprint": "hep-th/0701022",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/24/8/R01"
+      }
+    },
+    "astorino2022bubbles": {
+      "type": "article",
+      "fields": {
+        "title": "Bubbles of nothing in binary black holes and black rings, and viceversa",
+        "author": "Astorino, Marco and Emparan, Roberto and Vigan\\`o, Adriano",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2022",
+        "number": "7",
+        "pages": "007",
+        "year": "2022",
+        "doi": "10.1007/JHEP07(2022)007",
+        "eprint": "2204.09690",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP07(2022)007"
+      }
+    },
+    "chen2008lens": {
+      "type": "article",
+      "fields": {
+        "title": "Rotating black lens solution in five dimensions",
+        "author": "Chen, Yu and Teo, Edward",
+        "journal": "Physical Review D",
+        "volume": "78",
+        "number": "6",
+        "pages": "064062",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.78.064062",
+        "eprint": "0808.0587",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.78.064062"
+      }
+    },
+    "hollands2011": {
+      "type": "article",
+      "fields": {
+        "title": "A Uniqueness Theorem for Stationary {Kaluza-Klein} Black Holes",
+        "author": "Hollands, Stefan and Yazadjiev, Stoytcho",
+        "journal": "Communications in Mathematical Physics",
+        "volume": "302",
+        "number": "3",
+        "pages": "631--674",
+        "year": "2011",
+        "doi": "10.1007/s00220-010-1176-7",
+        "eprint": "0812.3036",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s00220-010-1176-7"
+      }
+    },
+    "khuri2018": {
+      "type": "article",
+      "fields": {
+        "title": "Asymptotically locally {Euclidean}/{Kaluza-Klein} stationary vacuum black holes in five dimensions",
+        "author": "Khuri, Marcus and Weinstein, Gilbert and Yamada, Sumio",
+        "journal": "Progress of Theoretical and Experimental Physics",
+        "volume": "2018",
+        "number": "5",
+        "pages": "053E01",
+        "year": "2018",
+        "doi": "10.1093/ptep/pty052",
+        "eprint": "1802.02457",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1093/ptep/pty052"
+      }
+    },
+    "lucietti2021lens": {
+      "type": "article",
+      "fields": {
+        "title": "On the nonexistence of a vacuum black lens",
+        "author": "Lucietti, James and Tomlinson, Fred",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2021",
+        "number": "2",
+        "pages": "005",
+        "year": "2021",
+        "doi": "10.1007/JHEP02(2021)005",
+        "eprint": "2012.00381",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP02(2021)005"
       }
     }
   }

@@ -762,7 +762,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "a2013600075be91a",
+    "version": "18d0b830b668feac",
     "diagrams": "a3694a0de448693c",
     "embedding": "c10aef25dd1f318a",
     "curvature": "a20afe04d7fc58db"
@@ -796,7 +796,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "3c265e477cebbd57",
+    "version": "d13aabfdbaaddaf9",
     "diagrams": "606c7fd2b39fc9d5",
     "conformal": "ef75cb2ee29e15d6",
     "embedding": "163c135cc969d5f9"
@@ -2094,7 +2094,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "84c348255a0b3067",
+    "version": "8d8583197eab0d67",
     "diagrams": "8b39c6bef80d5718",
     "conformal": "573aa16b0b411fe4",
     "embedding": "21018d8011f5d5fe",
@@ -3171,6 +3171,47 @@
     "curvature": "e68dfb59225f4959"
   },
   {
+    "id": "generalized_weyl",
+    "name": "Generalised Weyl",
+    "tags": [
+      "vacuum",
+      "static",
+      "stationary",
+      "black hole",
+      "multiple black holes",
+      "Kaluza-Klein",
+      "compact dimension",
+      "Weyl class",
+      "harmonic function",
+      "axisymmetric",
+      "horizon",
+      "event horizon",
+      "horizon topology",
+      "black hole uniqueness",
+      "conical singularity",
+      "black ring",
+      "black string",
+      "bubble",
+      "instability",
+      "black hole thermodynamics",
+      "Hawking temperature",
+      "black hole entropy",
+      "inverse scattering",
+      "higher dimensions",
+      "five-dimensional",
+      "six-dimensional",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "a603168ae738fc86",
+    "diagrams": "a081e443944945ac",
+    "conformal": "601cb2e9d223bc32",
+    "embedding": "18a33a8feb03abb4",
+    "curvature": "45e0bfb5c4da362c"
+  },
+  {
     "id": "ghost_neutrinos",
     "name": "Ghost Neutrinos",
     "tags": [
@@ -3477,7 +3518,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "9a669abfc10896a9",
+    "version": "11286bcc6c9e9b13",
     "diagrams": "9f49d55edfa17437",
     "conformal": "06e065e27b7e360f",
     "embedding": "ad3b787488c249a5",
@@ -4163,7 +4204,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "1836d51b32f761fe",
+    "version": "e42fbbe410c75a0e",
     "diagrams": "90d54985332dcf14",
     "conformal": "5cfc3dbdae277601",
     "embedding": "94f99c7e8cc53d34",
@@ -6066,7 +6107,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "83a5179137031ee1",
+    "version": "3d306e8136689adf",
     "diagrams": "60b0d7a903cfcf6b",
     "embedding": "38c8718a8d5c3e37",
     "curvature": "9ccccc4c993a2f30"
@@ -6105,7 +6146,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "598520159d4d5559",
+    "version": "de199461f44c348b",
     "diagrams": "fbe2465fce912260",
     "conformal": "42cc22e76d6903e7",
     "embedding": "b633d0ecea5ae29e",
@@ -7428,7 +7469,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "2598deeeed1e1d6c",
+    "version": "17c48a371927c7c1",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -7557,7 +7598,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "41a552d250692d4e",
+    "version": "a3ad8d646d288326",
     "diagrams": "5e6f09418e784399",
     "conformal": "94cab2e957646c35",
     "embedding": "68458b3281a24534"
@@ -9168,7 +9209,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "706863ee712bd4c9",
+    "version": "ae205c446e6eb64a",
     "diagrams": "c383ba43920e5b0b",
     "conformal": "f06e536b192c099c",
     "embedding": "633fa78640daea0a",

@@ -1467,6 +1467,18 @@ Prahlad Chunilal Vaidya's metric with the mass inside each sphere depending on t
 - chart Outgoing: coordinates $(u, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{2m}{r}\right)c^2du^2 - 2c\,du\,dr + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 - chart Husain's Null Fluid: coordinates $(v, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{2f}{r} + \dfrac{2h}{2k - 1}\right)c^2dv^2 + 2c\,dv\,dr + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 
+### Generalised Weyl Solutions
+
+Vacuum spacetimes of $D$ dimensions with $D - 2$ commuting Killing vectors orthogonal to one another, built from Newtonian potentials of thin rods on an axis, the construction of Roberto Emparan and Harvey S. Reall of 2002. Among them are a black hole of five dimensions in the throat of a static Kaluza-Klein bubble and the two black holes that Henriette Elvang and Gary T. Horowitz found held apart by a bubble with no conical singularity.
+
+- id: `generalized_weyl`
+- tags: vacuum, static, stationary, black hole, multiple black holes, Kaluza-Klein, compact dimension, Weyl class, harmonic function, axisymmetric, horizon, event horizon, horizon topology, black hole uniqueness, conical singularity, black ring, black string, bubble, instability, black hole thermodynamics, Hawking temperature, black hole entropy, inverse scattering, higher dimensions, five-dimensional, six-dimensional, exact solution, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,\ldots,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/generalized_weyl.json
+- chart Weyl, Two Holes on a Bubble: coordinates $(t, r, z, \phi, \psi)$, $$ds^2 = -e^{2U_1}c^2dt^2 + e^{2\nu}\left(dr^2 + dz^2\right) + e^{2U_2}d\phi^2 + r^2e^{-2U_1 - 2U_2}d\psi^2$$
+- chart Ring Coordinates, a Hole in the Throat: coordinates $(t, x, y, \phi, \psi)$, $$ds^2 = -\dfrac{1 - \mu x}{1 - \mu y}c^2dt^2 + \dfrac{1 - y}{A^2\left(x - y\right)^3}\left(\dfrac{\left(1 - y\right)\left(1 - \mu y\right)}{1 - x^2}dx^2 + \dfrac{1 - \mu x}{-1 - y}dy^2\right) + \dfrac{2\left(1 - \mu\right)\left(1 - x\right)\left(1 - \mu y\right)}{A^2\left(1 - y\right)\left(1 - \mu x\right)}d\phi^2 + \dfrac{2\left(1 + x\right)\left(1 - y\right)^2\left(-1 - y\right)\left(1 - \mu x\right)\left(1 - \mu y\right)}{\left(1 + \mu\right)A^2\left(x - y\right)^4}d\psi^2$$
+- chart Ring Coordinates, a String Loop, Six Dimensions: coordinates $(t, x, y, \chi, \psi, \phi)$, $$ds^2 = -\dfrac{1 - \mu x}{1 - \mu y}c^2dt^2 + \dfrac{1}{A^2\left(x - y\right)^2}\left(\dfrac{\left(1 - y\right)\left(1 - \mu y\right)}{1 - x^2}dx^2 + \dfrac{1 - \mu x}{-1 - y}dy^2\right) + \dfrac{2\left(1 - \mu\right)\left(1 - x\right)\left(1 - \mu y\right)}{A^2\left(1 - y\right)\left(1 - \mu x\right)}d\chi^2 + \dfrac{2\left(y^2 - 1\right)\left(1 - \mu x\right)}{A^2\left(x - y\right)^2}d\psi^2 + \dfrac{2\left(1 + x\right)\left(1 - y\right)\left(1 - \mu y\right)}{A^2\left(x - y\right)^2}d\phi^2$$
+
 ### Davis-Ray Ghost Neutrinos
 
 A current of neutrinos along one axis of Abraham Taub's static plane symmetric vacuum, which Talmadge M. Davis and John R. Ray found in 1974. The neutrinos carry no energy or momentum, so the geometry around them is that of empty space, with a timelike singularity on one side.

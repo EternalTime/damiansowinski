@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 297,
+  "count": 298,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -8924,6 +8924,11 @@
           "id": "bmpv",
           "kind": "family",
           "text": "A supersymmetric hole of five dimensions that can sit at the centre of supersymmetric black rings, two of which can share its charges [gauntlett2005]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "family",
+          "text": "Without rotation a black Saturn stays in equilibrium inside an expanding bubble, with an acceleration horizon at one end of the axis [tomizawa2024expanding]."
         }
       ],
       "references": [
@@ -8943,7 +8948,8 @@
         "chrusciel2010",
         "szybka2011",
         "emparan2008",
-        "gauntlett2005"
+        "gauntlett2005",
+        "tomizawa2024expanding"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/black_saturn.json",
@@ -9561,6 +9567,11 @@
           "id": "kol_cone",
           "kind": "family",
           "text": "Barak Kol's cone over two spheres, the geometry at the waist of the most lumpy strings, where the horizon pinches and the string turns into a black hole on its circle [kol2005topology, kol2003conical]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "limit_source",
+          "text": "The black hole of five dimensions in the throat of a static Kaluza-Klein bubble becomes this string wrapped on the circle in the limit where its horizon \"swallows the throat of the bubble\" [emparan2002weyl]."
         }
       ],
       "references": [
@@ -9595,7 +9606,8 @@
         "horne1992black",
         "emparan2000branes2",
         "kol2005topology",
-        "kol2003conical"
+        "kol2003conical",
+        "emparan2002weyl"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/black_string.json",
@@ -23722,6 +23734,11 @@
           "id": "counter_rotating_discs",
           "kind": "composite",
           "text": "A displaced cut and reflection join two regions of the Curzon field across a disc of counter rotating matter [bicak1993]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "family",
+          "text": "Roberto Emparan and Harvey S. Reall gave it as their example of a source other than a rod, one that leaves a naked singularity [emparan2002weyl]."
         }
       ],
       "references": [
@@ -23751,7 +23768,8 @@
         "emparanteo2001",
         "boshkayev2019",
         "doroshkevich1965",
-        "semerak2016"
+        "semerak2016",
+        "emparan2002weyl"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/curzon_chazy.json",
@@ -37881,6 +37899,398 @@
       ]
     },
     {
+      "id": "generalized_weyl",
+      "name": "Generalised Weyl Solutions",
+      "short_name": "Generalised Weyl",
+      "description": "Vacuum spacetimes of $D$ dimensions with $D - 2$ commuting Killing vectors orthogonal to one another, built from Newtonian potentials of thin rods on an axis, the construction of Roberto Emparan and Harvey S. Reall of 2002. Among them are a black hole of five dimensions in the throat of a static Kaluza-Klein bubble and the two black holes that Henriette Elvang and Gary T. Horowitz found held apart by a bubble with no conical singularity.",
+      "tags": [
+        "vacuum",
+        "static",
+        "stationary",
+        "black hole",
+        "multiple black holes",
+        "Kaluza-Klein",
+        "compact dimension",
+        "Weyl class",
+        "harmonic function",
+        "axisymmetric",
+        "horizon",
+        "event horizon",
+        "horizon topology",
+        "black hole uniqueness",
+        "conical singularity",
+        "black ring",
+        "black string",
+        "bubble",
+        "instability",
+        "black hole thermodynamics",
+        "Hawking temperature",
+        "black hole entropy",
+        "inverse scattering",
+        "higher dimensions",
+        "five-dimensional",
+        "six-dimensional",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,\\ldots,+)",
+      "convention": "The metrics of the two holes and of the hole in the throat have five dimensions and the metric of the string loop six, and each solves the vacuum equations $R_{\\mu\\nu} = 0$. We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "black_string",
+          "kind": "limit",
+          "text": "In the limit where the horizon of the black hole in the throat \"swallows the throat of the bubble\", it becomes a black string wrapped on the circle [emparan2002weyl]."
+        },
+        {
+          "id": "tangherlini",
+          "kind": "family",
+          "text": "The black hole of five dimensions is a generalised Weyl solution with one finite rod, for time, between two half lines for its two angles [emparan2002weyl]."
+        },
+        {
+          "id": "schwarzschild",
+          "kind": "family",
+          "text": "In Weyl's coordinates Schwarzschild's hole is a rod for time between two half lines for the angle, and with a flat time added its Euclidean section is the static bubble [emparan2002weyl]."
+        },
+        {
+          "id": "kaluza_klein_black_hole",
+          "kind": "family",
+          "text": "Black holes of five dimensions on a circle; where the circle closes on a bubble, a hole can be larger than the circle at infinity [elvang2003bubbles]."
+        },
+        {
+          "id": "myers_compactified",
+          "kind": "family",
+          "text": "Extremally charged black holes of five dimensions on a circle, which can be larger than the circle; on a bubble neutral holes can be larger too [elvang2003bubbles]."
+        },
+        {
+          "id": "myers_perry",
+          "kind": "family",
+          "text": "Harmark wrote this hole with rods: a finite rod for its horizon, in the direction that contains its two angular velocities, between two half lines for its two angles [harmark2004]."
+        },
+        {
+          "id": "black_saturn",
+          "kind": "family",
+          "text": "Tomizawa and Suzuki balanced a static black Saturn inside an expanding bubble, with an acceleration horizon at one end of the axis [tomizawa2024expanding]."
+        },
+        {
+          "id": "belinski_zakharov",
+          "kind": "family",
+          "text": "Tomizawa, Iguchi, and Mishima used this method in 2008 to set two black holes on a bubble rotating in the same sense [tomizawa2008bubbles]."
+        },
+        {
+          "id": "zipoy_voorhees",
+          "kind": "family",
+          "text": "Weyl's field of a rod with any mass per unit length; Emparan and Reall kept every rod at one half per unit length, Schwarzschild's value [emparan2002weyl]."
+        },
+        {
+          "id": "curzon_chazy",
+          "kind": "family",
+          "text": "Weyl's field of a point mass, a naked singularity; Emparan and Reall gave it as the example of a source that leaves the axis singular [emparan2002weyl]."
+        }
+      ],
+      "references": [
+        "emparan2002weyl",
+        "weyl1917",
+        "elvang2003bubbles",
+        "harmark2004",
+        "elvang2005sequences",
+        "harmark2007instabilities",
+        "pomeransky2006ring",
+        "elvang2007",
+        "tomizawa2008bubbles",
+        "astorino2022bubbles",
+        "tomizawa2024expanding",
+        "hollands2008",
+        "chen2008lens",
+        "hollands2011",
+        "khuri2018",
+        "lucietti2021lens"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/generalized_weyl.json",
+      "charts": [
+        {
+          "id": "weyl",
+          "name": "Weyl, Two Holes on a Bubble",
+          "coordinates": [
+            "t",
+            "r",
+            "z",
+            "\\phi",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\phi \\in [0, L)",
+            "\\psi \\in [0, 2\\pi)",
+            "r = 0,\\; z < a_1 \\;\\text{(a rod of } \\psi\\text{, where its circle closes with period } 2\\pi\\text{)}",
+            "r = 0,\\; a_1 \\le z \\le a_2 \\;\\text{(the horizon of one hole, a rod of } t\\text{ of length } a_2 - a_1\\text{)}",
+            "r = 0,\\; a_2 < z < a_3 \\;\\text{(the bubble, a rod of } \\phi\\text{, where its circle closes with period } L\\text{)}",
+            "r = 0,\\; a_3 \\le z \\le a_4 \\;\\text{(the horizon of the other hole, a rod of } t\\text{ of length } a_4 - a_3\\text{)}",
+            "r = 0,\\; z > a_4 \\;\\text{(a rod of } \\psi\\text{, where its circle closes with period } 2\\pi\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "a_1",
+              "description": "Length, the lowest end of a rod on the axis $r = 0$, with $a_1 < a_2 < a_3 < a_4$: below it the circle of $\\psi$ closes, and from it to $a_2$ lies the horizon of one hole"
+            },
+            {
+              "symbol": "a_2",
+              "description": "Length, where that horizon ends and the bubble begins"
+            },
+            {
+              "symbol": "a_3",
+              "description": "Length, where the bubble ends and the horizon of the other hole begins"
+            },
+            {
+              "symbol": "a_4",
+              "description": "Length, where that horizon ends; above it the circle of $\\psi$ closes"
+            },
+            {
+              "symbol": "L = \\dfrac{4\\pi\\left(a_3 - a_2\\right)\\left(a_4 - a_1\\right)}{\\sqrt{\\left(a_4 - a_2\\right)\\left(a_3 - a_1\\right)}}",
+              "description": "Circumference of the circle of $\\phi$ at infinity, the period with which that circle closes smoothly on the bubble, Elvang and Horowitz's (3.9)"
+            },
+            {
+              "symbol": "R_1 = \\sqrt{r^2 + \\left(z - a_1\\right)^2}",
+              "description": "Distance from the rod end $z = a_1$ in the flat space of $r$ and $z$"
+            },
+            {
+              "symbol": "R_2 = \\sqrt{r^2 + \\left(z - a_2\\right)^2}",
+              "description": "Distance from the rod end $z = a_2$ in the flat space of $r$ and $z$"
+            },
+            {
+              "symbol": "R_3 = \\sqrt{r^2 + \\left(z - a_3\\right)^2}",
+              "description": "Distance from the rod end $z = a_3$ in the flat space of $r$ and $z$"
+            },
+            {
+              "symbol": "R_4 = \\sqrt{r^2 + \\left(z - a_4\\right)^2}",
+              "description": "Distance from the rod end $z = a_4$ in the flat space of $r$ and $z$"
+            },
+            {
+              "symbol": "U_1 = U_1(r,z)",
+              "description": "Dimensionless function, the potential of time: $e^{U_1}$ is the rate of a static clock against one at infinity. For the two holes $e^{2U_1} = \\dfrac{\\left(R_1 - z + a_1\\right)\\left(R_3 - z + a_3\\right)}{\\left(R_2 - z + a_2\\right)\\left(R_4 - z + a_4\\right)}$, the potential of the rods of the two horizons, and in a vacuum $\\partial_r^2U_1 + \\dfrac{1}{r}\\partial_rU_1 + \\partial_z^2U_1 = 0$, Laplace's equation with axial symmetry in flat space of three dimensions"
+            },
+            {
+              "symbol": "U_2 = U_2(r,z)",
+              "description": "Dimensionless function, the potential of the circle of $\\phi$: that circle has circumference $Le^{U_2}$, and the circle of $\\psi$ has radius $re^{-U_1 - U_2}$. For the two holes $e^{2U_2} = \\dfrac{R_2 - z + a_2}{R_3 - z + a_3}$, the potential of the rod of the bubble, and in a vacuum $\\partial_r^2U_2 + \\dfrac{1}{r}\\partial_rU_2 + \\partial_z^2U_2 = 0$"
+            },
+            {
+              "symbol": "\\nu = \\nu(r,z)",
+              "description": "Dimensionless function, the conformal factor of the half plane of $r$ and $z$. For the two holes $e^{2\\nu} = \\dfrac{Y_{14}Y_{23}\\left(R_4 - z + a_4\\right)}{4R_1R_2R_3R_4\\left(R_1 - z + a_1\\right)}\\sqrt{\\dfrac{Y_{12}Y_{34}}{Y_{13}Y_{24}}}$, Elvang and Horowitz's (3.7), with $Y_{jk} = R_jR_k + \\left(z - a_j\\right)\\left(z - a_k\\right) + r^2$, and in a vacuum $\\partial_r\\nu = r\\left(\\left(\\partial_rU_1\\right)^2 + \\partial_rU_1\\,\\partial_rU_2 + \\left(\\partial_rU_2\\right)^2 - \\left(\\partial_zU_1\\right)^2 - \\partial_zU_1\\,\\partial_zU_2 - \\left(\\partial_zU_2\\right)^2\\right) - \\partial_rU_1 - \\partial_rU_2$ and $\\partial_z\\nu = r\\left(2\\partial_rU_1\\,\\partial_zU_1 + 2\\partial_rU_2\\,\\partial_zU_2 + \\partial_rU_1\\,\\partial_zU_2 + \\partial_rU_2\\,\\partial_zU_1\\right) - \\partial_zU_1 - \\partial_zU_2$"
+            }
+          ],
+          "convention": "We use Weyl's coordinates $(t, r, z, \\phi, \\psi)$ of Emparan and Reall, with $t$ having dimensions of time, $r$, $z$, and $\\phi$ lengths, and $r$ the distance from the axis. The metric is written for any functions $U_1$, $U_2$, and $\\nu$ of $r$ and $z$, and in a vacuum $U_1$ and $U_2$ solve Laplace's equation with axial symmetry in flat space of three dimensions and $\\nu$ follows from them by two equations of first order. We take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -e^{2U_1}c^2dt^2 + e^{2\\nu}\\left(dr^2 + dz^2\\right) + e^{2U_2}d\\phi^2 + r^2e^{-2U_1 - 2U_2}d\\psi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-e^{2U_1}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "e^{2\\nu}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "e^{2\\nu}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "e^{2U_2}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "r^2e^{-2U_1 - 2U_2}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2\\left(r\\left(\\partial_r U_1\\right)^2 + r\\,\\partial_r U_1\\,\\partial_r U_2 - \\partial_r U_1 + r\\left(\\partial_z U_1\\right)^2 + r\\,\\partial_z U_1\\,\\partial_z U_2 + r\\left(\\partial_r U_2\\right)^2 - \\partial_r U_2 + r\\left(\\partial_z U_2\\right)^2 + r\\,\\partial_r^2\\nu + r\\,\\partial_z^2\\nu\\right)e^{-2\\nu}}{r}",
+          "kretschmann": "K = \\dfrac{4\\left(4r^2\\left(\\partial_r\\nu\\right)^2\\left(\\partial_r U_1\\right)^2 + 4r^2\\left(\\partial_r\\nu\\right)^2\\,\\partial_r U_1\\,\\partial_r U_2 - 4r\\left(\\partial_r\\nu\\right)^2\\,\\partial_r U_1 + 4r^2\\left(\\partial_r\\nu\\right)^2\\left(\\partial_z U_1\\right)^2 + 4r^2\\left(\\partial_r\\nu\\right)^2\\,\\partial_z U_1\\,\\partial_z U_2 + 4r^2\\left(\\partial_r\\nu\\right)^2\\left(\\partial_r U_2\\right)^2 - 4r\\left(\\partial_r\\nu\\right)^2\\,\\partial_r U_2 + 4r^2\\left(\\partial_r\\nu\\right)^2\\left(\\partial_z U_2\\right)^2 + 2\\left(\\partial_r\\nu\\right)^2 + 6r^2\\,\\partial_r\\nu\\left(\\partial_r U_1\\right)^2\\,\\partial_r U_2 - 6r\\,\\partial_r\\nu\\left(\\partial_r U_1\\right)^2 + 4r^2\\,\\partial_r\\nu\\,\\partial_r U_1\\,\\partial_z U_1\\,\\partial_z U_2 + 6r^2\\,\\partial_r\\nu\\,\\partial_r U_1\\left(\\partial_r U_2\\right)^2 - 12r\\,\\partial_r\\nu\\,\\partial_r U_1\\,\\partial_r U_2 + 2r^2\\,\\partial_r\\nu\\,\\partial_r U_1\\left(\\partial_z U_2\\right)^2 - 4r^2\\,\\partial_r\\nu\\,\\partial_r U_1\\,\\partial_r^2 U_1 + 4r^2\\,\\partial_r\\nu\\,\\partial_r U_1\\,\\partial_z^2 U_1 - 2r^2\\,\\partial_r\\nu\\,\\partial_r U_1\\,\\partial_r^2 U_2 + 2r^2\\,\\partial_r\\nu\\,\\partial_r U_1\\,\\partial_z^2 U_2 + 4\\partial_r\\nu\\,\\partial_r U_1 + 2r^2\\,\\partial_r\\nu\\left(\\partial_z U_1\\right)^2\\,\\partial_r U_2 - 2r\\,\\partial_r\\nu\\left(\\partial_z U_1\\right)^2 + 4r^2\\,\\partial_r\\nu\\,\\partial_z U_1\\,\\partial_r U_2\\,\\partial_z U_2 - 4r\\,\\partial_r\\nu\\,\\partial_z U_1\\,\\partial_z U_2 - 8r^2\\,\\partial_r\\nu\\,\\partial_z U_1\\,\\partial_r\\partial_z U_1 - 4r^2\\,\\partial_r\\nu\\,\\partial_z U_1\\,\\partial_r\\partial_z U_2 - 6r\\,\\partial_r\\nu\\left(\\partial_r U_2\\right)^2 - 2r^2\\,\\partial_r\\nu\\,\\partial_r U_2\\,\\partial_r^2 U_1 + 2r^2\\,\\partial_r\\nu\\,\\partial_r U_2\\,\\partial_z^2 U_1 - 4r^2\\,\\partial_r\\nu\\,\\partial_r U_2\\,\\partial_r^2 U_2 + 4r^2\\,\\partial_r\\nu\\,\\partial_r U_2\\,\\partial_z^2 U_2 + 4\\partial_r\\nu\\,\\partial_r U_2 - 2r\\,\\partial_r\\nu\\left(\\partial_z U_2\\right)^2 - 4r^2\\,\\partial_r\\nu\\,\\partial_z U_2\\,\\partial_r\\partial_z U_1 - 8r^2\\,\\partial_r\\nu\\,\\partial_z U_2\\,\\partial_r\\partial_z U_2 + 2r\\,\\partial_r\\nu\\,\\partial_r^2 U_1 - 2r\\,\\partial_r\\nu\\,\\partial_z^2 U_1 + 2r\\,\\partial_r\\nu\\,\\partial_r^2 U_2 - 2r\\,\\partial_r\\nu\\,\\partial_z^2 U_2 + 4r^2\\left(\\partial_z\\nu\\right)^2\\left(\\partial_r U_1\\right)^2 + 4r^2\\left(\\partial_z\\nu\\right)^2\\,\\partial_r U_1\\,\\partial_r U_2 - 4r\\left(\\partial_z\\nu\\right)^2\\,\\partial_r U_1 + 4r^2\\left(\\partial_z\\nu\\right)^2\\left(\\partial_z U_1\\right)^2 + 4r^2\\left(\\partial_z\\nu\\right)^2\\,\\partial_z U_1\\,\\partial_z U_2 + 4r^2\\left(\\partial_z\\nu\\right)^2\\left(\\partial_r U_2\\right)^2 - 4r\\left(\\partial_z\\nu\\right)^2\\,\\partial_r U_2 + 4r^2\\left(\\partial_z\\nu\\right)^2\\left(\\partial_z U_2\\right)^2 + 2\\left(\\partial_z\\nu\\right)^2 + 2r^2\\,\\partial_z\\nu\\left(\\partial_r U_1\\right)^2\\,\\partial_z U_2 + 4r^2\\,\\partial_z\\nu\\,\\partial_r U_1\\,\\partial_z U_1\\,\\partial_r U_2 - 4r\\,\\partial_z\\nu\\,\\partial_r U_1\\,\\partial_z U_1 + 4r^2\\,\\partial_z\\nu\\,\\partial_r U_1\\,\\partial_r U_2\\,\\partial_z U_2 - 4r\\,\\partial_z\\nu\\,\\partial_r U_1\\,\\partial_z U_2 - 8r^2\\,\\partial_z\\nu\\,\\partial_r U_1\\,\\partial_r\\partial_z U_1 - 4r^2\\,\\partial_z\\nu\\,\\partial_r U_1\\,\\partial_r\\partial_z U_2 + 6r^2\\,\\partial_z\\nu\\left(\\partial_z U_1\\right)^2\\,\\partial_z U_2 + 2r^2\\,\\partial_z\\nu\\,\\partial_z U_1\\left(\\partial_r U_2\\right)^2 - 4r\\,\\partial_z\\nu\\,\\partial_z U_1\\,\\partial_r U_2 + 6r^2\\,\\partial_z\\nu\\,\\partial_z U_1\\left(\\partial_z U_2\\right)^2 + 4r^2\\,\\partial_z\\nu\\,\\partial_z U_1\\,\\partial_r^2 U_1 - 4r^2\\,\\partial_z\\nu\\,\\partial_z U_1\\,\\partial_z^2 U_1 + 2r^2\\,\\partial_z\\nu\\,\\partial_z U_1\\,\\partial_r^2 U_2 - 2r^2\\,\\partial_z\\nu\\,\\partial_z U_1\\,\\partial_z^2 U_2 + 4\\partial_z\\nu\\,\\partial_z U_1 - 4r\\,\\partial_z\\nu\\,\\partial_r U_2\\,\\partial_z U_2 - 4r^2\\,\\partial_z\\nu\\,\\partial_r U_2\\,\\partial_r\\partial_z U_1 - 8r^2\\,\\partial_z\\nu\\,\\partial_r U_2\\,\\partial_r\\partial_z U_2 + 2r^2\\,\\partial_z\\nu\\,\\partial_z U_2\\,\\partial_r^2 U_1 - 2r^2\\,\\partial_z\\nu\\,\\partial_z U_2\\,\\partial_z^2 U_1 + 4r^2\\,\\partial_z\\nu\\,\\partial_z U_2\\,\\partial_r^2 U_2 - 4r^2\\,\\partial_z\\nu\\,\\partial_z U_2\\,\\partial_z^2 U_2 + 4\\partial_z\\nu\\,\\partial_z U_2 + 4r\\,\\partial_z\\nu\\,\\partial_r\\partial_z U_1 + 4r\\,\\partial_z\\nu\\,\\partial_r\\partial_z U_2 + 3r^2\\left(\\partial_r U_1\\right)^4 + 6r^2\\left(\\partial_r U_1\\right)^3\\,\\partial_r U_2 - 6r\\left(\\partial_r U_1\\right)^3 + 6r^2\\left(\\partial_r U_1\\right)^2\\left(\\partial_z U_1\\right)^2 + 6r^2\\left(\\partial_r U_1\\right)^2\\,\\partial_z U_1\\,\\partial_z U_2 + 9r^2\\left(\\partial_r U_1\\right)^2\\left(\\partial_r U_2\\right)^2 - 14r\\left(\\partial_r U_1\\right)^2\\,\\partial_r U_2 + 2r^2\\left(\\partial_r U_1\\right)^2\\left(\\partial_z U_2\\right)^2 - 2r^2\\left(\\partial_r U_1\\right)^2\\,\\partial_r^2 U_2 + 5\\left(\\partial_r U_1\\right)^2 + 6r^2\\,\\partial_r U_1\\left(\\partial_z U_1\\right)^2\\,\\partial_r U_2 - 6r\\,\\partial_r U_1\\left(\\partial_z U_1\\right)^2 + 14r^2\\,\\partial_r U_1\\,\\partial_z U_1\\,\\partial_r U_2\\,\\partial_z U_2 - 10r\\,\\partial_r U_1\\,\\partial_z U_1\\,\\partial_z U_2 - 4r^2\\,\\partial_r U_1\\,\\partial_z U_1\\,\\partial_r\\partial_z U_2 + 6r^2\\,\\partial_r U_1\\left(\\partial_r U_2\\right)^3 - 14r\\,\\partial_r U_1\\left(\\partial_r U_2\\right)^2 + 6r^2\\,\\partial_r U_1\\,\\partial_r U_2\\left(\\partial_z U_2\\right)^2 - 4r^2\\,\\partial_r U_1\\,\\partial_r U_2\\,\\partial_r^2 U_1 - 4r^2\\,\\partial_r U_1\\,\\partial_r U_2\\,\\partial_r^2 U_2 + 8\\partial_r U_1\\,\\partial_r U_2 - 4r\\,\\partial_r U_1\\left(\\partial_z U_2\\right)^2 - 4r^2\\,\\partial_r U_1\\,\\partial_z U_2\\,\\partial_r\\partial_z U_1 - 4r^2\\,\\partial_r U_1\\,\\partial_z U_2\\,\\partial_r\\partial_z U_2 + 4r\\,\\partial_r U_1\\,\\partial_r^2 U_1 + 4r\\,\\partial_r U_1\\,\\partial_r^2 U_2 + 3r^2\\left(\\partial_z U_1\\right)^4 + 6r^2\\left(\\partial_z U_1\\right)^3\\,\\partial_z U_2 + 2r^2\\left(\\partial_z U_1\\right)^2\\left(\\partial_r U_2\\right)^2 - 4r\\left(\\partial_z U_1\\right)^2\\,\\partial_r U_2 + 9r^2\\left(\\partial_z U_1\\right)^2\\left(\\partial_z U_2\\right)^2 - 2r^2\\left(\\partial_z U_1\\right)^2\\,\\partial_z^2 U_2 + 2\\left(\\partial_z U_1\\right)^2 + 6r^2\\,\\partial_z U_1\\left(\\partial_r U_2\\right)^2\\,\\partial_z U_2 - 10r\\,\\partial_z U_1\\,\\partial_r U_2\\,\\partial_z U_2 - 4r^2\\,\\partial_z U_1\\,\\partial_r U_2\\,\\partial_r\\partial_z U_1 - 4r^2\\,\\partial_z U_1\\,\\partial_r U_2\\,\\partial_r\\partial_z U_2 + 6r^2\\,\\partial_z U_1\\left(\\partial_z U_2\\right)^3 - 4r^2\\,\\partial_z U_1\\,\\partial_z U_2\\,\\partial_z^2 U_1 - 4r^2\\,\\partial_z U_1\\,\\partial_z U_2\\,\\partial_z^2 U_2 + 4\\partial_z U_1\\,\\partial_z U_2 + 4r\\,\\partial_z U_1\\,\\partial_r\\partial_z U_1 + 4r\\,\\partial_z U_1\\,\\partial_r\\partial_z U_2 + 3r^2\\left(\\partial_r U_2\\right)^4 - 6r\\left(\\partial_r U_2\\right)^3 + 6r^2\\left(\\partial_r U_2\\right)^2\\left(\\partial_z U_2\\right)^2 - 2r^2\\left(\\partial_r U_2\\right)^2\\,\\partial_r^2 U_1 + 5\\left(\\partial_r U_2\\right)^2 - 6r\\,\\partial_r U_2\\left(\\partial_z U_2\\right)^2 - 4r^2\\,\\partial_r U_2\\,\\partial_z U_2\\,\\partial_r\\partial_z U_1 + 4r\\,\\partial_r U_2\\,\\partial_r^2 U_1 + 4r\\,\\partial_r U_2\\,\\partial_r^2 U_2 + 3r^2\\left(\\partial_z U_2\\right)^4 - 2r^2\\left(\\partial_z U_2\\right)^2\\,\\partial_z^2 U_1 + 2\\left(\\partial_z U_2\\right)^2 + 4r\\,\\partial_z U_2\\,\\partial_r\\partial_z U_1 + 4r\\,\\partial_z U_2\\,\\partial_r\\partial_z U_2 + 2r^2\\left(\\partial_r^2 U_1\\right)^2 + 2r^2\\,\\partial_r^2 U_1\\,\\partial_r^2 U_2 + 4r^2\\left(\\partial_r\\partial_z U_1\\right)^2 + 4r^2\\,\\partial_r\\partial_z U_1\\,\\partial_r\\partial_z U_2 + 2r^2\\left(\\partial_z^2 U_1\\right)^2 + 2r^2\\,\\partial_z^2 U_1\\,\\partial_z^2 U_2 + 2r^2\\left(\\partial_r^2 U_2\\right)^2 + 4r^2\\left(\\partial_r\\partial_z U_2\\right)^2 + 2r^2\\left(\\partial_z^2 U_2\\right)^2 + r^2\\left(\\partial_r^2\\nu\\right)^2 + 2r^2\\,\\partial_r^2\\nu\\,\\partial_z^2\\nu + r^2\\left(\\partial_z^2\\nu\\right)^2\\right)e^{-4\\nu}}{r^2}"
+        },
+        {
+          "id": "throat",
+          "name": "Ring Coordinates, a Hole in the Throat",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "\\phi",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in [-1, 1]",
+            "y \\in (-\\infty, -1]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\psi \\in [0, 2\\pi)",
+            "y \\to -\\infty \\;\\text{(the horizon, a 3-sphere, a rod of } t\\text{)}",
+            "x = 1 \\;\\text{(the bubble, a rod of } \\phi\\text{, where its circle closes with period } 2\\pi\\text{)}",
+            "x = -1 \\;\\text{and}\\; y = -1 \\;\\text{(two rods of } \\psi\\text{, where its circle closes with period } 2\\pi\\text{)}",
+            "x = y = -1 \\;\\text{(infinity, where the circle of } \\phi \\text{ has circumference } L\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "A",
+              "description": "Inverse length that sets the scale ($A > 0$)"
+            },
+            {
+              "symbol": "\\mu",
+              "description": "Dimensionless, $0 < \\mu < 1$: as $\\mu \\to 0$ the horizon shrinks to nothing and leaves the static bubble, and as $\\mu \\to 1$ the rods tend to those of a black string wrapped on the circle of $\\phi$"
+            },
+            {
+              "symbol": "L = \\dfrac{2\\pi\\sqrt{2\\left(1 - \\mu\\right)}}{A}",
+              "description": "Circumference of the circle of $\\phi$ at infinity"
+            }
+          ],
+          "convention": "We use the ring coordinates $(t, x, y, \\phi, \\psi)$ of Emparan and Reall, with $t$ having dimensions of time and $x$ and $y$ pure numbers. We take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\dfrac{1 - \\mu x}{1 - \\mu y}c^2dt^2 + \\dfrac{1 - y}{A^2\\left(x - y\\right)^3}\\left(\\dfrac{\\left(1 - y\\right)\\left(1 - \\mu y\\right)}{1 - x^2}dx^2 + \\dfrac{1 - \\mu x}{-1 - y}dy^2\\right) + \\dfrac{2\\left(1 - \\mu\\right)\\left(1 - x\\right)\\left(1 - \\mu y\\right)}{A^2\\left(1 - y\\right)\\left(1 - \\mu x\\right)}d\\phi^2 + \\dfrac{2\\left(1 + x\\right)\\left(1 - y\\right)^2\\left(-1 - y\\right)\\left(1 - \\mu x\\right)\\left(1 - \\mu y\\right)}{\\left(1 + \\mu\\right)A^2\\left(x - y\\right)^4}d\\psi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\mu\\,x - 1}{\\mu\\,y - 1}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "-\\dfrac{\\left(y - 1\\right)^2\\left(\\mu\\,y - 1\\right)}{A^2\\left(x + 1\\right)\\left(x - 1\\right)\\left(y - x\\right)^3}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{\\left(y - 1\\right)\\left(\\mu\\,x - 1\\right)}{A^2\\left(y + 1\\right)\\left(y - x\\right)^3}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{2\\left(\\mu - 1\\right)\\left(x - 1\\right)\\left(\\mu\\,y - 1\\right)}{A^2\\left(y - 1\\right)\\left(\\mu\\,x - 1\\right)}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{2\\left(y - 1\\right)^2\\left(x + 1\\right)\\left(y + 1\\right)\\left(\\mu\\,x - 1\\right)\\left(\\mu\\,y - 1\\right)}{A^2\\left(\\mu + 1\\right)\\left(y - x\\right)^4}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{3A^4\\left(y - x\\right)^6\\left(8\\mu^6\\,x^4\\,y^4 - 8\\mu^6\\,x^3\\,y^4 - 24\\mu^5\\,x^3\\,y^4 + 4\\mu^6\\,x^2\\,y^4 + 16\\mu^5\\,x^2\\,y^4 + 28\\mu^4\\,x^2\\,y^4 + 4\\mu^6\\,x\\,y^4 - 12\\mu^5\\,x\\,y^4 - 12\\mu^4\\,x\\,y^4 - 12\\mu^3\\,x\\,y^4 + 3\\mu^6\\,y^4 - 4\\mu^5\\,y^4 + 2\\mu^4\\,y^4 + 4\\mu^3\\,y^4 + 3\\mu^2\\,y^4 - 16\\mu^6\\,x^4\\,y^3 - 16\\mu^5\\,x^4\\,y^3 + 12\\mu^6\\,x^3\\,y^3 + 72\\mu^5\\,x^3\\,y^3 + 44\\mu^4\\,x^3\\,y^3 + 20\\mu^6\\,x^2\\,y^3 - 80\\mu^5\\,x^2\\,y^3 - 92\\mu^4\\,x^2\\,y^3 - 40\\mu^3\\,x^2\\,y^3 + 2\\mu^6\\,x\\,y^3 - 48\\mu^5\\,x\\,y^3 + 128\\mu^4\\,x\\,y^3 + 40\\mu^3\\,x\\,y^3 + 6\\mu^2\\,x\\,y^3 - 6\\mu^6\\,y^3 - 8\\mu^5\\,y^3 + 40\\mu^4\\,y^3 - 48\\mu^3\\,y^3 - 10\\mu^2\\,y^3 + 8\\mu^6\\,x^4\\,y^2 + 32\\mu^5\\,x^4\\,y^2 + 8\\mu^4\\,x^4\\,y^2 - 8\\mu^6\\,x^3\\,y^2 - 52\\mu^5\\,x^3\\,y^2 - 112\\mu^4\\,x^3\\,y^2 - 20\\mu^3\\,x^3\\,y^2 + 15\\mu^6\\,x^2\\,y^2 - 36\\mu^5\\,x^2\\,y^2 + 186\\mu^4\\,x^2\\,y^2 + 108\\mu^3\\,x^2\\,y^2 + 15\\mu^2\\,x^2\\,y^2 - 8\\mu^6\\,x\\,y^2 - 28\\mu^5\\,x\\,y^2 + 112\\mu^4\\,x\\,y^2 - 252\\mu^3\\,x\\,y^2 - 16\\mu^2\\,x\\,y^2 + 3\\mu^6\\,y^2 + 20\\mu^5\\,y^2 + 10\\mu^4\\,y^2 - 92\\mu^3\\,y^2 + 107\\mu^2\\,y^2 - 16\\mu^5\\,x^4\\,y - 16\\mu^4\\,x^4\\,y + 4\\mu^6\\,x^3\\,y + 8\\mu^5\\,x^3\\,y + 68\\mu^4\\,x^3\\,y + 48\\mu^3\\,x^3\\,y - 10\\mu^6\\,x^2\\,y - 32\\mu^5\\,x^2\\,y + 56\\mu^4\\,x^2\\,y - 168\\mu^3\\,x^2\\,y - 38\\mu^2\\,x^2\\,y + 2\\mu^6\\,x\\,y + 32\\mu^5\\,x\\,y + 40\\mu^4\\,x\\,y - 152\\mu^3\\,x\\,y + 206\\mu^2\\,x\\,y - 8\\mu^5\\,y - 28\\mu^4\\,y + 100\\mu^2\\,y - 96\\mu\\,y + 8\\mu^4\\,x^4 - 4\\mu^5\\,x^3 - 28\\mu^3\\,x^3 + 3\\mu^6\\,x^2 + 4\\mu^5\\,x^2 + 14\\mu^4\\,x^2 - 28\\mu^3\\,x^2 + 55\\mu^2\\,x^2 - 8\\mu^5\\,x - 12\\mu^4\\,x - 8\\mu^3\\,x + 60\\mu^2\\,x - 64\\mu\\,x + 8\\mu^4 + 8\\mu^3 - 8\\mu^2 - 32\\mu + 32\\right)}{2\\left(y - 1\\right)^6\\left(\\mu\\,x - 1\\right)^4\\left(\\mu\\,y - 1\\right)^4}"
+        },
+        {
+          "id": "six",
+          "name": "Ring Coordinates, a String Loop, Six Dimensions",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "\\chi",
+            "\\psi",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in [-1, 1]",
+            "y \\in (-\\infty, -1]",
+            "\\chi \\in [0, 2\\pi)",
+            "\\psi \\in [0, 2\\pi)",
+            "\\phi \\in [0, 2\\pi)",
+            "y \\to -\\infty \\;\\text{(the horizon, } S^3 \\times S^1\\text{ with the circle of } \\psi\\text{, a rod of } t\\text{)}",
+            "x = 1 \\;\\text{(the bubble, a rod of } \\chi\\text{, where its circle closes with period } 2\\pi\\text{)}",
+            "x = -1 \\;\\text{(a rod of } \\phi\\text{, where its circle closes with period } 2\\pi\\text{)}",
+            "y = -1 \\;\\text{(a rod of } \\psi\\text{, where its circle closes with period } 2\\pi\\text{)}",
+            "x = y = -1 \\;\\text{(infinity, where the circle of } \\chi \\text{ has circumference } L\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "A",
+              "description": "Inverse length that sets the scale ($A > 0$)"
+            },
+            {
+              "symbol": "\\mu",
+              "description": "Dimensionless, $0 < \\mu < 1$: as $\\mu \\to 0$ the horizon shrinks to nothing and leaves the static bubble of six dimensions, and as $\\mu \\to 1$ the metric becomes a black string wrapped on the circle of $\\chi$"
+            },
+            {
+              "symbol": "L = \\dfrac{2\\pi\\sqrt{2\\left(1 - \\mu\\right)}}{A}",
+              "description": "Circumference of the circle of $\\chi$ at infinity"
+            }
+          ],
+          "convention": "We use the ring coordinates $(t, x, y, \\chi, \\psi, \\phi)$ of Emparan and Reall in six dimensions, with $t$ having dimensions of time and $x$ and $y$ pure numbers. We take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\dfrac{1 - \\mu x}{1 - \\mu y}c^2dt^2 + \\dfrac{1}{A^2\\left(x - y\\right)^2}\\left(\\dfrac{\\left(1 - y\\right)\\left(1 - \\mu y\\right)}{1 - x^2}dx^2 + \\dfrac{1 - \\mu x}{-1 - y}dy^2\\right) + \\dfrac{2\\left(1 - \\mu\\right)\\left(1 - x\\right)\\left(1 - \\mu y\\right)}{A^2\\left(1 - y\\right)\\left(1 - \\mu x\\right)}d\\chi^2 + \\dfrac{2\\left(y^2 - 1\\right)\\left(1 - \\mu x\\right)}{A^2\\left(x - y\\right)^2}d\\psi^2 + \\dfrac{2\\left(1 + x\\right)\\left(1 - y\\right)\\left(1 - \\mu y\\right)}{A^2\\left(x - y\\right)^2}d\\phi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\mu\\,x - 1}{\\mu\\,y - 1}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "-\\dfrac{\\left(y - 1\\right)\\left(\\mu\\,y - 1\\right)}{A^2\\left(x + 1\\right)\\left(x - 1\\right)\\left(y - x\\right)^2}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{\\mu\\,x - 1}{A^2\\left(y + 1\\right)\\left(y - x\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "-\\dfrac{2\\left(\\mu - 1\\right)\\left(x - 1\\right)\\left(\\mu\\,y - 1\\right)}{A^2\\left(y - 1\\right)\\left(\\mu\\,x - 1\\right)}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{2\\left(y + 1\\right)\\left(y - 1\\right)\\left(\\mu\\,x - 1\\right)}{A^2\\left(y - x\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{2\\left(x + 1\\right)\\left(y - 1\\right)\\left(\\mu\\,y - 1\\right)}{A^2\\left(y - x\\right)^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{A^4\\left(y - x\\right)^4\\left(9\\mu^6\\,x^4\\,y^4 - 6\\mu^6\\,x^3\\,y^4 - 30\\mu^5\\,x^3\\,y^4 + 3\\mu^6\\,x^2\\,y^4 + 8\\mu^5\\,x^2\\,y^4 + 43\\mu^4\\,x^2\\,y^4 + 10\\mu^6\\,x\\,y^4 - 16\\mu^5\\,x\\,y^4 - 8\\mu^4\\,x\\,y^4 - 22\\mu^3\\,x\\,y^4 + 9\\mu^6\\,y^4 - 10\\mu^5\\,y^4 - 5\\mu^4\\,y^4 + 6\\mu^3\\,y^4 + 9\\mu^2\\,y^4 - 18\\mu^6\\,x^4\\,y^3 - 18\\mu^5\\,x^4\\,y^3 + 14\\mu^6\\,x^3\\,y^3 + 76\\mu^5\\,x^3\\,y^3 + 54\\mu^4\\,x^3\\,y^3 + 28\\mu^6\\,x^2\\,y^3 - 98\\mu^5\\,x^2\\,y^3 - 92\\mu^4\\,x^2\\,y^3 - 54\\mu^3\\,x^2\\,y^3 - 6\\mu^6\\,x\\,y^3 - 68\\mu^5\\,x\\,y^3 + 178\\mu^4\\,x\\,y^3 + 40\\mu^3\\,x\\,y^3 - 18\\mu^6\\,y^3 - 12\\mu^5\\,y^3 + 76\\mu^4\\,y^3 - 58\\mu^3\\,y^3 - 24\\mu^2\\,y^3 + 9\\mu^6\\,x^4\\,y^2 + 36\\mu^5\\,x^4\\,y^2 + 9\\mu^4\\,x^4\\,y^2 - 14\\mu^6\\,x^3\\,y^2 - 56\\mu^5\\,x^3\\,y^2 - 122\\mu^4\\,x^3\\,y^2 - 24\\mu^3\\,x^3\\,y^2 + 20\\mu^6\\,x^2\\,y^2 - 18\\mu^5\\,x^2\\,y^2 + 200\\mu^4\\,x^2\\,y^2 + 102\\mu^3\\,x^2\\,y^2 + 20\\mu^2\\,x^2\\,y^2 - 6\\mu^6\\,x\\,y^2 - 24\\mu^5\\,x\\,y^2 + 82\\mu^4\\,x\\,y^2 - 292\\mu^3\\,x\\,y^2 + 20\\mu^2\\,x\\,y^2 + 4\\mu\\,x\\,y^2 + 9\\mu^6\\,y^2 + 42\\mu^5\\,y^2 - 5\\mu^4\\,y^2 - 122\\mu^3\\,y^2 + 130\\mu^2\\,y^2 - 18\\mu^5\\,x^4\\,y - 18\\mu^4\\,x^4\\,y + 6\\mu^6\\,x^3\\,y + 16\\mu^5\\,x^3\\,y + 70\\mu^4\\,x^3\\,y + 52\\mu^3\\,x^3\\,y - 24\\mu^6\\,x^2\\,y - 42\\mu^5\\,x^2\\,y + 52\\mu^4\\,x^2\\,y - 166\\mu^3\\,x^2\\,y - 36\\mu^2\\,x^2\\,y + 2\\mu^6\\,x\\,y + 56\\mu^5\\,x\\,y + 50\\mu^4\\,x\\,y - 156\\mu^3\\,x\\,y + 208\\mu^2\\,x\\,y - 16\\mu\\,x\\,y - 20\\mu^5\\,y - 50\\mu^4\\,y + 22\\mu^3\\,y + 124\\mu^2\\,y - 112\\mu\\,y + 9\\mu^4\\,x^4 - 6\\mu^5\\,x^3 - 2\\mu^4\\,x^3 - 28\\mu^3\\,x^3 + 9\\mu^6\\,x^2 + 6\\mu^5\\,x^2 + 13\\mu^4\\,x^2 - 26\\mu^3\\,x^2 + 52\\mu^2\\,x^2 - 20\\mu^5\\,x - 14\\mu^4\\,x - 2\\mu^3\\,x + 60\\mu^2\\,x - 60\\mu\\,x + 20\\mu^4 + 8\\mu^3 - 23\\mu^2 - 32\\mu + 36\\right)}{2\\left(y - 1\\right)^4\\left(\\mu\\,x - 1\\right)^4\\left(\\mu\\,y - 1\\right)^4}"
+        }
+      ]
+    },
+    {
       "id": "ghost_neutrinos",
       "name": "Davis-Ray Ghost Neutrinos",
       "short_name": "Ghost Neutrinos",
@@ -41396,6 +41806,11 @@
           "id": "string_cylindrical_waves",
           "kind": "family",
           "text": "A cylindrical soliton family around a string contains Xanthopoulos's waves [kleidis2010]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "family",
+          "text": "Shinya Tomizawa, Hideo Iguchi, and Takashi Mishima used this method to set two black holes on a Kaluza-Klein bubble rotating in the same sense [tomizawa2008bubbles]."
         }
       ],
       "references": [
@@ -41417,7 +41832,8 @@
         "pomeransky2006",
         "elvang2007",
         "tomizawa2014",
-        "kleidis2010"
+        "kleidis2010",
+        "tomizawa2008bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/belinski_zakharov.json",
@@ -48745,6 +49161,11 @@
           "id": "naked_black_holes",
           "kind": "generalisation",
           "text": "The four dimensional metric of the charged hole with the coupling $\\sqrt{3}$ of the dilaton freed to any strength $a$. Close to extremality and with a large horizon these black holes are naked [horowitz1997naked]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "family",
+          "text": "On a Kaluza-Klein bubble, where the circle closes, a neutral black hole of five dimensions can be larger than the circle at infinity [elvang2003bubbles]."
         }
       ],
       "references": [
@@ -48769,7 +49190,8 @@
         "myers1987compact",
         "kallosh1995white",
         "ortin1996",
-        "horowitz1997naked"
+        "horowitz1997naked",
+        "elvang2003bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kaluza_klein_black_hole.json",
@@ -69911,6 +70333,11 @@
           "id": "kol_cone",
           "kind": "family",
           "text": "The pinch where an uncharged hole on a circle, grown until its poles meet, turns into a lumpy black string, at a cone over two spheres [kol2006caged]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "family",
+          "text": "On a Kaluza-Klein bubble neutral black holes of five dimensions can also be larger than the circle at infinity [elvang2003bubbles]."
         }
       ],
       "references": [
@@ -69931,7 +70358,8 @@
         "myers1986",
         "kastor1993",
         "horowitz2012",
-        "grossperry1983"
+        "grossperry1983",
+        "elvang2003bubbles"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/myers_compactified.json",
@@ -70175,6 +70603,11 @@
           "id": "gutowski_reall",
           "kind": "family",
           "text": "A charged hole of anti-de Sitter space that spins equally in two planes. It is supersymmetric, and its size fixes its charge and its spin [gutowski2004]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "family",
+          "text": "Troels Harmark wrote this hole with rods: a finite rod for its horizon, in the direction that contains its two angular velocities, between two half lines for its two angles [harmark2004]."
         }
       ],
       "references": [
@@ -70203,7 +70636,8 @@
         "dowker1995",
         "breckenridge1997",
         "gauntlett1999",
-        "gutowski2004"
+        "gutowski2004",
+        "harmark2004"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/myers_perry.json",
@@ -85221,6 +85655,11 @@
           "id": "alvi_binary",
           "kind": "composite",
           "text": "Two of these holes on a circular orbit, each distorted by the other's tide and joined to a post-Newtonian field between them [alvi2000]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "family",
+          "text": "Its time and its angle around an axis are two potentials of thin rods in flat space, and with a flat time added its Euclidean section is a static Kaluza-Klein bubble [emparan2002weyl]."
         }
       ],
       "references": [
@@ -85379,7 +85818,8 @@
         "bonanno2000",
         "schutzhold2002",
         "nucamendi2001alternative",
-        "alvi2000"
+        "alvi2000",
+        "emparan2002weyl"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
@@ -86571,6 +87011,11 @@
           "id": "kol_cone",
           "kind": "family",
           "text": "Tangherlini's hole on a circle, grown until its poles meet around it, reaches a cone over two spheres, where it turns into a lumpy black string [kol2005topology]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "family",
+          "text": "In five dimensions this hole is a generalised Weyl solution, one finite rod for time between two half lines for the angles, and in six or more it has too few commuting Killing vectors to be one [emparan2002weyl]."
         }
       ],
       "references": [
@@ -86604,7 +87049,8 @@
         "clement2004",
         "gauntlett1999",
         "behrndt1999",
-        "kol2005topology"
+        "kol2005topology",
+        "emparan2002weyl"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/tangherlini.json",
@@ -107163,6 +107609,11 @@
           "id": "rotating_neutron_star_exterior",
           "kind": "generalisation",
           "text": "A spinning, magnetized star with a free mass quadrupole moment. With no spin, no dipole, and no extra quadrupole it is the member with $\\delta = 2$ [manko2000neutron]."
+        },
+        {
+          "id": "generalized_weyl",
+          "kind": "family",
+          "text": "Roberto Emparan and Harvey S. Reall built their solutions of more dimensions from rods of one half per unit length alone, Schwarzschild's value [emparan2002weyl]."
         }
       ],
       "references": [
@@ -107193,7 +107644,8 @@
         "astorino2022swirling",
         "boshkayev2012qm",
         "benachour2026",
-        "manko2000neutron"
+        "manko2000neutron",
+        "emparan2002weyl"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/zipoy_voorhees.json",
