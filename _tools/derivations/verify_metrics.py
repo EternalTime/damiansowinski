@@ -5830,5 +5830,10 @@ DIMENSIONS.update(_godel_black_hole_5d.DIMENSIONS)
 HELD.update(_godel_black_hole_5d.HELD)
 RATES.update(_godel_black_hole_5d.RATES)
 
+import singular_plane_waves as _singular_plane_waves
+DIMENSIONS.update(_singular_plane_waves.DIMENSIONS)
+HELD.update(_singular_plane_waves.HELD)
+RATES.update(_singular_plane_waves.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
