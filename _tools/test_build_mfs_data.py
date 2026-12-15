@@ -6121,6 +6121,13 @@ class Slices(unittest.TestCase):
         if key == "waves_in_friedmann/closed_toroidal/closed":
             # The closed stiff universe at its greatest expansion, eta = pi/4, from axis to axis.
             return (lambda X: math.pi / 4), list(self.reach(surface))
+        if key in ("zero_scalar_curvature_wormholes/space_isotropic/radial",
+                   "zero_scalar_curvature_wormholes/space_compact/radial"):
+            # The moment t = 0 embedded in the throat chart's x, r = r_s + x^2 at r_s = 1, drawn in the isotropic
+            # radius rho = (sqrt(x^2 + 1) + x)^2/4 and in v = x/sqrt(x^2 + 1).
+            if "/space_isotropic/" in key:
+                return (lambda X: 0.0), [(math.sqrt(x * x + 1) + x) ** 2 / 4 for x in self.reach(surface)]
+            return (lambda X: 0.0), [x / math.sqrt(x * x + 1) for x in self.reach(surface)]
         if surface["pieces"][0].get("grid"):
             u = surface["pieces"][0]["grid"]["u"][-1]
             return (lambda X: 0.0), [-u, u]

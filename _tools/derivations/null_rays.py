@@ -19648,5 +19648,8 @@ _sound_horizons_drawings.register_null(sys.modules[__name__])
 import mtz_black_holes_drawings as _mtz_black_holes_drawings
 _mtz_black_holes_drawings.register_null(sys.modules[__name__])
 
+import zero_scalar_curvature_wormholes_drawings as _zero_scalar_curvature_wormholes_drawings
+_zero_scalar_curvature_wormholes_drawings.register_null(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())

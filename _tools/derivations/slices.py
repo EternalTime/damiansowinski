@@ -5399,3 +5399,6 @@ _generalized_weyl_drawings.register_slices(sys.modules[__name__])
 
 import black_hole_bubbles_drawings as _black_hole_bubbles_drawings  # noqa: E402
 _black_hole_bubbles_drawings.register_slices(sys.modules[__name__])
+
+import zero_scalar_curvature_wormholes_drawings as _zero_scalar_curvature_wormholes_drawings  # noqa: E402
+_zero_scalar_curvature_wormholes_drawings.register_slices(sys.modules[__name__])
