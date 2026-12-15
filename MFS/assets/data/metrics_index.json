@@ -733,6 +733,54 @@
     "curvature": "50ef041f5cf30850"
   },
   {
+    "id": "black_rings",
+    "name": "Black Rings",
+    "tags": [
+      "stationary",
+      "rotating",
+      "rotating black hole",
+      "black hole",
+      "black ring",
+      "axisymmetric",
+      "angular momentum",
+      "mass",
+      "frame dragging",
+      "ergoregion",
+      "horizon",
+      "event horizon",
+      "horizon topology",
+      "Hawking temperature",
+      "black hole entropy",
+      "extremal",
+      "conical singularity",
+      "closed timelike curves",
+      "curvature singularity",
+      "causal structure",
+      "maximal extension",
+      "black hole uniqueness",
+      "instability",
+      "dipole",
+      "dilaton",
+      "Einstein-Maxwell-dilaton",
+      "supersymmetric",
+      "supergravity",
+      "string theory",
+      "inverse scattering",
+      "soliton",
+      "asymptotically flat",
+      "higher dimensions",
+      "five-dimensional",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "3e0a642a35c207e7",
+    "diagrams": "fbb52b7f852ca229",
+    "embedding": "489035c853c1e46d",
+    "curvature": "29fc910b0e2bf999"
+  },
+  {
     "id": "black_saturn",
     "name": "Black Saturn",
     "tags": [
@@ -762,7 +810,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "18d0b830b668feac",
+    "version": "91d34adc58147e6b",
     "diagrams": "a3694a0de448693c",
     "embedding": "c10aef25dd1f318a",
     "curvature": "a20afe04d7fc58db"
@@ -796,7 +844,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "9ae4e16bb79dafe5",
+    "version": "ae7496f39bc6696b",
     "diagrams": "606c7fd2b39fc9d5",
     "conformal": "ef75cb2ee29e15d6",
     "embedding": "163c135cc969d5f9"
@@ -841,7 +889,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "75b7adb5beb07cb1",
+    "version": "91265d852d5d5c79",
     "diagrams": "e06db6cd616f0ae4",
     "conformal": "3b2693a7a9691132",
     "embedding": "7d07c7f54d0959fc",
@@ -3315,7 +3363,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "a603168ae738fc86",
+    "version": "72aec02a05f24685",
     "diagrams": "a081e443944945ac",
     "conformal": "601cb2e9d223bc32",
     "embedding": "18a33a8feb03abb4",
@@ -3696,7 +3744,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "11286bcc6c9e9b13",
+    "version": "769ca4742614c395",
     "diagrams": "9f49d55edfa17437",
     "conformal": "06e065e27b7e360f",
     "embedding": "ad3b787488c249a5",
@@ -6420,7 +6468,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "2dc1dd9714469e0e",
+    "version": "3e3174f4bda0e9d7",
     "diagrams": "fbe2465fce912260",
     "conformal": "42cc22e76d6903e7",
     "embedding": "b633d0ecea5ae29e",

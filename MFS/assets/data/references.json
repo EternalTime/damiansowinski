@@ -1,5 +1,5 @@
 {
-  "version": "5c3c1facfe720ca3",
+  "version": "f7c4ca3e179f01ab",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -60148,6 +60148,418 @@
         "eprint": "2607.04762",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/2607.04762"
+      }
+    },
+    "emparan2004dipolering": {
+      "type": "article",
+      "fields": {
+        "title": "Rotating Circular Strings, and Infinite Non-Uniqueness of Black Rings",
+        "author": "Emparan, Roberto",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "3",
+        "pages": "064",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/03/064",
+        "eprint": "hep-th/0402149",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/03/064"
+      }
+    },
+    "emparan2008extremal": {
+      "type": "article",
+      "fields": {
+        "title": "Exact microscopic entropy of non-supersymmetric extremal black rings",
+        "author": "Emparan, Roberto",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "25",
+        "number": "17",
+        "pages": "175005",
+        "year": "2008",
+        "doi": "10.1088/0264-9381/25/17/175005",
+        "eprint": "0803.1801",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/25/17/175005"
+      }
+    },
+    "bena2005ring": {
+      "type": "article",
+      "fields": {
+        "title": "One ring to rule them all ... and in the darkness bind them?",
+        "author": "Bena, Iosif and Warner, Nicholas P.",
+        "journal": "Advances in Theoretical and Mathematical Physics",
+        "volume": "9",
+        "number": "5",
+        "pages": "667--701",
+        "year": "2005",
+        "doi": "10.4310/ATMP.2005.v9.n5.a1",
+        "eprint": "hep-th/0408106",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.4310/ATMP.2005.v9.n5.a1"
+      }
+    },
+    "elvang2005threecharge": {
+      "type": "article",
+      "fields": {
+        "title": "Supersymmetric black rings and three-charge supertubes",
+        "author": "Elvang, Henriette and Emparan, Roberto and Mateos, David and Reall, Harvey S.",
+        "journal": "Physical Review D",
+        "volume": "71",
+        "number": "2",
+        "pages": "024033",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.71.024033",
+        "eprint": "hep-th/0408120",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.71.024033"
+      }
+    },
+    "gauntlett2005general": {
+      "type": "article",
+      "fields": {
+        "title": "General concentric black rings",
+        "author": "Gauntlett, Jerome P. and Gutowski, Jan B.",
+        "journal": "Physical Review D",
+        "volume": "71",
+        "number": "4",
+        "pages": "045002",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.71.045002",
+        "eprint": "hep-th/0408122",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.71.045002"
+      }
+    },
+    "bena2004microscopic": {
+      "type": "article",
+      "fields": {
+        "title": "Microscopic Description of Black Rings in AdS/CFT",
+        "author": "Bena, Iosif and Kraus, Per",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "12",
+        "pages": "070",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/12/070",
+        "eprint": "hep-th/0408186",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/12/070"
+      }
+    },
+    "cyrier2005ring": {
+      "type": "article",
+      "fields": {
+        "title": "Microscopic Entropy of the Black Ring",
+        "author": "Cyrier, Michelle and Guica, Monica and Mateos, David and Strominger, Andrew",
+        "journal": "Physical Review Letters",
+        "volume": "94",
+        "number": "19",
+        "pages": "191601",
+        "year": "2005",
+        "doi": "10.1103/PhysRevLett.94.191601",
+        "eprint": "hep-th/0411187",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.94.191601"
+      }
+    },
+    "mishima2006ring": {
+      "type": "article",
+      "fields": {
+        "title": "New axisymmetric stationary solutions of five-dimensional vacuum Einstein equations with asymptotic flatness",
+        "author": "Mishima, Takashi and Iguchi, Hideo",
+        "journal": "Physical Review D",
+        "volume": "73",
+        "number": "4",
+        "pages": "044030",
+        "year": "2006",
+        "doi": "10.1103/PhysRevD.73.044030",
+        "eprint": "hep-th/0504018",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.73.044030"
+      }
+    },
+    "figueras2005ring": {
+      "type": "article",
+      "fields": {
+        "title": "A black ring with a rotating 2-sphere",
+        "author": "Figueras, Pau",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2005",
+        "number": "7",
+        "pages": "039",
+        "year": "2005",
+        "doi": "10.1088/1126-6708/2005/07/039",
+        "eprint": "hep-th/0505244",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2005/07/039"
+      }
+    },
+    "iguchi2006solitonic": {
+      "type": "article",
+      "fields": {
+        "title": "Solitonic generation of vacuum solutions in five-dimensional general relativity",
+        "author": "Iguchi, Hideo and Mishima, Takashi",
+        "journal": "Physical Review D",
+        "volume": "74",
+        "number": "2",
+        "pages": "024029",
+        "year": "2006",
+        "doi": "10.1103/PhysRevD.74.024029",
+        "eprint": "hep-th/0605090",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.74.024029"
+      }
+    },
+    "iguchi2007diring": {
+      "type": "article",
+      "fields": {
+        "title": "Black di-ring and infinite nonuniqueness",
+        "author": "Iguchi, Hideo and Mishima, Takashi",
+        "journal": "Physical Review D",
+        "volume": "75",
+        "number": "6",
+        "pages": "064018",
+        "year": "2007",
+        "doi": "10.1103/PhysRevD.75.064018",
+        "eprint": "hep-th/0701043",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.75.064018",
+        "note": "Erratum: Phys. Rev. D 78, 069903 (2008)"
+      }
+    },
+    "morisawa2008ring": {
+      "type": "article",
+      "fields": {
+        "title": "Boundary value problem for black rings",
+        "author": "Morisawa, Yoshiyuki and Tomizawa, Shinya and Yasui, Yukinori",
+        "journal": "Physical Review D",
+        "volume": "77",
+        "number": "6",
+        "pages": "064019",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.77.064019",
+        "eprint": "0710.4600",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.77.064019"
+      }
+    },
+    "elvang2008bicycling": {
+      "type": "article",
+      "fields": {
+        "title": "Bicycling black rings",
+        "author": "Elvang, Henriette and Rodriguez, Maria J.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2008",
+        "number": "4",
+        "pages": "045",
+        "year": "2008",
+        "doi": "10.1088/1126-6708/2008/04/045",
+        "eprint": "0712.2425",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2008/04/045"
+      }
+    },
+    "reall2008ring": {
+      "type": "article",
+      "fields": {
+        "title": "Counting the microstates of a vacuum black ring",
+        "author": "Reall, Harvey S.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2008",
+        "number": "5",
+        "pages": "013",
+        "year": "2008",
+        "doi": "10.1088/1126-6708/2008/05/013",
+        "eprint": "0712.3226",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2008/05/013"
+      }
+    },
+    "durkee2009ring": {
+      "type": "article",
+      "fields": {
+        "title": "Geodesics and symmetries of doubly spinning black rings",
+        "author": "Durkee, Mark",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "26",
+        "number": "8",
+        "pages": "085016",
+        "year": "2009",
+        "doi": "10.1088/0264-9381/26/8/085016",
+        "eprint": "0812.0235",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/26/8/085016"
+      }
+    },
+    "chrusciel2010pomeransky": {
+      "type": "article",
+      "fields": {
+        "title": "On the global structure of the Pomeransky-Senkov black holes",
+        "author": "Chru\\'sciel, Piotr T. and Cortier, Julien and Garc\\'ia-Parrado G\\'omez-Lobo, Alfonso",
+        "journal": "Advances in Theoretical and Mathematical Physics",
+        "volume": "14",
+        "number": "6",
+        "pages": "1779--1856",
+        "year": "2010",
+        "doi": "10.4310/ATMP.2010.v14.n6.a5",
+        "eprint": "0911.0802",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.4310/ATMP.2010.v14.n6.a5"
+      }
+    },
+    "chrusciel2011causality": {
+      "type": "article",
+      "fields": {
+        "title": "Stable causality of the Pomeransky-Senkov black holes",
+        "author": "Chru\\'sciel, Piotr T. and Szybka, Sebastian J.",
+        "journal": "Advances in Theoretical and Mathematical Physics",
+        "volume": "15",
+        "number": "1",
+        "pages": "175--178",
+        "year": "2011",
+        "doi": "10.4310/ATMP.2011.v15.n1.a5",
+        "eprint": "1010.0213",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.4310/ATMP.2011.v15.n1.a5"
+      }
+    },
+    "armas2011dipole": {
+      "type": "article",
+      "fields": {
+        "title": "Maximal analytic extension and hidden symmetries of the dipole black ring",
+        "author": "Armas, Jay",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "28",
+        "number": "23",
+        "pages": "235014",
+        "year": "2011",
+        "doi": "10.1088/0264-9381/28/23/235014",
+        "eprint": "1011.5618",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/28/23/235014"
+      }
+    },
+    "chen2011unbalanced": {
+      "type": "article",
+      "fields": {
+        "title": "Unbalanced Pomeransky-Sen'kov black ring",
+        "author": "Chen, Yu and Hong, Kenneth and Teo, Edward",
+        "journal": "Physical Review D",
+        "volume": "84",
+        "number": "8",
+        "pages": "084030",
+        "year": "2011",
+        "doi": "10.1103/PhysRevD.84.084030",
+        "eprint": "1108.1849",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.84.084030"
+      }
+    },
+    "chen2012dipole": {
+      "type": "article",
+      "fields": {
+        "title": "A doubly rotating black ring with dipole charge",
+        "author": "Chen, Yu and Hong, Kenneth and Teo, Edward",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2012",
+        "number": "6",
+        "pages": "148",
+        "year": "2012",
+        "doi": "10.1007/JHEP06(2012)148",
+        "eprint": "1204.5785",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP06(2012)148"
+      }
+    },
+    "kleihaus2013rings": {
+      "type": "article",
+      "fields": {
+        "title": "Black rings in six dimensions",
+        "author": "Kleihaus, Burkhard and Kunz, Jutta and Radu, Eugen",
+        "journal": "Physics Letters B",
+        "volume": "718",
+        "number": "3",
+        "pages": "1073--1077",
+        "year": "2013",
+        "doi": "10.1016/j.physletb.2012.11.015",
+        "eprint": "1205.5437",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2012.11.015"
+      }
+    },
+    "kunduri2014lens": {
+      "type": "article",
+      "fields": {
+        "title": "Supersymmetric Black Holes with Lens-Space Topology",
+        "author": "Kunduri, Hari K. and Lucietti, James",
+        "journal": "Physical Review Letters",
+        "volume": "113",
+        "number": "21",
+        "pages": "211101",
+        "year": "2014",
+        "doi": "10.1103/PhysRevLett.113.211101",
+        "eprint": "1408.6083",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.113.211101"
+      }
+    },
+    "santos2015ring": {
+      "type": "article",
+      "fields": {
+        "title": "Neutral Black Rings in Five Dimensions are Unstable",
+        "author": "Santos, Jorge E. and Way, Benson",
+        "journal": "Physical Review Letters",
+        "volume": "114",
+        "number": "22",
+        "pages": "221101",
+        "year": "2015",
+        "doi": "10.1103/PhysRevLett.114.221101",
+        "eprint": "1503.00721",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.114.221101"
+      }
+    },
+    "suzuki2024ehlers": {
+      "type": "article",
+      "fields": {
+        "title": "New construction of a vacuum doubly rotating black ring by the Ehlers transformation",
+        "author": "Suzuki, Ryotaku and Tomizawa, Shinya",
+        "journal": "Physical Review D",
+        "volume": "110",
+        "number": "8",
+        "pages": "084024",
+        "year": "2024",
+        "doi": "10.1103/PhysRevD.110.084024",
+        "eprint": "2406.11804",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.110.084024"
+      }
+    },
+    "sakamoto2026monodromy": {
+      "type": "article",
+      "fields": {
+        "title": "Monodromy-matrix description of doubly rotating black rings",
+        "author": "Sakamoto, Jun-ichi and Tomizawa, Shinya",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2026",
+        "number": "5",
+        "pages": "113",
+        "year": "2026",
+        "doi": "10.1007/JHEP05(2026)113",
+        "eprint": "2511.05353",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP05(2026)113"
+      }
+    },
+    "easson2026ring": {
+      "type": "misc",
+      "fields": {
+        "title": "The Double Copy of the Doubly Spinning Black Ring",
+        "author": "Easson, Damien A.",
+        "year": "2026",
+        "eprint": "2611.09812",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2611.09812"
       }
     }
   }
