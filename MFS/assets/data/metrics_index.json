@@ -1562,7 +1562,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "ad885a21810a4e30",
+    "version": "146fce0ace050f84",
     "diagrams": "5907ba3676203128",
     "conformal": "1ac02c3325f697e1",
     "embedding": "f147132d51ca44f6",
@@ -2877,7 +2877,7 @@
       "inflation",
       "perfect fluid"
     ],
-    "version": "5fe8513d13c4eeec",
+    "version": "30c497e5ea8af3e0",
     "diagrams": "4a085f9e9a39bfec",
     "conformal": "b7616465a3c1a404",
     "embedding": "0c3ef648fdb55f49",
@@ -4395,7 +4395,7 @@
       "BKL",
       "homogeneous"
     ],
-    "version": "8b1606fbbca71f34",
+    "version": "28945bcd7e7efe1f",
     "diagrams": "a84952c23e2fa052",
     "embedding": "e2698f474fe29ce2"
   },
@@ -4457,7 +4457,7 @@
       "five-dimensional",
       "idealized model"
     ],
-    "version": "dbf2aa7b3084f34f",
+    "version": "876b423583def376",
     "diagrams": "f683bb9df8bac0df",
     "embedding": "592f4ab4aaa693fe"
   },
@@ -4533,7 +4533,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "cbbc4212f5bfa770",
+    "version": "322d64108ddfe082",
     "diagrams": "46c8aa74dccf2dc8",
     "conformal": "20eac56de27af9d3",
     "embedding": "48db04f9a5970be7",
@@ -5876,7 +5876,7 @@
       "spherically symmetric",
       "Einstein equations"
     ],
-    "version": "8d8b4870e1f16fad",
+    "version": "6155f9d0f6c880da",
     "diagrams": "434dbc69f632abef",
     "conformal": "cc9acbf2b37188d5",
     "embedding": "6358a5e6f5a871e8"
@@ -7155,7 +7155,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "3648880e60cbee8c",
+    "version": "3fa36a6ccb8cdd11",
     "diagrams": "4565bff8ba921a42",
     "conformal": "40fb815a0f8a324b",
     "embedding": "1f6d4a7541295881",
@@ -7563,7 +7563,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "d5f98f40c5c2eefe",
+    "version": "994e89fda35dbe43",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -8012,6 +8012,50 @@
     "conformal": "d67170af2bdef267",
     "embedding": "cd9e4bd1023490d2",
     "curvature": "f6de2fc412c48ad7"
+  },
+  {
+    "id": "spacelike_branes",
+    "name": "Spacelike Branes",
+    "tags": [
+      "brane",
+      "string theory",
+      "supergravity",
+      "tachyon",
+      "time-dependent",
+      "cosmology",
+      "expanding universe",
+      "FLRW",
+      "dark energy",
+      "inflation",
+      "hyperbolic space",
+      "Kaluza-Klein",
+      "compact dimension",
+      "higher dimensions",
+      "four-dimensional",
+      "eleven-dimensional",
+      "Einstein-Maxwell",
+      "electrovacuum",
+      "magnetic field",
+      "dilaton",
+      "scalar field",
+      "Kasner",
+      "energy conditions",
+      "strong energy condition",
+      "curvature singularity",
+      "timelike singularity",
+      "naked singularity",
+      "horizon",
+      "asymptotically flat",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "6875423497452448",
+    "diagrams": "67a2d935f27fb5df",
+    "conformal": "a3bc27cec29116b8",
+    "embedding": "d56698dd23d9ba38",
+    "curvature": "3818518c5ad4159c"
   },
   {
     "id": "spheroidal_stars",
@@ -8583,7 +8627,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "1eccbbfba89e22ef",
+    "version": "88031e89937c65d3",
     "diagrams": "e574af654990108c",
     "conformal": "5eac0de61d9d83c8",
     "embedding": "7006f557a81541c6",

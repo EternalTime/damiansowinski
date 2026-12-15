@@ -1,5 +1,5 @@
 {
-  "version": "27480f7774419d58",
+  "version": "d9c86363b9eb70b7",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -57753,6 +57753,359 @@
         "eprint": "1707.00264",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/1707.00264"
+      }
+    },
+    "gutperle2002spacelike": {
+      "type": "article",
+      "fields": {
+        "title": "Spacelike branes",
+        "author": "Gutperle, Michael and Strominger, Andrew",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "04",
+        "pages": "018",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/04/018",
+        "eprint": "hep-th/0202210",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/04/018"
+      }
+    },
+    "sen2002rolling": {
+      "type": "article",
+      "fields": {
+        "title": "Rolling Tachyon",
+        "author": "Sen, Ashoke",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "04",
+        "pages": "048",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/04/048",
+        "eprint": "hep-th/0203211",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/04/048"
+      }
+    },
+    "buchel2002tachyon": {
+      "type": "article",
+      "fields": {
+        "title": "Does the Tachyon Matter?",
+        "author": "Buchel, Alex and Langfelder, Peter and Walcher, Johannes",
+        "journal": "Annals of Physics",
+        "volume": "302",
+        "pages": "78--87",
+        "year": "2002",
+        "doi": "10.1006/aphy.2002.6306",
+        "eprint": "hep-th/0207235",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1006/aphy.2002.6306"
+      }
+    },
+    "burgess2002cosmological": {
+      "type": "article",
+      "fields": {
+        "title": "Cosmological Spacetimes from Negative Tension Brane Backgrounds",
+        "author": "Burgess, Cliff P. and Quevedo, Fernando and Zavala C., Ivonne and Rey, Soo-Jong and Tasinato, Gianmassimo",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "10",
+        "pages": "028",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/10/028",
+        "eprint": "hep-th/0207104",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/10/028"
+      }
+    },
+    "chen2002sbrane": {
+      "type": "article",
+      "fields": {
+        "title": "S-brane solutions in supergravity theories",
+        "author": "Chen, Chiang-Mei and Gal'tsov, Dmitri V. and Gutperle, Michael",
+        "journal": "Physical Review D",
+        "volume": "66",
+        "pages": "024043",
+        "year": "2002",
+        "doi": "10.1103/PhysRevD.66.024043",
+        "eprint": "hep-th/0204071",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.66.024043"
+      }
+    },
+    "kruczenski2002sbranes": {
+      "type": "article",
+      "fields": {
+        "title": "Supergravity S-Branes",
+        "author": "Kruczenski, Martin and Myers, Robert C. and Peet, Amanda W.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2002",
+        "number": "05",
+        "pages": "039",
+        "year": "2002",
+        "doi": "10.1088/1126-6708/2002/05/039",
+        "eprint": "hep-th/0204144",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2002/05/039"
+      }
+    },
+    "lu1997cosmological": {
+      "type": "article",
+      "fields": {
+        "title": "Cosmological solutions in string theories",
+        "author": "L\\\"u, Hong and Mukherji, Sudipta and Pope, Christopher N. and Xu, Kai-Wen",
+        "journal": "Physical Review D",
+        "volume": "55",
+        "number": "12",
+        "pages": "7926--7935",
+        "year": "1997",
+        "doi": "10.1103/PhysRevD.55.7926",
+        "eprint": "hep-th/9610107",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.55.7926"
+      }
+    },
+    "lukas1997string": {
+      "type": "article",
+      "fields": {
+        "title": "String and M-theory cosmological solutions with Ramond forms",
+        "author": "Lukas, Andr\\'e and Ovrut, Burt A. and Waldram, Daniel",
+        "journal": "Nuclear Physics B",
+        "volume": "495",
+        "number": "1-2",
+        "pages": "365--399",
+        "year": "1997",
+        "doi": "10.1016/S0550-3213(97)00194-6",
+        "eprint": "hep-th/9610238",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0550-3213(97)00194-6"
+      }
+    },
+    "buchel2003comments": {
+      "type": "article",
+      "fields": {
+        "title": "Comments on supergravity description of S-branes",
+        "author": "Buchel, Alex and Walcher, Johannes",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2003",
+        "number": "05",
+        "pages": "069",
+        "year": "2003",
+        "doi": "10.1088/1126-6708/2003/05/069",
+        "eprint": "hep-th/0305055",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2003/05/069"
+      }
+    },
+    "jones2004nonsingular": {
+      "type": "article",
+      "fields": {
+        "title": "Nonsingular solutions for S-branes",
+        "author": "Jones, Gregory and Maloney, Alexander and Strominger, Andrew",
+        "journal": "Physical Review D",
+        "volume": "69",
+        "pages": "126008",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.69.126008",
+        "eprint": "hep-th/0403050",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.69.126008"
+      }
+    },
+    "wang2004twisting": {
+      "type": "article",
+      "fields": {
+        "title": "Twisting S-branes",
+        "author": "Wang, John E.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "05",
+        "pages": "066",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/05/066",
+        "eprint": "hep-th/0403094",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/05/066"
+      }
+    },
+    "tasinato2004regular": {
+      "type": "article",
+      "fields": {
+        "title": "Regular S-Brane Backgrounds",
+        "author": "Tasinato, Gianmassimo and Zavala, Ivonne and Burgess, Clifford P. and Quevedo, Fernando",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "04",
+        "pages": "038",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/04/038",
+        "eprint": "hep-th/0403156",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/04/038"
+      }
+    },
+    "gibbons1985aspects": {
+      "type": "incollection",
+      "fields": {
+        "title": "Aspects of supergravity theories",
+        "author": "Gibbons, Gary W.",
+        "booktitle": "Supersymmetry, Supergravity and Related Topics: Proceedings of the {XVth GIFT} International Seminar on Theoretical Physics, Sant Feliu de Gu\\'{\\i}xols, Girona, 4-9 June 1984",
+        "editor": "del Aguila, F. and de Azc\\'arraga, J. A. and Ib\\'a\\~nez, L. E.",
+        "publisher": "World Scientific",
+        "address": "Singapore",
+        "year": "1985",
+        "url": "https://inspirehep.net/literature/207598"
+      }
+    },
+    "maldacena2001supergravity": {
+      "type": "article",
+      "fields": {
+        "title": "Supergravity description of field theories on curved manifolds and a no go theorem",
+        "author": "Maldacena, Juan and Nu\\~nez, Carlos",
+        "journal": "International Journal of Modern Physics A",
+        "volume": "16",
+        "number": "5",
+        "pages": "822--855",
+        "year": "2001",
+        "doi": "10.1142/S0217751X01003937",
+        "eprint": "hep-th/0007018",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1142/S0217751X01003937"
+      }
+    },
+    "townsend2003accelerating": {
+      "type": "article",
+      "fields": {
+        "title": "Accelerating Cosmologies from Compactification",
+        "author": "Townsend, Paul K. and Wohlfarth, Mattias N. R.",
+        "journal": "Physical Review Letters",
+        "volume": "91",
+        "pages": "061302",
+        "year": "2003",
+        "doi": "10.1103/PhysRevLett.91.061302",
+        "eprint": "hep-th/0303097",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.91.061302"
+      }
+    },
+    "ohta2003accelerating": {
+      "type": "article",
+      "fields": {
+        "title": "Accelerating Cosmologies from Spacelike Branes",
+        "author": "Ohta, Nobuyoshi",
+        "journal": "Physical Review Letters",
+        "volume": "91",
+        "pages": "061303",
+        "year": "2003",
+        "doi": "10.1103/PhysRevLett.91.061303",
+        "eprint": "hep-th/0303238",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.91.061303"
+      }
+    },
+    "chen2003note": {
+      "type": "article",
+      "fields": {
+        "title": "A note on acceleration from product space compactification",
+        "author": "Chen, Chiang-Mei and Ho, Pei-Ming and Neupane, Ishwaree P. and Wang, John E.",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2003",
+        "number": "07",
+        "pages": "017",
+        "year": "2003",
+        "doi": "10.1088/1126-6708/2003/07/017",
+        "eprint": "hep-th/0304177",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2003/07/017"
+      }
+    },
+    "chen2003hyperbolic": {
+      "type": "article",
+      "fields": {
+        "title": "Hyperbolic space cosmologies",
+        "author": "Chen, Chiang-Mei and Ho, Pei-Ming and Neupane, Ishwaree P. and Wang, John E. and Ohta, Nobuyoshi",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2003",
+        "number": "10",
+        "pages": "058",
+        "year": "2003",
+        "doi": "10.1088/1126-6708/2003/10/058",
+        "eprint": "hep-th/0306291",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2003/10/058"
+      }
+    },
+    "teo2005nogo": {
+      "type": "article",
+      "fields": {
+        "title": "A no-go theorem for accelerating cosmologies from M-theory compactifications",
+        "author": "Teo, Edward",
+        "journal": "Physics Letters B",
+        "volume": "609",
+        "pages": "181--186",
+        "year": "2005",
+        "doi": "10.1016/j.physletb.2005.01.064",
+        "eprint": "hep-th/0412164",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2005.01.064"
+      }
+    },
+    "andersson2007eternal": {
+      "type": "article",
+      "fields": {
+        "title": "Eternal acceleration from M-theory",
+        "author": "Andersson, Lars and Heinzle, J. Mark",
+        "journal": "Advances in Theoretical and Mathematical Physics",
+        "volume": "11",
+        "number": "3",
+        "pages": "371--398",
+        "year": "2007",
+        "doi": "10.4310/ATMP.2007.v11.n3.a2",
+        "eprint": "hep-th/0602102",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.4310/ATMP.2007.v11.n3.a2"
+      }
+    },
+    "marconnet2023universal": {
+      "type": "article",
+      "fields": {
+        "title": "Universal accelerating cosmologies from 10d supergravity",
+        "author": "Marconnet, Paul and Tsimpis, Dimitrios",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2023",
+        "number": "01",
+        "pages": "033",
+        "year": "2023",
+        "doi": "10.1007/JHEP01(2023)033",
+        "eprint": "2210.10813",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP01(2023)033"
+      }
+    },
+    "andriot2023accelerated": {
+      "type": "article",
+      "fields": {
+        "title": "Accelerated expansion of an open universe and string theory realizations",
+        "author": "Andriot, David and Tsimpis, Dimitrios and Wrase, Timm",
+        "journal": "Physical Review D",
+        "volume": "108",
+        "pages": "123515",
+        "year": "2023",
+        "doi": "10.1103/PhysRevD.108.123515",
+        "eprint": "2309.03938",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.108.123515"
+      }
+    },
+    "tonioni2026nocosmic": {
+      "type": "misc",
+      "fields": {
+        "title": "No cosmic horizons from a strengthened higher-dimensional strong energy condition",
+        "author": "Tonioni, Flavio",
+        "year": "2026",
+        "eprint": "2610.22506",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2610.22506"
       }
     }
   }

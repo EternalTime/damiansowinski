@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 302,
+  "count": 303,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -17873,6 +17873,11 @@
           "id": "universe_from_nothing",
           "kind": "family",
           "text": "A universe created from nothing by an instanton. Tetsuya Shiromizu, Shinya Tomizawa, Yuki Uchida, and Shinji Mukohyama created in the same way an inflationary universe whose space ends on a brane, like a bubble of nothing [shiromizu2005bubble]."
+        },
+        {
+          "id": "spacelike_branes",
+          "kind": "family",
+          "text": "The S0-brane without charge, a brane that exists for one moment of time, which is the interior of Schwarzschild's black hole continued in its polar angle alone, with the sign of its metric changed [burgess2002cosmological]."
         }
       ],
       "references": [
@@ -17894,7 +17899,8 @@
         "tomizawa2024expanding",
         "ookouchi2025singular",
         "astorino2026kerr",
-        "gautam2026semilinear"
+        "gautam2026semilinear",
+        "burgess2002cosmological"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/black_hole_bubbles.json",
@@ -33753,6 +33759,11 @@
           "id": "flat_rotation_curve",
           "kind": "family",
           "text": "A static halo of a scalar field with an exponential potential of the opposite sign, negative [matos2000spherical]."
+        },
+        {
+          "id": "spacelike_branes",
+          "kind": "family",
+          "text": "The universe of Paul Townsend and Mattias N. R. Wohlfarth, in which the volume of the internal space is a scalar field of four dimensions that climbs an exponential potential, stops, and rolls back, and which accelerates while the potential energy dominates [emparan_garriga2003]."
         }
       ],
       "references": [
@@ -52104,6 +52115,11 @@
           "id": "waves_in_friedmann",
           "kind": "family",
           "text": "A vacuum Kasner universe is one background of the waves with distinct fronts of Georgii A. Alekseev and Jerry B. Griffiths, who gave complete solutions for it and for the flat and open Friedmann universes of stiff fluid [alekseev1995]."
+        },
+        {
+          "id": "spacelike_branes",
+          "kind": "family",
+          "text": "The universe of Paul Townsend and Mattias N. R. Wohlfarth, a vacuum that is a Kasner universe when its extra dimensions are a torus, and whose four large dimensions accelerate for a while when they are a compact hyperbolic manifold of changing size [townsend2003accelerating]."
         }
       ],
       "references": [
@@ -52132,7 +52148,8 @@
         "bedran1997",
         "chyba1985",
         "gasperini2003prebigbang",
-        "alekseev1995"
+        "alekseev1995",
+        "townsend2003accelerating"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kasner.json",
@@ -52494,6 +52511,11 @@
           "id": "pre_big_bang",
           "kind": "conformal",
           "text": "A vacuum of low energy string theory whose string frame metric, multiplied by $e^{-\\phi}$, is one of these universes run backward in time. Its accelerating isotropic expansion becomes the contraction of the member with all three exponents $1/3$ [gasperini2003prebigbang]."
+        },
+        {
+          "id": "spacelike_branes",
+          "kind": "family",
+          "text": "The universe of Paul Townsend and Mattias N. R. Wohlfarth, whose four large dimensions accelerate for a while, and which begins as this universe with its three exponents equal, its scale factor growing as the cube root of its proper time [townsend2003accelerating]."
         }
       ],
       "references": [
@@ -52513,7 +52535,8 @@
         "ashtekar2009bianchi",
         "hartnoll2021diving",
         "chyba1985",
-        "gasperini2003prebigbang"
+        "gasperini2003prebigbang",
+        "townsend2003accelerating"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kasner_scalar.json",
@@ -53430,6 +53453,11 @@
           "id": "zero_scalar_curvature_wormholes",
           "kind": "family",
           "text": "Static wormholes of vanishing scalar curvature whose spinning version by Kar, Jana, and Kar is Kerr's black hole at $\\kappa = 0$ [kar2025rotating]."
+        },
+        {
+          "id": "spacelike_branes",
+          "kind": "dual",
+          "text": "The twisted S0-brane, this black hole continued so that its spheres become hyperbolic planes, which has no horizon and no curvature singularity when its rotation parameter exceeds its mass parameter [wang2004twisting, tasinato2004regular]."
         }
       ],
       "references": [
@@ -53517,7 +53545,9 @@
         "manko2000neutron",
         "pappas2013allpurpose",
         "aharony2002bubbles",
-        "kar2025rotating"
+        "kar2025rotating",
+        "wang2004twisting",
+        "tasinato2004regular"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kerr.json",
@@ -67540,6 +67570,11 @@
           "id": "black_hole_bubbles",
           "kind": "family",
           "text": "The Kerr bubble of nothing, around which space expands in proportion to proper time at late times, as Milne's universe does [aharony2002bubbles]."
+        },
+        {
+          "id": "spacelike_branes",
+          "kind": "family",
+          "text": "The S0-brane of Michael Gutperle and Andrew Strominger, a brane that exists for one moment of time, which at late times tends to Milne's universe of three dimensions beside a flat line along the brane [gutperle2002spacelike]."
         }
       ],
       "references": [
@@ -67574,7 +67609,8 @@
         "bah2021",
         "devega1994linear",
         "gott1983",
-        "aharony2002bubbles"
+        "aharony2002bubbles",
+        "gutperle2002spacelike"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/milne.json",
@@ -82938,6 +82974,11 @@
           "id": "zero_scalar_curvature_wormholes",
           "kind": "family",
           "text": "Other spacetimes whose stress has no trace, with Schwarzschild's space or Schwarzschild's $g_{tt}$. On a brane they are vacuum solutions, as the tidal charge black hole is [dadhich2000]."
+        },
+        {
+          "id": "spacelike_branes",
+          "kind": "dual",
+          "text": "The S0-brane of Einstein-Maxwell theory, a brane that exists for one moment of time, which is this black hole at zero mass and imaginary charge, continued so that its spheres become hyperbolic planes [buchel2002tachyon, wang2004twisting]."
         }
       ],
       "references": [
@@ -83004,7 +83045,9 @@
         "denef2000supergravity",
         "ferrara1995",
         "corley1999",
-        "martinez2003"
+        "martinez2003",
+        "buchel2002tachyon",
+        "wang2004twisting"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/rn_metric.json",
@@ -86996,6 +87039,11 @@
           "id": "zero_scalar_curvature_wormholes",
           "kind": "generalisation",
           "text": "Schwarzschild's metric with a constant added to the square root of $-g_{tt}$, or with $g_{tt}$ kept and $g_{rr}$ changed, both of vanishing scalar curvature. The family with Schwarzschild's space contains naked singularities and wormholes, and the family with Schwarzschild's $g_{tt}$ regular black holes and wormholes [dadhich2002, casadio2002]."
+        },
+        {
+          "id": "spacelike_branes",
+          "kind": "dual",
+          "text": "The S0-brane without charge, a brane that exists for one moment of time, which is the interior of this black hole with its polar angle continued, $\\theta \\to i\\theta$, and the sign of its metric changed [burgess2002cosmological]."
         }
       ],
       "references": [
@@ -87158,7 +87206,8 @@
         "emparan2002weyl",
         "aharony2002bubbles",
         "dadhich2002",
-        "casadio2002"
+        "casadio2002",
+        "burgess2002cosmological"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
@@ -92705,6 +92754,588 @@
           ],
           "ricci_scalar": "R = \\dfrac{8c^2\\left(18h^3 - 27H\\,h^2 + 15H^2\\,h - 2H^3\\right)\\left(H - h\\right)^2}{A^2\\,H^2\\left(3h - 2H\\right)^3}",
           "kretschmann": "K = \\dfrac{64c^4\\left(1620h^6 - 4644H\\,h^5 + 5463H^2\\,h^4 - 3294H^3\\,h^3 + 1047H^4\\,h^2 - 164H^5\\,h + 12H^6\\right)\\left(H - h\\right)^4}{A^4\\,H^4\\left(3h - 2H\\right)^6}"
+        }
+      ]
+    },
+    {
+      "id": "spacelike_branes",
+      "name": "Spacelike Branes",
+      "short_name": "Spacelike Branes",
+      "description": "Solutions of Einstein-Maxwell theory and of supergravity for branes that exist for one moment of time, and the vacuum of $4 + n$ dimensions on a compact hyperbolic space of changing size whose four large dimensions accelerate for a while.",
+      "tags": [
+        "brane",
+        "string theory",
+        "supergravity",
+        "tachyon",
+        "time-dependent",
+        "cosmology",
+        "expanding universe",
+        "FLRW",
+        "dark energy",
+        "inflation",
+        "hyperbolic space",
+        "Kaluza-Klein",
+        "compact dimension",
+        "higher dimensions",
+        "four-dimensional",
+        "eleven-dimensional",
+        "Einstein-Maxwell",
+        "electrovacuum",
+        "magnetic field",
+        "dilaton",
+        "scalar field",
+        "Kasner",
+        "energy conditions",
+        "strong energy condition",
+        "curvature singularity",
+        "timelike singularity",
+        "naked singularity",
+        "horizon",
+        "asymptotically flat",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,\\ldots,+)",
+      "convention": "We use units with $c = 1$, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "rn_metric",
+          "kind": "dual",
+          "text": "The charged black hole whose continuation to imaginary charge at zero mass, with its spheres turned into hyperbolic planes, is the S0-brane [buchel2002tachyon, wang2004twisting]."
+        },
+        {
+          "id": "schwarzschild",
+          "kind": "dual",
+          "text": "Schwarzschild's black hole, whose interior becomes an S0-brane without charge when its polar angle is continued, $\\theta \\to i\\theta$, and the sign of its metric is changed, which turns its spheres into hyperbolic planes [burgess2002cosmological]."
+        },
+        {
+          "id": "kerr",
+          "kind": "dual",
+          "text": "Kerr's black hole, whose continuation with its spheres turned into hyperbolic planes is a twisted S0-brane, with no horizon and no curvature singularity when its rotation parameter exceeds its mass parameter [wang2004twisting, tasinato2004regular]."
+        },
+        {
+          "id": "black_hole_bubbles",
+          "kind": "family",
+          "text": "Schwarzschild's black hole continued in its time and its polar angle is a bubble of nothing, and its interior continued in its polar angle alone, with the sign of its metric changed, is an S0-brane without charge [burgess2002cosmological]."
+        },
+        {
+          "id": "milne",
+          "kind": "family",
+          "text": "At late times the S0-brane tends to a Milne universe of three dimensions, its time and its hyperbolic planes, beside the flat line along the brane; near the moment where the length along the brane shrinks to zero its time and that length make a Milne region of two dimensions [gutperle2002spacelike, buchel2002tachyon]."
+        },
+        {
+          "id": "kasner",
+          "kind": "family",
+          "text": "With a torus in place of the hyperbolic internal space, Townsend and Wohlfarth's vacuum is a Kasner universe of $4 + n$ dimensions [townsend2003accelerating]."
+        },
+        {
+          "id": "kasner_scalar",
+          "kind": "family",
+          "text": "Townsend and Wohlfarth's universe begins with $S \\propto \\eta^{1/3}$ in its proper time $\\eta$, the scale factor of the scalar Kasner universe with its three exponents equal [townsend2003accelerating]."
+        },
+        {
+          "id": "exponential_scalar_universes",
+          "kind": "family",
+          "text": "In four dimensions the volume of the internal space of Townsend and Wohlfarth's universe is a scalar field that climbs an exponential potential, stops, and rolls back [emparan_garriga2003]."
+        },
+        {
+          "id": "three_brane_throat",
+          "kind": "family",
+          "text": "The three-brane is a D-brane of type IIB supergravity, and an SD-brane is a D-brane whose time obeys a Dirichlet boundary condition, with a Ramond-Ramond charge of the same kind [gutperle2002spacelike]."
+        }
+      ],
+      "references": [
+        "gutperle2002spacelike",
+        "sen2002rolling",
+        "buchel2002tachyon",
+        "burgess2002cosmological",
+        "chen2002sbrane",
+        "kruczenski2002sbranes",
+        "lu1997cosmological",
+        "lukas1997string",
+        "buchel2003comments",
+        "jones2004nonsingular",
+        "wang2004twisting",
+        "tasinato2004regular",
+        "gibbons1985aspects",
+        "maldacena2001supergravity",
+        "townsend2003accelerating",
+        "ohta2003accelerating",
+        "emparan_garriga2003",
+        "chen2003note",
+        "chen2003hyperbolic",
+        "teo2005nogo",
+        "andersson2007eternal",
+        "marconnet2023universal",
+        "andriot2023accelerated",
+        "tonioni2026nocosmic"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/spacelike_branes.json",
+      "charts": [
+        {
+          "id": "s0_brane",
+          "name": "S0-Brane",
+          "coordinates": [
+            "\\tau",
+            "z",
+            "\\chi",
+            "\\phi"
+          ],
+          "domains": [
+            "\\tau \\in (\\tau_0, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\chi \\in [0, \\infty)",
+            "\\phi \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "Q",
+              "description": "Magnetic charge of the S0-brane, a length"
+            },
+            {
+              "symbol": "\\tau_0",
+              "description": "Integration constant of Gutperle and Strominger, a length, at which $g_{zz}$ vanishes"
+            }
+          ],
+          "convention": "We use Gutperle and Strominger's coordinates $(\\tau, z, \\chi, \\phi)$ of four dimensions, with $\\tau$ and $z$ lengths and $(\\chi, \\phi)$ pure numbers on the unit hyperbolic plane [gutperle2002spacelike]. The metric is in the Einstein frame of Einstein-Maxwell theory, with the magnetic field $F = Q\\sinh\\chi\\,d\\chi\\wedge d\\phi$, and the two solve $G_{\\mu\\nu} = 2F_{\\mu\\alpha}F_\\nu{}^\\alpha - \\tfrac{1}{2}g_{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}$ and $\\nabla_\\mu F^{\\mu\\nu} = 0$, the equations of the action $\\int d^4x\\sqrt{-g}\\,(R - F_{\\alpha\\beta}F^{\\alpha\\beta})$. The Reissner-Nordström chart is the same spacetime, with $\\rho = Q\\tau/\\tau_0$ and $w = \\tau_0z/Q$.",
+          "line_element": "ds^2 = -\\dfrac{Q^2\\tau^2}{\\tau_0^2\\left(\\tau^2 - \\tau_0^2\\right)}d\\tau^2 + \\dfrac{\\tau_0^2\\left(\\tau^2 - \\tau_0^2\\right)}{Q^2\\tau^2}dz^2 + \\dfrac{Q^2\\tau^2}{\\tau_0^2}\\left(d\\chi^2 + \\sinh^2\\chi\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-\\dfrac{Q^2\\,\\tau^2}{\\tau_0^2\\left(\\tau + \\tau_0\\right)\\left(\\tau - \\tau_0\\right)}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{\\tau_0^2\\left(\\tau + \\tau_0\\right)\\left(\\tau - \\tau_0\\right)}{Q^2\\,\\tau^2}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{Q^2\\,\\tau^2}{\\tau_0^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{Q^2\\,\\tau^2\\sinh^2\\chi}{\\tau_0^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{56\\tau_0^8}{Q^4\\,\\tau^8}"
+        },
+        {
+          "id": "s0_rn",
+          "name": "Reissner-Nordström",
+          "coordinates": [
+            "\\rho",
+            "w",
+            "\\chi",
+            "\\phi"
+          ],
+          "domains": [
+            "\\rho \\in (Q, \\infty)",
+            "w \\in (-\\infty, \\infty)",
+            "\\chi \\in [0, \\infty)",
+            "\\phi \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "Q",
+              "description": "Magnetic charge of the S0-brane, a length"
+            }
+          ],
+          "convention": "We use Wang's coordinates of four dimensions, the time and the coordinate along the brane written $\\rho$ and $w$, both lengths, with $(\\chi, \\phi)$ pure numbers on the unit hyperbolic plane [wang2004twisting]. In them the metric is the Reissner-Nordström metric at zero mass with its charge made imaginary, continued so that its spheres become hyperbolic planes [buchel2002tachyon]. It is the S0-brane of Gutperle and Strominger's chart, the same spacetime, with $\\rho = Q\\tau/\\tau_0$ and $w = \\tau_0z/Q$. The metric is in the Einstein frame of Einstein-Maxwell theory, with the magnetic field $F = Q\\sinh\\chi\\,d\\chi\\wedge d\\phi$, and the two solve $G_{\\mu\\nu} = 2F_{\\mu\\alpha}F_\\nu{}^\\alpha - \\tfrac{1}{2}g_{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}$ and $\\nabla_\\mu F^{\\mu\\nu} = 0$.",
+          "line_element": "ds^2 = -\\dfrac{\\rho^2}{\\rho^2 - Q^2}d\\rho^2 + \\dfrac{\\rho^2 - Q^2}{\\rho^2}dw^2 + \\rho^2\\left(d\\chi^2 + \\sinh^2\\chi\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "-\\dfrac{\\rho^2}{\\left(\\rho + Q\\right)\\left(\\rho - Q\\right)}"
+            },
+            {
+              "indices": [
+                "w",
+                "w"
+              ],
+              "value": "\\dfrac{\\left(\\rho + Q\\right)\\left(\\rho - Q\\right)}{\\rho^2}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\rho^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\rho^2\\sinh^2\\chi"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{56Q^4}{\\rho^8}"
+        },
+        {
+          "id": "sm5_brane",
+          "name": "SM5-Brane",
+          "coordinates": [
+            "\\sigma",
+            "x_1",
+            "x_2",
+            "x_3",
+            "x_4",
+            "x_5",
+            "x_6",
+            "\\chi",
+            "\\alpha",
+            "\\beta",
+            "\\phi"
+          ],
+          "domains": [
+            "\\sigma \\in (0, \\infty)",
+            "x_1 \\in (-\\infty, \\infty)",
+            "x_2 \\in (-\\infty, \\infty)",
+            "x_3 \\in (-\\infty, \\infty)",
+            "x_4 \\in (-\\infty, \\infty)",
+            "x_5 \\in (-\\infty, \\infty)",
+            "x_6 \\in (-\\infty, \\infty)",
+            "\\chi \\in [0, \\infty)",
+            "\\alpha \\in [0, \\pi]",
+            "\\beta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\ell",
+              "description": "Length, with $q = 2\\sqrt{6}\\,\\ell^3$ the flux of the 4-form field"
+            },
+            {
+              "symbol": "\\sigma_0",
+              "description": "Integration constant of Gutperle and Strominger, a pure number"
+            },
+            {
+              "symbol": "A = \\cosh\\left(2\\sqrt{6}\\left(\\sigma - \\sigma_0\\right)\\right)",
+              "description": "Pure number, with $dA/d\\sigma = 2\\sqrt{6}\\,Aa$"
+            },
+            {
+              "symbol": "a = \\tanh\\left(2\\sqrt{6}\\left(\\sigma - \\sigma_0\\right)\\right)",
+              "description": "Pure number, with $da/d\\sigma = 2\\sqrt{6}\\left(1 - a^2\\right)$"
+            },
+            {
+              "symbol": "B = \\sinh(3\\sigma)",
+              "description": "Pure number, with $dB/d\\sigma = 3Bb$"
+            },
+            {
+              "symbol": "b = \\coth(3\\sigma)",
+              "description": "Pure number, with $db/d\\sigma = 3\\left(1 - b^2\\right)$"
+            }
+          ],
+          "convention": "We use Gutperle and Strominger's coordinates of eleven dimensions, their time written $\\sigma$, their $t_0$ written $\\sigma_0$, their $(q^2/24)^{1/3}$ written $\\ell^2$, and their $x_i$ written $\\sqrt{\\ell}\\,x_i$, with $(x_1, \\ldots, x_6)$ lengths along the brane, and $\\sigma$ and $(\\chi, \\alpha, \\beta, \\phi)$ on the unit hyperbolic space of four dimensions pure numbers [gutperle2002spacelike]. The metric is that of supergravity in eleven dimensions, in its Einstein frame, with the 4-form field of flux $q = 2\\sqrt{6}\\,\\ell^3$, $F = q\\sinh^3\\chi\\sin^2\\alpha\\sin\\beta\\,d\\chi\\wedge d\\alpha\\wedge d\\beta\\wedge d\\phi$, and the two solve $R_{\\mu\\nu} = \\tfrac{1}{12}F_{\\mu\\alpha\\beta\\gamma}F_\\nu{}^{\\alpha\\beta\\gamma} - \\tfrac{1}{144}g_{\\mu\\nu}F_{\\alpha\\beta\\gamma\\delta}F^{\\alpha\\beta\\gamma\\delta}$ and $\\nabla_\\mu F^{\\mu\\nu\\alpha\\beta} = 0$. Kruczenski, Myers, and Peet's chart is the same spacetime.",
+          "line_element": "ds^2 = \\dfrac{\\ell^2A^{2/3}}{B^{8/3}}\\left(-d\\sigma^2 + B^2\\left(d\\chi^2 + \\sinh^2\\chi\\left(d\\alpha^2 + \\sin^2\\alpha\\left(d\\beta^2 + \\sin^2\\beta\\,d\\phi^2\\right)\\right)\\right)\\right) + \\dfrac{\\left(dx_1^2 + dx_2^2 + dx_3^2 + dx_4^2 + dx_5^2 + dx_6^2\\right)}{A^{1/3}}",
+          "metric_components": [
+            {
+              "indices": [
+                "\\sigma",
+                "\\sigma"
+              ],
+              "value": "-\\dfrac{\\ell^2\\,A^{2/3}}{B^{8/3}}"
+            },
+            {
+              "indices": [
+                "x_1",
+                "x_1"
+              ],
+              "value": "\\dfrac{1}{A^{1/3}}"
+            },
+            {
+              "indices": [
+                "x_2",
+                "x_2"
+              ],
+              "value": "\\dfrac{1}{A^{1/3}}"
+            },
+            {
+              "indices": [
+                "x_3",
+                "x_3"
+              ],
+              "value": "\\dfrac{1}{A^{1/3}}"
+            },
+            {
+              "indices": [
+                "x_4",
+                "x_4"
+              ],
+              "value": "\\dfrac{1}{A^{1/3}}"
+            },
+            {
+              "indices": [
+                "x_5",
+                "x_5"
+              ],
+              "value": "\\dfrac{1}{A^{1/3}}"
+            },
+            {
+              "indices": [
+                "x_6",
+                "x_6"
+              ],
+              "value": "\\dfrac{1}{A^{1/3}}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{\\ell^2\\,A^{2/3}}{B^{2/3}}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{\\ell^2\\,A^{2/3}\\sinh^2\\chi}{B^{2/3}}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\beta"
+              ],
+              "value": "\\dfrac{\\ell^2\\,A^{2/3}\\sin^2\\alpha\\sinh^2\\chi}{B^{2/3}}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\ell^2\\,A^{2/3}\\sin^2\\alpha\\sin^2\\beta\\sinh^2\\chi}{B^{2/3}}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{4B^{2/3}\\left(B^2\\,a^2 - 3B^2\\,b^2 + 2B^2 + 3\\right)}{\\ell^2\\,A^{2/3}}",
+          "kretschmann": "K = \\dfrac{8B^{4/3}\\left(282B^4\\,a^4 - 144\\sqrt{6}\\,B^4\\,a^3\\,b + 136B^4\\,a^2\\,b^2 - 304B^4\\,a^2 - 8\\sqrt{6}\\,B^4\\,a\\,b^3 + 72\\sqrt{6}\\,B^4\\,a\\,b + 3B^4\\,b^4 + 98B^4 - 16B^2\\,a^2 + 8\\sqrt{6}\\,B^2\\,a\\,b - 6B^2\\,b^2 + 3\\right)}{\\ell^4\\,A^{4/3}}"
+        },
+        {
+          "id": "sm5_kmp",
+          "name": "Kruczenski, Myers, and Peet",
+          "coordinates": [
+            "u",
+            "y_1",
+            "y_2",
+            "y_3",
+            "y_4",
+            "y_5",
+            "y_6",
+            "\\chi",
+            "\\alpha",
+            "\\beta",
+            "\\phi"
+          ],
+          "domains": [
+            "u \\in (\\omega, \\infty)",
+            "y_1 \\in (-\\infty, \\infty)",
+            "y_2 \\in (-\\infty, \\infty)",
+            "y_3 \\in (-\\infty, \\infty)",
+            "y_4 \\in (-\\infty, \\infty)",
+            "y_5 \\in (-\\infty, \\infty)",
+            "y_6 \\in (-\\infty, \\infty)",
+            "\\chi \\in [0, \\infty)",
+            "\\alpha \\in [0, \\pi]",
+            "\\beta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\omega",
+              "description": "Value of $u$ at the brane, a length"
+            },
+            {
+              "symbol": "\\gamma",
+              "description": "Angle of the rotation that makes the brane, a pure number in $(0, \\pi/2)$"
+            },
+            {
+              "symbol": "f = \\cos^2\\gamma\\left(\\dfrac{u^3 - \\omega^3}{u^3 + \\omega^3}\\right)^{-2\\sqrt{6}/3} + \\sin^2\\gamma\\left(\\dfrac{u^3 - \\omega^3}{u^3 + \\omega^3}\\right)^{2\\sqrt{6}/3}",
+              "description": "Pure number, equal to $\\sin(2\\gamma)\\cosh\\left(2\\sqrt{6}\\left(\\sigma - \\sigma_0\\right)\\right)$ in Gutperle and Strominger's chart"
+            },
+            {
+              "symbol": "h = \\cos^2\\gamma\\left(\\dfrac{u^3 - \\omega^3}{u^3 + \\omega^3}\\right)^{-2\\sqrt{6}/3} - \\sin^2\\gamma\\left(\\dfrac{u^3 - \\omega^3}{u^3 + \\omega^3}\\right)^{2\\sqrt{6}/3}",
+              "description": "Pure number, with $df/du = -4\\sqrt{6}\\,\\omega^3u^2h/(u^6 - \\omega^6)$"
+            }
+          ],
+          "convention": "We use Kruczenski, Myers, and Peet's coordinates of eleven dimensions, their time written $u$ and their angle $\\theta$ written $\\gamma$, with $u$, $\\omega$, and $(y_1, \\ldots, y_6)$ along the brane lengths and $(\\chi, \\alpha, \\beta, \\phi)$ on the unit hyperbolic space of four dimensions pure numbers [kruczenski2002sbranes]. It is the SM5-brane of Gutperle and Strominger's chart, the same spacetime, with $(\\omega/u)^3 = \\tanh(3\\sigma/2)$, $x_i = y_i/(\\sin2\\gamma)^{1/6}$, $\\ell = \\omega(2\\sin2\\gamma)^{1/3}$, and $\\sigma_0 = \\ln(\\tan\\gamma)/(2\\sqrt{6})$. The metric is that of supergravity in eleven dimensions, in its Einstein frame, with the same 4-form field $F = q\\sinh^3\\chi\\sin^2\\alpha\\sin\\beta\\,d\\chi\\wedge d\\alpha\\wedge d\\beta\\wedge d\\phi$, and the two solve the field equations of Gutperle and Strominger's chart.",
+          "line_element": "ds^2 = f^{2/3}\\left(1 - \\dfrac{\\omega^6}{u^6}\\right)^{2/3}\\left(-du^2 + u^2\\left(d\\chi^2 + \\sinh^2\\chi\\left(d\\alpha^2 + \\sin^2\\alpha\\left(d\\beta^2 + \\sin^2\\beta\\,d\\phi^2\\right)\\right)\\right)\\right) + \\dfrac{\\left(dy_1^2 + dy_2^2 + dy_3^2 + dy_4^2 + dy_5^2 + dy_6^2\\right)}{f^{1/3}}",
+          "metric_components": [
+            {
+              "indices": [
+                "u",
+                "u"
+              ],
+              "value": "-\\dfrac{f^{2/3}\\left(u + \\omega\\right)^{2/3}\\left(u - \\omega\\right)^{2/3}\\left(u^2 + u\\,\\omega + \\omega^2\\right)^{2/3}\\left(u^2 - u\\,\\omega + \\omega^2\\right)^{2/3}}{u^4}"
+            },
+            {
+              "indices": [
+                "y_1",
+                "y_1"
+              ],
+              "value": "\\dfrac{1}{f^{1/3}}"
+            },
+            {
+              "indices": [
+                "y_2",
+                "y_2"
+              ],
+              "value": "\\dfrac{1}{f^{1/3}}"
+            },
+            {
+              "indices": [
+                "y_3",
+                "y_3"
+              ],
+              "value": "\\dfrac{1}{f^{1/3}}"
+            },
+            {
+              "indices": [
+                "y_4",
+                "y_4"
+              ],
+              "value": "\\dfrac{1}{f^{1/3}}"
+            },
+            {
+              "indices": [
+                "y_5",
+                "y_5"
+              ],
+              "value": "\\dfrac{1}{f^{1/3}}"
+            },
+            {
+              "indices": [
+                "y_6",
+                "y_6"
+              ],
+              "value": "\\dfrac{1}{f^{1/3}}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "\\dfrac{f^{2/3}\\left(u + \\omega\\right)^{2/3}\\left(u - \\omega\\right)^{2/3}\\left(u^2 + u\\,\\omega + \\omega^2\\right)^{2/3}\\left(u^2 - u\\,\\omega + \\omega^2\\right)^{2/3}}{u^2}"
+            },
+            {
+              "indices": [
+                "\\alpha",
+                "\\alpha"
+              ],
+              "value": "\\dfrac{f^{2/3}\\left(u + \\omega\\right)^{2/3}\\left(u - \\omega\\right)^{2/3}\\left(u^2 + u\\,\\omega + \\omega^2\\right)^{2/3}\\left(u^2 - u\\,\\omega + \\omega^2\\right)^{2/3}\\sinh^2\\chi}{u^2}"
+            },
+            {
+              "indices": [
+                "\\beta",
+                "\\beta"
+              ],
+              "value": "\\dfrac{f^{2/3}\\left(u + \\omega\\right)^{2/3}\\left(u - \\omega\\right)^{2/3}\\left(u^2 + u\\,\\omega + \\omega^2\\right)^{2/3}\\left(u^2 - u\\,\\omega + \\omega^2\\right)^{2/3}\\sin^2\\alpha\\sinh^2\\chi}{u^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{f^{2/3}\\left(u + \\omega\\right)^{2/3}\\left(u - \\omega\\right)^{2/3}\\left(u^2 + u\\,\\omega + \\omega^2\\right)^{2/3}\\left(u^2 - u\\,\\omega + \\omega^2\\right)^{2/3}\\sin^2\\alpha\\sin^2\\beta\\sinh^2\\chi}{u^2}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{16u^8\\,\\omega^6\\left(f - h\\right)\\left(f + h\\right)}{f^{8/3}\\left(u + \\omega\\right)^{8/3}\\left(u - \\omega\\right)^{8/3}\\left(u^2 + u\\,\\omega + \\omega^2\\right)^{8/3}\\left(u^2 - u\\,\\omega + \\omega^2\\right)^{8/3}}",
+          "kretschmann": "K = \\dfrac{128u^{10}\\omega^6\\left(30u^{12}\\,f^2\\,h^2 + 32\\sqrt{6}\\,u^9\\,\\omega^3\\,f^3\\,h - 72\\sqrt{6}\\,u^9\\,\\omega^3\\,f\\,h^3 + 101u^6\\,\\omega^6\\,f^4 - 228u^6\\,\\omega^6\\,f^2\\,h^2 + 282u^6\\,\\omega^6\\,h^4 + 32\\sqrt{6}\\,u^3\\,\\omega^9\\,f^3\\,h - 72\\sqrt{6}\\,u^3\\,\\omega^9\\,f\\,h^3 + 30\\omega^{12}\\,f^2\\,h^2\\right)}{f^{16/3}\\left(u + \\omega\\right)^{16/3}\\left(u - \\omega\\right)^{16/3}\\left(u^2 + u\\,\\omega + \\omega^2\\right)^{16/3}\\left(u^2 - u\\,\\omega + \\omega^2\\right)^{16/3}}"
+        },
+        {
+          "id": "tw_einstein",
+          "name": "Townsend-Wohlfarth Universe",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, 0)",
+            "r \\in [0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Length that Townsend and Wohlfarth's units set to one"
+            },
+            {
+              "symbol": "n",
+              "description": "Dimension of the compact hyperbolic space, an integer $n \\ge 2$"
+            },
+            {
+              "symbol": "\\kappa",
+              "description": "Curvature scale of the compact hyperbolic space, a pure number"
+            },
+            {
+              "symbol": "\\lambda = \\sqrt{3(n+2)/n}",
+              "description": "Pure number in Townsend and Wohlfarth's scale factor"
+            },
+            {
+              "symbol": "m = 1 + \\sqrt{3n/(n+2)}\\coth(\\lambda t)",
+              "description": "Townsend and Wohlfarth's pure number $m(t)$, with $dm/dt = 3 - (n+2)(m-1)^2/n$"
+            },
+            {
+              "symbol": "S = e^{-(n+2)t/(2(n-1))}\\left(\\dfrac{\\lambda}{(n-1)\\kappa\\sinh(-\\lambda t)}\\right)^{n/(2(n-1))}",
+              "description": "Scale factor of the Einstein frame, a pure number, with $dS/dt = -(n+2)Sm/(2(n-1))$"
+            }
+          ],
+          "convention": "We use Townsend and Wohlfarth's time $t$ with comoving polar coordinates $(r, \\theta, \\phi)$ in the Einstein frame of four dimensions, every one a pure number in their units, which set the length $L$ to one [townsend2003accelerating]. The vacuum of $4 + n$ dimensions is $e^{-n\\psi}ds^2 + e^{2\\psi}L^2d\\hat{s}_n^2$, on a compact hyperbolic space $d\\hat{s}_n^2$ with $\\hat{R}_{mn} = -(n-1)\\kappa^2\\hat{g}_{mn}$, and the scalar field is $\\psi = (2/n)(\\ln S - t)$. The two solve $G_{\\mu\\nu} = \\tfrac{1}{2}n(n+2)\\left(\\partial_\\mu\\psi\\,\\partial_\\nu\\psi - \\tfrac{1}{2}g_{\\mu\\nu}(\\partial\\psi)^2\\right) - \\tfrac{1}{2}g_{\\mu\\nu}V$ and $n(n+2)\\nabla^2\\psi = dV/d\\psi$ with $V = n(n-1)\\kappa^2e^{-(n+2)\\psi}/L^2$, the equations of Emparan and Garriga's action for gravity and the scalar [emparan_garriga2003]. Its proper time $\\eta$ obeys $d\\eta = LS^3\\,dt$.",
+          "line_element": "ds^2 = L^2\\left(-S^6dt^2 + S^2\\left(dr^2 + r^2d\\theta^2 + r^2\\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-S^6\\,L^2"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "S^2\\,L^2"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "S^2\\,r^2\\,L^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "S^2\\,r^2\\,L^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{3\\left(n + 2\\right)\\left(m^2\\left(n - 2\\right)\\left(n + 2\\right) - 4m\\left(n - 1\\right)\\left(n + 2\\right) - 4\\left(n - 1\\right)^2\\right)}{2S^6\\,n\\,L^2\\left(n - 1\\right)^2}",
+          "kretschmann": "K = \\dfrac{3\\left(n + 2\\right)^2\\left(m^4\\left(n + 2\\right)^2\\left(n^2 + 4\\right) + 16m^3\\left(n + 2\\right)^2\\left(n - 1\\right) + 16m^2\\left(n - 1\\right)^2\\left(n + 2\\right)\\left(n + 3\\right) + 32m\\left(n - 1\\right)^3\\left(n + 2\\right) + 16\\left(n - 1\\right)^4\\right)}{4S^{12}\\,n^2\\,L^4\\left(n - 1\\right)^4}"
         }
       ]
     },
@@ -99614,6 +100245,11 @@
           "id": "fuzzball",
           "kind": "family",
           "text": "D1 and D5 branes wound on a circle make a throat of anti-de Sitter space of three dimensions times a 3-sphere, and their geometries with a wave end that throat in a cap [lunin2002]."
+        },
+        {
+          "id": "spacelike_branes",
+          "kind": "family",
+          "text": "The SD-brane, a D-brane whose time obeys a Dirichlet boundary condition and which exists for one moment of time, with a Ramond-Ramond charge of the kind the three-brane has [gutperle2002spacelike]."
         }
       ],
       "references": [
@@ -99641,7 +100277,8 @@
         "cvetic1999embed",
         "gauntlett2004deformation",
         "klebanovstrassler2000",
-        "lunin2002"
+        "lunin2002",
+        "gutperle2002spacelike"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/three_brane_throat.json",
