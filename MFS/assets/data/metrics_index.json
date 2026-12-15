@@ -2105,7 +2105,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "a13915a1a75e25dc",
+    "version": "9fe80dbc69c5eae2",
     "diagrams": "48060486c9b55dec",
     "conformal": "7fb65c7d5bba307d",
     "embedding": "90144612e008c71d"
@@ -2487,7 +2487,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "0e7f3254fa497a25",
+    "version": "f46f2c7b7b8de08b",
     "diagrams": "331d3ed0e92420c7",
     "conformal": "420755ae5fafd02e",
     "embedding": "cb5e3996e73277cc",
@@ -3021,6 +3021,41 @@
     "conformal": "9569888d4fccbeb1",
     "embedding": "ffb8166f5940db20",
     "curvature": "a5dbedd971c7606d"
+  },
+  {
+    "id": "football_extra_dimensions",
+    "name": "Football",
+    "tags": [
+      "static",
+      "stationary",
+      "six-dimensional",
+      "higher dimensions",
+      "Kaluza-Klein",
+      "compact dimension",
+      "spontaneous compactification",
+      "product spacetime",
+      "brane",
+      "braneworld",
+      "conical singularity",
+      "angular deficit",
+      "magnetic field",
+      "Einstein-Maxwell",
+      "cosmological constant",
+      "positive cosmological constant",
+      "de Sitter",
+      "supergravity",
+      "supersymmetric",
+      "dilaton",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "f61ef29838c85ea1",
+    "diagrams": "f11a73dcb5f73b04",
+    "conformal": "1642275088e37d9b",
+    "embedding": "98730b3b2b6afb47",
+    "curvature": "bfee465e9c897808"
   },
   {
     "id": "freund_rubin",
@@ -7160,7 +7195,7 @@
       "idealized model",
       "stationary"
     ],
-    "version": "0459ce27212f2e9f",
+    "version": "6bd2a93e64b2cd58",
     "diagrams": "598394eb07802f5f",
     "conformal": "c88536bb72659ebe",
     "embedding": "69d23ef08a8a8c79"
@@ -7796,7 +7831,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "059be3453fb7403d",
+    "version": "bbaff590ce50a59d",
     "diagrams": "26b6cae75e025121",
     "conformal": "b6c843c2ecae3294",
     "embedding": "74bb59bcd4ffd832",
@@ -9213,7 +9248,7 @@
       "vacuum",
       "conformally flat"
     ],
-    "version": "0e23f8b2d4b91a76",
+    "version": "ae4e5ccad0c4215c",
     "diagrams": "a5eedeb1a3fee9e3",
     "conformal": "23c762685b735685",
     "embedding": "ef960fe8cb1357e7"

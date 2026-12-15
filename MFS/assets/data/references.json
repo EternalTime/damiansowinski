@@ -1,5 +1,5 @@
 {
-  "version": "93eb3bd1e42b4951",
+  "version": "4ceb5d59be6f4f00",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -59201,6 +59201,337 @@
         "eprint": "hep-th/0302214",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1142/S0217751X03015787"
+      }
+    },
+    "carroll2003sidestepping": {
+      "type": "misc",
+      "fields": {
+        "author": "Carroll, Sean M. and Guica, Monica M.",
+        "title": "Sidestepping the Cosmological Constant with Football-Shaped Extra Dimensions",
+        "year": "2003",
+        "eprint": "hep-th/0302067",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/hep-th/0302067"
+      }
+    },
+    "navarro2003codimension": {
+      "type": "article",
+      "fields": {
+        "author": "Navarro, Ignacio",
+        "title": "Codimension two compactifications and the cosmological constant problem",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2003",
+        "number": "09",
+        "pages": "004",
+        "year": "2003",
+        "doi": "10.1088/1475-7516/2003/09/004",
+        "eprint": "hep-th/0302129",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2003/09/004"
+      }
+    },
+    "aghababaie2004towards": {
+      "type": "article",
+      "fields": {
+        "author": "Aghababaie, Y. and Burgess, C. P. and Parameswaran, S. L. and Quevedo, F.",
+        "title": "Towards a naturally small cosmological constant from branes in 6D supergravity",
+        "journal": "Nuclear Physics B",
+        "volume": "680",
+        "number": "1--3",
+        "pages": "389--414",
+        "year": "2004",
+        "doi": "10.1016/j.nuclphysb.2003.12.015",
+        "eprint": "hep-th/0304256",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.nuclphysb.2003.12.015"
+      }
+    },
+    "gibbons2004branes": {
+      "type": "article",
+      "fields": {
+        "author": "Gibbons, G. W. and G\\\"uven, R. and Pope, C. N.",
+        "title": "3-branes and uniqueness of the Salam--Sezgin vacuum",
+        "journal": "Physics Letters B",
+        "volume": "595",
+        "number": "1--4",
+        "pages": "498--504",
+        "year": "2004",
+        "doi": "10.1016/j.physletb.2004.06.048",
+        "eprint": "hep-th/0307238",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2004.06.048"
+      }
+    },
+    "navarro2003spheres": {
+      "type": "article",
+      "fields": {
+        "author": "Navarro, Ignacio",
+        "title": "Spheres, deficit angles and the cosmological constant",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "20",
+        "number": "16",
+        "pages": "3603--3611",
+        "year": "2003",
+        "doi": "10.1088/0264-9381/20/16/306",
+        "eprint": "hep-th/0305014",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/20/16/306"
+      }
+    },
+    "nilles2004selftuning": {
+      "type": "article",
+      "fields": {
+        "author": "Nilles, Hans-Peter and Papazoglou, Antonios and Tasinato, Gianmassimo",
+        "title": "Selftuning and its footprints",
+        "journal": "Nuclear Physics B",
+        "volume": "677",
+        "number": "1--2",
+        "pages": "405--429",
+        "year": "2004",
+        "doi": "10.1016/j.nuclphysb.2003.11.003",
+        "eprint": "hep-th/0309042",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.nuclphysb.2003.11.003"
+      }
+    },
+    "garriga2004football": {
+      "type": "article",
+      "fields": {
+        "author": "Garriga, Jaume and Porrati, Massimo",
+        "title": "Football Shaped Extra Dimensions and the Absence of Self-Tuning",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "08",
+        "pages": "028",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/08/028",
+        "eprint": "hep-th/0406158",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/08/028"
+      }
+    },
+    "vinet2004codimension": {
+      "type": "article",
+      "fields": {
+        "author": "Vinet, J\\'er\\'emie and Cline, James M.",
+        "title": "Can codimension-two branes solve the cosmological constant problem?",
+        "journal": "Physical Review D",
+        "volume": "70",
+        "number": "8",
+        "pages": "083514",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.70.083514",
+        "eprint": "hep-th/0406141",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.70.083514"
+      }
+    },
+    "burgess2007kicking": {
+      "type": "article",
+      "fields": {
+        "author": "Burgess, C. P. and de Rham, C. and Hoover, D. and Mason, D. and Tolley, A. J.",
+        "title": "Kicking the rugby ball: perturbations of 6D gauged chiral supergravity",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2007",
+        "number": "02",
+        "pages": "009",
+        "year": "2007",
+        "doi": "10.1088/1475-7516/2007/02/009",
+        "eprint": "hep-th/0610078",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2007/02/009"
+      }
+    },
+    "niedermann2016finetuning": {
+      "type": "article",
+      "fields": {
+        "author": "Niedermann, Florian and Schneider, Robert",
+        "title": "Fine-tuning with brane-localized flux in 6D supergravity",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2016",
+        "number": "2",
+        "pages": "025",
+        "year": "2016",
+        "doi": "10.1007/JHEP02(2016)025",
+        "eprint": "1508.01124",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP02(2016)025"
+      }
+    },
+    "niedermann2025higher": {
+      "type": "article",
+      "fields": {
+        "author": "Niedermann, Florian and Padilla, Antonio",
+        "title": "Higher codimension de Sitter branes",
+        "journal": "Physical Review D",
+        "volume": "112",
+        "number": "12",
+        "pages": "L121505",
+        "year": "2025",
+        "doi": "10.1103/9423-j3hl",
+        "eprint": "2506.19515",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/9423-j3hl"
+      }
+    },
+    "otsuka2026response": {
+      "type": "article",
+      "fields": {
+        "author": "Otsuka, Hajime and Sakamura, Yutaka",
+        "title": "Response of Kaluza--Klein Mass Spectrum to Deformations of Rugby-Ball Compact Space",
+        "journal": "Progress of Theoretical and Experimental Physics",
+        "volume": "2026",
+        "number": "2",
+        "pages": "023B01",
+        "year": "2026",
+        "doi": "10.1093/ptep/ptaf192",
+        "eprint": "2505.13736",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1093/ptep/ptaf192"
+      }
+    },
+    "aghababaie2003warped": {
+      "type": "article",
+      "fields": {
+        "author": "Aghababaie, Y. and Burgess, C. P. and Cline, J. M. and Firouzjahi, H. and Parameswaran, S. L. and Quevedo, F. and Tasinato, G. and Zavala, I.",
+        "title": "Warped brane worlds in six dimensional supergravity",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2003",
+        "number": "09",
+        "pages": "037",
+        "year": "2003",
+        "doi": "10.1088/1126-6708/2003/09/037",
+        "eprint": "hep-th/0308064",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2003/09/037"
+      }
+    },
+    "burgess2004general": {
+      "type": "article",
+      "fields": {
+        "author": "Burgess, C. P. and Quevedo, F. and Tasinato, G. and Zavala, I.",
+        "title": "General Axisymmetric Solutions and Self-Tuning in 6D Chiral Gauged Supergravity",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2004",
+        "number": "11",
+        "pages": "069",
+        "year": "2004",
+        "doi": "10.1088/1126-6708/2004/11/069",
+        "eprint": "hep-th/0408109",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2004/11/069"
+      }
+    },
+    "redi2005footballs": {
+      "type": "article",
+      "fields": {
+        "author": "Redi, Michele",
+        "title": "``Footballs,'' conical singularities, and the Liouville equation",
+        "journal": "Physical Review D",
+        "volume": "71",
+        "number": "4",
+        "pages": "044006",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.71.044006",
+        "eprint": "hep-th/0412189",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.71.044006"
+      }
+    },
+    "burgess2011large": {
+      "type": "article",
+      "fields": {
+        "author": "Burgess, C. P. and van Nierop, L.",
+        "title": "Large dimensions and small curvatures from supersymmetric brane back-reaction",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2011",
+        "number": "4",
+        "pages": "078",
+        "year": "2011",
+        "doi": "10.1007/JHEP04(2011)078",
+        "eprint": "1101.0152",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP04(2011)078"
+      }
+    },
+    "mukohyama2005warped": {
+      "type": "article",
+      "fields": {
+        "author": "Mukohyama, Shinji and Sendouda, Yuuiti and Yoshiguchi, Hiroyuki and Kinoshita, Shunichiro",
+        "title": "Warped flux compactification and brane gravity",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2005",
+        "number": "07",
+        "pages": "013",
+        "year": "2005",
+        "doi": "10.1088/1475-7516/2005/07/013",
+        "eprint": "hep-th/0506050",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2005/07/013"
+      }
+    },
+    "sendouda2006doubly": {
+      "type": "article",
+      "fields": {
+        "author": "Sendouda, Yuuiti and Kinoshita, Shunichiro and Mukohyama, Shinji",
+        "title": "A doubly covariant formula of deficit angle and its application to six-dimensional braneworld",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "23",
+        "number": "24",
+        "pages": "7199--7227",
+        "year": "2006",
+        "doi": "10.1088/0264-9381/23/24/002",
+        "eprint": "hep-th/0607189",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/23/24/002"
+      }
+    },
+    "kinoshita2007instability": {
+      "type": "article",
+      "fields": {
+        "author": "Kinoshita, Shunichiro and Sendouda, Yuuiti and Mukohyama, Shinji",
+        "title": "Instability of de Sitter brane and horizon entropy in a 6D braneworld",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2007",
+        "number": "05",
+        "pages": "018",
+        "year": "2007",
+        "doi": "10.1088/1475-7516/2007/05/018",
+        "eprint": "hep-th/0703271",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2007/05/018"
+      }
+    },
+    "lee2008supersymmetric": {
+      "type": "article",
+      "fields": {
+        "author": "Lee, Hyun Min and Papazoglou, Antonios",
+        "title": "Supersymmetric codimension-two branes in six-dimensional gauged supergravity",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2008",
+        "number": "01",
+        "pages": "008",
+        "year": "2008",
+        "doi": "10.1088/1126-6708/2008/01/008",
+        "eprint": "0710.4319",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2008/01/008"
+      }
+    },
+    "parameswaran2009general": {
+      "type": "article",
+      "fields": {
+        "author": "Parameswaran, S. L. and Randjbar-Daemi, S. and Salvio, A.",
+        "title": "General perturbations for braneworld compactifications and the six dimensional case",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2009",
+        "number": "03",
+        "pages": "136",
+        "year": "2009",
+        "doi": "10.1088/1126-6708/2009/03/136",
+        "eprint": "0902.0375",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1126-6708/2009/03/136"
       }
     }
   }

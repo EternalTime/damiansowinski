@@ -1406,6 +1406,20 @@ Static, spherically symmetric spacetimes whose circular orbits share one speed $
 - chart Averaged Pressure: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -N^2c^2dt^2 + \dfrac{dr^2}{Z} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 - chart Newtonian Halo of Finite Radius: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - 2v^2\right)N^2c^2dt^2 + \dfrac{dr^2}{1 - 2v^2} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 
+### Football Shaped Extra Dimensions
+
+Flat space of four dimensions times a sphere with a wedge cut out between its poles, the two extra dimensions of six fixed at one radius by a magnetic flux and a cosmological constant. A brane at each pole has a tension that sets only the deficit angle, so the four large dimensions stay flat for any tension.
+
+- id: `football_extra_dimensions`
+- tags: static, stationary, six-dimensional, higher dimensions, Kaluza-Klein, compact dimension, spontaneous compactification, product spacetime, brane, braneworld, conical singularity, angular deficit, magnetic field, Einstein-Maxwell, cosmological constant, positive cosmological constant, de Sitter, supergravity, supersymmetric, dilaton, exact solution, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,+,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/football_extra_dimensions.json
+- chart Carroll and Guica, Polar Angles: coordinates $(t, x, y, z, \theta, \phi)$, $$ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2 + a^2\left(d\theta^2 + \alpha^2\sin^2\theta\,d\phi^2\right)$$
+- chart Carroll and Guica, Conformal Plane: coordinates $(t, x, y, z, \rho, \phi)$, $$ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2 + \dfrac{4\alpha^2a^2}{\rho^2\left(u + u^{-1}\right)^2}\left(d\rho^2 + \rho^2d\phi^2\right)$$
+- chart Navarro, de Sitter Branes: coordinates $(t, x, y, z, \theta, \phi)$, $$ds^2 = -c^2dt^2 + e^{2Ht}\left(dx^2 + dy^2 + dz^2\right) + a^2\left(d\theta^2 + \alpha^2\sin^2\theta\,d\phi^2\right)$$
+- chart Gibbons, Güven, and Pope, Warped Supergravity: coordinates $(t, x, y, z, r, \phi)$, $$ds^2 = \sqrt{\dfrac{f_1}{f_0}}\left(-c^2dt^2 + dx^2 + dy^2 + dz^2 + \dfrac{dr^2}{f_0^2} + \dfrac{\alpha^2r^2\,d\phi^2}{f_1^2}\right)$$
+- chart Mukohyama, Sendouda, Yoshiguchi, and Kinoshita, Warped Football: coordinates $(\tau, \xi_1, \xi_2, \xi_3, r, \chi)$, $$ds^2 = r^2\left(-d\tau^2 + e^{2\tau}\left(d\xi_1^2 + d\xi_2^2 + d\xi_3^2\right)\right) + \dfrac{dr^2}{f} + f\,d\chi^2$$
+
 ### Freund-Rubin Compactification
 
 Anti-de Sitter space of four dimensions times a 7-sphere of twice its radius, a solution of supergravity in eleven dimensions. A field with four indices fills the four large dimensions evenly, and Peter Freund and Mark Rubin found in 1980 that it splits the eleven into four and seven of its own accord. In 1993 Gary Gibbons and Paul Townsend found it again down the throat of the membrane, and Juan Maldacena conjectured that the throat is dual to a conformal field theory.

@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 307,
+  "count": 308,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -24317,6 +24317,11 @@
           "id": "freund_rubin",
           "kind": "family",
           "text": "Freund and Rubin's answer to the added fields: supergravity in eleven dimensions curls up seven of them with a field it already has, into anti-de Sitter space times a 7-sphere [freund1980]."
+        },
+        {
+          "id": "football_extra_dimensions",
+          "kind": "generalisation",
+          "text": "With a wedge cut from the sphere between its poles and a brane at each pole, the four dimensions stay flat for any tension: the football of Carroll and Guica [carroll2003sidestepping]."
         }
       ],
       "references": [
@@ -24336,7 +24341,8 @@
         "ortaggio2002direct",
         "bertotti1959",
         "grossperry1983",
-        "randall1999b"
+        "randall1999b",
+        "carroll2003sidestepping"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/cremmer_scherk.json",
@@ -28449,6 +28455,11 @@
           "id": "self_tuning_walls",
           "kind": "family",
           "text": "A wall in five dimensions on which the vacuum energy of the Standard Model curves the fifth dimension and leaves the four on the wall flat. Nima Arkani-Hamed, Savas Dimopoulos, Nemanja Kaloper, and Raman Sundrum traced that idea to the walls of the 1980s [arkanihamed2000small]."
+        },
+        {
+          "id": "football_extra_dimensions",
+          "kind": "family",
+          "text": "Mukohyama and coauthors put a brane at each end of the solutions of finite volume that Gibbons and Wiltshire set aside, a warped football [mukohyama2005warped, gibbonswiltshire1987]."
         }
       ],
       "references": [
@@ -28469,7 +28480,8 @@
         "lukas1999universe",
         "dvali2000brane",
         "kehagias2001localized",
-        "arkanihamed2000small"
+        "arkanihamed2000small",
+        "mukohyama2005warped"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/early_braneworlds.json",
@@ -35800,6 +35812,519 @@
           ],
           "ricci_scalar": "R = \\dfrac{2v^2\\left(1 + v^2 + 2v^4\\right)}{r^2}",
           "kretschmann": "K = \\dfrac{4v^4\\left(7 - 14v^2 + 21v^4 - 12v^6 + 4v^8\\right)}{r^4}"
+        }
+      ]
+    },
+    {
+      "id": "football_extra_dimensions",
+      "name": "Football Shaped Extra Dimensions",
+      "short_name": "Football",
+      "description": "Flat space of four dimensions times a sphere with a wedge cut out between its poles, the two extra dimensions of six fixed at one radius by a magnetic flux and a cosmological constant. A brane at each pole has a tension that sets only the deficit angle, so the four large dimensions stay flat for any tension.",
+      "tags": [
+        "static",
+        "stationary",
+        "six-dimensional",
+        "higher dimensions",
+        "Kaluza-Klein",
+        "compact dimension",
+        "spontaneous compactification",
+        "product spacetime",
+        "brane",
+        "braneworld",
+        "conical singularity",
+        "angular deficit",
+        "magnetic field",
+        "Einstein-Maxwell",
+        "cosmological constant",
+        "positive cosmological constant",
+        "de Sitter",
+        "supergravity",
+        "supersymmetric",
+        "dilaton",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+,+,+)",
+      "convention": "We keep factors of $c$ explicit and take components in the chart $x^0 = ct$, with the Ricci tensor $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. The extra dimensions are a cone around each brane, whose tension $\\sigma$ sets the deficit angle $\\delta = 8\\pi G_6\\sigma/c^4$ of the cone, with $G_6$ the gravitational constant of six dimensions [carroll2003sidestepping].",
+      "related": [
+        {
+          "id": "cremmer_scherk",
+          "kind": "special_case",
+          "text": "The football with nothing cut out, $\\alpha = 1$, is the sphere of Cremmer and Scherk, with no brane at either pole [carroll2003sidestepping, cremmer1976]."
+        },
+        {
+          "id": "cosmic_string",
+          "kind": "family",
+          "text": "Near each pole the football is a cone, as the plane is around a cosmic string, and the brane's tension sets the deficit angle as the string's tension does [carroll2003sidestepping]."
+        },
+        {
+          "id": "early_braneworlds",
+          "kind": "family",
+          "text": "Gibbons and Wiltshire set aside in 1987 the members of finite volume of their warped Einstein-Maxwell solutions, and Mukohyama and coauthors made warped footballs of them in 2005 by putting a brane at each end [gibbonswiltshire1987, mukohyama2005warped]."
+        },
+        {
+          "id": "self_tuning_walls",
+          "kind": "family",
+          "text": "Carroll and Guica compared the football to self tuning walls, which have one extra dimension and a scalar field coupled to the wall; the football has two extra dimensions and a magnetic flux that does not couple to the branes [carroll2003sidestepping]."
+        },
+        {
+          "id": "randall_sundrum",
+          "kind": "family",
+          "text": "Branes in extra dimensions with a cosmological constant in the bulk; on the football the flux is tuned against the cosmological constant and the tension of each brane is free [carroll2003sidestepping]."
+        }
+      ],
+      "references": [
+        "carroll2003sidestepping",
+        "cremmer1976",
+        "navarro2003codimension",
+        "sendouda2006doubly",
+        "kinoshita2007instability",
+        "aghababaie2004towards",
+        "lee2008supersymmetric",
+        "gibbonswiltshire1987",
+        "aghababaie2003warped",
+        "gibbons2004branes",
+        "burgess2004general",
+        "mukohyama2005warped",
+        "redi2005footballs",
+        "navarro2003spheres",
+        "nilles2004selftuning",
+        "garriga2004football",
+        "vinet2004codimension",
+        "burgess2007kicking",
+        "parameswaran2009general",
+        "burgess2011large",
+        "niedermann2016finetuning",
+        "niedermann2025higher",
+        "otsuka2026response"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/football_extra_dimensions.json",
+      "charts": [
+        {
+          "id": "football",
+          "name": "Carroll and Guica, Polar Angles",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\theta = 0 \\text{ and } \\theta = \\pi \\;\\text{(the branes)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "a",
+              "description": "Radius of the sphere the wedge is cut from, a length"
+            },
+            {
+              "symbol": "\\alpha",
+              "description": "Fraction of the sphere left after the wedge is cut out, and of a full turn around each brane, a pure number with $0 < \\alpha \\le 1$"
+            }
+          ],
+          "convention": "We use coordinates $(t, x, y, z, \\theta, \\phi)$, with $t$ having dimensions of time, $x$, $y$, and $z$ lengths, and $\\theta$ and $\\phi$ angles on the football. The metric and the magnetic field $B$ through the sphere, $F = Ba^2\\alpha\\sin\\theta\\,d\\theta\\wedge d\\phi$, solve the Einstein-Maxwell equations of six dimensions, $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G_6/c^4)\\left(F_{\\mu\\alpha}F_\\nu{}^\\alpha - \\frac{1}{4}g_{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}\\right)$, with the cosmological constant $\\Lambda = 1/(2a^2)$ and $8\\pi G_6B^2/c^4 = 1/a^2$. The branes are at the poles, $\\theta = 0$ and $\\theta = \\pi$, each with $\\delta = 2\\pi(1 - \\alpha)$.",
+          "line_element": "ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2 + a^2\\left(d\\theta^2 + \\alpha^2\\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "a^2\\,\\alpha^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2}{a^2}",
+          "kretschmann": "K = \\dfrac{4}{a^4}"
+        },
+        {
+          "id": "conformal_plane",
+          "name": "Carroll and Guica, Conformal Plane",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z",
+            "\\rho",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\rho \\in (0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\rho = 0 \\text{ and } \\rho \\to \\infty \\;\\text{(the branes)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "a",
+              "description": "Radius of the sphere the wedge is cut from, a length"
+            },
+            {
+              "symbol": "\\alpha",
+              "description": "Fraction of the sphere left after the wedge is cut out, and of a full turn around each brane, a pure number with $0 < \\alpha \\le 1$"
+            },
+            {
+              "symbol": "u = \\left(\\dfrac{\\rho}{a}\\right)^\\alpha",
+              "description": "Power of the radius on the plane, a pure number"
+            }
+          ],
+          "convention": "We use Carroll and Guica's coordinates $(t, x, y, z, \\rho, \\phi)$, with $t$ having dimensions of time and $\\rho$ a length on the plane, where $u = \\tan(\\theta/2)$ in the polar angle $\\theta$ of the football. The metric and the magnetic field $B$ through the plane, $F = 4B\\alpha^2a^2u^2\\,d\\rho\\wedge d\\phi/(\\rho(1 + u^2)^2)$, solve the Einstein-Maxwell equations of six dimensions, $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G_6/c^4)\\left(F_{\\mu\\alpha}F_\\nu{}^\\alpha - \\frac{1}{4}g_{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}\\right)$, with $\\Lambda = 1/(2a^2)$ and $8\\pi G_6B^2/c^4 = 1/a^2$. The branes are at $\\rho = 0$ and $\\rho \\to \\infty$, each with $\\delta = 2\\pi(1 - \\alpha)$.",
+          "line_element": "ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2 + \\dfrac{4\\alpha^2a^2}{\\rho^2\\left(u + u^{-1}\\right)^2}\\left(d\\rho^2 + \\rho^2d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "\\dfrac{4a^2\\,\\alpha^2\\,u^2}{\\rho^2\\left(u^2 + 1\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{4a^2\\,\\alpha^2\\,u^2}{\\left(u^2 + 1\\right)^2}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{2}{a^2}",
+          "kretschmann": "K = \\dfrac{4}{a^4}"
+        },
+        {
+          "id": "de_sitter_branes",
+          "name": "Navarro, de Sitter Branes",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\theta = 0 \\text{ and } \\theta = \\pi \\;\\text{(the branes)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "a",
+              "description": "Radius of the sphere the wedge is cut from, a length"
+            },
+            {
+              "symbol": "\\alpha",
+              "description": "Fraction of the sphere left after the wedge is cut out, and of a full turn around each brane, a pure number with $0 < \\alpha \\le 1$"
+            },
+            {
+              "symbol": "H",
+              "description": "Expansion rate of the four large dimensions, an inverse time, with $H^2 \\le c^2/(3a^2)$"
+            }
+          ],
+          "convention": "We use the coordinates $(t, x, y, z, \\theta, \\phi)$ of the football, with $t$ having dimensions of time, for Navarro's branes expanding at the rate $H$. The metric and the magnetic field $B$ through the sphere, $F = Ba^2\\alpha\\sin\\theta\\,d\\theta\\wedge d\\phi$, solve the Einstein-Maxwell equations of six dimensions, $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G_6/c^4)\\left(F_{\\mu\\alpha}F_\\nu{}^\\alpha - \\frac{1}{4}g_{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}\\right)$, with $\\Lambda = 1/(2a^2) + 9H^2/(2c^2)$ and $8\\pi G_6B^2/c^4 = 1/a^2 - 3H^2/c^2$. The branes are at the poles, $\\theta = 0$ and $\\theta = \\pi$, each with $\\delta = 2\\pi(1 - \\alpha)$.",
+          "line_element": "ds^2 = -c^2dt^2 + e^{2Ht}\\left(dx^2 + dy^2 + dz^2\\right) + a^2\\left(d\\theta^2 + \\alpha^2\\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "e^{2H\\,t}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "e^{2H\\,t}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "e^{2H\\,t}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "a^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "a^2\\,\\alpha^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{12H^2}{c^2} + \\dfrac{2}{a^2}",
+          "kretschmann": "K = \\dfrac{24H^4}{c^4} + \\dfrac{4}{a^4}"
+        },
+        {
+          "id": "supergravity",
+          "name": "Gibbons, Güven, and Pope, Warped Supergravity",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z",
+            "r",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "r = 0 \\text{ and } r \\to \\infty \\;\\text{(the branes)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\alpha",
+              "description": "Fraction of a full turn left around the brane at $r = 0$, a positive pure number"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Length set by the gauge coupling, which is $1/(\\sqrt{2}\\,r_0)$"
+            },
+            {
+              "symbol": "r_1",
+              "description": "Length set by the magnetic field; at $r_1 = r_0$ the dilaton vanishes and the extra dimensions are a football of radius $r_0/2$"
+            },
+            {
+              "symbol": "f_0 = 1 + \\dfrac{r^2}{r_0^2}",
+              "description": "Function of the radius, a pure number"
+            },
+            {
+              "symbol": "f_1 = 1 + \\dfrac{r^2}{r_1^2}",
+              "description": "Function of the radius, a pure number"
+            }
+          ],
+          "convention": "We use Gibbons, Güven, and Pope's coordinates $(t, x, y, z, r, \\phi)$, with $t$ having dimensions of time and $r$ a length. The metric, the dilaton $\\ln(f_1/f_0)$, and the magnetic field $F = 2\\sqrt{2}\\,\\alpha r\\,dr\\wedge d\\phi/(r_1f_1^2)$ solve the bosonic equations of the gauged supergravity of six dimensions in their normalization, with its 3-form set to zero and the gauge coupling $1/(\\sqrt{2}\\,r_0)$ [gibbons2004branes]. The branes are at $r = 0$, with $\\delta_0 = 2\\pi(1 - \\alpha)$, and at $r \\to \\infty$, with $\\delta_\\infty = 2\\pi(1 - \\alpha r_1^2/r_0^2)$.",
+          "line_element": "ds^2 = \\sqrt{\\dfrac{f_1}{f_0}}\\left(-c^2dt^2 + dx^2 + dy^2 + dz^2 + \\dfrac{dr^2}{f_0^2} + \\dfrac{\\alpha^2r^2\\,d\\phi^2}{f_1^2}\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\sqrt{f_1}}{\\sqrt{f_0}}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{\\sqrt{f_1}}{\\sqrt{f_0}}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{\\sqrt{f_1}}{\\sqrt{f_0}}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{\\sqrt{f_1}}{\\sqrt{f_0}}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\sqrt{f_1}}{f_0^{5/2}}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\alpha^2\\,r^2}{\\sqrt{f_0}\\,f_1^{3/2}}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{\\sqrt{f_0}\\left(6r_0^2r^4 + 2r_1^2r^4 + r_0^4r^2 + 14r_0^2r_1^2r^2 + r_1^4r^2 + 2r_0^4r_1^2 + 6r_0^2r_1^4\\right)}{r_0^4r_1^4f_1^{5/2}}",
+          "kretschmann": "K = \\dfrac{f_0}{2r_0^8r_1^8f_1^5}\\left(3\\left(r_0^2 - r_1^2\\right)^4r^4 + 2\\left(r_0^2 - r_1^2\\right)^2\\left(2r^4 + \\left(r_0^2 - r_1^2\\right)r^2 - 2r_0^2r_1^2\\right)^2 + 8r_0^4f_0^2\\left(\\left(r_0^2 - r_1^2\\right)^2\\left(r^2 - r_1^2\\right)^2 + \\left(r_0^2r^2 - 5r_1^2r^2 - 5r_0^2r_1^2 + r_1^4\\right)^2\\right)\\right)"
+        },
+        {
+          "id": "warped",
+          "name": "Mukohyama, Sendouda, Yoshiguchi, and Kinoshita, Warped Football",
+          "coordinates": [
+            "\\tau",
+            "\\xi_1",
+            "\\xi_2",
+            "\\xi_3",
+            "r",
+            "\\chi"
+          ],
+          "domains": [
+            "\\tau \\in (-\\infty, \\infty)",
+            "\\xi_1 \\in (-\\infty, \\infty)",
+            "\\xi_2 \\in (-\\infty, \\infty)",
+            "\\xi_3 \\in (-\\infty, \\infty)",
+            "r \\in (r_-, r_+)",
+            "\\chi \\in [0, (2\\pi - \\delta_+)/\\kappa_+)",
+            "r = r_- \\text{ and } r = r_+ \\;\\text{(the branes)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\Lambda",
+              "description": "Cosmological constant of six dimensions, a positive inverse area"
+            },
+            {
+              "symbol": "\\mu",
+              "description": "Mass parameter, a volume"
+            },
+            {
+              "symbol": "b",
+              "description": "Magnetic charge, a volume"
+            },
+            {
+              "symbol": "f = 1 - \\dfrac{\\Lambda r^2}{10} - \\dfrac{\\mu}{r^3} - \\dfrac{b^2}{12r^6}",
+              "description": "Function of the radius, a pure number, positive between its roots $r_-$ and $r_+$"
+            }
+          ],
+          "convention": "We use Mukohyama, Sendouda, Yoshiguchi, and Kinoshita's coordinates $(\\tau, \\xi_1, \\xi_2, \\xi_3, r, \\chi)$, with $\\tau$, $\\xi_1$, $\\xi_2$, and $\\xi_3$ pure numbers in the flat slicing of de Sitter space of unit radius, and $r$ and $\\chi$ lengths. The metric and the magnetic potential $A$, with $\\sqrt{8\\pi G_6}\\,A/c^2 = b\\,d\\chi/(3r^3)$, solve the Einstein-Maxwell equations of six dimensions, $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G_6/c^4)\\left(F_{\\mu\\alpha}F_\\nu{}^\\alpha - \\frac{1}{4}g_{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}\\right)$ with $F = dA$, as Gibbons and Wiltshire's solutions do [gibbonswiltshire1987]. The branes are at the roots $r_- < r_+$ of $f$, where $\\chi$ has the period $(2\\pi - \\delta_\\pm)/\\kappa_\\pm$ with $\\kappa_\\pm = \\mp f'(r_\\pm)/2$, and the four large dimensions of each brane are de Sitter space expanding at the rate $c/r_\\pm$.",
+          "line_element": "ds^2 = r^2\\left(-d\\tau^2 + e^{2\\tau}\\left(d\\xi_1^2 + d\\xi_2^2 + d\\xi_3^2\\right)\\right) + \\dfrac{dr^2}{f} + f\\,d\\chi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-r^2"
+            },
+            {
+              "indices": [
+                "\\xi_1",
+                "\\xi_1"
+              ],
+              "value": "r^2e^{2\\tau}"
+            },
+            {
+              "indices": [
+                "\\xi_2",
+                "\\xi_2"
+              ],
+              "value": "r^2e^{2\\tau}"
+            },
+            {
+              "indices": [
+                "\\xi_3",
+                "\\xi_3"
+              ],
+              "value": "r^2e^{2\\tau}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{1}{f}"
+            },
+            {
+              "indices": [
+                "\\chi",
+                "\\chi"
+              ],
+              "value": "f"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6\\Lambda\\,r^8 + b^2}{2r^8}",
+          "kretschmann": "K = \\dfrac{36\\Lambda^2\\,r^{16} + 12\\Lambda\\,b^2\\,r^8 + 14400\\mu^2\\,r^6 + 6720\\mu\\,b^2\\,r^3 + 865b^4}{60r^{16}}"
         }
       ]
     },
@@ -83232,6 +83757,11 @@
           "id": "zero_scalar_curvature_wormholes",
           "kind": "family",
           "text": "Black holes and wormholes of vanishing scalar curvature that solve the vacuum equations on the wall [casadio2002, bronnikovkim2003]."
+        },
+        {
+          "id": "football_extra_dimensions",
+          "kind": "family",
+          "text": "Two extra dimensions in the shape of a sphere with a wedge cut out, a brane at each pole, and flat four dimensions for any tension once the flux is tuned [carroll2003sidestepping]."
         }
       ],
       "references": [
@@ -83271,7 +83801,8 @@
         "kanti2000static",
         "csaki2000general",
         "casadio2002",
-        "bronnikovkim2003"
+        "bronnikovkim2003",
+        "carroll2003sidestepping"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/randall_sundrum.json",
@@ -90011,6 +90542,11 @@
           "id": "karch_randall",
           "kind": "family",
           "text": "A wall with no scalar in the bulk, which at a tension below the critical one is anti-de Sitter space of four dimensions [karch2001]."
+        },
+        {
+          "id": "football_extra_dimensions",
+          "kind": "family",
+          "text": "With two extra dimensions and a magnetic flux tuned against the cosmological constant, the football's branes stay flat for any tension [carroll2003sidestepping]."
         }
       ],
       "references": [
@@ -90033,7 +90569,8 @@
         "binetruy2002avoidance",
         "lacombe2022selftuning",
         "seitz2022",
-        "karch2001"
+        "karch2001",
+        "carroll2003sidestepping"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/self_tuning_walls.json",
@@ -108359,6 +108896,11 @@
           "id": "wiggly_string",
           "kind": "family",
           "text": "Averaging small waves on the string raises its energy per length above its tension, so the averaged geometry attracts matter initially at rest [campsemparan2010]."
+        },
+        {
+          "id": "football_extra_dimensions",
+          "kind": "family",
+          "text": "Branes of three space dimensions in six cut wedges from a sphere around them as the string cuts one from the plane, and two of them make the football [carroll2003sidestepping]."
         }
       ],
       "references": [
@@ -108393,7 +108935,8 @@
         "zofka2008",
         "gibbonsgreenperry1996",
         "durrer1992textures",
-        "campsemparan2010"
+        "campsemparan2010",
+        "carroll2003sidestepping"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/cosmic_string.json",
