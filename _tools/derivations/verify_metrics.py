@@ -5866,5 +5866,10 @@ ORDERS.update(_bumpy_black_holes.ORDERS)
 SQUARED.update(_bumpy_black_holes.SQUARED)
 DIFFERENCED.update(_bumpy_black_holes.DIFFERENCED)
 
+import black_rings as _black_rings
+DIMENSIONS.update(_black_rings.DIMENSIONS)
+HELD.update(_black_rings.HELD)
+RATES.update(_black_rings.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
