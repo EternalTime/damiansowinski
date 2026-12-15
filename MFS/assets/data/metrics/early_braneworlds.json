@@ -60,6 +60,11 @@
       "id": "self_tuning_walls",
       "kind": "family",
       "text": "A wall in five dimensions on which the vacuum energy of the Standard Model curves the fifth dimension and leaves the four on the wall flat. Nima Arkani-Hamed, Savas Dimopoulos, Nemanja Kaloper, and Raman Sundrum traced that idea to the walls of the 1980s [arkanihamed2000small]."
+    },
+    {
+      "id": "football_extra_dimensions",
+      "kind": "family",
+      "text": "Mukohyama and coauthors put a brane at each end of the solutions of finite volume that Gibbons and Wiltshire set aside, a warped football [mukohyama2005warped, gibbonswiltshire1987]."
     }
   ],
   "references": [
@@ -80,7 +85,8 @@
     "lukas1999universe",
     "dvali2000brane",
     "kehagias2001localized",
-    "arkanihamed2000small"
+    "arkanihamed2000small",
+    "mukohyama2005warped"
   ],
   "coordinates": [
     {

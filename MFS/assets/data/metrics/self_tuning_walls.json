@@ -74,6 +74,11 @@
       "id": "karch_randall",
       "kind": "family",
       "text": "A wall with no scalar in the bulk, which at a tension below the critical one is anti-de Sitter space of four dimensions [karch2001]."
+    },
+    {
+      "id": "football_extra_dimensions",
+      "kind": "family",
+      "text": "With two extra dimensions and a magnetic flux tuned against the cosmological constant, the football's branes stay flat for any tension [carroll2003sidestepping]."
     }
   ],
   "references": [
@@ -96,7 +101,8 @@
     "binetruy2002avoidance",
     "lacombe2022selftuning",
     "seitz2022",
-    "karch2001"
+    "karch2001",
+    "carroll2003sidestepping"
   ],
   "coordinates": [
     {

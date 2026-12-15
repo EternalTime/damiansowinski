@@ -62,6 +62,11 @@
       "id": "freund_rubin",
       "kind": "family",
       "text": "Freund and Rubin's answer to the added fields: supergravity in eleven dimensions curls up seven of them with a field it already has, into anti-de Sitter space times a 7-sphere [freund1980]."
+    },
+    {
+      "id": "football_extra_dimensions",
+      "kind": "generalisation",
+      "text": "With a wedge cut from the sphere between its poles and a brane at each pole, the four dimensions stay flat for any tension: the football of Carroll and Guica [carroll2003sidestepping]."
     }
   ],
   "references": [
@@ -81,7 +86,8 @@
     "ortaggio2002direct",
     "bertotti1959",
     "grossperry1983",
-    "randall1999b"
+    "randall1999b",
+    "carroll2003sidestepping"
   ],
   "coordinates": [
     {

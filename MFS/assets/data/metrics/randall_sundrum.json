@@ -140,6 +140,11 @@
       "id": "zero_scalar_curvature_wormholes",
       "kind": "family",
       "text": "Black holes and wormholes of vanishing scalar curvature that solve the vacuum equations on the wall [casadio2002, bronnikovkim2003]."
+    },
+    {
+      "id": "football_extra_dimensions",
+      "kind": "family",
+      "text": "Two extra dimensions in the shape of a sphere with a wedge cut out, a brane at each pole, and flat four dimensions for any tension once the flux is tuned [carroll2003sidestepping]."
     }
   ],
   "references": [
@@ -179,7 +184,8 @@
     "kanti2000static",
     "csaki2000general",
     "casadio2002",
-    "bronnikovkim2003"
+    "bronnikovkim2003",
+    "carroll2003sidestepping"
   ],
   "coordinates": [
     {

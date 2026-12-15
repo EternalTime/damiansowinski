@@ -113,6 +113,11 @@
       "id": "wiggly_string",
       "kind": "family",
       "text": "Averaging small waves on the string raises its energy per length above its tension, so the averaged geometry attracts matter initially at rest [campsemparan2010]."
+    },
+    {
+      "id": "football_extra_dimensions",
+      "kind": "family",
+      "text": "Branes of three space dimensions in six cut wedges from a sphere around them as the string cuts one from the plane, and two of them make the football [carroll2003sidestepping]."
     }
   ],
   "references": [
@@ -147,7 +152,8 @@
     "zofka2008",
     "gibbonsgreenperry1996",
     "durrer1992textures",
-    "campsemparan2010"
+    "campsemparan2010",
+    "carroll2003sidestepping"
   ],
   "coordinates": [
     {
