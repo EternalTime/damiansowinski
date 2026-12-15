@@ -5423,3 +5423,6 @@ _football_extra_dimensions_drawings.register_slices(sys.modules[__name__])
 
 import janus_drawings as _janus_drawings  # noqa: E402
 _janus_drawings.register_slices(sys.modules[__name__])
+
+import bumpy_black_holes_drawings as _bumpy_black_holes_drawings  # noqa: E402
+_bumpy_black_holes_drawings.register_slices(sys.modules[__name__])

@@ -1,0 +1,12 @@
+{
+  "hidden_views": [
+    {
+      "reason": "Each chart's equatorial slice at t = 0 is embedded, Collins and Hughes's in the view points and the quasi-Kerr metric's in the view spin. The equatorial plane of the point masses marks its own slice alone, the quasi-Kerr metric being another spacetime, and neither slice meets the axis of either chart.",
+      "drawings": {
+        "bumpy_black_holes/point_masses/equator": ["spin"],
+        "bumpy_black_holes/point_masses/axis": ["points", "spin"],
+        "bumpy_black_holes/quasi_kerr/axis": ["points", "spin"]
+      }
+    }
+  ]
+}

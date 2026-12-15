@@ -19687,5 +19687,8 @@ _football_extra_dimensions_drawings.register_null(sys.modules[__name__])
 import janus_drawings as _janus_drawings
 _janus_drawings.register_null(sys.modules[__name__])
 
+import bumpy_black_holes_drawings as _bumpy_black_holes_drawings
+_bumpy_black_holes_drawings.register_null(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())
