@@ -5381,3 +5381,6 @@ _rotating_neutron_star_exterior_drawings.register_slices(sys.modules[__name__])
 
 import fuzzball_drawings as _fuzzball_drawings  # noqa: E402
 _fuzzball_drawings.register_slices(sys.modules[__name__])
+
+import karch_randall_drawings as _karch_randall_drawings  # noqa: E402
+_karch_randall_drawings.register_slices(sys.modules[__name__])

@@ -19476,5 +19476,8 @@ _self_tuning_walls_drawings.register_curvature(sys.modules[__name__])
 import fuzzball_drawings as _fuzzball_drawings
 _fuzzball_drawings.register_curvature(sys.modules[__name__])
 
+import karch_randall_drawings as _karch_randall_drawings
+_karch_randall_drawings.register_curvature(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())

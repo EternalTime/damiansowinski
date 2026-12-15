@@ -22996,6 +22996,9 @@ _self_tuning_walls_drawings.register_embedding(sys.modules[__name__])
 import fuzzball_drawings as _fuzzball_drawings
 _fuzzball_drawings.register_embedding(sys.modules[__name__])
 
+import karch_randall_drawings as _karch_randall_drawings
+_karch_randall_drawings.register_embedding(sys.modules[__name__])
+
 import klebanov_strassler_drawings as _klebanov_strassler_drawings
 _klebanov_strassler_drawings.register_embedding(sys.modules[__name__])
 
