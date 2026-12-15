@@ -19681,5 +19681,9 @@ _warped_ads_black_holes_drawings.register_null(sys.modules[__name__])
 import singular_plane_waves_drawings as _singular_plane_waves_drawings
 _singular_plane_waves_drawings.register_null(sys.modules[__name__])
 
+import football_extra_dimensions_drawings as _football_extra_dimensions_drawings
+_football_extra_dimensions_drawings.register_null(sys.modules[__name__])
+
+
 if __name__ == "__main__":
     sys.exit(main())

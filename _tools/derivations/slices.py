@@ -5417,3 +5417,6 @@ _warped_ads_black_holes_drawings.register_slices(sys.modules[__name__])
 
 import singular_plane_waves_drawings as _singular_plane_waves_drawings  # noqa: E402
 _singular_plane_waves_drawings.register_slices(sys.modules[__name__])
+
+import football_extra_dimensions_drawings as _football_extra_dimensions_drawings  # noqa: E402
+_football_extra_dimensions_drawings.register_slices(sys.modules[__name__])

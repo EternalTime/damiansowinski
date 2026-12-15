@@ -19501,6 +19501,9 @@ _spacelike_branes_drawings.register_curvature(sys.modules[__name__])
 import godel_black_hole_5d_drawings as _godel_black_hole_5d_drawings
 _godel_black_hole_5d_drawings.register_curvature(sys.modules[__name__])
 
+import football_extra_dimensions_drawings as _football_extra_dimensions_drawings
+_football_extra_dimensions_drawings.register_curvature(sys.modules[__name__])
+
 
 if __name__ == "__main__":
     sys.exit(main())

@@ -1,0 +1,22 @@
+{
+  "hidden": [
+    {
+      "reason": "Navarro's de Sitter branes are another solution than the football with flat branes whose moment is embedded.",
+      "drawings": [
+        "football_extra_dimensions/de_sitter_branes/tx"
+      ]
+    },
+    {
+      "reason": "The warped solutions of the supergravity are another solution than the football with flat branes whose moment is embedded.",
+      "drawings": [
+        "football_extra_dimensions/supergravity/radial"
+      ]
+    },
+    {
+      "reason": "The warped footballs of Einstein-Maxwell theory are another solution than the football with flat branes whose moment is embedded.",
+      "drawings": [
+        "football_extra_dimensions/warped/radial"
+      ]
+    }
+  ]
+}
