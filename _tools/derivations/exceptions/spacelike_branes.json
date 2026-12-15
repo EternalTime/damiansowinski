@@ -1,0 +1,12 @@
+{
+  "hidden": [
+    {
+      "reason": "The SM5-brane, in Gutperle and Strominger's chart and in Kruczenski, Myers, and Peet's, and Townsend and Wohlfarth's universe are other spacetimes than the S0-brane, whose moment is embedded.",
+      "drawings": [
+        "spacelike_branes/sm5_brane/radial",
+        "spacelike_branes/sm5_kmp/radial",
+        "spacelike_branes/tw_einstein/radial"
+      ]
+    }
+  ]
+}
