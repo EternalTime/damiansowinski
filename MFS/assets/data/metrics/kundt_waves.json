@@ -71,6 +71,11 @@
       "id": "koutras_mcintosh",
       "kind": "family",
       "text": "Their counterpart of pure radiation, conformally flat and with the same rolling fronts and the same singular cylinder [griffithspodolsky1998, podolskybelan2004]."
+    },
+    {
+      "id": "vsi_spacetimes",
+      "kind": "generalisation",
+      "text": "Kundt's class with every curvature scalar zero, of types III, N, and O; Kundt's waves are its vacuum members of type N [pravda2002]."
     }
   ],
   "references": [

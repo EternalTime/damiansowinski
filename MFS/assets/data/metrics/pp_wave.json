@@ -138,6 +138,11 @@
       "id": "koutras_mcintosh",
       "kind": "generalisation",
       "text": "Plane waves of pure radiation set on half planes that turn from one front to the next. At $a = 0$ Koutras and McIntosh's family is the conformally flat plane wave [griffithspodolsky1998, kruglikovsteneker2022]."
+    },
+    {
+      "id": "vsi_spacetimes",
+      "kind": "generalisation",
+      "text": "Every curved spacetime of four dimensions whose curvature scalars of all orders vanish, among them the pp-waves [pravda2002]."
     }
   ],
   "references": [
@@ -189,7 +194,8 @@
     "nappi1993",
     "nappi1992",
     "griffithspodolsky1998",
-    "kruglikovsteneker2022"
+    "kruglikovsteneker2022",
+    "pravda2002"
   ],
   "coordinates": [
     {

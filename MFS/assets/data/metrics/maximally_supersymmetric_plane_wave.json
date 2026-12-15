@@ -66,6 +66,11 @@
       "id": "kowalski_glikman",
       "kind": "family",
       "text": "The maximally supersymmetric wave of eleven dimensional supergravity, with a null 4-form. Three transverse directions oscillate at twice the frequency of the other six [figueroa2003maximally]."
+    },
+    {
+      "id": "vsi_spacetimes",
+      "kind": "family",
+      "text": "The spacetimes of every dimension whose curvature scalars all vanish, among them the plane waves of ten dimensions such as this one [coley2003pp]."
     }
   ],
   "references": [
@@ -83,7 +88,8 @@
     "hubeny2002",
     "lin2004",
     "bonnor1969light",
-    "figueroa2003maximally"
+    "figueroa2003maximally",
+    "coley2003pp"
   ],
   "coordinates": [
     {

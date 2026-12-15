@@ -39,6 +39,11 @@
       "id": "minkowski",
       "kind": "special_case",
       "text": "The radiation turned off. At $f = 0$ the metric is flat space, in coordinates that end on a cylinder growing at the speed of light [griffithspodolsky1998]."
+    },
+    {
+      "id": "vsi_spacetimes",
+      "kind": "generalisation",
+      "text": "Every spacetime of four dimensions whose curvature scalars of all orders vanish, of types III, N, and O; the Koutras-McIntosh spacetimes are its members of type O [pravda2002]."
     }
   ],
   "references": [
@@ -53,7 +58,8 @@
     "podolskybelan2004",
     "barnes2001",
     "podolskyprikryl2009",
-    "kruglikovsteneker2022"
+    "kruglikovsteneker2022",
+    "pravda2002"
   ],
   "coordinates": [
     {

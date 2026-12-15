@@ -363,6 +363,11 @@
       "id": "flat_rotation_curve",
       "kind": "generalisation",
       "text": "Static halos whose circular orbits share one speed $v$. With $v = 0$ the scalar field halo is flat [matos2000spherical]."
+    },
+    {
+      "id": "vsi_spacetimes",
+      "kind": "generalisation",
+      "text": "Curved spacetimes in which every scalar built from the curvature and its derivatives is zero, the value it takes in flat space [pravda2002]."
     }
   ],
   "references": [
@@ -460,7 +465,8 @@
     "gregory2007perspective",
     "wu2026quantum",
     "garay2000",
-    "matos2000spherical"
+    "matos2000spherical",
+    "pravda2002"
   ],
   "coordinates": [
     {

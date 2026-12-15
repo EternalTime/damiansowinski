@@ -80,6 +80,11 @@
       "id": "koutras_mcintosh",
       "kind": "family",
       "text": "Conformally flat pure radiation without a cosmological constant, the class that holds Wils's metric. With $\\Lambda < 0$ part of that class is a conformally flat Siklos wave [podolskyprikryl2009]."
+    },
+    {
+      "id": "vsi_spacetimes",
+      "kind": "family",
+      "text": "Waves of Kundt's class with no cosmological constant, whose curvature scalars are all zero; the Siklos waves are such waves on anti-de Sitter space, with every scalar constant [ortaggio2016em]."
     }
   ],
   "references": [
@@ -104,7 +109,8 @@
     "griffiths2004",
     "hotta1993",
     "gibbons2008petrov",
-    "podolskyprikryl2009"
+    "podolskyprikryl2009",
+    "ortaggio2016em"
   ],
   "coordinates": [
     {
