@@ -2417,6 +2417,20 @@ Anti-de Sitter space of three dimensions cut along timelike surfaces and glued b
 - chart Free Fall: coordinates $(T, \rho, \phi)$, $$ds^2 = -c^2dT^2 + \cos^2(cT/\ell)\,\dfrac{4\ell^4}{\left(\ell^2 - \rho^2\right)^2}\left(d\rho^2 + \rho^2d\phi^2\right)$$
 - chart Exterior: coordinates $(t, r, \phi)$, $$ds^2 = -\left(\dfrac{r^2}{\ell^2} - M\right)c^2dt^2 + \dfrac{dr^2}{\dfrac{r^2}{\ell^2} - M} + r^2d\phi^2$$
 
+### Martínez-Troncoso-Zanelli Black Holes
+
+Black holes dressed in a scalar field that is regular on and outside the horizon, found by Cristián Martínez, Ricardo Troncoso, and Jorge Zanelli: in de Sitter space with a conformally coupled field, in anti-de Sitter space with a hyperbolic horizon and a minimally coupled field, and, with Marc Henneaux, a family in three dimensions. Below a critical temperature the hyperbolic vacuum hole acquires the field.
+
+- id: `mtz_black_holes`
+- tags: static, stationary, spherically symmetric, four-dimensional, three-dimensional, black hole, black hole hair, scalar hair, scalar field, minimally coupled scalar field, Einstein-scalar, conformal transformation, cosmological constant, positive cosmological constant, negative cosmological constant, de Sitter, anti-de Sitter, horizon, event horizon, inner horizon, cosmological horizon, Killing horizon, curvature singularity, mass, negative mass, black hole thermodynamics, black hole entropy, Hawking temperature, phase transition, instability, no-hair theorem, holography, AdS/CFT, lukewarm, horizon topology, hyperbolic space, energy conditions, causal structure, 2+1 dimensional gravity, lower-dimensional gravity, exact solution, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,\ldots,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/mtz_black_holes.json
+- chart de Sitter, Conformal Coupling: coordinates $(t, r, \theta, \varphi)$, $$ds^2 = -\left(\left(1 - \dfrac{m}{r}\right)^2 - \dfrac{\Lambda r^2}{3}\right)c^2dt^2 + \dfrac{dr^2}{\left(1 - \dfrac{m}{r}\right)^2 - \dfrac{\Lambda r^2}{3}} + r^2\left(d\theta^2 + \sin^2\theta\,d\varphi^2\right)$$
+- chart Hyperbolic, Minimal Coupling: coordinates $(t, r, \theta, \varphi)$, $$ds^2 = \dfrac{r(r + 2\mu)}{(r + \mu)^2}\left(-\left(\dfrac{r^2}{l^2} - \left(1 + \dfrac{\mu}{r}\right)^2\right)c^2dt^2 + \dfrac{dr^2}{\dfrac{r^2}{l^2} - \left(1 + \dfrac{\mu}{r}\right)^2} + r^2\left(d\theta^2 + \sinh^2\theta\,d\varphi^2\right)\right)$$
+- chart Hyperbolic, Conformal Coupling: coordinates $(t, r, \theta, \varphi)$, $$ds^2 = -\left(\dfrac{r^2}{l^2} - \left(1 + \dfrac{\mu}{r}\right)^2\right)c^2dt^2 + \dfrac{dr^2}{\dfrac{r^2}{l^2} - \left(1 + \dfrac{\mu}{r}\right)^2} + r^2\left(d\theta^2 + \sinh^2\theta\,d\varphi^2\right)$$
+- chart Three Dimensions, Minimal Coupling: coordinates $(t, r, \varphi)$, $$ds^2 = -\left(\dfrac{H}{H + B}\right)^2F\,c^2dt^2 + \left(\dfrac{H + B}{H + 2B}\right)^2\dfrac{dr^2}{F} + r^2d\varphi^2$$
+- chart Three Dimensions, Conformal Coupling: coordinates $(t, \rho, \varphi)$, $$ds^2 = -\left(\dfrac{\rho^2}{l^2} - (1 + \nu)\left(\dfrac{3B^2}{l^2} + \dfrac{2B^3}{l^2\rho}\right)\right)c^2dt^2 + \dfrac{d\rho^2}{\dfrac{\rho^2}{l^2} - (1 + \nu)\left(\dfrac{3B^2}{l^2} + \dfrac{2B^3}{l^2\rho}\right)} + \rho^2d\varphi^2$$
+
 ### Conformally Dressed Black Hole in Three Dimensions
 
 A static, circularly symmetric black hole of three dimensions with a negative cosmological constant, surrounded by a massless, conformally coupled scalar field that is finite on its horizon and everywhere outside it, found by Cristián Martínez and Jorge Zanelli in 1996. The curvature diverges at its centre, the entropy is two thirds of a quarter of the length of its horizon, and it is unstable to circularly symmetric perturbations.

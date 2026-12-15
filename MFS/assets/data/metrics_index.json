@@ -170,7 +170,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "b530dafe5098a1b1",
+    "version": "9b839a4e516e5799",
     "diagrams": "5cf858273ebc5ecd",
     "conformal": "0b550e59016ea2f2",
     "embedding": "f11107f537c1399c",
@@ -371,7 +371,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "61510cbbf6468980",
+    "version": "5f3bfeba6baf50a0",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -402,7 +402,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "23bea0bc0f729980",
+    "version": "5bf0d0ba85e8bd1d",
     "diagrams": "dc39e74fb4a6ab08",
     "conformal": "2c82e4a4cbbd723e",
     "embedding": "1fb20e5243003e57",
@@ -1657,7 +1657,7 @@
       "stationary",
       "black hole pair creation"
     ],
-    "version": "97226f7564ffad31",
+    "version": "61f875b52dd79658",
     "diagrams": "60cc56f450326363",
     "conformal": "d6c09caa82c5caf6",
     "embedding": "8cf5301ea3792cef",
@@ -3934,7 +3934,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "2631325b407d552c",
+    "version": "3019d994598ba9d9",
     "diagrams": "c18955687fcaa707",
     "embedding": "daa1ee83d90d0b0c",
     "curvature": "132fe3163a85f889"
@@ -5610,6 +5610,61 @@
     "embedding": "6a0f9d87d0364fdb"
   },
   {
+    "id": "mtz_black_holes",
+    "name": "Martínez-Troncoso-Zanelli",
+    "tags": [
+      "static",
+      "stationary",
+      "spherically symmetric",
+      "four-dimensional",
+      "three-dimensional",
+      "black hole",
+      "black hole hair",
+      "scalar hair",
+      "scalar field",
+      "minimally coupled scalar field",
+      "Einstein-scalar",
+      "conformal transformation",
+      "cosmological constant",
+      "positive cosmological constant",
+      "negative cosmological constant",
+      "de Sitter",
+      "anti-de Sitter",
+      "horizon",
+      "event horizon",
+      "inner horizon",
+      "cosmological horizon",
+      "Killing horizon",
+      "curvature singularity",
+      "mass",
+      "negative mass",
+      "black hole thermodynamics",
+      "black hole entropy",
+      "Hawking temperature",
+      "phase transition",
+      "instability",
+      "no-hair theorem",
+      "holography",
+      "AdS/CFT",
+      "lukewarm",
+      "horizon topology",
+      "hyperbolic space",
+      "energy conditions",
+      "causal structure",
+      "2+1 dimensional gravity",
+      "lower-dimensional gravity",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "441da81443f69ff4",
+    "diagrams": "38687947cc0c82c4",
+    "conformal": "2a428bac9305a88e",
+    "embedding": "aea98f05ff8f240e",
+    "curvature": "83f5566b4919d76a"
+  },
+  {
     "id": "dressed_btz",
     "name": "Martínez-Zanelli",
     "tags": [
@@ -5645,7 +5700,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "03be01fe373f771d",
+    "version": "887e290c87912513",
     "diagrams": "ca8bf75612e79bf6",
     "conformal": "32db07462da34649",
     "embedding": "3767b530fda53d4b",
@@ -7100,7 +7155,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "ae69c3e1515a3e7f",
+    "version": "f0142ae1776d1631",
     "diagrams": "4565bff8ba921a42",
     "conformal": "40fb815a0f8a324b",
     "embedding": "1f6d4a7541295881",
@@ -7187,7 +7242,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "63fa7bc7b0d62868",
+    "version": "d9d6caa2334f3028",
     "diagrams": "f6c6ac1947d0b4e9",
     "conformal": "639eea78631ca3e1",
     "embedding": "4d304b421f18a69a",
@@ -7401,7 +7456,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "41b7101382f105c8",
+    "version": "458dda2c30c535fd",
     "diagrams": "4ab734ce2ff4da65",
     "conformal": "2c07e9fd30aab042",
     "embedding": "48330de47b7eda59",
@@ -7605,7 +7660,7 @@
       "Birkhoff theorem",
       "black hole pair creation"
     ],
-    "version": "bd3b88afcb35657e",
+    "version": "47122db796d6dfd1",
     "diagrams": "01986085179076c1",
     "conformal": "49ab4c59d25e2f88",
     "embedding": "2693e5d4af5edd89"
@@ -8367,7 +8422,7 @@
       "idealized model",
       "not asymptotically flat"
     ],
-    "version": "08683fd786ad2b4e",
+    "version": "65ca7621fb87e944",
     "diagrams": "86d43f7abeacc5f4",
     "embedding": "30d5a7483e08a078",
     "curvature": "67bff764e3e14927"
@@ -8696,7 +8751,7 @@
       "Einstein space",
       "torus"
     ],
-    "version": "48930cbebc9176f6",
+    "version": "8012311e90925d1f",
     "diagrams": "70598c77af726b80",
     "conformal": "6872f29e07f595c3",
     "embedding": "930f06c7003fad35"

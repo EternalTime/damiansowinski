@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 299,
+  "count": 300,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -2294,6 +2294,11 @@
           "id": "btz",
           "kind": "family",
           "text": "The black hole of three dimensions. As $z_0 \\to 0$ the correlators of the dual theory come to resemble those of this hole [kumar2016quasinormal]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "Black holes dressed in a scalar field regular on and outside the horizon. Martínez, Troncoso, and Zanelli gave a hyperbolic one the scalar field and the potential that this crunch has in closed form [martinez2004]."
         }
       ],
       "references": [
@@ -4993,6 +4998,11 @@
           "id": "fuzzball",
           "kind": "family",
           "text": "The BTZ hole of zero mass times a 3-sphere is the region near the horizon of zero area of D1 and D5 branes wound on a circle [skenderis2008]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "Black holes of three dimensions dressed in a scalar field regular everywhere, whose constant $B$ fixes the mass and the field; at $B = 0$ they are this hole with zero mass [henneaux2002]."
         }
       ],
       "references": [
@@ -5042,7 +5052,8 @@
         "kamenshchik2000branes",
         "kumar2016quasinormal",
         "pretorius2000",
-        "skenderis2008"
+        "skenderis2008",
+        "henneaux2002"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/btz.json",
@@ -5345,6 +5356,11 @@
           "id": "ads_big_crunch",
           "kind": "family",
           "text": "A big crunch in anti-de Sitter space. Rescaled, its scalar field has the coupling $1/6$ and a quartic potential, and its metric is that of anti-de Sitter space [deharo2007]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "Black holes of a conformally coupled scalar field with a cosmological constant and a quartic self interaction. As $\\Lambda \\to 0$ the de Sitter one becomes the geometry of this class at $b = 0$ [martinez2003]."
         }
       ],
       "references": [
@@ -5362,7 +5378,8 @@
         "willenborg2018",
         "cisterna2023",
         "vidal2026",
-        "deharo2007"
+        "deharo2007",
+        "martinez2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/conformal_scalar_wormholes.json",
@@ -19126,6 +19143,11 @@
           "id": "brane_black_holes",
           "kind": "family",
           "text": "Its anti-de Sitter version cut along $x = 0$ and glued to a copy of itself, so that a wall takes the place of the cosmic string and holds the black hole [emparan2000branes]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "Black holes dressed in a conformally coupled scalar field, which accelerate in the charged C-metric with mass equal to charge [charmousis2009cmetric]."
         }
       ],
       "references": [
@@ -19163,7 +19185,8 @@
         "strominger2017superrotations",
         "astorino2022removal",
         "appels2020",
-        "emparan2000branes"
+        "emparan2000branes",
+        "charmousis2009cmetric"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/c_metric.json",
@@ -46750,6 +46773,11 @@
           "id": "topological_black_hole",
           "kind": "family",
           "text": "The black holes of anti-de Sitter space with flat horizons. Given a charge and a charged scalar field, the flat one acquires charged scalar hair below a critical temperature and becomes the black hole of the holographic superconductor [hartnoll2008holographic]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "A hyperbolic black hole of anti-de Sitter space with an exact scalar field, on which George Koutsoumbas, Eleftherios Papantonopoulos, and George Siopsis built a gapless superconductor [koutsoumbas2009]."
         }
       ],
       "references": [
@@ -46776,7 +46804,8 @@
         "zhao2026interior",
         "li2026timelike",
         "liu2026critical",
-        "poisson1989"
+        "poisson1989",
+        "koutsoumbas2009"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/holographic_superconductor.json",
@@ -65154,6 +65183,461 @@
       ]
     },
     {
+      "id": "mtz_black_holes",
+      "name": "Martínez-Troncoso-Zanelli Black Holes",
+      "short_name": "Martínez-Troncoso-Zanelli",
+      "description": "Black holes dressed in a scalar field that is regular on and outside the horizon, found by Cristián Martínez, Ricardo Troncoso, and Jorge Zanelli: in de Sitter space with a conformally coupled field, in anti-de Sitter space with a hyperbolic horizon and a minimally coupled field, and, with Marc Henneaux, a family in three dimensions. Below a critical temperature the hyperbolic vacuum hole acquires the field.",
+      "tags": [
+        "static",
+        "stationary",
+        "spherically symmetric",
+        "four-dimensional",
+        "three-dimensional",
+        "black hole",
+        "black hole hair",
+        "scalar hair",
+        "scalar field",
+        "minimally coupled scalar field",
+        "Einstein-scalar",
+        "conformal transformation",
+        "cosmological constant",
+        "positive cosmological constant",
+        "negative cosmological constant",
+        "de Sitter",
+        "anti-de Sitter",
+        "horizon",
+        "event horizon",
+        "inner horizon",
+        "cosmological horizon",
+        "Killing horizon",
+        "curvature singularity",
+        "mass",
+        "negative mass",
+        "black hole thermodynamics",
+        "black hole entropy",
+        "Hawking temperature",
+        "phase transition",
+        "instability",
+        "no-hair theorem",
+        "holography",
+        "AdS/CFT",
+        "lukewarm",
+        "horizon topology",
+        "hyperbolic space",
+        "energy conditions",
+        "causal structure",
+        "2+1 dimensional gravity",
+        "lower-dimensional gravity",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,\\ldots,+)",
+      "convention": "We keep factors of $c$ and $G$ explicit, with the Ricci tensor the standard contraction, $R_{\\mu\\nu} = R^\\sigma{}_{\\mu\\sigma\\nu}$.",
+      "related": [
+        {
+          "id": "dressed_btz",
+          "kind": "special_case",
+          "text": "The black hole of three dimensions with a conformally coupled scalar field, the member $\\nu = 0$ of the family of three dimensions here in the frame where the field couples to the curvature [henneaux2002]."
+        },
+        {
+          "id": "reissner_nordstrom_de_sitter",
+          "kind": "family",
+          "text": "The charged black hole of de Sitter space. Its lukewarm member, with charge equal to mass, has the geometry of the de Sitter hole here, whose source is a conformally coupled scalar field [martinez2003, barlow2005]."
+        },
+        {
+          "id": "schwarzschild_de_sitter",
+          "kind": "family",
+          "text": "The black hole of de Sitter space with no field. At each mass the theory of the de Sitter hole here has both black holes [martinez2003]."
+        },
+        {
+          "id": "topological_black_hole",
+          "kind": "family",
+          "text": "The vacuum black holes of anti-de Sitter space with hyperbolic horizons. Below the temperature $\\hbar c/(2\\pi k_B l)$ the hyperbolic one acquires the scalar field of the hole here [martinez2004]."
+        },
+        {
+          "id": "btz",
+          "kind": "family",
+          "text": "The black hole of three dimensions with no field. At $B = 0$ the family of three dimensions here is the BTZ hole of zero mass [henneaux2002]."
+        },
+        {
+          "id": "conformal_scalar_wormholes",
+          "kind": "family",
+          "text": "Wormholes of a conformally coupled scalar field with no cosmological constant. At $b = 0$ their geometry is that of the hole of N. M. Bocharova, K. A. Bronnikov, V. N. Melnikov, and Jacob D. Bekenstein [bocharova1970, bekenstein1974], which the de Sitter hole here becomes as $\\Lambda \\to 0$ [martinez2003]."
+        },
+        {
+          "id": "rn_metric",
+          "kind": "family",
+          "text": "The charged black hole. Its extreme member is the geometry of the de Sitter hole here as $\\Lambda \\to 0$ [martinez2003]."
+        },
+        {
+          "id": "c_metric",
+          "kind": "family",
+          "text": "Accelerating black holes. Christos Charmousis, Theodoros Kolyvaris, and Eleftherios Papantonopoulos set the conformally dressed holes accelerating with the geometry of the charged C-metric at equal mass and charge [charmousis2009cmetric]."
+        },
+        {
+          "id": "taub_nut",
+          "kind": "family",
+          "text": "The vacuum with a NUT parameter. Yannis Bardoux, Marco M. Caldarelli, and Christos Charmousis added one to the conformally dressed holes, and over a hyperbolic base the result rotates with no closed timelike curves [bardoux2014]."
+        },
+        {
+          "id": "holographic_superconductor",
+          "kind": "family",
+          "text": "The superconductor on the flat black hole of anti-de Sitter space. George Koutsoumbas, Eleftherios Papantonopoulos, and George Siopsis built one on the hyperbolic hole here, whose condensate is exact [koutsoumbas2009]."
+        },
+        {
+          "id": "scalar_field_black_hole",
+          "kind": "family",
+          "text": "Schwarzschild's hole in a massless scalar field that grows along an axis. The fields here fall off far away and need a cosmological constant [martinez2003, martinez2004]."
+        },
+        {
+          "id": "ads_big_crunch",
+          "kind": "family",
+          "text": "A big crunch of anti-de Sitter space whose scalar field has, with the cosmological constant, the potential of the minimally coupled hole here [martinez2004]."
+        }
+      ],
+      "references": [
+        "henneaux2002",
+        "correa2011",
+        "martinez2003",
+        "bocharova1970",
+        "bekenstein1974",
+        "winstanley2003",
+        "harper2004",
+        "barlow2005",
+        "dotti2008",
+        "martinez2004",
+        "koutsoumbas2006",
+        "koutsoumbas2009",
+        "martinez2006topological",
+        "martinez2006charged",
+        "martinez2010",
+        "charmousis2009cmetric",
+        "bardoux2014",
+        "aviles2024"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/mtz_black_holes.json",
+      "charts": [
+        {
+          "id": "de_sitter",
+          "name": "de Sitter, Conformal Coupling",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\varphi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\varphi \\in [0, 2\\pi)",
+            "0 < 4m < l",
+            "r = \\dfrac{l}{2}\\left(\\sqrt{1 + 4m/l} - 1\\right) \\;\\text{(the inner horizon)}",
+            "r = m \\;\\text{(where the scalar field diverges)}",
+            "r = \\dfrac{l}{2}\\left(1 - \\sqrt{1 - 4m/l}\\right) \\;\\text{(the event horizon)}",
+            "r = \\dfrac{l}{2}\\left(1 + \\sqrt{1 - 4m/l}\\right) \\;\\text{(the cosmological horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "m",
+              "description": "A length, $m = GM/c^2$ for the mass $M$"
+            },
+            {
+              "symbol": "\\Lambda",
+              "description": "The cosmological constant, positive, an inverse length squared"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\varphi)$, with $t$ having dimensions of time, and take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\lambda$. We take $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G/c^4)T_{\\mu\\nu}$, with $T_{\\mu\\nu}$ the stress tensor of the Lagrangian $-\\tfrac{1}{2}(\\partial\\phi)^2 - \\tfrac{1}{12}R\\phi^2 - \\alpha\\phi^4$, $\\alpha = -2\\pi G\\Lambda/(9c^4)$, for the scalar field $\\phi = \\sqrt{3c^4/(4\\pi G)}\\,m/(r - m)$. With $l = \\sqrt{3/\\Lambda}$ the de Sitter radius, the geometry is that of the Reissner-Nordström-de Sitter black hole with $r_s = 2m$ and $r_q = m$.",
+          "line_element": "ds^2 = -\\left(\\left(1 - \\dfrac{m}{r}\\right)^2 - \\dfrac{\\Lambda r^2}{3}\\right)c^2dt^2 + \\dfrac{dr^2}{\\left(1 - \\dfrac{m}{r}\\right)^2 - \\dfrac{\\Lambda r^2}{3}} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\varphi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(\\left(1 - \\dfrac{m}{r}\\right)^2 - \\dfrac{\\Lambda r^2}{3}\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\left(\\left(1 - \\dfrac{m}{r}\\right)^2 - \\dfrac{\\Lambda r^2}{3}\\right)^{-1}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\varphi",
+                "\\varphi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = 4\\Lambda",
+          "kretschmann": "K = \\dfrac{8\\Lambda^2}{3} + \\dfrac{8m^2\\left(6r^2 - 12mr + 7m^2\\right)}{r^8}"
+        },
+        {
+          "id": "hyperbolic",
+          "name": "Hyperbolic, Minimal Coupling",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\varphi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty) \\;\\text{for}\\; \\mu \\ge 0",
+            "r \\in (-2\\mu, \\infty) \\;\\text{for}\\; \\mu < 0",
+            "\\theta \\in [0, \\infty)",
+            "\\varphi \\in [0, 2\\pi)",
+            "\\mu \\ge -l/4",
+            "r = \\dfrac{l}{2}\\left(1 + \\sqrt{1 + 4\\mu/l}\\right) \\;\\text{(the horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\mu",
+              "description": "A length that fixes the mass, which is negative for $\\mu < 0$; at $\\mu = -l/4$ the horizon is double, at $r = l/2$"
+            },
+            {
+              "symbol": "l",
+              "description": "The anti-de Sitter radius, a length, with the cosmological constant $\\Lambda = -3/l^2$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\varphi)$, with $t$ having dimensions of time, and take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\lambda$. We take $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G/c^4)T_{\\mu\\nu}$, with $T_{\\mu\\nu}$ the stress tensor of the Lagrangian $-\\tfrac{1}{2}(\\partial\\psi)^2 - V$, $V = -\\dfrac{3c^4}{4\\pi Gl^2}\\sinh^2\\left(\\sqrt{\\dfrac{4\\pi G}{3c^4}}\\,\\psi\\right)$, for the minimally coupled scalar field $\\psi = \\sqrt{3c^4/(4\\pi G)}\\,\\mathrm{artanh}\\left(\\mu/(r + \\mu)\\right)$. The surfaces of constant $t$ and $r$ are hyperbolic planes, or their closed quotients of genus two or more.",
+          "line_element": "ds^2 = \\dfrac{r(r + 2\\mu)}{(r + \\mu)^2}\\left(-\\left(\\dfrac{r^2}{l^2} - \\left(1 + \\dfrac{\\mu}{r}\\right)^2\\right)c^2dt^2 + \\dfrac{dr^2}{\\dfrac{r^2}{l^2} - \\left(1 + \\dfrac{\\mu}{r}\\right)^2} + r^2\\left(d\\theta^2 + \\sinh^2\\theta\\,d\\varphi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r(r + 2\\mu)}{(r + \\mu)^2}\\left(\\dfrac{r^2}{l^2} - \\left(1 + \\dfrac{\\mu}{r}\\right)^2\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r(r + 2\\mu)}{(r + \\mu)^2}\\left(\\dfrac{r^2}{l^2} - \\left(1 + \\dfrac{\\mu}{r}\\right)^2\\right)^{-1}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r^3(r + 2\\mu)}{(r + \\mu)^2}"
+            },
+            {
+              "indices": [
+                "\\varphi",
+                "\\varphi"
+              ],
+              "value": "\\dfrac{r^3(r + 2\\mu)\\sinh^2\\theta}{(r + \\mu)^2}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6\\mu^2(r + \\mu)^4}{r^5(r + 2\\mu)^3} - \\dfrac{6\\left(2r^4 + 12\\mu r^3 + 27\\mu^2r^2 + 30\\mu^3r + 15\\mu^4\\right)}{l^2r(r + 2\\mu)^3}",
+          "kretschmann": "K = \\dfrac{12\\mu^2(r + \\mu)^6\\left(4r^4 + 32\\mu r^3 + 101\\mu^2r^2 + 138\\mu^3r + 69\\mu^4\\right)}{r^{10}(r + 2\\mu)^6} + \\dfrac{24\\mu^2(r + \\mu)^4\\left(r^4 + 6\\mu r^3 + 9\\mu^2r^2 + 6\\mu^3r + 3\\mu^4\\right)}{l^2r^6(r + 2\\mu)^6} + \\dfrac{12\\left(2r^8 + 24\\mu r^7 + 126\\mu^2r^6 + 384\\mu^3r^5 + 759\\mu^4r^4 + 1008\\mu^5r^3 + 882\\mu^6r^2 + 468\\mu^7r + 117\\mu^8\\right)}{l^4r^2(r + 2\\mu)^6}"
+        },
+        {
+          "id": "hyperbolic_conformal",
+          "name": "Hyperbolic, Conformal Coupling",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\varphi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\infty)",
+            "\\varphi \\in [0, 2\\pi)",
+            "\\mu \\ge -l/4",
+            "r = \\dfrac{l}{2}\\left(\\sqrt{1 - 4\\mu/l} - 1\\right) \\;\\text{(the innermost horizon, for } \\mu < 0\\text{)}",
+            "r = -\\mu \\;\\text{(where the scalar field diverges, for } \\mu < 0\\text{)}",
+            "r = \\dfrac{l}{2}\\left(1 - \\sqrt{1 + 4\\mu/l}\\right) \\;\\text{(the inner horizon, for } \\mu < 0\\text{)}",
+            "r = \\dfrac{l}{2}\\left(1 + \\sqrt{1 + 4\\mu/l}\\right) \\;\\text{(the event horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\mu",
+              "description": "A length that fixes the mass, which is negative for $\\mu < 0$; at $\\mu = -l/4$ the horizon is double, at $r = l/2$"
+            },
+            {
+              "symbol": "l",
+              "description": "The anti-de Sitter radius, a length, with the cosmological constant $\\Lambda = -3/l^2$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\varphi)$, with $t$ having dimensions of time, and take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\lambda$. We take $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G/c^4)T_{\\mu\\nu}$, with $T_{\\mu\\nu}$ the stress tensor of the Lagrangian $-\\tfrac{1}{2}(\\partial\\phi)^2 - \\tfrac{1}{12}R\\phi^2 - \\alpha\\phi^4$, $\\alpha = -2\\pi G\\Lambda/(9c^4) = 2\\pi G/(3c^4l^2)$, for the scalar field $\\phi = \\sqrt{3c^4/(4\\pi G)}\\,\\mu/(r + \\mu)$. The surfaces of constant $t$ and $r$ are hyperbolic planes, or their closed quotients of genus two or more.",
+          "line_element": "ds^2 = -\\left(\\dfrac{r^2}{l^2} - \\left(1 + \\dfrac{\\mu}{r}\\right)^2\\right)c^2dt^2 + \\dfrac{dr^2}{\\dfrac{r^2}{l^2} - \\left(1 + \\dfrac{\\mu}{r}\\right)^2} + r^2\\left(d\\theta^2 + \\sinh^2\\theta\\,d\\varphi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(\\dfrac{r^2}{l^2} - \\left(1 + \\dfrac{\\mu}{r}\\right)^2\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\left(\\dfrac{r^2}{l^2} - \\left(1 + \\dfrac{\\mu}{r}\\right)^2\\right)^{-1}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\varphi",
+                "\\varphi"
+              ],
+              "value": "r^2\\sinh^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{12}{l^2}",
+          "kretschmann": "K = \\dfrac{24}{l^4} + \\dfrac{8\\mu^2\\left(6r^2 + 12\\mu r + 7\\mu^2\\right)}{r^8}"
+        },
+        {
+          "id": "three_dimensional",
+          "name": "Three Dimensions, Minimal Coupling",
+          "coordinates": [
+            "t",
+            "r",
+            "\\varphi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\varphi \\in [0, 2\\pi)",
+            "\\nu \\ge -1,\\quad B \\ge 0",
+            "H^3 = (1 + \\nu)\\left(3B^2H + 2B^3\\right) \\;\\text{(the horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "l",
+              "description": "The anti-de Sitter radius, a length; the cosmological constant $\\Lambda = -1/l^2$ is $8\\pi GV/c^4$ at $\\psi = 0$"
+            },
+            {
+              "symbol": "B",
+              "description": "A length, $B \\ge 0$, that fixes both the mass and the scalar field"
+            },
+            {
+              "symbol": "\\nu",
+              "description": "A pure number, $\\nu \\ge -1$, that labels the potential"
+            },
+            {
+              "symbol": "H = \\dfrac{r + \\sqrt{r^2 + 4Br}}{2}",
+              "description": "A length, with $H^2 = r(H + B)$"
+            },
+            {
+              "symbol": "F = \\dfrac{H^2}{l^2} - (1 + \\nu)\\left(\\dfrac{3B^2}{l^2} + \\dfrac{2B^3}{l^2H}\\right)",
+              "description": "A pure number, which vanishes on the horizon"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\varphi)$, with $t$ having dimensions of time, and take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\lambda$. We take $G_{\\mu\\nu} = (8\\pi G/c^4)T_{\\mu\\nu}$, with $T_{\\mu\\nu}$ the stress tensor of the Lagrangian $-\\tfrac{1}{2}(\\partial\\psi)^2 - V$, $V = -\\dfrac{c^4}{8\\pi Gl^2}\\left(\\cosh^6\\left(\\sqrt{\\pi G/c^4}\\,\\psi\\right) + \\nu\\sinh^6\\left(\\sqrt{\\pi G/c^4}\\,\\psi\\right)\\right)$, for the minimally coupled scalar field $\\psi = \\sqrt{c^4/(\\pi G)}\\,\\mathrm{artanh}\\sqrt{B/(H + B)}$.",
+          "line_element": "ds^2 = -\\left(\\dfrac{H}{H + B}\\right)^2F\\,c^2dt^2 + \\left(\\dfrac{H + B}{H + 2B}\\right)^2\\dfrac{dr^2}{F} + r^2d\\varphi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{H^2\\,F}{\\left(H + B\\right)^2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\left(H + B\\right)^2}{F\\left(H + 2B\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\varphi",
+                "\\varphi"
+              ],
+              "value": "r^2"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2\\left(3H^5 + 8BH^4 + 8B^2H^3 + (1 + \\nu)B^3\\left(6H^2 + 5BH + 2B^2\\right)\\right)}{l^2H^5}",
+          "kretschmann": "K = \\dfrac{4}{l^4H^{10}}\\left(H^6\\left(3H^4 + 16BH^3 + 40B^2H^2 + 48B^3H + 24B^4\\right) + 2(1 + \\nu)B^3H^5\\left(6H^2 + 13BH + 10B^2\\right) + (1 + \\nu)^2B^6\\left(36H^4 + 100BH^3 + 115B^2H^2 + 60B^3H + 12B^4\\right)\\right)"
+        },
+        {
+          "id": "three_dimensional_conformal",
+          "name": "Three Dimensions, Conformal Coupling",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\varphi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in (0, \\infty)",
+            "\\varphi \\in [0, 2\\pi)",
+            "\\nu \\ge -1,\\quad B \\ge 0",
+            "\\rho^3 = (1 + \\nu)\\left(3B^2\\rho + 2B^3\\right) \\;\\text{(the horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "l",
+              "description": "The anti-de Sitter radius, a length, with the cosmological constant $\\Lambda = -1/l^2$"
+            },
+            {
+              "symbol": "B",
+              "description": "A length, $B \\ge 0$, that fixes both the mass and the scalar field"
+            },
+            {
+              "symbol": "\\nu",
+              "description": "A pure number, $\\nu \\ge -1$, that labels the potential"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\rho, \\varphi)$, with $t$ having dimensions of time, and take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\lambda$. We take $G_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = (8\\pi G/c^4)T_{\\mu\\nu}$, with $T_{\\mu\\nu}$ the stress tensor of the Lagrangian $-\\tfrac{1}{2}(\\partial\\phi)^2 - \\tfrac{1}{16}R\\phi^2 + \\nu\\pi^2G^2\\phi^6/(8c^8l^2)$ for the scalar field $\\phi = \\sqrt{c^4B/(\\pi G(\\rho + B))}$. At $\\nu = 0$ the geometry is that of the conformally dressed black hole of Martínez and Zanelli, with $\\rho$ for their radius.",
+          "line_element": "ds^2 = -\\left(\\dfrac{\\rho^2}{l^2} - (1 + \\nu)\\left(\\dfrac{3B^2}{l^2} + \\dfrac{2B^3}{l^2\\rho}\\right)\\right)c^2dt^2 + \\dfrac{d\\rho^2}{\\dfrac{\\rho^2}{l^2} - (1 + \\nu)\\left(\\dfrac{3B^2}{l^2} + \\dfrac{2B^3}{l^2\\rho}\\right)} + \\rho^2d\\varphi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(\\dfrac{\\rho^2}{l^2} - (1 + \\nu)\\left(\\dfrac{3B^2}{l^2} + \\dfrac{2B^3}{l^2\\rho}\\right)\\right)"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "\\left(\\dfrac{\\rho^2}{l^2} - (1 + \\nu)\\left(\\dfrac{3B^2}{l^2} + \\dfrac{2B^3}{l^2\\rho}\\right)\\right)^{-1}"
+            },
+            {
+              "indices": [
+                "\\varphi",
+                "\\varphi"
+              ],
+              "value": "\\rho^2"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6}{l^2}",
+          "kretschmann": "K = \\dfrac{12}{l^4} + \\dfrac{24(1 + \\nu)^2B^6}{l^4\\rho^6}"
+        }
+      ]
+    },
+    {
       "id": "dressed_btz",
       "name": "Conformally Dressed Black Hole in Three Dimensions",
       "short_name": "Martínez-Zanelli",
@@ -65238,6 +65722,11 @@
           "id": "ads_big_crunch",
           "kind": "family",
           "text": "A big crunch of four dimensions whose scalar field is conformally coupled once the metric is rescaled, as this black hole's is in three [papadimitriou2007]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "generalisation",
+          "text": "This black hole as the member $\\nu = 0$ of a family found by Marc Henneaux, Cristián Martínez, Ricardo Troncoso, and Jorge Zanelli in 2002, written there with a minimally coupled field [henneaux2002]."
         }
       ],
       "references": [
@@ -82354,6 +82843,11 @@
           "id": "sound_horizons",
           "kind": "family",
           "text": "Sound on a ring of condensate, between a black hole horizon and a white hole horizon. Where short waves outrun long ones, two horizons amplify their radiation there and in a charged hole [corley1999]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "A black hole of de Sitter space with a conformally coupled scalar field, whose geometry becomes this one at $r_q = r_s/2$ as $\\Lambda \\to 0$ [martinez2003]."
         }
       ],
       "references": [
@@ -82419,7 +82913,8 @@
         "bonanno2000",
         "denef2000supergravity",
         "ferrara1995",
-        "corley1999"
+        "corley1999",
+        "martinez2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/rn_metric.json",
@@ -82905,6 +83400,11 @@
           "id": "plebanski_hacyan",
           "kind": "limit",
           "text": "The limit of the ultracold hole, where all three horizons meet. The region between them becomes a flat plane of time and space times a sphere of radius $1/\\sqrt{2\\Lambda}$ [cardoso2004]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "A black hole of de Sitter space dressed in a conformally coupled scalar field with a quartic self interaction, with the geometry of the lukewarm hole [martinez2003]."
         }
       ],
       "references": [
@@ -82933,7 +83433,8 @@
         "brill1994",
         "poisson1989",
         "poisson1997",
-        "cardoso2004"
+        "cardoso2004",
+        "martinez2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/reissner_nordstrom_de_sitter.json",
@@ -84647,6 +85148,11 @@
           "id": "dressed_btz",
           "kind": "family",
           "text": "A black hole of three dimensions with a scalar field that is finite on its horizon and falls off far away. The field is conformally coupled, and the hole needs a negative cosmological constant [martinez1996]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "Black holes with scalar fields regular on and outside the horizon that fall off far away, which need a cosmological constant [martinez2003, martinez2004]."
         }
       ],
       "references": [
@@ -84664,7 +85170,9 @@
         "barrientos2025free",
         "stelea2025",
         "barrientos2026",
-        "martinez1996"
+        "martinez1996",
+        "martinez2003",
+        "martinez2004"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/scalar_field_black_hole.json",
@@ -87409,6 +87917,11 @@
           "id": "generalised_vaidya",
           "kind": "generalisation",
           "text": "Kottler's black hole with the mass inside each sphere free to depend on null time and on the radius. Anzhong Wang and Yumei Wu found the cosmological constant in the term $\\Lambda r^3/6$ of that mass [wang1999generalized]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "A black hole of de Sitter space dressed in a conformally coupled scalar field; at each mass its theory has this hole as well [martinez2003]."
         }
       ],
       "references": [
@@ -87434,7 +87947,8 @@
         "akcay2011",
         "kiselev2003",
         "hotta1993",
-        "wang1999generalized"
+        "wang1999generalized",
+        "martinez2003"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild_de_sitter.json",
@@ -96742,6 +97256,11 @@
           "id": "bmpv",
           "kind": "family",
           "text": "A spinning hole of five dimensions whose region of closed timelike curves is similar to the outer reaches of Lorentzian Taub-NUT [gibbons1999susy]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "Black holes dressed in a conformally coupled scalar field; with a NUT parameter over a hyperbolic base in anti-de Sitter space they rotate with no closed timelike curves [bardoux2014]."
         }
       ],
       "references": [
@@ -96779,7 +97298,8 @@
         "gibbonsmanton1995",
         "tong2005",
         "klebanovwitten1998",
-        "gibbons1999susy"
+        "gibbons1999susy",
+        "bardoux2014"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/taub_nut.json",
@@ -101079,6 +101599,11 @@
           "id": "ads_big_crunch",
           "kind": "family",
           "text": "A big crunch with the scalar field and the potential that Martínez, Troncoso, and Zanelli gave a hyperbolic hole in 2004 [martinez2004, kumar2016probing]."
+        },
+        {
+          "id": "mtz_black_holes",
+          "kind": "family",
+          "text": "A hyperbolic black hole of anti-de Sitter space dressed in a scalar field. Below the temperature $\\hbar c/(2\\pi k_B L)$ the hyperbolic hole here acquires that field [martinez2004]."
         }
       ],
       "references": [
