@@ -76,6 +76,11 @@
       "id": "vsi_spacetimes",
       "kind": "generalisation",
       "text": "Kundt's class with every curvature scalar zero, of types III, N, and O; Kundt's waves are its vacuum members of type N [pravda2002]."
+    },
+    {
+      "id": "singular_plane_waves",
+      "kind": "family",
+      "text": "Plane waves whose curvature scalars all vanish and whose tidal forces diverge on the null plane $u = 0$ [papadopoulos2003solvable]."
     }
   ],
   "references": [
@@ -94,7 +99,8 @@
     "podolsky1998",
     "pravda2002",
     "coley2002",
-    "godazgar2021"
+    "godazgar2021",
+    "papadopoulos2003solvable"
   ],
   "coordinates": [
     {

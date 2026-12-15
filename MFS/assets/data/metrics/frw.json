@@ -276,6 +276,11 @@
       "id": "self_tuning_walls",
       "kind": "family",
       "text": "A flat wall in five dimensions with a massless scalar on both sides. Across the fifth dimension its equations are those of a flat Friedmann universe of four space dimensions filled with a massless scalar, with the distance from the wall as time, and Nima Arkani-Hamed and coauthors likened each singularity to a big crunch [arkanihamed2000small]."
+    },
+    {
+      "id": "singular_plane_waves",
+      "kind": "limit",
+      "text": "The Penrose limit along a radial light ray of a flat universe whose scale factor is a power of time, a plane wave whose profile is a constant times $1/u^2$, with frequency square $6/25$ for dust [blau2004penrose]."
     }
   ],
   "references": [
@@ -369,7 +374,8 @@
     "deffayet2001cosmology",
     "kamenshchik2001alternative",
     "hertog2004crunch",
-    "arkanihamed2000small"
+    "arkanihamed2000small",
+    "blau2004penrose"
   ],
   "coordinates": [
     {

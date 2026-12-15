@@ -59,6 +59,11 @@
       "id": "maximally_supersymmetric_plane_wave",
       "kind": "family",
       "text": "A plane wave of ten dimensions with a 5-form field, from the class of every dimension whose curvature scalars all vanish [coley2003pp]."
+    },
+    {
+      "id": "singular_plane_waves",
+      "kind": "special_case",
+      "text": "Plane waves whose profile is a constant times $1/u^2$, with every curvature scalar zero and the tidal forces diverging at $u = 0$ [papadopoulos2003solvable]."
     }
   ],
   "references": [
@@ -84,7 +89,8 @@
     "coley2008quantum",
     "ortaggio2016em",
     "hervik2017universal4d",
-    "ortaggio2024doublecopy"
+    "ortaggio2024doublecopy",
+    "papadopoulos2003solvable"
   ],
   "coordinates": [
     {

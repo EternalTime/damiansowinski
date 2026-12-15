@@ -72,6 +72,11 @@
       "id": "nappi_witten",
       "kind": "family",
       "text": "The same authors' 1992 string cosmology has inhomogeneous 3-sphere spatial slices that expand and recollapse. Their later homogeneous Wess-Zumino-Witten plane wave belongs to the Cahen-Wallach family [nappi1992, nappi1993]."
+    },
+    {
+      "id": "singular_plane_waves",
+      "kind": "conformal",
+      "text": "The singular homogeneous plane waves, whose profile is a constant matrix divided by $u^2$. Each one without rotation is conformal, with conformal factor proportional to $u$, to the Cahen-Wallach space whose frequency squares are lower by $1/4$ [holland2024sachs2]."
     }
   ],
   "references": [
@@ -101,7 +106,8 @@
     "hanounah2025topology",
     "allout2026closed",
     "bonnor1969light",
-    "nappi1992"
+    "nappi1992",
+    "holland2024sachs2"
   ],
   "coordinates": [
     {

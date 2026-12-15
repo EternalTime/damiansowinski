@@ -71,6 +71,11 @@
       "id": "vsi_spacetimes",
       "kind": "family",
       "text": "The spacetimes of every dimension whose curvature scalars all vanish, among them the plane waves of ten dimensions such as this one [coley2003pp]."
+    },
+    {
+      "id": "singular_plane_waves",
+      "kind": "family",
+      "text": "The singular homogeneous plane waves. The member with a 5-form field is this wave's singular analogue, and strings in it have the Hagedorn temperature of flat space [blau2005hagedorn]."
     }
   ],
   "references": [
@@ -89,7 +94,8 @@
     "lin2004",
     "bonnor1969light",
     "figueroa2003maximally",
-    "coley2003pp"
+    "coley2003pp",
+    "blau2005hagedorn"
   ],
   "coordinates": [
     {

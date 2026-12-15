@@ -122,6 +122,11 @@
       "id": "spacelike_branes",
       "kind": "family",
       "text": "The universe of Paul Townsend and Mattias N. R. Wohlfarth, a vacuum that is a Kasner universe when its extra dimensions are a torus, and whose four large dimensions accelerate for a while when they are a compact hyperbolic manifold of changing size [townsend2003accelerating]."
+    },
+    {
+      "id": "singular_plane_waves",
+      "kind": "limit",
+      "text": "The Penrose limit along a light ray, a plane wave whose profile is a constant times $1/u^2$; the approach to its null singularity is not chaotic [kunze2003tduality, kunze2005behavior]."
     }
   ],
   "references": [
@@ -151,7 +156,9 @@
     "chyba1985",
     "gasperini2003prebigbang",
     "alekseev1995",
-    "townsend2003accelerating"
+    "townsend2003accelerating",
+    "kunze2003tduality",
+    "kunze2005behavior"
   ],
   "coordinates": [
     {
