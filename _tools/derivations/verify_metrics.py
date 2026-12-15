@@ -5802,5 +5802,10 @@ DIMENSIONS.update(_generalized_weyl.DIMENSIONS)
 HELD.update(_generalized_weyl.HELD)
 RATES.update(_generalized_weyl.RATES)
 
+import zero_scalar_curvature_wormholes as _zero_scalar_curvature_wormholes
+DIMENSIONS.update(_zero_scalar_curvature_wormholes.DIMENSIONS)
+HELD.update(_zero_scalar_curvature_wormholes.HELD)
+RATES.update(_zero_scalar_curvature_wormholes.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
