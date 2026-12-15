@@ -123,6 +123,11 @@
       "id": "fuzzball",
       "kind": "family",
       "text": "Smooth horizonless geometries with its mass, charges, and angular momenta, each a long throat that ends in a smooth cap [bena2016]."
+    },
+    {
+      "id": "godel_black_hole_5d",
+      "kind": "family",
+      "text": "A neutral black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the supersymmetric rotating universe of minimal supergravity, with no supersymmetry of its own [gimon2003]. Herdeiro set this hole in the same universe as an extremal limit of the Kerr-Newman-Gödel black holes [herdeiro2003kerr]."
     }
   ],
   "references": [
@@ -150,7 +155,9 @@
     "behrndt1998bps",
     "gutowski2004",
     "gaiotto2006rings",
-    "bena2016"
+    "bena2016",
+    "gimon2003",
+    "herdeiro2003kerr"
   ],
   "coordinates": [
     {

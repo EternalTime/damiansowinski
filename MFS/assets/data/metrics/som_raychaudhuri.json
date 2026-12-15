@@ -59,6 +59,11 @@
       "id": "charged_godel_universe",
       "kind": "generalisation",
       "text": "The homogeneous family of charged dust with a cosmological constant. Its member with zero cosmological constant is the Som-Raychaudhuri universe."
+    },
+    {
+      "id": "godel_black_hole_5d",
+      "kind": "family",
+      "text": "A black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the supersymmetric universe of Gödel's kind that Gauntlett, Gutowski, Hull, Pakis, and Reall found [gimon2003]. Boyda, Ganguli, Hořava, and Varadarajan found this universe closer to that one than Gödel's own universe is [boyda2003]."
     }
   ],
   "references": [
@@ -81,7 +86,8 @@
     "maitra1966",
     "chan2024",
     "gurses2010",
-    "reboucas2009"
+    "reboucas2009",
+    "gimon2003"
   ],
   "coordinates": [
     {

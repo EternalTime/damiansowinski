@@ -91,6 +91,11 @@
       "id": "bmpv",
       "kind": "family",
       "text": "A spinning black hole of supergravity in five dimensions with closed timelike curves, in view from far away when it spins past its bound. The same theory holds a maximally supersymmetric analogue of Gödel's universe [gauntlett2003, gibbons1999susy]."
+    },
+    {
+      "id": "godel_black_hole_5d",
+      "kind": "family",
+      "text": "A black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in a maximally supersymmetric analogue of this universe, homogeneous and rotating, with closed timelike curves through every point [gimon2003, gauntlett2003]."
     }
   ],
   "references": [
@@ -126,7 +131,8 @@
     "astorino2022swirling",
     "wylleman2010",
     "gauntlett2003",
-    "gibbons1999susy"
+    "gibbons1999susy",
+    "gimon2003"
   ],
   "coordinates": [
     {

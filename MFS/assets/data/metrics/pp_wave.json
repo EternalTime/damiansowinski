@@ -143,6 +143,11 @@
       "id": "vsi_spacetimes",
       "kind": "generalisation",
       "text": "Every curved spacetime of four dimensions whose curvature scalars of all orders vanish, among them the pp-waves [pravda2002]."
+    },
+    {
+      "id": "godel_black_hole_5d",
+      "kind": "dual",
+      "text": "A black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the rotating universe of minimal supergravity. Lifted to eleven dimensions, that universe is T-dual to a pp-wave of type IIB string theory [boyda2003], and the hole to a black string in a pp-wave whose 3-sphere is squashed far from the string [gimon2003]."
     }
   ],
   "references": [
@@ -195,7 +200,9 @@
     "nappi1992",
     "griffithspodolsky1998",
     "kruglikovsteneker2022",
-    "pravda2002"
+    "pravda2002",
+    "boyda2003",
+    "gimon2003"
   ],
   "coordinates": [
     {

@@ -125,6 +125,11 @@
       "id": "einstein_base_black_holes",
       "kind": "generalisation",
       "text": "Its round sphere replaced by any Einstein space of the same Ricci curvature, such as a product of two spheres [gibbonswiltshire1987]. The hole is then not asymptotically flat, and with a product of spheres below eleven dimensions it is unstable [gibbons2002, gibbons2002gravitational]."
+    },
+    {
+      "id": "godel_black_hole_5d",
+      "kind": "generalisation",
+      "text": "The static hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the rotating universe of minimal supergravity. When that universe does not rotate, $j = 0$, it is this hole with $D = 5$ [gimon2003]."
     }
   ],
   "references": [
@@ -162,7 +167,8 @@
     "emparan2002weyl",
     "dowker1995",
     "gibbonswiltshire1987",
-    "gibbons2002gravitational"
+    "gibbons2002gravitational",
+    "gimon2003"
   ],
   "coordinates": [
     {

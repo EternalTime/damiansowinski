@@ -97,6 +97,11 @@
       "id": "black_hole_bubbles",
       "kind": "dual",
       "text": "With the time, the rotation parameter, and an angle of the black hole of five dimensions with one rotation continued, its horizon becomes Edward Witten's bubble of nothing deformed by the rotation [dowker1995]."
+    },
+    {
+      "id": "godel_black_hole_5d",
+      "kind": "family",
+      "text": "The black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the rotating universe of minimal supergravity. When that universe does not rotate, their rotating hole is this one with equal spins in its two planes [gimon2003, barnich2005]."
     }
   ],
   "references": [
@@ -126,7 +131,9 @@
     "breckenridge1997",
     "gauntlett1999",
     "gutowski2004",
-    "harmark2004"
+    "harmark2004",
+    "gimon2003",
+    "barnich2005"
   ],
   "coordinates": [
     {
