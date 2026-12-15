@@ -88,6 +88,11 @@
       "id": "curzon_chazy",
       "kind": "family",
       "text": "Weyl's field of a point mass, a naked singularity; Emparan and Reall gave it as the example of a source that leaves the axis singular [emparan2002weyl]."
+    },
+    {
+      "id": "black_rings",
+      "kind": "family",
+      "text": "Black rings, whose horizon is a circle times a 2-sphere. The static ring needs a disc with a conical singularity across its inside, and so does the ring that spins only on its 2-sphere [figueras2005ring, iguchi2006solitonic]."
     }
   ],
   "references": [
@@ -106,7 +111,9 @@
     "chen2008lens",
     "hollands2011",
     "khuri2018",
-    "lucietti2021lens"
+    "lucietti2021lens",
+    "figueras2005ring",
+    "iguchi2006solitonic"
   ],
   "coordinates": [
     {

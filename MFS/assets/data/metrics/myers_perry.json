@@ -102,6 +102,11 @@
       "id": "godel_black_hole_5d",
       "kind": "family",
       "text": "The black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the rotating universe of minimal supergravity. When that universe does not rotate, their rotating hole is this one with equal spins in its two planes [gimon2003, barnich2005]."
+    },
+    {
+      "id": "black_rings",
+      "kind": "limit_source",
+      "text": "Black rings, whose horizon is a circle times a 2-sphere. The extremal Myers-Perry black hole is a limit of the doubly spinning ring at one edge of its family, and the Myers-Perry black hole with two spins is a limit of the unbalanced ring [elvang2008bicycling, chen2011unbalanced]."
     }
   ],
   "references": [
@@ -133,7 +138,9 @@
     "gutowski2004",
     "harmark2004",
     "gimon2003",
-    "barnich2005"
+    "barnich2005",
+    "elvang2008bicycling",
+    "chen2011unbalanced"
   ],
   "coordinates": [
     {

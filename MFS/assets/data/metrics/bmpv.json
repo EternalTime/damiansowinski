@@ -128,6 +128,11 @@
       "id": "godel_black_hole_5d",
       "kind": "family",
       "text": "A neutral black hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the supersymmetric rotating universe of minimal supergravity, with no supersymmetry of its own [gimon2003]. Herdeiro set this hole in the same universe as an extremal limit of the Kerr-Newman-Gödel black holes [herdeiro2003kerr]."
+    },
+    {
+      "id": "black_rings",
+      "kind": "limit_source",
+      "text": "The supersymmetric black ring of minimal supergravity, whose horizon is a circle times a round 2-sphere. In the limit where its radius parameter goes to zero, the ring becomes this black hole [elvang2004]."
     }
   ],
   "references": [

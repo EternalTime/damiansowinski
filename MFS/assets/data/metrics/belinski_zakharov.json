@@ -82,6 +82,11 @@
       "id": "generalized_weyl",
       "kind": "family",
       "text": "Shinya Tomizawa, Hideo Iguchi, and Takashi Mishima used this method to set two black holes on a Kaluza-Klein bubble rotating in the same sense [tomizawa2008bubbles]."
+    },
+    {
+      "id": "black_rings",
+      "kind": "family",
+      "text": "Black rings of five dimensions, whose horizon is a circle times a 2-sphere. Pomeransky and Sen'kov used this inverse scattering method to find the ring that spins in both planes [pomeransky2006ring]."
     }
   ],
   "references": [
@@ -104,7 +109,8 @@
     "elvang2007",
     "tomizawa2014",
     "kleidis2010",
-    "tomizawa2008bubbles"
+    "tomizawa2008bubbles",
+    "pomeransky2006ring"
   ],
   "coordinates": [
     {

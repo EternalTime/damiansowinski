@@ -112,6 +112,11 @@
       "id": "black_hole_bubbles",
       "kind": "dual",
       "text": "With its time and its circle exchanged, the black string becomes a static bubble of nothing, which Kaluza-Klein space at a finite temperature can nucleate [brown2014hot]."
+    },
+    {
+      "id": "black_rings",
+      "kind": "limit_source",
+      "text": "Black rings, whose horizon is a circle times a 2-sphere. In the limit of infinite radius a ring that spins only on its 2-sphere straightens into a Kerr black string, and into this string when the 2-sphere is at rest too [figueras2005ring]."
     }
   ],
   "references": [
@@ -148,7 +153,8 @@
     "kol2005topology",
     "kol2003conical",
     "emparan2002weyl",
-    "brown2014hot"
+    "brown2014hot",
+    "figueras2005ring"
   ],
   "coordinates": [
     {

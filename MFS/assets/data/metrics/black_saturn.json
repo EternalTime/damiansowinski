@@ -68,6 +68,11 @@
       "id": "generalized_weyl",
       "kind": "family",
       "text": "Without rotation a black Saturn stays in equilibrium inside an expanding bubble, with an acceleration horizon at one end of the axis [tomizawa2024expanding]."
+    },
+    {
+      "id": "black_rings",
+      "kind": "family",
+      "text": "Black rings that spin in both planes, have dipole charges, or are supersymmetric. Saturn's ring alone is Emparan and Reall's ring, which is Pomeransky and Sen'kov's doubly spinning ring with its 2-sphere at rest [emparan2002, pomeransky2006ring]."
     }
   ],
   "references": [
@@ -88,7 +93,8 @@
     "szybka2011",
     "emparan2008",
     "gauntlett2005",
-    "tomizawa2024expanding"
+    "tomizawa2024expanding",
+    "pomeransky2006ring"
   ],
   "coordinates": [
     {
