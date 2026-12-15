@@ -26097,6 +26097,57 @@
    "\\phi"
   ]
  },
+ "vsi_spacetimes/canonical_general": {
+  "stamp": "88f5a06e22cb354c",
+  "relations": {},
+  "orders": null,
+  "dimension": 4,
+  "ricci_flat": false,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [],
+  "sphere": null
+ },
+ "vsi_spacetimes/canonical_recurrent": {
+  "stamp": "b3dc6a63ec2bbefd",
+  "relations": {},
+  "orders": null,
+  "dimension": 4,
+  "ricci_flat": false,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [],
+  "sphere": null
+ },
+ "vsi_spacetimes/fuster_van_holten": {
+  "stamp": "c6333d6525e827fb",
+  "relations": {},
+  "orders": null,
+  "dimension": 4,
+  "ricci_flat": false,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [],
+  "sphere": null
+ },
+ "vsi_spacetimes/petrov": {
+  "stamp": "6e4b6c3b5f08934a",
+  "relations": {},
+  "orders": null,
+  "dimension": 4,
+  "ricci_flat": true,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [
+   {
+    "coord": "y",
+    "timelike": false,
+    "hypersurface_orthogonal": true,
+    "translation": true
+   }
+  ],
+  "sphere": null
+ },
  "vuorio_warped_ads/cylindrical": {
   "stamp": "08af0ac07f63d099",
   "relations": {},

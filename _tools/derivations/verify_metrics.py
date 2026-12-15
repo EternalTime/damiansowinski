@@ -5807,5 +5807,10 @@ DIMENSIONS.update(_zero_scalar_curvature_wormholes.DIMENSIONS)
 HELD.update(_zero_scalar_curvature_wormholes.HELD)
 RATES.update(_zero_scalar_curvature_wormholes.RATES)
 
+import vsi_spacetimes as _vsi_spacetimes
+DIMENSIONS.update(_vsi_spacetimes.DIMENSIONS)
+HELD.update(_vsi_spacetimes.HELD)
+RATES.update(_vsi_spacetimes.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
