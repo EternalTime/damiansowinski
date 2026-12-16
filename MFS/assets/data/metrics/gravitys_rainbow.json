@@ -1,0 +1,2598 @@
+{
+  "id": "gravitys_rainbow",
+  "name": "Gravity's Rainbow",
+  "short_name": "Gravity's Rainbow",
+  "description": "Metrics that depend on the energy $E$ of the particle that probes them, $ds^2 = -c^2dt^2/f^2 + d\\vec x^{\\,2}/g^2$ for flat spacetime, with members for Schwarzschild's black hole and for Friedmann's universe. João Magueijo and Lee Smolin proposed them in 2004 as an extension of general relativity that accommodates doubly special relativity.",
+  "tags": [
+    "quantum gravity",
+    "alternative theories of gravity",
+    "black hole",
+    "horizon",
+    "event horizon",
+    "black hole thermodynamics",
+    "Hawking temperature",
+    "cosmology",
+    "expanding universe",
+    "FLRW",
+    "homogeneous",
+    "isotropic",
+    "big bang",
+    "static",
+    "stationary",
+    "spherically symmetric",
+    "asymptotically flat",
+    "mass",
+    "curvature singularity",
+    "time-dependent",
+    "Einstein equations",
+    "Lorentzian",
+    "four-dimensional",
+    "idealized model"
+  ],
+  "signature": "(-,+,+,+)",
+  "convention": "Here $E_P$ is the Planck energy, and the rainbow functions $f$ and $g$ are functions of $E/E_P$, constants at fixed $E$ that tend to 1 as $E/E_P \\to 0$. We keep factors of $c$ explicit.",
+  "history": "João Magueijo and Lee Smolin proposed in 2004 that the geometry of spacetime depends on the energy $E$ of the particle that probes it, so that \"quanta of different energies see different classical geometries\" [magueijo2004]. They scaled the frame fields by $1/f(E/E_P)$ in time and by $1/g(E/E_P)$ in space, with $f$ and $g$ tending to 1 as $E/E_P \\to 0$, and called the family of metrics so made a rainbow metric [magueijo2004]. Dagny Kimberly, Magueijo, and João Medeiros wrote its flat member the same year, $ds^2 = -c^2dt^2/f^2 + d\\vec x^{\\,2}/g^2$, by requiring that plane waves still solve the free field equations when Lorentz transformations act nonlinearly on momentum [kimberly2004]. Light then travels at $c\\,g/f$, a speed that depends on energy unless $f = g$ [kimberly2004, magueijo2004]. Magueijo and Smolin replaced Einstein's equations with one equation for each energy, with a Newton constant $G(E)$ and a cosmological constant $\\Lambda(E)$ that may vary with the energy [magueijo2004].¶The nonlinear Lorentz transformations came from doubly special relativity, which Giovanni Amelino-Camelia built in 2001 and 2002 by making the Planck length, like the speed of light, a scale that every inertial observer agrees on [amelinocamelia2001, amelinocamelia2002]. Magueijo and Smolin added a dilatation to each boost in 2002 so that the Planck energy is the same for all observers; in rainbow form their invariant has $f = g = 1/(1 - E/E_P)$, and the speed of light stays $c$ [magueijo2002]. Smolin argued in 2006 that semiclassical quantum gravity makes the low energy metric depend on the frequency of the quanta in this way, at first order in the Planck length, and that the speed of light then depends on energy [smolin2006]. Aurelio F. Grillo and coauthors found in 2008 that photons of two energies crossing a rainbow Friedmann universe arrive apart by a time proportional to the difference between the slopes of $g$ and $f$ at low energy, so that they arrive together when $f = g$ [grillo2008]. The Fermi LAT and GBM collaborations detected in 2009 a 31 GeV photon from the burst GRB 090510, 0.829 s after its trigger, and placed the scale of a linear dependence of the speed of light on energy above $1.19\\,E_P$ [abdo2009]. The LHAASO collaboration raised that scale above $10\\,E_P$ in 2024 with more than 64,000 photons of 200 to 7000 GeV from the burst GRB 221009A [cao2024].¶In Magueijo and Smolin's cosmology of 2004, $ds^2 = -c^2dt^2/f^2 + a^2(t)\\,\\gamma_{ij}dx^idx^j/g^2$, the physical size of a comoving distance and the age of the universe both depend on the energy of the probe [magueijo2004]. They found that such a universe can solve the horizon problem with decelerated expansion and a constant speed of light, and named the choice $f = g$ of their invariant as one that may do so [magueijo2004]. At a fixed energy their Schwarzschild member is Schwarzschild's metric with time scaled by $1/f$ and space by $1/g$, so the horizon stays at $r = r_s$ and its area, $4\\pi r_s^2/g^2$, depends on the energy [magueijo2004]. Pablo Galán and Guillermo A. Mena Marugán found in 2006 that the temperature of the hole is $g/f$ times its value for $f = g = 1$, and that in Magueijo and Smolin's proposal it can vanish with the mass only for a restricted class of models, with bounded energy and unbounded momentum [galan2006].¶Yi Ling, Xiang Li, and Hongbao Zhang took the probe in 2007 to be the radiation that a hole emits and found the mass of the hole bounded below near the Planck mass, so that the hole stops radiating as its size approaches the Planck length [ling2007thermo]. Ahmed Farag Ali found a remnant of the same kind in 2014 with $f = 1$ and $g = \\sqrt{1 - \\eta(E/E_P)^n}$, at a mass where the specific heat vanishes [ali2014]. Seyed Hossein Hendi and Mir Faizal extended the construction to charged black holes of Gauss-Bonnet gravity in 2015, where a rescaling cannot remove the rainbow functions [hendi2015]. Abdelmalek Boumali and Nosratollah Jafari asked in 2026 which energy enters $E/E_P$ near a horizon, where the energy measured by a static observer diverges [boumali2026]. They showed that a modified dispersion relation imposed in local frames on the ordinary metric gives the same factor $g/f$ in the temperature as the rainbow metric when both use one energy, and that the choice $f = g$ leaves the temperature unchanged [boumali2026].¶Ling took the probe in 2007 to be the radiation filling the early universe and found that the density stays finite as $t \\to 0$ for $f^2 = 1 - (E/E_P)^2$ [ling2007universe]. Ling and Qingzhang Wu derived big bounce solutions in 2010 for rainbow functions that give the modified Friedmann equation the form of the effective equation of loop quantum cosmology [ling2010bounce]. Adel Awad, Ali, and Barun Majumder gave in 2013 conditions on $f$ for a rainbow Friedmann universe to have no singularity, and nonsingular solutions for two pairs of rainbow functions [awad2013]. Grasiele Santos, Giulia Gubitosi, and Amelino-Camelia reexamined one of these cases in 2015 with the thermodynamics that a rainbow metric implies and found the scale factor singular, though the universe approaches the singularity more slowly than in the classical case [santos2015].¶Florian Girelli, Stefano Liberati, and Lorenzo Sindoni pointed out in 2007 that a rainbow metric is defined on the tangent bundle yet depends on an energy, a quantity of the cotangent bundle, and showed that it is a Finsler metric, a different one for each mass [girelli2007]. Sabine Hossenfelder argued the same year that the soccer ball problem, in which bound systems of many particles exceed the Planck mass, disappears when the energy density of a matter field is the quantity bounded, and found that the predicted delay of a GeV photon from a gamma ray burst then falls by about 57 orders of magnitude [hossenfelder2007]. Hossenfelder bounded in 2010 the nonlocal effects of a speed of light that depends on energy in the same way for every observer, and ruled out a change at first order in $E/E_P$ [hossenfelder2010]. Amelino-Camelia, Laurent Freidel, Jerzy Kowalski-Glikman, and Smolin answered in 2011 that interactions are local in the coordinates of observers near them, and that an energy dependent metric and noncommutative coordinates are two ways of expressing this relative locality [amelinocamelia2011]. Iarley P. Lobo, Niccoló Loret, and Francisco Nettel showed in 2017 that the rainbow line element is not invariant under the deformed boosts, and that its geodesics are not the world lines of the deformed Hamiltonian [lobo2017]. Hao Li and Jie Zhu found in a preprint of 2026 that when light slows with energy a box boosted above a critical rapidity overtakes its own photon, a tension that relative locality does not remove and that is absent for $f = g$ [lizhu2026].",
+  "related": [
+    {
+      "id": "minkowski",
+      "kind": "special_case",
+      "text": "With $f = g = 1$ the flat member of the rainbow metric is Minkowski space, and for each fixed energy it is Minkowski space with time scaled by $1/f$ and space by $1/g$ [kimberly2004, magueijo2004]."
+    },
+    {
+      "id": "schwarzschild",
+      "kind": "special_case",
+      "text": "With $f = g = 1$ the rainbow Schwarzschild metric is Schwarzschild's; at each energy its horizon stays at $r = r_s$ with area $4\\pi r_s^2/g^2$ [magueijo2004]."
+    },
+    {
+      "id": "frw",
+      "kind": "special_case",
+      "text": "With $f = g = 1$ the rainbow Friedmann metric is the Friedmann universe, with comoving distances and an age that are the same for every probe [magueijo2004]."
+    },
+    {
+      "id": "lqc_bounce",
+      "kind": "family",
+      "text": "The bouncing universe of loop quantum cosmology; for rainbow functions that Ling and Wu chose, the rainbow Friedmann equation has the form of its effective Friedmann equation [ling2010bounce]."
+    }
+  ],
+  "references": [
+    "magueijo2004",
+    "kimberly2004",
+    "amelinocamelia2001",
+    "amelinocamelia2002",
+    "magueijo2002",
+    "smolin2006",
+    "grillo2008",
+    "abdo2009",
+    "cao2024",
+    "galan2006",
+    "ling2007thermo",
+    "ali2014",
+    "hendi2015",
+    "boumali2026",
+    "ling2007universe",
+    "ling2010bounce",
+    "awad2013",
+    "santos2015",
+    "girelli2007",
+    "hossenfelder2007",
+    "hossenfelder2010",
+    "amelinocamelia2011",
+    "lobo2017",
+    "lizhu2026"
+  ],
+  "coordinates": [
+    {
+      "id": "cartesian",
+      "name": "Flat Member",
+      "coords": [
+        "t",
+        "x",
+        "y",
+        "z"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "x \\in (-\\infty, \\infty)",
+        "y \\in (-\\infty, \\infty)",
+        "z \\in (-\\infty, \\infty)"
+      ],
+      "parameters": [
+        {
+          "symbol": "f",
+          "description": "Rainbow function of time, $f(E/E_P)$, at the probe energy $E$ ($f > 0$)"
+        },
+        {
+          "symbol": "g",
+          "description": "Rainbow function of space, $g(E/E_P)$, at the probe energy $E$ ($g > 0$)"
+        }
+      ],
+      "convention": "We use coordinates $(t, x, y, z)$, with $t$ having dimensions of time and $x$, $y$, and $z$ lengths, take components in the chart $x^0 = ct$, and write a dot in the geodesic equations for a derivative with respect to an affine parameter. The energy $E$ of the particle that probes the geometry is a parameter of the chart, and at each $E$ the chart solves Magueijo and Smolin's field equations in vacuum with no cosmological constant.",
+      "line_element": "ds^2 = -\\dfrac{c^2dt^2}{f^2} + \\dfrac{dx^2 + dy^2 + dz^2}{g^2}",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{1}{f^2}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "\\dfrac{1}{g^2}"
+        },
+        {
+          "indices": [
+            "y",
+            "y"
+          ],
+          "value": "\\dfrac{1}{g^2}"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "\\dfrac{1}{g^2}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-f^2"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "g^2"
+        },
+        {
+          "indices": [
+            "y",
+            "y"
+          ],
+          "value": "g^2"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "g^2"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": []
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": []
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": []
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": []
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": []
+          }
+        }
+      },
+      "ricci_scalar": "R = 0",
+      "kretschmann": "K = 0",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": []
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": []
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": []
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} = 0",
+        "\\ddot{x} = 0",
+        "\\ddot{y} = 0",
+        "\\ddot{z} = 0"
+      ]
+    },
+    {
+      "id": "schwarzschild",
+      "name": "Schwarzschild Member",
+      "coords": [
+        "t",
+        "r",
+        "\\theta",
+        "\\phi"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "r \\in (r_s, \\infty)",
+        "\\theta \\in [0, \\pi]",
+        "\\phi \\in [0, 2\\pi)"
+      ],
+      "parameters": [
+        {
+          "symbol": "r_s",
+          "description": "Schwarzschild radius, $r_s = 2GM/c^2$, with Newton's constant at $E = 0$"
+        },
+        {
+          "symbol": "f",
+          "description": "Rainbow function of time, $f(E/E_P)$, at the probe energy $E$ ($f > 0$)"
+        },
+        {
+          "symbol": "g",
+          "description": "Rainbow function of space, $g(E/E_P)$, at the probe energy $E$ ($g > 0$)"
+        }
+      ],
+      "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ a length that is the same for every $E$, take components in the chart $x^0 = ct$, and write a dot in the geodesic equations for a derivative with respect to an affine parameter. The energy $E$ of the particle that probes the geometry is a parameter of the chart, and at each $E$ the chart solves Magueijo and Smolin's field equations in vacuum with no cosmological constant, which are Einstein's vacuum equations.",
+      "line_element": "ds^2 = -\\left(1 - \\dfrac{r_s}{r}\\right)\\dfrac{c^2dt^2}{f^2} + \\dfrac{dr^2}{g^2\\left(1 - \\dfrac{r_s}{r}\\right)} + \\dfrac{r^2}{g^2}\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "\\dfrac{r_s - r}{r\\,f^2}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "\\dfrac{r}{g^2\\left(r - r_s\\right)}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{r^2}{g^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{r^2\\sin^2\\theta}{g^2}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{r\\,f^2}{r - r_s}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "\\dfrac{g^2\\left(r - r_s\\right)}{r}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{g^2}{r^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{g^2\\csc^2\\theta}{r^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s}{2r\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s}{2r\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{2r\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s\\,g^2\\left(r - r_s\\right)}{2r^3\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\left(r - r_s\\right)"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\left(r - r_s\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\cot\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\cot\\theta"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{2g^2\\left(r - r_s\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{r}{g^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{r\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r^2\\sin\\theta\\cos\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r^2\\sin\\theta\\cos\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r^2\\sin\\theta\\cos\\theta}{g^2}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s}{r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s}{r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s}{2r}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s}{2r}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{2r}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s\\,g^2\\left(r - r_s\\right)}{r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\,g^2\\left(r - r_s\\right)}{r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s\\,g^2\\left(r_s - r\\right)}{2r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\,g^2\\left(r_s - r\\right)}{2r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s\\,g^2\\left(r_s - r\\right)}{2r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\,g^2\\left(r_s - r\\right)}{2r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s}{2r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{2r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s}{2r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{2r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s}{r}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{r^3\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s}{r^3\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s}{r^3\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s}{r^3\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s\\left(r - r_s\\right)}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\left(r - r_s\\right)}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s\\left(r - r_s\\right)}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s\\left(r - r_s\\right)}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s\\left(r - r_s\\right)\\sin^2\\theta}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\left(r - r_s\\right)\\sin^2\\theta}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s\\left(r - r_s\\right)\\sin^2\\theta}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s\\left(r - r_s\\right)\\sin^2\\theta}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r\\,r_s\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r\\,r_s\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r\\,r_s\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r\\,r_s\\sin^2\\theta}{g^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": []
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": []
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": []
+          }
+        }
+      },
+      "ricci_scalar": "R = 0",
+      "kretschmann": "K = \\dfrac{12r_s^2\\,g^4}{r^6}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": []
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": []
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": []
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s}{r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s}{r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s}{2r}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s}{2r}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{2r}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{2r}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s\\,g^2\\left(r - r_s\\right)}{r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\,g^2\\left(r - r_s\\right)}{r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s\\,g^2\\left(r_s - r\\right)}{2r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\,g^2\\left(r_s - r\\right)}{2r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s\\,g^2\\left(r_s - r\\right)}{2r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\,g^2\\left(r_s - r\\right)}{2r^4\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s}{2r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{2r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s}{2r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{2r^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s}{r}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{r^3\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s}{r^3\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s}{r^3\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s}{r^3\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s\\left(r - r_s\\right)}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\left(r - r_s\\right)}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s\\left(r - r_s\\right)}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s\\left(r - r_s\\right)}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s\\left(r - r_s\\right)\\sin^2\\theta}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{r_s\\left(r - r_s\\right)\\sin^2\\theta}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s\\left(r - r_s\\right)\\sin^2\\theta}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{r_s\\left(r - r_s\\right)\\sin^2\\theta}{2r^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r_s}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r_s}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r_s\\sin^2\\theta}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{r_s\\sin^2\\theta}{2g^2\\left(r - r_s\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r\\,r_s\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r\\,r_s\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r\\,r_s\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r\\,r_s\\sin^2\\theta}{g^2}"
+              }
+            ]
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} + \\dfrac{r_s}{r\\left(r - r_s\\right)}\\dot{t}\\dot{r} = 0",
+        "\\ddot{r} + \\dfrac{r_s\\,g^2\\left(r - r_s\\right)}{2r^3\\,f^2}\\dot{t}^2 - \\dfrac{r_s}{2r\\left(r - r_s\\right)}\\dot{r}^2 - \\left(r - r_s\\right)\\dot{\\theta}^2 - \\left(r - r_s\\right)\\sin^2\\theta\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2}{r}\\dot{r}\\dot{\\theta} - \\sin\\theta\\cos\\theta\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\phi} + \\dfrac{2}{r}\\dot{r}\\dot{\\phi} + 2\\cot\\theta\\,\\dot{\\theta}\\dot{\\phi} = 0"
+      ]
+    },
+    {
+      "id": "friedmann",
+      "name": "Friedmann Member",
+      "coords": [
+        "t",
+        "r",
+        "\\theta",
+        "\\phi"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "r \\in [0, \\infty) \\;\\text{for}\\; k \\le 0",
+        "r \\in [0, 1/\\sqrt{k}) \\;\\text{for}\\; k > 0",
+        "\\theta \\in [0, \\pi]",
+        "\\phi \\in [0, 2\\pi)",
+        "r = 1/\\sqrt{k} \\;\\text{(the equator of } S^3\\text{; the coordinates cover one hemisphere)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "a = a(t)",
+          "description": "Scale factor ($a > 0$)"
+        },
+        {
+          "symbol": "k",
+          "description": "Spatial curvature ($k \\in \\{-1,0,+1\\}$)"
+        },
+        {
+          "symbol": "f",
+          "description": "Rainbow function of time, $f(E/E_P)$, at the probe energy $E$ ($f > 0$)"
+        },
+        {
+          "symbol": "g",
+          "description": "Rainbow function of space, $g(E/E_P)$, at the probe energy $E$ ($g > 0$)"
+        }
+      ],
+      "convention": "We use cosmic time $t$ and a comoving radial coordinate $r$, with $t$ having dimensions of time and the scale factor $a(t)$ dimensionless, take components in the chart $x^0 = ct$, and write a dot on $a$ for $d/d(ct)$ and a dot in the geodesic equations for a derivative with respect to an affine parameter. The energy $E$ of the particle that probes the geometry is a parameter of the chart, and with a perfect fluid the chart solves Magueijo and Smolin's field equations, with Newton's constant and the cosmological constant taken at $E$, when $a$ obeys their Friedmann equations at $E$.",
+      "line_element": "ds^2 = -\\dfrac{c^2dt^2}{f^2} + \\dfrac{a^2}{g^2}\\left(\\dfrac{dr^2}{1 - kr^2} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{1}{f^2}"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "-\\dfrac{a^2}{g^2\\left(k\\,r^2 - 1\\right)}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{a^2\\,r^2}{g^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{a^2\\,r^2\\sin^2\\theta}{g^2}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-f^2"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "\\dfrac{g^2\\left(1 - k\\,r^2\\right)}{a^2}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{g^2}{a^2\\,r^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{g^2\\csc^2\\theta}{a^2\\,r^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{a\\,f^2\\,\\dot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a\\,f^2\\,r^2\\,\\dot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a\\,f^2\\,r^2\\,\\dot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\dot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{\\dot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\dot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{\\dot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\dot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\dot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{k\\,r}{k\\,r^2 - 1}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "r\\left(k\\,r^2 - 1\\right)"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "r\\left(k\\,r^2 - 1\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\cot\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\cot\\theta"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{a\\,\\dot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{a\\,\\dot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{a\\,\\dot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a\\,r^2\\,\\dot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a\\,r^2\\,\\dot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{a\\,r^2\\,\\dot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a\\,r^2\\,\\dot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a\\,r^2\\,\\dot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{a\\,r^2\\,\\dot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{a^2\\,k\\,r}{g^2\\left(k\\,r^2 - 1\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a^2\\,r}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a^2\\,r}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{a^2\\,r}{g^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^2\\,r\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a^2\\,r\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{a^2\\,r\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\sin\\theta\\cos\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\sin\\theta\\cos\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\sin\\theta\\cos\\theta}{g^2}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{a\\,f^2\\,\\ddot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{a\\,f^2\\,\\ddot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a\\,f^2\\,r^2\\,\\ddot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{a\\,f^2\\,r^2\\,\\ddot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a\\,f^2\\,r^2\\,\\ddot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{a\\,f^2\\,r^2\\,\\ddot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{\\ddot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\ddot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\ddot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\ddot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\ddot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\ddot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{g^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{g^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{f^2\\,\\dot{a}^2 + g^2\\,k}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{f^2\\,\\dot{a}^2 + g^2\\,k}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{f^2\\,\\dot{a}^2 + g^2\\,k}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{f^2\\,\\dot{a}^2 + g^2\\,k}{g^2\\left(k\\,r^2 - 1\\right)}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "t",
+                  "r"
+                ],
+                "value": "\\dfrac{a\\,\\ddot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "r",
+                  "r",
+                  "t"
+                ],
+                "value": "-\\dfrac{a\\,\\ddot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "t",
+                  "r"
+                ],
+                "value": "-\\dfrac{a\\,\\ddot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "t",
+                  "r",
+                  "t"
+                ],
+                "value": "\\dfrac{a\\,\\ddot{a}}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a\\,r^2\\,\\ddot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{a\\,r^2\\,\\ddot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a\\,r^2\\,\\ddot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{a\\,r^2\\,\\ddot{a}}{g^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a\\,r^2\\,\\ddot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{a\\,r^2\\,\\ddot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a\\,r^2\\,\\ddot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{a\\,r^2\\,\\ddot{a}\\sin^2\\theta}{g^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{g^4\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{g^4\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{g^4\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{g^4\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^4\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^4\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a^2\\,r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^4\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{a^2\\,r^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^4\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a^2\\,r^4\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{a^2\\,r^4\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{a^2\\,r^4\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a^2\\,r^4\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^4}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3\\ddot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{a\\,f^2\\,\\ddot{a} + 2f^2\\,\\dot{a}^2 + 2g^2\\,k}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{r^2\\left(a\\,f^2\\,\\ddot{a} + 2f^2\\,\\dot{a}^2 + 2g^2\\,k\\right)}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{r^2\\left(a\\,f^2\\,\\ddot{a} + 2f^2\\,\\dot{a}^2 + 2g^2\\,k\\right)\\sin^2\\theta}{g^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3f^2\\,\\ddot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{a\\,f^2\\,\\ddot{a} + 2f^2\\,\\dot{a}^2 + 2g^2\\,k}{a^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{a\\,f^2\\,\\ddot{a} + 2f^2\\,\\dot{a}^2 + 2g^2\\,k}{a^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{a\\,f^2\\,\\ddot{a} + 2f^2\\,\\dot{a}^2 + 2g^2\\,k}{a^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3f^4\\,\\ddot{a}}{a}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{g^2\\left(k\\,r^2 - 1\\right)\\left(a\\,f^2\\,\\ddot{a} + 2f^2\\,\\dot{a}^2 + 2g^2\\,k\\right)}{a^4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{g^2\\left(a\\,f^2\\,\\ddot{a} + 2f^2\\,\\dot{a}^2 + 2g^2\\,k\\right)}{a^4\\,r^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{g^2\\left(a\\,f^2\\,\\ddot{a} + 2f^2\\,\\dot{a}^2 + 2g^2\\,k\\right)\\csc^2\\theta}{a^4\\,r^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{6a\\,f^2\\,\\ddot{a} + 6f^2\\,\\dot{a}^2 + 6g^2\\,k}{a^2}",
+      "kretschmann": "K = \\dfrac{12a^2\\,f^4\\,\\ddot{a}^2 + 12f^4\\,\\dot{a}^4 + 24f^2\\,g^2\\,k\\,\\dot{a}^2 + 12g^4\\,k^2}{a^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3f^2\\,\\dot{a}^2 + 3g^2\\,k}{a^2\\,f^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{2a\\,f^2\\,\\ddot{a} + f^2\\,\\dot{a}^2 + g^2\\,k}{g^2\\left(k\\,r^2 - 1\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{r^2\\left(2a\\,f^2\\,\\ddot{a} + f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{g^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{r^2\\left(2a\\,f^2\\,\\ddot{a} + f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\sin^2\\theta}{g^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3f^2\\,\\dot{a}^2 + 3g^2\\,k}{a^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "-\\dfrac{2a\\,f^2\\,\\ddot{a} + f^2\\,\\dot{a}^2 + g^2\\,k}{a^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2a\\,f^2\\,\\ddot{a} + f^2\\,\\dot{a}^2 + g^2\\,k}{a^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{2a\\,f^2\\,\\ddot{a} + f^2\\,\\dot{a}^2 + g^2\\,k}{a^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3f^2\\left(f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{a^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "r"
+                ],
+                "value": "\\dfrac{g^2\\left(k\\,r^2 - 1\\right)\\left(2a\\,f^2\\,\\ddot{a} + f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{a^4}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{g^2\\left(2a\\,f^2\\,\\ddot{a} + f^2\\,\\dot{a}^2 + g^2\\,k\\right)}{a^4\\,r^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{g^2\\left(2a\\,f^2\\,\\ddot{a} + f^2\\,\\dot{a}^2 + g^2\\,k\\right)\\csc^2\\theta}{a^4\\,r^2}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} - \\dfrac{a\\,f^2\\,\\dot{a}}{g^2\\left(k\\,r^2 - 1\\right)}\\dot{r}^2 + \\dfrac{a\\,f^2\\,r^2\\,\\dot{a}}{g^2}\\dot{\\theta}^2 + \\dfrac{a\\,f^2\\,r^2\\,\\dot{a}\\sin^2\\theta}{g^2}\\dot{\\phi}^2 = 0",
+        "\\ddot{r} + \\dfrac{2\\dot{a}}{a}\\dot{t}\\dot{r} - \\dfrac{k\\,r}{k\\,r^2 - 1}\\dot{r}^2 + r\\left(k\\,r^2 - 1\\right)\\dot{\\theta}^2 + r\\left(k\\,r^2 - 1\\right)\\sin^2\\theta\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2\\dot{a}}{a}\\dot{t}\\dot{\\theta} + \\dfrac{2}{r}\\dot{r}\\dot{\\theta} - \\sin\\theta\\cos\\theta\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\phi} + \\dfrac{2\\dot{a}}{a}\\dot{t}\\dot{\\phi} + \\dfrac{2}{r}\\dot{r}\\dot{\\phi} + 2\\cot\\theta\\,\\dot{\\theta}\\dot{\\phi} = 0"
+      ]
+    }
+  ]
+}

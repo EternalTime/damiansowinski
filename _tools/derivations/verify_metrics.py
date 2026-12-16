@@ -5870,6 +5870,8 @@ import black_rings as _black_rings
 DIMENSIONS.update(_black_rings.DIMENSIONS)
 HELD.update(_black_rings.HELD)
 RATES.update(_black_rings.RATES)
+import gravitys_rainbow as _gravitys_rainbow
+DIMENSIONS.update(_gravitys_rainbow.DIMENSIONS)
 
 if __name__ == "__main__":
     sys.exit(main())

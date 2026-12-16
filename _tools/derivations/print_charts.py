@@ -38037,6 +38037,8 @@ _bumpy_black_holes.register(sys.modules[__name__])
 
 import black_rings as _black_rings
 _black_rings.register(sys.modules[__name__])
+import gravitys_rainbow as _gravitys_rainbow
+_gravitys_rainbow.register(sys.modules[__name__])
 
 
 if __name__ == "__main__":
