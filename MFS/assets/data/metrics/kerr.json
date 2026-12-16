@@ -311,6 +311,11 @@
       "id": "bumpy_black_holes",
       "kind": "generalisation",
       "text": "Kerr's metric with its quadrupole moment shifted off Kerr's value in proportion to a number $\\epsilon$, to first order in $\\epsilon$ and with terms of order $\\epsilon a$ dropped. At $\\epsilon = 0$ it is Kerr's metric, and for $\\epsilon \\neq 0$ it has a naked singularity [glampedakis2006quasikerr, johannsen2013]."
+    },
+    {
+      "id": "noncommutative_black_hole",
+      "kind": "limit_source",
+      "text": "Kerr's metric with its mass spread into a Gaussian, the Kerrr hole of Anais Smailagic and Euro Spallucci, which has no ring singularity and is Kerr's as $\\theta \\to 0$ [smailagic2010]."
     }
   ],
   "references": [
@@ -402,7 +407,8 @@
     "wang2004twisting",
     "tasinato2004regular",
     "glampedakis2006quasikerr",
-    "johannsen2013"
+    "johannsen2013",
+    "smailagic2010"
   ],
   "coordinates": [
     {

@@ -135,6 +135,11 @@
       "id": "squashed_kaluza_klein_black_holes",
       "kind": "generalisation",
       "text": "The same hole with a Maxwell charge and a circle of finite size far away, its horizons squashed 3-spheres, which Hideki Ishihara and Ken Matsuno found. It is this hole when the charge vanishes and $r_\\infty \\to \\infty$ [ishihara2006squashed]."
+    },
+    {
+      "id": "noncommutative_black_hole",
+      "kind": "limit_source",
+      "text": "Tangherlini's hole with its point mass spread into a Gaussian, which Thomas G. Rizzo studied in 2006; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [rizzo2006]."
     }
   ],
   "references": [
@@ -174,7 +179,8 @@
     "gibbonswiltshire1987",
     "gibbons2002gravitational",
     "gimon2003",
-    "ishihara2006squashed"
+    "ishihara2006squashed",
+    "rizzo2006"
   ],
   "coordinates": [
     {

@@ -76,6 +76,11 @@
       "id": "bowers_liang",
       "kind": "family",
       "text": "A star of uniform density held up by unequal pressures. It can be more compact than $R = \\frac{9}{8}r_s$ with a positive pressure along the radius throughout and no shell [bowers1974]."
+    },
+    {
+      "id": "noncommutative_black_hole",
+      "kind": "family",
+      "text": "A black hole from a Gaussian source with no horizon below a least mass, an object Piero Nicolini suggested calling a \"mini-gravastar\" [nicolini2009]."
     }
   ],
   "references": [
@@ -98,7 +103,8 @@
     "visser1989nuclphysb",
     "hayward2006",
     "liebling2023",
-    "bowers1974"
+    "bowers1974",
+    "nicolini2009"
   ],
   "coordinates": [
     {

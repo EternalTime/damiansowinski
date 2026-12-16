@@ -125,6 +125,11 @@
       "id": "sound_horizons",
       "kind": "family",
       "text": "Long waves on shallow water. Over a drain spread evenly across the floor they obey the metric of a core like Hayward's [pomakov2026]."
+    },
+    {
+      "id": "noncommutative_black_hole",
+      "kind": "family",
+      "text": "A regular black hole from a Gaussian source, whose authors called their route dual to Hayward's [nicolini2006]."
     }
   ],
   "references": [
@@ -156,7 +161,8 @@
     "brandenberger1993",
     "mkenyeleye2014",
     "bonanno2000",
-    "pomakov2026"
+    "pomakov2026",
+    "nicolini2006"
   ],
   "coordinates": [
     {

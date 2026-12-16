@@ -644,6 +644,11 @@
       "id": "black_universe",
       "kind": "limit_source",
       "text": "A black hole of a phantom scalar field whose spheres have a least area, with an expanding universe that approaches de Sitter space beyond its horizon. Its limit as that least radius tends to zero at fixed mass is Schwarzschild's metric [bronnikov2006, eiroa2013phantom]."
+    },
+    {
+      "id": "noncommutative_black_hole",
+      "kind": "limit_source",
+      "text": "Schwarzschild's metric with its point mass spread into a Gaussian of width near $\\sqrt\\theta$, which has a regular de Sitter core and two horizons above a least mass; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [nicolini2006]."
     }
   ],
   "references": [
@@ -815,7 +820,8 @@
     "sushkov2005",
     "lobo2005",
     "bronnikov2006",
-    "eiroa2013phantom"
+    "eiroa2013phantom",
+    "nicolini2006"
   ],
   "coordinates": [
     {

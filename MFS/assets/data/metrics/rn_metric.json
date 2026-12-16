@@ -293,6 +293,11 @@
       "id": "squashed_kaluza_klein_black_holes",
       "kind": "limit_source",
       "text": "Charged black holes of five dimensional Einstein-Maxwell theory whose horizons are squashed 3-spheres. In the limit where both horizons reach $r_\\infty$ with $\\rho_\\pm$ fixed they become this hole with a twisted circle of constant size over every point [ishihara2006squashed]."
+    },
+    {
+      "id": "noncommutative_black_hole",
+      "kind": "family",
+      "text": "A regular black hole with the same two horizons from a neutral Gaussian source, and a charged member that is Reissner-Nordström's far away [ansoldi2007, arraut2010]."
     }
   ],
   "references": [
@@ -363,7 +368,9 @@
     "buchel2002tachyon",
     "wang2004twisting",
     "modesto2010",
-    "ishihara2006squashed"
+    "ishihara2006squashed",
+    "ansoldi2007",
+    "arraut2010"
   ],
   "coordinates": [
     {

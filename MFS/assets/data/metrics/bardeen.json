@@ -102,6 +102,11 @@
       "id": "rg_improved_black_hole",
       "kind": "family",
       "text": "A regular black hole from a Newton's constant that runs with distance. It shares Bardeen's two horizons and de Sitter core [bonanno2000]."
+    },
+    {
+      "id": "noncommutative_black_hole",
+      "kind": "family",
+      "text": "A regular black hole from a Gaussian source of width near $\\sqrt\\theta$, with the same de Sitter core [nicolini2006, ansoldi2008]."
     }
   ],
   "references": [
@@ -133,7 +138,8 @@
     "bueno2025regular",
     "simpson2022eye",
     "brandenberger1993",
-    "bonanno2000"
+    "bonanno2000",
+    "nicolini2006"
   ],
   "coordinates": [
     {

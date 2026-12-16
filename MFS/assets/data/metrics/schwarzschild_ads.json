@@ -143,6 +143,11 @@
       "id": "einstein_base_black_holes",
       "kind": "family",
       "text": "The black hole of six or more dimensions whose horizon is any Einstein space, without the cosmological constant. A product of spheres for its horizon makes it unstable below eleven dimensions [gibbons2002gravitational]."
+    },
+    {
+      "id": "noncommutative_black_hole",
+      "kind": "limit_source",
+      "text": "The same with its point mass spread into a Gaussian, whose phase diagram Piero Nicolini and Giorgio Torrieri found to have a critical point in 2011; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [nicolini2011]."
     }
   ],
   "references": [
@@ -188,7 +193,8 @@
     "hertog2004crunch",
     "balasubramanian2002nothing",
     "birmingham2002bubbles",
-    "gibbons2002gravitational"
+    "gibbons2002gravitational",
+    "nicolini2011"
   ],
   "coordinates": [
     {
