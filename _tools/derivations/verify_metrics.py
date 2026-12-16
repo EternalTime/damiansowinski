@@ -5910,6 +5910,9 @@ DIMENSIONS.update(_colliding_bubbles.DIMENSIONS)
 import lim_spike as _lim_spike
 DIMENSIONS.update(_lim_spike.DIMENSIONS)
 
+import bht_black_holes as _bht_black_holes
+DIMENSIONS.update(_bht_black_holes.DIMENSIONS)
+
 import loop_quantum_black_hole as _loop_quantum_black_hole
 DIMENSIONS.update(_loop_quantum_black_hole.DIMENSIONS)
 

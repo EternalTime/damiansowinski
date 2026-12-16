@@ -38080,5 +38080,8 @@ _kehagias_sfetsos.register(sys.modules[__name__])
 import chern_simons_slow_rotation as _chern_simons_slow_rotation
 _chern_simons_slow_rotation.register(sys.modules[__name__])
 
+import bht_black_holes as _bht_black_holes
+_bht_black_holes.register(sys.modules[__name__])
+
 if __name__ == "__main__":
     main()
