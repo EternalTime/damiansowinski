@@ -2442,6 +2442,17 @@ A spacetime whose symmetry rescales time and space by different powers, $t \to \
 - chart Ingoing Eddington-Finkelstein: coordinates $(v, x, y, r)$, $$ds^2 = -\left(\dfrac{r}{L}\right)^{2z}dv^2 + 2\left(\dfrac{r}{L}\right)^{z - 1}dv\,dr + \dfrac{r^2}{L^2}\left(dx^2 + dy^2\right)$$
 - chart Affine Null (Copsey-Mann): coordinates $(v, x, y, s)$, $$ds^2 = -\dfrac{z^2s^2}{4L^2}dv^2 + dv\,ds + \left(\dfrac{zs}{2L}\right)^{2/z}\left(dx^2 + dy^2\right)$$
 
+### Lim's Spike Solution
+
+A vacuum universe with two commuting Killing vectors in which a narrow spike forms on the surface $x = 0$ near the initial singularity, found in closed form by Woei Chet Lim in 2008. Lim built it by applying twice to Kasner's solution the two transformations Alan Rendall and Marsha Weaver had used to make spikes; the first application gives the vacuum Bianchi type II solution. For $w > 1$ the spike forms and smooths out again, and for $0 < w < 1$ it is permanent.
+
+- id: `lim_spike`
+- tags: vacuum, cosmology, inhomogeneous, anisotropic, Kasner, BKL, big bang, spacelike singularity, curvature singularity, exact solution, time-dependent, Lorentzian, Einstein equations, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/lim_spike.json
+- chart Spike Solution: coordinates $(\tau, x, y, z)$, $$ds^2 = L^2\left(\left(1 + f^2\right)\cosh^2(w\tau)\,e^{-(w^2 + 3)\tau/2}\left(-e^{-2\tau}d\tau^2 + dx^2\right) + \dfrac{e^{\tau}\left(dy + Q\,dz\right)^2}{\left(1 + f^2\right)\cosh(w\tau)} + \left(1 + f^2\right)e^{-3\tau}\cosh(w\tau)\,dz^2\right)$$
+- chart Bianchi Type II Solution: coordinates $(\tau, x, y, z)$, $$ds^2 = L^2\left(\cosh(w\tau)\,e^{-w^2\tau/2}\left(-e^{-2\tau}d\tau^2 + dx^2\right) + \dfrac{\left(dy + wx\,dz\right)^2}{\cosh(w\tau)} + e^{-2\tau}\cosh(w\tau)\,dz^2\right)$$
+
 ### Mukhanov-Brandenberger Universe with Limiting Curvature
 
 Homogeneous and isotropic universes in a theory of gravity changed at Planck curvatures so that no curvature invariant can grow without limit. A closed universe that collapses becomes de Sitter space, bounces, and expands again, and without matter every solution oscillates about flat spacetime or approaches de Sitter space. Viatcheslav Mukhanov and Robert Brandenberger proposed the theory in 1992 and worked out its universes with Andrew Sornborger in 1993.

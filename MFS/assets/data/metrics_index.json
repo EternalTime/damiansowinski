@@ -587,7 +587,7 @@
       "idealized model",
       "BKL"
     ],
-    "version": "77b3b7aca63a05c3",
+    "version": "0d961a7e115d6b91",
     "diagrams": "d6268bdae97d9fd7",
     "embedding": "7fea7a854b8ceca4"
   },
@@ -3801,7 +3801,7 @@
       "BKL",
       "torus"
     ],
-    "version": "f30fef518052821c",
+    "version": "3d1d652438d0dea6",
     "diagrams": "c99d35fac02e04dd",
     "conformal": "431800db7085dc77",
     "embedding": "84b1c9abf03c3c01",
@@ -4871,7 +4871,7 @@
       "BKL",
       "homogeneous"
     ],
-    "version": "0b661923c65f9d91",
+    "version": "682825a38f3df354",
     "diagrams": "a84952c23e2fa052",
     "embedding": "e2698f474fe29ce2"
   },
@@ -5768,6 +5768,32 @@
     "embedding": "656d0335e0edddde"
   },
   {
+    "id": "lim_spike",
+    "name": "Lim's Spike",
+    "tags": [
+      "vacuum",
+      "cosmology",
+      "inhomogeneous",
+      "anisotropic",
+      "Kasner",
+      "BKL",
+      "big bang",
+      "spacelike singularity",
+      "curvature singularity",
+      "exact solution",
+      "time-dependent",
+      "Lorentzian",
+      "Einstein equations",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "f9ad6c472258d14f",
+    "diagrams": "d3c0b7180702eb42",
+    "conformal": "c53ab6c48aee6bfa",
+    "embedding": "23b13dfef1b5d0d5",
+    "curvature": "fda1a027933b30c4"
+  },
+  {
     "id": "limiting_curvature",
     "name": "Limiting Curvature Universe",
     "tags": [
@@ -6534,7 +6560,7 @@
       "BKL",
       "homogeneous"
     ],
-    "version": "49374e8093b1ba17",
+    "version": "28dac898ebdd4cf0",
     "embedding": "1762ae2364403f3b"
   },
   {

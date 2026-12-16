@@ -1,5 +1,5 @@
 {
-  "version": "4d08f8bb129565f9",
+  "version": "07f9ca7ac01ca82f",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -64472,6 +64472,262 @@
         "eprint": "2512.07242",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1103/sq5k-11h6"
+      }
+    },
+    "lim2008": {
+      "type": "article",
+      "fields": {
+        "title": "New explicit spike solutions -- non-local component of the generalized {Mixmaster} attractor",
+        "author": "Lim, Woei Chet",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "25",
+        "number": "4",
+        "pages": "045014",
+        "year": "2008",
+        "doi": "10.1088/0264-9381/25/4/045014",
+        "eprint": "0710.0628",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/25/4/045014"
+      }
+    },
+    "garfinkle2003": {
+      "type": "article",
+      "fields": {
+        "title": "High velocity spikes in {Gowdy} spacetimes",
+        "author": "Garfinkle, David and Weaver, Marsha",
+        "journal": "Physical Review D",
+        "volume": "67",
+        "number": "12",
+        "pages": "124009",
+        "year": "2003",
+        "doi": "10.1103/PhysRevD.67.124009",
+        "eprint": "gr-qc/0303017",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.67.124009"
+      }
+    },
+    "andersson2005": {
+      "type": "article",
+      "fields": {
+        "title": "Asymptotic silence of generic cosmological singularities",
+        "author": "Andersson, Lars and van Elst, Henk and Lim, Woei Chet and Uggla, Claes",
+        "journal": "Physical Review Letters",
+        "volume": "94",
+        "number": "5",
+        "pages": "051101",
+        "year": "2005",
+        "doi": "10.1103/PhysRevLett.94.051101",
+        "eprint": "gr-qc/0402051",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.94.051101"
+      }
+    },
+    "bini2009ekg": {
+      "type": "article",
+      "fields": {
+        "title": "Electrocardiogram of the {Mixmaster} universe",
+        "author": "Bini, Donato and Cherubini, Christian and Geralico, Andrea and Jantzen, Robert T.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "26",
+        "number": "2",
+        "pages": "025012",
+        "year": "2009",
+        "doi": "10.1088/0264-9381/26/2/025012",
+        "eprint": "0808.0828",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/26/2/025012"
+      }
+    },
+    "lim2009": {
+      "type": "article",
+      "fields": {
+        "title": "Spikes in the mixmaster regime of {$G_2$} cosmologies",
+        "author": "Lim, Woei Chet and Andersson, Lars and Garfinkle, David and Pretorius, Frans",
+        "journal": "Physical Review D",
+        "volume": "79",
+        "number": "12",
+        "pages": "123526",
+        "year": "2009",
+        "doi": "10.1103/PhysRevD.79.123526",
+        "eprint": "0904.1546",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.79.123526"
+      }
+    },
+    "heinzle2013": {
+      "type": "article",
+      "fields": {
+        "title": "Spike statistics",
+        "author": "Heinzle, J. Mark and Uggla, Claes",
+        "journal": "General Relativity and Gravitation",
+        "volume": "45",
+        "number": "5",
+        "pages": "939--957",
+        "year": "2013",
+        "doi": "10.1007/s10714-013-1523-z",
+        "eprint": "1212.5500",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s10714-013-1523-z"
+      }
+    },
+    "heinzle2012": {
+      "type": "article",
+      "fields": {
+        "title": "Spike oscillations",
+        "author": "Heinzle, J. Mark and Uggla, Claes and Lim, Woei Chet",
+        "journal": "Physical Review D",
+        "volume": "86",
+        "number": "10",
+        "pages": "104049",
+        "year": "2012",
+        "doi": "10.1103/PhysRevD.86.104049",
+        "eprint": "1206.0932",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.86.104049"
+      }
+    },
+    "uggla2013": {
+      "type": "article",
+      "fields": {
+        "title": "Recent developments concerning generic spacelike singularities",
+        "author": "Uggla, Claes",
+        "journal": "General Relativity and Gravitation",
+        "volume": "45",
+        "number": "9",
+        "pages": "1669--1710",
+        "year": "2013",
+        "doi": "10.1007/s10714-013-1556-3",
+        "eprint": "1304.6905",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s10714-013-1556-3"
+      }
+    },
+    "coley2012": {
+      "type": "article",
+      "fields": {
+        "title": "Generating matter inhomogeneities in general relativity",
+        "author": "Coley, A. A. and Lim, W. C.",
+        "journal": "Physical Review Letters",
+        "volume": "108",
+        "number": "19",
+        "pages": "191101",
+        "year": "2012",
+        "doi": "10.1103/PhysRevLett.108.191101",
+        "eprint": "1205.2142",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.108.191101"
+      }
+    },
+    "lim2015": {
+      "type": "article",
+      "fields": {
+        "title": "Non-orthogonally transitive {$G_2$} spike solution",
+        "author": "Lim, Woei Chet",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "32",
+        "number": "16",
+        "pages": "162001",
+        "year": "2015",
+        "doi": "10.1088/0264-9381/32/16/162001",
+        "eprint": "1507.02754",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/32/16/162001"
+      }
+    },
+    "coley2016": {
+      "type": "article",
+      "fields": {
+        "title": "Spikes and matter inhomogeneities in massless scalar field models",
+        "author": "Coley, A. A. and Lim, W. C.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "33",
+        "number": "1",
+        "pages": "015009",
+        "year": "2016",
+        "doi": "10.1088/0264-9381/33/1/015009",
+        "eprint": "1511.07095",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/33/1/015009"
+      }
+    },
+    "coley2016g1": {
+      "type": "article",
+      "fields": {
+        "title": "On the first {$G_1$} stiff fluid spike solution in {General Relativity}",
+        "author": "Coley, A. A. and Gregoris, D. and Lim, W. C.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "33",
+        "number": "21",
+        "pages": "215010",
+        "year": "2016",
+        "doi": "10.1088/0264-9381/33/21/215010",
+        "eprint": "1606.07177",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/33/21/215010"
+      }
+    },
+    "garfinkle2020": {
+      "type": "article",
+      "fields": {
+        "title": "Spike behavior in the approach to spacetime singularities",
+        "author": "Garfinkle, David and Pretorius, Frans",
+        "journal": "Physical Review D",
+        "volume": "102",
+        "number": "12",
+        "pages": "124067",
+        "year": "2020",
+        "doi": "10.1103/PhysRevD.102.124067",
+        "eprint": "2010.01399",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.102.124067"
+      }
+    },
+    "moughal2021": {
+      "type": "article",
+      "fields": {
+        "title": "Cylindrical spikes",
+        "author": "Moughal, M. Z. A. and Lim, W. C.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "38",
+        "number": "7",
+        "pages": "075029",
+        "year": "2021",
+        "doi": "10.1088/1361-6382/abe755",
+        "eprint": "2102.12028",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/abe755"
+      }
+    },
+    "lim_moughal2022": {
+      "type": "article",
+      "fields": {
+        "title": "Transition analysis of the non-{OT} {$G_2$} stiff fluid spike solution",
+        "author": "Lim, W. C. and Moughal, M. Z. A.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "39",
+        "number": "2",
+        "pages": "025010",
+        "year": "2022",
+        "doi": "10.1088/1361-6382/ac3b9a",
+        "eprint": "2111.15122",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/ac3b9a"
+      }
+    },
+    "lim2022": {
+      "type": "article",
+      "fields": {
+        "title": "Numerical confirmations of joint spike transitions in {$G_2$} cosmologies",
+        "author": "Lim, W. C.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "39",
+        "number": "6",
+        "pages": "065001",
+        "year": "2022",
+        "doi": "10.1088/1361-6382/ac5011",
+        "eprint": "2202.02480",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/ac5011"
       }
     }
   }

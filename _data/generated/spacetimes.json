@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 322,
+  "count": 323,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -7484,6 +7484,11 @@
           "id": "pre_big_bang",
           "kind": "special_case",
           "text": "The type I universes of low energy string theory, with scale factors $(-t)^{\\beta_i}$ and a dilaton, where $\\sum_i\\beta_i^2 = 1$ [gasperini2003prebigbang]."
+        },
+        {
+          "id": "lim_spike",
+          "kind": "family",
+          "text": "The vacuum Bianchi type II solution is the seed from which the spike solution is generated [lim2008]."
         }
       ],
       "references": [
@@ -7507,7 +7512,8 @@
         "king1973",
         "rosen1962",
         "jacobs1969",
-        "gasperini2003prebigbang"
+        "gasperini2003prebigbang",
+        "lim2008"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bianchi.json",
@@ -44998,6 +45004,11 @@
           "id": "waves_in_friedmann",
           "kind": "family",
           "text": "Gowdy-type closed universes filled with a stiff fluid, in which Jiří Bičák and Jerry B. Griffiths followed toroidal gravitational waves from one axis at the big bang to the other at the big crunch [bicak1996]."
+        },
+        {
+          "id": "lim_spike",
+          "kind": "family",
+          "text": "The spike solution has the form of the Gowdy metric with its inhomogeneous coordinate on the whole real line, and a narrow spike forms on one surface as the singularity is approached [lim2008, heinzle2012]."
         }
       ],
       "references": [
@@ -45033,7 +45044,9 @@
         "charach1979",
         "nungesser_rendall2009",
         "moncrief1981nut",
-        "bicak1996"
+        "bicak1996",
+        "lim2008",
+        "heinzle2012"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/gowdy.json",
@@ -57127,6 +57140,11 @@
           "id": "singular_plane_waves",
           "kind": "limit",
           "text": "The Penrose limit along a light ray, a plane wave whose profile is a constant times $1/u^2$; the approach to its null singularity is not chaotic [kunze2003tduality, kunze2005behavior]."
+        },
+        {
+          "id": "lim_spike",
+          "kind": "family",
+          "text": "The spike solution is generated from the Kasner solution by two transformations that generate solutions, and along each of its worldlines it passes between Kasner states [lim2008]."
         }
       ],
       "references": [
@@ -57158,7 +57176,8 @@
         "alekseev1995",
         "townsend2003accelerating",
         "kunze2003tduality",
-        "kunze2005behavior"
+        "kunze2005behavior",
+        "lim2008"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kasner.json",
@@ -67373,6 +67392,240 @@
       ]
     },
     {
+      "id": "lim_spike",
+      "name": "Lim's Spike Solution",
+      "short_name": "Lim's Spike",
+      "description": "A vacuum universe with two commuting Killing vectors in which a narrow spike forms on the surface $x = 0$ near the initial singularity, found in closed form by Woei Chet Lim in 2008. Lim built it by applying twice to Kasner's solution the two transformations Alan Rendall and Marsha Weaver had used to make spikes; the first application gives the vacuum Bianchi type II solution. For $w > 1$ the spike forms and smooths out again, and for $0 < w < 1$ it is permanent.",
+      "tags": [
+        "vacuum",
+        "cosmology",
+        "inhomogeneous",
+        "anisotropic",
+        "Kasner",
+        "BKL",
+        "big bang",
+        "spacelike singularity",
+        "curvature singularity",
+        "exact solution",
+        "time-dependent",
+        "Lorentzian",
+        "Einstein equations",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "Every coordinate is a pure number and the length $L$ sets the scale, so no factor of $c$ appears. The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "gowdy",
+          "kind": "family",
+          "text": "The spike solution has the form of the Gowdy metric, with $x$ on the whole real line in place of a circle [lim2008, heinzle2012]."
+        },
+        {
+          "id": "kasner",
+          "kind": "family",
+          "text": "Lim generated the spike from the Kasner solution with parameter $w$ in 2008, and every worldline of the spike starts near one Kasner state and ends near another [lim2008]."
+        },
+        {
+          "id": "mixmaster",
+          "kind": "programme",
+          "text": "Lim conjectured in 2008 that spikes form the nonlocal part of the \"generalized Mixmaster attractor\", and a spike transition changes the Kasner state as two Mixmaster transitions do [lim2008, lim2009]."
+        },
+        {
+          "id": "bianchi",
+          "kind": "family",
+          "text": "The vacuum Bianchi type II solution is the seed of the spike, and the false spike is that solution in \"a spatial frame that rotates in a spiky way\" [lim2008]."
+        }
+      ],
+      "references": [
+        "gowdy1971",
+        "berger1993",
+        "rendall2001",
+        "garfinkle2003",
+        "andersson2005",
+        "lim2008",
+        "kasner1921",
+        "bkl1970",
+        "bini2009ekg",
+        "lim2009",
+        "heinzle2013",
+        "heinzle2012",
+        "uggla2013",
+        "coley2012",
+        "nungesser_lim2013",
+        "lim2015",
+        "coley2016",
+        "coley2016g1",
+        "garfinkle2020",
+        "moughal2021",
+        "lim_moughal2022",
+        "lim2022"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/lim_spike.json",
+      "charts": [
+        {
+          "id": "spike",
+          "name": "Spike Solution",
+          "coordinates": [
+            "\\tau",
+            "x",
+            "y",
+            "z"
+          ],
+          "domains": [
+            "\\tau \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "x = 0 \\;\\text{(the spike)}",
+            "\\tau \\to \\infty \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Length that sets the scale of the universe ($L > 0$)"
+            },
+            {
+              "symbol": "w",
+              "description": "Parameter of the Kasner solution from which the spike is generated, a pure number ($w > 0$); the spike forms and smooths out again for $w > 1$ and is permanent for $0 < w < 1$"
+            },
+            {
+              "symbol": "f = \\dfrac{w\\,e^{\\tau}x}{\\cosh(w\\tau)}",
+              "description": "Dimensionless function of $\\tau$ and $x$ that vanishes on the spike, $x = 0$"
+            },
+            {
+              "symbol": "Q = -\\dfrac{w}{2}\\left(e^{-2\\tau} + 2\\left(w\\tanh(w\\tau) - 1\\right)x^2\\right)",
+              "description": "Twist of the two polarisations, a dimensionless function of $\\tau$ and $x$"
+            }
+          ],
+          "convention": "This chart is the spike solution of the vacuum Einstein equations in four dimensions that Lim found in 2008, as Lim, Andersson, Garfinkle, and Pretorius wrote it in 2009 [lim2008, lim2009], in Lim's coordinates $(\\tau, x, y, z)$, all real, with $\\partial_y$ and $\\partial_z$ the two Killing vectors and $\\tau$ the time, which grows toward the past. The orbits of the Killing vectors have area $L^2e^{-\\tau}$, the spike lies on $x = 0$, the singularity is reached as $\\tau \\to \\infty$, and three further constants of Lim's, which change only the coordinates, are fixed here [heinzle2012]. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = L^2\\left(\\left(1 + f^2\\right)\\cosh^2(w\\tau)\\,e^{-(w^2 + 3)\\tau/2}\\left(-e^{-2\\tau}d\\tau^2 + dx^2\\right) + \\dfrac{e^{\\tau}\\left(dy + Q\\,dz\\right)^2}{\\left(1 + f^2\\right)\\cosh(w\\tau)} + \\left(1 + f^2\\right)e^{-3\\tau}\\cosh(w\\tau)\\,dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-L^2\\left(1 + f^2\\right)e^{-(w^2 + 7)\\tau/2}\\cosh^2(w\\tau)"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "L^2\\left(1 + f^2\\right)e^{-(w^2 + 3)\\tau/2}\\cosh^2(w\\tau)"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{L^2e^{\\tau}}{\\left(1 + f^2\\right)\\cosh(w\\tau)}"
+            },
+            {
+              "indices": [
+                "y",
+                "z"
+              ],
+              "value": "\\dfrac{L^2Q\\,e^{\\tau}}{\\left(1 + f^2\\right)\\cosh(w\\tau)}"
+            },
+            {
+              "indices": [
+                "z",
+                "y"
+              ],
+              "value": "\\dfrac{L^2Q\\,e^{\\tau}}{\\left(1 + f^2\\right)\\cosh(w\\tau)}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "L^2\\left(\\dfrac{Q^2e^{\\tau}}{\\left(1 + f^2\\right)\\cosh(w\\tau)} + \\left(1 + f^2\\right)e^{-3\\tau}\\cosh(w\\tau)\\right)"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{\\left(w^6\\,f^8 + w^4\\,f^8 - 5w^2\\,f^8 + 3f^8 - 4w^6\\,f^6 - 60w^5\\,f^6\\tanh(w\\tau) + 8w^4\\,f^6 + 312w^3\\,f^6\\tanh(w\\tau) - 192w^2\\,f^6\\tanh^2(w\\tau) - 196w^2\\,f^6 + 132w\\,f^6\\tanh(w\\tau) - 10w^6\\,f^4 + 60w^5\\,f^4\\tanh(w\\tau) + 650w^4\\,f^4 - 3000w^3\\,f^4\\tanh(w\\tau) + 2880w^2\\,f^4\\tanh^2(w\\tau) + 1610w^2\\,f^4 - 2820w\\,f^4\\tanh(w\\tau) + 630f^4 - 4w^6\\,f^2 + 108w^5\\,f^2\\tanh(w\\tau) - 832w^4\\,f^2 + 2664w^3\\,f^2\\tanh(w\\tau) - 2880w^2\\,f^2\\tanh^2(w\\tau) - 1204w^2\\,f^2 + 2988w\\,f^2\\tanh(w\\tau) - 840f^2 + w^6 - 12w^5\\tanh(w\\tau) + 61w^4 - 168w^3\\tanh(w\\tau) + 192w^2\\tanh^2(w\\tau) + 67w^2 - 204w\\tanh(w\\tau) + 63\\right)e^{(w^2 + 7)\\tau}}{4L^4\\left(1 + f^2\\right)^6\\cosh^4(w\\tau)}"
+        },
+        {
+          "id": "bianchi_ii",
+          "name": "Bianchi Type II Solution",
+          "coordinates": [
+            "\\tau",
+            "x",
+            "y",
+            "z"
+          ],
+          "domains": [
+            "\\tau \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\tau \\to \\infty \\;\\text{(the singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "L",
+              "description": "Length that sets the scale of the universe ($L > 0$)"
+            },
+            {
+              "symbol": "w",
+              "description": "Parameter of the Kasner solution from which this solution and the spike are generated, a pure number ($w > 0$)"
+            }
+          ],
+          "convention": "This chart is the vacuum Bianchi type II solution in four dimensions from which Lim generates the spike [lim2008], in the coordinates $(\\tau, x, y, z)$ of the spike solution, all real, with $\\tau$ the time, which grows toward the past, and $\\partial_y$, $\\partial_z$, and $\\partial_x - wz\\,\\partial_y$ three Killing vectors, so that it is homogeneous. The singularity is reached as $\\tau \\to \\infty$, and with $y$ and $z$ exchanged the chart is the false spike. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = L^2\\left(\\cosh(w\\tau)\\,e^{-w^2\\tau/2}\\left(-e^{-2\\tau}d\\tau^2 + dx^2\\right) + \\dfrac{\\left(dy + wx\\,dz\\right)^2}{\\cosh(w\\tau)} + e^{-2\\tau}\\cosh(w\\tau)\\,dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "\\tau",
+                "\\tau"
+              ],
+              "value": "-L^2e^{-(w^2 + 4)\\tau/2}\\cosh(w\\tau)"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "L^2e^{-w^2\\tau/2}\\cosh(w\\tau)"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{L^2}{\\cosh(w\\tau)}"
+            },
+            {
+              "indices": [
+                "y",
+                "z"
+              ],
+              "value": "\\dfrac{L^2wx}{\\cosh(w\\tau)}"
+            },
+            {
+              "indices": [
+                "z",
+                "y"
+              ],
+              "value": "\\dfrac{L^2wx}{\\cosh(w\\tau)}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "L^2\\left(\\dfrac{w^2x^2}{\\cosh(w\\tau)} + e^{-2\\tau}\\cosh(w\\tau)\\right)"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{w^2\\left(2w^4\\tanh^2(w\\tau) - w^4 - 24w^3\\tanh^3(w\\tau) + 18w^3\\tanh(w\\tau) - 88w^2\\tanh^2(w\\tau) + 96w^2\\tanh^4(w\\tau) + 8w^2 - 96w\\tanh^3(w\\tau) + 72w\\tanh(w\\tau) + 32\\tanh^2(w\\tau) - 16\\right)e^{(w^2 + 4)\\tau}}{4L^4\\cosh^2(w\\tau)}"
+        }
+      ]
+    },
+    {
       "id": "limiting_curvature",
       "name": "Mukhanov-Brandenberger Universe with Limiting Curvature",
       "short_name": "Limiting Curvature Universe",
@@ -75089,6 +75342,11 @@
           "id": "holographic_superconductor",
           "kind": "family",
           "text": "The inside of a holographic superconductor, which can also run through a sequence of Kasner epochs. The charge of its scalar field sets off each transition, and the sequence is endless only at a discrete set of temperatures [hartnoll2021diving]."
+        },
+        {
+          "id": "lim_spike",
+          "kind": "programme",
+          "text": "Near a spike the oscillation between Kasner states departs from the homogeneous pattern, and the spike solution describes one such spike transition in closed form [lim2008, lim2009]."
         }
       ],
       "references": [
@@ -75114,7 +75372,9 @@
         "belinskii1978bianchi",
         "eguchihanson1979",
         "belinskii1973",
-        "hartnoll2021diving"
+        "hartnoll2021diving",
+        "lim2008",
+        "lim2009"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/mixmaster.json",
