@@ -19520,6 +19520,8 @@ _black_universe_drawings.register_curvature(sys.modules[__name__])
 
 import jmart_soliton_drawings as _jmart_soliton_drawings
 _jmart_soliton_drawings.register_curvature(sys.modules[__name__])
+import noncommutative_black_hole_drawings as _noncommutative_black_hole_drawings
+_noncommutative_black_hole_drawings.register_curvature(sys.modules[__name__])
 
 import squashed_kaluza_klein_black_holes_drawings as _squashed_kaluza_klein_black_holes_drawings
 _squashed_kaluza_klein_black_holes_drawings.register_curvature(sys.modules[__name__])

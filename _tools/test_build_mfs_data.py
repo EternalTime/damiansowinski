@@ -5210,6 +5210,18 @@ class Slices(unittest.TestCase):
                 return (r + 4097 / 1536 * math.log(max(abs(r / 2 - 1), 1e-300))
                         - 17 / 96 * math.log(max(abs(2 * r - 1), 1e-300)) + 5 / 512 * math.log(r) - 1 / (256 * r))
             return (lambda X: min(max(sign * (rstar(X) - X), low), high)), list(self.reach(surface))
+        if key in ("noncommutative_black_hole/eddington_finkelstein_ingoing/finkelstein",
+                   "noncommutative_black_hole/eddington_finkelstein_outgoing/finkelstein"):
+            # At theta = 1 and M = 3 sqrt(theta), r_* = int_0^r dr/f has no closed form: it is the drawings module's,
+            # which _tools/test_noncommutative_black_hole.py holds to a quadrature of 1/f. Static t = 0 is v = r_* and
+            # u = -r_*, outside r_+ and inside r_-, drawn against v - r and u + r, and held to the box where the moment
+            # runs off it at the horizons.
+            sys.path.insert(0, str(build.ROOT / "_tools" / "derivations"))
+            import noncommutative_black_hole_drawings as noncommutative
+            sign = 1 if "ingoing" in key else -1
+            low, high = view["box"][2], view["box"][3]
+            return ((lambda X: min(max(sign * (float(noncommutative.rstar(X)) - X), low), high)),
+                    list(self.reach(surface)))
         if key in ("hayward/evaporating/history", "mass_inflation/ingoing/tail", "rg_improved_black_hole/evaporating/history"):
             # A slice of constant v - r, level against v - r.
             return (lambda X: t), list(self.reach(surface))
@@ -7156,7 +7168,7 @@ class Slices(unittest.TestCase):
                         height = math.pi if mark["view"] == "inside" else 2 * math.pi if view["id"] == "outgoing" else 0.0
                         self.assertTrue(all(abs(T - height) < 2e-4 for _, T in points), where)
                     elif (metric_id in ("hayward", "regular_black_hole_pure_gravity", "rg_improved_black_hole",
-                                        "loop_quantum_black_hole")
+                                        "loop_quantum_black_hole", "noncommutative_black_hole")
                           and mark["view"] == "inside"):
                         # Through the inner bifurcation point above the exteriors on the static and ingoing
                         # views, and through the one below them on the outgoing view, whose chart covers it.

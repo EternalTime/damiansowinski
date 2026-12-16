@@ -5445,3 +5445,5 @@ _cooperstock_tieu_galaxy_drawings.register_slices(sys.modules[__name__])
 
 import squashed_kaluza_klein_black_holes_drawings as _squashed_kaluza_klein_black_holes_drawings  # noqa: E402
 _squashed_kaluza_klein_black_holes_drawings.register_slices(sys.modules[__name__])
+import noncommutative_black_hole_drawings as _noncommutative_black_hole_drawings  # noqa: E402
+_noncommutative_black_hole_drawings.register_slices(sys.modules[__name__])

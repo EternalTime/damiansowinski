@@ -1,0 +1,11 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The neutral hole, the charged hole and the hole in five dimensions are three spacetimes of one family: the static and Eddington-Finkelstein drawings mark the neutral hole's moments, outside r_+ and inside r_-, and the charged and five-dimensional charts are drawn at parameters of their own.",
+      "drawings": {
+        "noncommutative_black_hole/charged/radial": ["inside", "outside"],
+        "noncommutative_black_hole/hyperspherical_five/radial": ["inside", "outside"]
+      }
+    }
+  ]
+}
