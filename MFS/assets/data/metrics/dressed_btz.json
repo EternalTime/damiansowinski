@@ -89,6 +89,11 @@
       "id": "mtz_black_holes",
       "kind": "generalisation",
       "text": "This black hole as the member $\\nu = 0$ of a family found by Marc Henneaux, Cristián Martínez, Ricardo Troncoso, and Jorge Zanelli in 2002, written there with a minimally coupled field [henneaux2002]."
+    },
+    {
+      "id": "bht_black_holes",
+      "kind": "family",
+      "text": "Static black holes of three dimensions with a hair $b$ that belongs to the metric of a massive gravity, with no field. Their curvature is singular at $r = 0$, and their mass does not depend on $b$ [oliva2009bht]."
     }
   ],
   "references": [
@@ -106,7 +111,8 @@
     "cardenas2014",
     "aviles2018",
     "barcelo1999",
-    "papadimitriou2007"
+    "papadimitriou2007",
+    "oliva2009bht"
   ],
   "coordinates": [
     {

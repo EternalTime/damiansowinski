@@ -249,6 +249,11 @@
       "id": "colliding_bubbles",
       "kind": "generalisation",
       "text": "Two bubbles of new vacuum colliding. With positive vacuum energy the region after the collision is the hyperbolic Schwarzschild solution of de Sitter space, which with $t_0 = 0$ is de Sitter space [chang2008]."
+    },
+    {
+      "id": "bht_black_holes",
+      "kind": "generalisation",
+      "text": "Black holes of a massive gravity in three dimensions with a positive cosmological constant, each inside a cosmological horizon at the temperature of its own horizon. At $b = 0$ and $\\mu = -1$ the metric is this space [oliva2009bht]."
     }
   ],
   "references": [
@@ -315,7 +320,8 @@
     "cremona2020",
     "nicolini2006",
     "ansoldi2007",
-    "chang2008"
+    "chang2008",
+    "oliva2009bht"
   ],
   "coordinates": [
     {

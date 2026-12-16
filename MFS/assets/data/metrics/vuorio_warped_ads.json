@@ -62,6 +62,11 @@
       "id": "warped_ads_black_holes",
       "kind": "family",
       "text": "Black holes made by identifying points of the spacelike stretched space, also obtained from this universe by analytic continuation [anninos2009, moussa2003]."
+    },
+    {
+      "id": "bht_black_holes",
+      "kind": "family",
+      "text": "Black holes of the other massive gravity in three dimensions, the one even under parity, at the special point of its couplings [oliva2009bht, bergshoeff2009nmg]."
     }
   ],
   "references": [
@@ -80,7 +85,9 @@
     "chow2010",
     "bengtsson2006",
     "bardeen1999",
-    "boyda2003"
+    "boyda2003",
+    "oliva2009bht",
+    "bergshoeff2009nmg"
   ],
   "coordinates": [
     {

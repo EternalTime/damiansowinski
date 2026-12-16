@@ -61,6 +61,11 @@
       "id": "three_dim_black_string",
       "kind": "family",
       "text": "The black string of three dimensions, built from the Wess-Zumino-Witten model on $SL(2,\\mathbb{R})$. An orbifold of a marginal deformation of that model makes the squashed members of this family backgrounds of string theory [compere2008godel]."
+    },
+    {
+      "id": "bht_black_holes",
+      "kind": "family",
+      "text": "Black holes of the same massive gravity at the special point of its couplings, whose static member adds a term $br$ to the BTZ hole's $f$ [oliva2009bht, clement2009nmg]."
     }
   ],
   "references": [
@@ -85,7 +90,8 @@
     "kapec2023photon",
     "detournay2025photon",
     "hristov2026",
-    "chen2010selfdual"
+    "chen2010selfdual",
+    "oliva2009bht"
   ],
   "coordinates": [
     {

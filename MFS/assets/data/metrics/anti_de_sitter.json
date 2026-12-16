@@ -312,6 +312,11 @@
       "id": "fluid_gravity",
       "kind": "generalisation",
       "text": "The black brane of anti-de Sitter space of five dimensions, with temperature $T$ and a velocity. With $T = 0$ it is anti-de Sitter space. When its temperature and velocity vary slowly, it is dual to a viscous fluid on the boundary [bhattacharyya2008nonlinear]."
+    },
+    {
+      "id": "bht_black_holes",
+      "kind": "generalisation",
+      "text": "Black holes and a soliton of a massive gravity in three dimensions whose single vacuum is anti-de Sitter space. Their static chart is this space at $b = 0$ and $\\mu = -1$, and their soliton at $\\alpha = 0$ [oliva2009bht]."
     }
   ],
   "references": [
@@ -400,7 +405,8 @@
     "bronnikov2006",
     "cremona2020",
     "freivogel2007",
-    "bhattacharyya2008nonlinear"
+    "bhattacharyya2008nonlinear",
+    "oliva2009bht"
   ],
   "coordinates": [
     {

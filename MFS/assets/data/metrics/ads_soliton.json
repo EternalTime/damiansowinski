@@ -76,6 +76,11 @@
       "id": "black_hole_bubbles",
       "kind": "family",
       "text": "Bubbles of nothing made by the same exchange of a time with a circle, applied to the spherical black hole of anti-de Sitter space with an angle continued as well, so that the bubble expands [birmingham2002bubbles, balasubramanian2002nothing]."
+    },
+    {
+      "id": "bht_black_holes",
+      "kind": "family",
+      "text": "A soliton of a massive gravity in three dimensions, made from a hairy black hole by exchanging time and angle, regular for $\\alpha > -1$ and anti-de Sitter space at $\\alpha = 0$ [oliva2009bht]."
     }
   ],
   "references": [
@@ -104,7 +109,8 @@
     "bonnor2008second",
     "klebanovstrassler2000",
     "birmingham2002bubbles",
-    "balasubramanian2002nothing"
+    "balasubramanian2002nothing",
+    "oliva2009bht"
   ],
   "coordinates": [
     {

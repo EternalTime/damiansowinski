@@ -93,6 +93,11 @@
       "id": "constant_curvature_black_hole",
       "kind": "family",
       "text": "Anti-de Sitter space of four or more dimensions identified along one boost, a single black hole whose event horizon in four dimensions is a growing torus [aminneborg1996]."
+    },
+    {
+      "id": "bht_black_holes",
+      "kind": "family",
+      "text": "A wormhole of three dimensions in the vacuum of a massive gravity, with no identification of points, whose neck at $z = 0$ joins two static universes of negative spatial curvature [oliva2009bht]."
     }
   ],
   "references": [
@@ -108,7 +113,8 @@
     "skenderis2011",
     "aminneborg1996",
     "holst1996",
-    "holst1999"
+    "holst1999",
+    "oliva2009bht"
   ],
   "coordinates": [
     {

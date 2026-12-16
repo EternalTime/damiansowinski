@@ -231,6 +231,11 @@
       "id": "fluid_gravity",
       "kind": "family",
       "text": "The black brane of anti-de Sitter space with its temperature and velocity varying slowly, a solution order by order in its gradients. In three dimensions it is exact at every order, and in other coordinates it is this hole without rotation [haack2008nonlinear]."
+    },
+    {
+      "id": "bht_black_holes",
+      "kind": "generalisation",
+      "text": "Black holes of a massive gravity in three dimensions, at the special point of its couplings, whose $f$ adds a term $br$ to this hole's. At $b = 0$ they are this hole, and for $b \\neq 0$ their curvature is singular at $r = 0$ [oliva2009bht]."
     }
   ],
   "references": [
@@ -284,7 +289,8 @@
     "henneaux2002",
     "bak2021",
     "kawamoto2025",
-    "haack2008nonlinear"
+    "haack2008nonlinear",
+    "oliva2009bht"
   ],
   "coordinates": [
     {

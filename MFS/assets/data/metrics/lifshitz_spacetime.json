@@ -59,6 +59,11 @@
       "id": "singular_plane_waves",
       "kind": "limit",
       "text": "The plane wave near $r = 0$, also the Penrose limit along a radial light ray, with frequency square $(z-1)/z^2$. Strings crossing it become infinitely excited for $z > 1$ [horowitz2012lifshitz, mathur2015penrose]."
+    },
+    {
+      "id": "bht_black_holes",
+      "kind": "family",
+      "text": "In three dimensions the new massive gravity has vacua of this kind for each $z$, with couplings that depend on $z$, and at $z = 3$ a black hole that approaches one [ayonbeato2009lifshitz]."
     }
   ],
   "references": [
@@ -80,7 +85,8 @@
     "son2008",
     "balasubramanian2008",
     "gouteraux2011",
-    "mathur2015penrose"
+    "mathur2015penrose",
+    "ayonbeato2009lifshitz"
   ],
   "coordinates": [
     {
