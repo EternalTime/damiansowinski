@@ -126,7 +126,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "a249cf04ffa1185f",
+    "version": "c3fd53a3c5f1da6e",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -243,7 +243,7 @@
       "idealized model",
       "Einstein space"
     ],
-    "version": "08b769ac323b8d2a",
+    "version": "a554e5d60256f24c",
     "diagrams": "222337856526a602",
     "conformal": "be0bf05b08f0c825",
     "embedding": "819ee1c2da820b20"
@@ -371,7 +371,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "83f3c346670e3491",
+    "version": "f4744db107d11cc1",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -569,6 +569,58 @@
     "diagrams": "7b995662594f7524",
     "conformal": "d58ee6f7393843e4",
     "embedding": "4b36293b1a64925a"
+  },
+  {
+    "id": "bht_black_holes",
+    "name": "BHT Black Holes",
+    "tags": [
+      "alternative theories of gravity",
+      "2+1 dimensional gravity",
+      "lower-dimensional gravity",
+      "three-dimensional",
+      "black hole",
+      "black hole hair",
+      "BTZ black hole",
+      "rotating black hole",
+      "rotating",
+      "static",
+      "stationary",
+      "circularly symmetric",
+      "negative cosmological constant",
+      "positive cosmological constant",
+      "cosmological constant",
+      "anti-de Sitter",
+      "de Sitter",
+      "horizon",
+      "event horizon",
+      "inner horizon",
+      "cosmological horizon",
+      "extremal",
+      "near-horizon limit",
+      "curvature singularity",
+      "spacelike singularity",
+      "timelike singularity",
+      "null singularity",
+      "conformally flat",
+      "soliton",
+      "wormhole",
+      "mass",
+      "angular momentum",
+      "black hole thermodynamics",
+      "black hole entropy",
+      "Hawking temperature",
+      "phase transition",
+      "holography",
+      "AdS/CFT",
+      "exact solution",
+      "Lorentzian",
+      "idealized model"
+    ],
+    "version": "eb319e6a5803e754",
+    "diagrams": "0276f3689ab8fdca",
+    "conformal": "f716ff868727a10c",
+    "embedding": "1322b3fb1b115a33",
+    "curvature": "24f05c35dcd885d2"
   },
   {
     "id": "bianchi",
@@ -2444,7 +2496,7 @@
       "spherically symmetric",
       "dark energy"
     ],
-    "version": "a4631fce0632791b",
+    "version": "d645fcb4b0990b47",
     "diagrams": "b1166493c0272984",
     "conformal": "5b2642d34289c174",
     "embedding": "168a0415f5dda720"
@@ -5834,7 +5886,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "d4c86c9bf1644c0f",
+    "version": "d5140ad0d19a8430",
     "diagrams": "3cadca845845269d",
     "conformal": "5a36ce41d9009dbd",
     "embedding": "656d0335e0edddde"
@@ -6218,7 +6270,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "11baed957d7b38a7",
+    "version": "1e1394ee315ca3bd",
     "diagrams": "02cb54738b1e1077",
     "conformal": "4d5f7414085f41e0",
     "embedding": "6a0f9d87d0364fdb"
@@ -6314,7 +6366,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "887e290c87912513",
+    "version": "33eea2577f53d061",
     "diagrams": "ca8bf75612e79bf6",
     "conformal": "32db07462da34649",
     "embedding": "3767b530fda53d4b",
@@ -9982,7 +10034,7 @@
       "stationary",
       "three-dimensional"
     ],
-    "version": "29e892bce19ce226",
+    "version": "c439a8c270b627b6",
     "diagrams": "1476c16dd7ea6faa",
     "embedding": "a6761334705f0bac"
   },
@@ -10039,7 +10091,7 @@
       "string theory",
       "Einstein-Maxwell"
     ],
-    "version": "6df97338c97c4d5a",
+    "version": "b9caa9fd8b421813",
     "diagrams": "8a1fb89ab42541b7",
     "embedding": "cf278a3fc3de05b3"
   },

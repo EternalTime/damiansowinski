@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 325,
+  "count": 326,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -2028,6 +2028,11 @@
           "id": "fluid_gravity",
           "kind": "generalisation",
           "text": "The black brane of anti-de Sitter space of five dimensions, with temperature $T$ and a velocity. With $T = 0$ it is anti-de Sitter space. When its temperature and velocity vary slowly, it is dual to a viscous fluid on the boundary [bhattacharyya2008nonlinear]."
+        },
+        {
+          "id": "bht_black_holes",
+          "kind": "generalisation",
+          "text": "Black holes and a soliton of a massive gravity in three dimensions whose single vacuum is anti-de Sitter space. Their static chart is this space at $b = 0$ and $\\mu = -1$, and their soliton at $\\alpha = 0$ [oliva2009bht]."
         }
       ],
       "references": [
@@ -2116,7 +2121,8 @@
         "bronnikov2006",
         "cremona2020",
         "freivogel2007",
-        "bhattacharyya2008nonlinear"
+        "bhattacharyya2008nonlinear",
+        "oliva2009bht"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -3563,6 +3569,11 @@
           "id": "black_hole_bubbles",
           "kind": "family",
           "text": "Bubbles of nothing made by the same exchange of a time with a circle, applied to the spherical black hole of anti-de Sitter space with an angle continued as well, so that the bubble expands [birmingham2002bubbles, balasubramanian2002nothing]."
+        },
+        {
+          "id": "bht_black_holes",
+          "kind": "family",
+          "text": "A soliton of a massive gravity in three dimensions, made from a hairy black hole by exchanging time and angle, regular for $\\alpha > -1$ and anti-de Sitter space at $\\alpha = 0$ [oliva2009bht]."
         }
       ],
       "references": [
@@ -3591,7 +3602,8 @@
         "bonnor2008second",
         "klebanovstrassler2000",
         "birmingham2002bubbles",
-        "balasubramanian2002nothing"
+        "balasubramanian2002nothing",
+        "oliva2009bht"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ads_soliton.json",
@@ -5063,6 +5075,11 @@
           "id": "fluid_gravity",
           "kind": "family",
           "text": "The black brane of anti-de Sitter space with its temperature and velocity varying slowly, a solution order by order in its gradients. In three dimensions it is exact at every order, and in other coordinates it is this hole without rotation [haack2008nonlinear]."
+        },
+        {
+          "id": "bht_black_holes",
+          "kind": "generalisation",
+          "text": "Black holes of a massive gravity in three dimensions, at the special point of its couplings, whose $f$ adds a term $br$ to this hole's. At $b = 0$ they are this hole, and for $b \\neq 0$ their curvature is singular at $r = 0$ [oliva2009bht]."
         }
       ],
       "references": [
@@ -5116,7 +5133,8 @@
         "henneaux2002",
         "bak2021",
         "kawamoto2025",
-        "haack2008nonlinear"
+        "haack2008nonlinear",
+        "oliva2009bht"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/btz.json",
@@ -7395,6 +7413,447 @@
           ],
           "ricci_scalar": "R = 0",
           "kretschmann": "K = \\dfrac{8}{b^4}"
+        }
+      ]
+    },
+    {
+      "id": "bht_black_holes",
+      "name": "Black Holes of BHT Massive Gravity",
+      "short_name": "BHT Black Holes",
+      "description": "Black holes of the new massive gravity in three dimensions, at the special point of its couplings where the theory has one vacuum, found in 2009 by Julio Oliva, David Tempo, and Ricardo Troncoso and, independently, by Eric A. Bergshoeff, Olaf Hohm, and Paul Townsend. The static black hole, $ds^2 = -f\\,dt^2 + dr^2/f + r^2d\\phi^2$ with $f = r^2/l^2 + br - \\mu$ and $l$ the radius of anti-de Sitter space, has a gravitational hair $b$ that makes the curvature singular at $r = 0$. The same theory has a rotating black hole, a gravitational soliton, a kink, a wormhole, and black holes for positive and vanishing cosmological constant.",
+      "tags": [
+        "alternative theories of gravity",
+        "2+1 dimensional gravity",
+        "lower-dimensional gravity",
+        "three-dimensional",
+        "black hole",
+        "black hole hair",
+        "BTZ black hole",
+        "rotating black hole",
+        "rotating",
+        "static",
+        "stationary",
+        "circularly symmetric",
+        "negative cosmological constant",
+        "positive cosmological constant",
+        "cosmological constant",
+        "anti-de Sitter",
+        "de Sitter",
+        "horizon",
+        "event horizon",
+        "inner horizon",
+        "cosmological horizon",
+        "extremal",
+        "near-horizon limit",
+        "curvature singularity",
+        "spacelike singularity",
+        "timelike singularity",
+        "null singularity",
+        "conformally flat",
+        "soliton",
+        "wormhole",
+        "mass",
+        "angular momentum",
+        "black hole thermodynamics",
+        "black hole entropy",
+        "Hawking temperature",
+        "phase transition",
+        "holography",
+        "AdS/CFT",
+        "exact solution",
+        "Lorentzian",
+        "idealized model"
+      ],
+      "signature": "(-,+,+)",
+      "convention": "We keep factors of $c$ explicit, setting no constant to 1, take components in the chart $x^0 = ct$, write a dot in the geodesic equations for a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$, and take the Ricci tensor as the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. Each chart solves the field equations $G_{\\mu\\nu} + \\lambda g_{\\mu\\nu} - K_{\\mu\\nu}/(2m^2) = 0$ of the massive gravity whose action is proportional to $\\int\\left(R - 2\\lambda - (R_{\\alpha\\beta}R^{\\alpha\\beta} - \\tfrac38R^2)/m^2\\right)\\sqrt{-g}\\,d^3x$, with $K_{\\mu\\nu} = 2\\nabla^2R_{\\mu\\nu} - \\tfrac12\\left(\\nabla_\\mu\\nabla_\\nu R + g_{\\mu\\nu}\\nabla^2R\\right) - 8R_{\\mu\\rho}R^\\rho{}_\\nu + \\tfrac92RR_{\\mu\\nu} + g_{\\mu\\nu}\\left(3R_{\\alpha\\beta}R^{\\alpha\\beta} - \\tfrac{13}{8}R^2\\right)$ and the cosmological term $\\lambda$ and the coupling $m^2$ inverse areas, at the special point $m^2 = \\lambda$ of its couplings.",
+      "related": [
+        {
+          "id": "btz",
+          "kind": "special_case",
+          "text": "The black hole of Einstein's theory in three dimensions. At $b = 0$ the static black hole here is the static BTZ black hole, whose mass in this theory is twice its value in Einstein's [oliva2009bht], and the rotating one is the rotating BTZ black hole [giribet2009]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "special_case",
+          "text": "The single vacuum of the theory at its special point. The static chart is anti-de Sitter space at $b = 0$ and $\\mu = -1$, and the soliton is anti-de Sitter space at $\\alpha = 0$ [oliva2009bht]."
+        },
+        {
+          "id": "de_sitter",
+          "kind": "special_case",
+          "text": "The single vacuum of the theory with a positive cosmological constant. The black hole of that sign is de Sitter space at $b = 0$ and $\\mu = -1$ [oliva2009bht]."
+        },
+        {
+          "id": "warped_ads_black_holes",
+          "kind": "family",
+          "text": "Black holes of warped anti-de Sitter space, which Gérard Clément found to solve the same theory in 2009 [clement2009nmg]."
+        },
+        {
+          "id": "ads_soliton",
+          "kind": "family",
+          "text": "The black hole of anti-de Sitter space with its time and angle exchanged by an analytic continuation, which in three dimensions is anti-de Sitter space itself. The same continuation of the hairy black hole gives a soliton regular for $\\alpha > -1$ [oliva2009bht]."
+        },
+        {
+          "id": "btz_multi_holes_wormholes",
+          "kind": "family",
+          "text": "Wormholes of three dimensions made by identifying points of anti-de Sitter space. The wormhole here is a vacuum of the massive theory without identifications, whose neck at $z = 0$ joins two static universes of negative spatial curvature [oliva2009bht]."
+        },
+        {
+          "id": "dressed_btz",
+          "kind": "family",
+          "text": "A static black hole of three dimensions whose hair is a scalar field. Here the hair $b$ belongs to the metric alone, and the mass does not depend on it [oliva2009bht]."
+        },
+        {
+          "id": "lifshitz_spacetime",
+          "kind": "family",
+          "text": "A vacuum of four dimensions in which time and length scale by different powers. In three dimensions the same massive gravity, with other couplings, has a black hole that approaches a vacuum in which time scales as the third power of length [ayonbeato2009lifshitz]."
+        },
+        {
+          "id": "vuorio_warped_ads",
+          "kind": "family",
+          "text": "A vacuum of topologically massive gravity, the massive gravity of three dimensions that is odd under parity [bergshoeff2009nmg]."
+        }
+      ],
+      "references": [
+        "bergshoeff2009nmg",
+        "deser1982annals",
+        "banados1992",
+        "oliva2009bht",
+        "oliva2009conformal",
+        "bergshoeff2009more",
+        "giribet2009",
+        "clement2009nmg",
+        "ayonbeato2009lifshitz",
+        "ayonbeato2009waves",
+        "liu2009note",
+        "kwon2011qnm",
+        "perez2011",
+        "maeda2011",
+        "bergshoeff2013zdg",
+        "bergshoeff2014mmg",
+        "barnich2016",
+        "acito2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bht_black_holes.json",
+      "charts": [
+        {
+          "id": "static",
+          "name": "Static",
+          "coordinates": [
+            "t",
+            "r",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_\\pm \\;\\text{(the horizons)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "l",
+              "description": "Radius of anti-de Sitter space, a length, the vacuum of the theory at $\\lambda = -1/(2l^2)$"
+            },
+            {
+              "symbol": "b",
+              "description": "Gravitational hair, with dimensions of inverse length"
+            },
+            {
+              "symbol": "\\mu",
+              "description": "Mass parameter, dimensionless; the mass measured from anti-de Sitter space, $b = 0$ and $\\mu = -1$, is $(1 + \\mu)c^2/(4G)$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\phi)$, with $t$ having dimensions of time and $r$ a length, at $m^2 = \\lambda = -1/(2l^2)$. For $b \\neq 0$ the metric does not solve Einstein's equations, its Ricci scalar $R = -6/l^2 - 2b/r$ is not constant, and its curvature is singular at $r = 0$. The horizons are the roots $r_\\pm = \\tfrac12\\left(-bl^2 \\pm l\\sqrt{b^2l^2 + 4\\mu}\\right)$ of $r^2/l^2 + br - \\mu$ where they are real and positive, with $b = -(r_+ + r_-)/l^2$ and $\\mu = -r_+r_-/l^2$.",
+          "line_element": "ds^2 = -\\left(\\dfrac{r^2}{l^2} + br - \\mu\\right)c^2dt^2 + \\dfrac{dr^2}{\\dfrac{r^2}{l^2} + br - \\mu} + r^2d\\phi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{l^2\\,b\\,r - l^2\\,\\mu + r^2}{l^2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{l^2}{l^2\\,b\\,r - l^2\\,\\mu + r^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6}{l^2} - \\dfrac{2b}{r}",
+          "kretschmann": "K = \\dfrac{2l^4\\,b^2 + 8l^2\\,b\\,r + 12r^2}{l^4\\,r^2}"
+        },
+        {
+          "id": "soliton",
+          "name": "Gravitational soliton",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in [0, \\infty)",
+            "\\phi \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "l",
+              "description": "Radius of anti-de Sitter space, a length, the vacuum of the theory at $\\lambda = -1/(2l^2)$"
+            },
+            {
+              "symbol": "\\alpha",
+              "description": "Dimensionless constant of the soliton, regular for $\\alpha > -1$"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\rho, \\phi)$, with $t$ having dimensions of time and $\\rho$ dimensionless, at $m^2 = \\lambda = -1/(2l^2)$, the time of Oliva, Tempo, and Troncoso being $ct/l$. The Ricci scalar $R = -2(\\alpha + 3\\cosh\\rho)/(l^2(\\alpha + \\cosh\\rho))$ is constant only at $\\alpha = 0$, where the metric is anti-de Sitter space, so for $\\alpha \\neq 0$ the metric does not solve Einstein's equations. For $\\alpha > -1$ the metric is regular everywhere, with no horizon.",
+          "line_element": "ds^2 = -(\\alpha + \\cosh\\rho)^2c^2dt^2 + l^2\\left(d\\rho^2 + \\sinh^2\\rho\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(\\alpha + \\cosh\\rho\\right)^2"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "l^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "l^2\\sinh^2\\rho"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2\\left(\\alpha + 3\\cosh\\rho\\right)}{l^2\\left(\\alpha + \\cosh\\rho\\right)}",
+          "kretschmann": "K = \\dfrac{4\\left(\\alpha^2 + 2\\alpha\\cosh\\rho + 3\\cosh^2\\rho\\right)}{l^4\\left(\\alpha + \\cosh\\rho\\right)^2}"
+        },
+        {
+          "id": "kink",
+          "name": "Gravitational kink",
+          "coordinates": [
+            "t",
+            "z",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\phi \\in (-\\infty, \\infty)"
+          ],
+          "parameters": [
+            {
+              "symbol": "l",
+              "description": "Radius of anti-de Sitter space, a length, the vacuum of the theory at $\\lambda = -1/(2l^2)$"
+            },
+            {
+              "symbol": "b",
+              "description": "Gravitational hair of the extremal black hole whose time and angle the kink exchanges, with dimensions of inverse length, $b \\le 0$"
+            }
+          ],
+          "convention": "We use coordinates $(t, z, \\phi)$, with $t$ having dimensions of time and $z$ and $\\phi$ dimensionless, at $m^2 = \\lambda = -1/(2l^2)$. The Ricci scalar $R = -2(6e^z - bl)/(l^2(2e^z - bl))$ is constant only at $b = 0$, so for $b \\neq 0$ the metric does not solve Einstein's equations. For $b < 0$ the metric is regular everywhere, anti-de Sitter space as $z \\to \\infty$ and a static universe of negative spatial curvature as $z \\to -\\infty$.",
+          "line_element": "ds^2 = -\\left(e^z - \\dfrac{bl}{2}\\right)^2c^2dt^2 + l^2\\left(dz^2 + e^{2z}d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\left(l\\,b - 2e^{z}\\right)^2}{4}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "l^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "l^2e^{2z}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2\\left(6e^z - bl\\right)}{l^2\\left(2e^z - bl\\right)}",
+          "kretschmann": "K = \\dfrac{4l^2\\,b^2 - 16l\\,b\\,e^{z} + 48e^{2z}}{l^4\\left(l\\,b - 2e^{z}\\right)^2}"
+        },
+        {
+          "id": "wormhole",
+          "name": "Wormhole",
+          "coordinates": [
+            "t",
+            "z",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "z = 0 \\;\\text{(the neck)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "l",
+              "description": "Radius of anti-de Sitter space, a length, the vacuum of the theory at $\\lambda = -1/(2l^2)$"
+            },
+            {
+              "symbol": "\\rho_0",
+              "description": "Dimensionless constant of the identification, $\\rho_0 > 0$; the neck has radius $\\rho_0l$"
+            }
+          ],
+          "convention": "We use coordinates $(t, z, \\phi)$, with $t$ having dimensions of time and $z$ dimensionless, at $m^2 = \\lambda = -1/(2l^2)$. The Ricci scalar is $R = -2/l^2$ and $R_{tt} = 0$, so the metric does not solve Einstein's equations. The neck is the circle $z = 0$ of radius $\\rho_0l$, between two static universes of negative spatial curvature at $z \\to \\pm\\infty$, with no horizon and no singularity.",
+          "line_element": "ds^2 = -c^2dt^2 + l^2\\left(dz^2 + \\rho_0^2\\cosh^2z\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "l^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "l^2\\,\\rho_0^2\\cosh^2 z"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2}{l^2}",
+          "kretschmann": "K = \\dfrac{4}{l^4}"
+        },
+        {
+          "id": "de_sitter",
+          "name": "Positive cosmological constant",
+          "coordinates": [
+            "t",
+            "r",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{(the event horizon)}",
+            "r = r_{++} \\;\\text{(the cosmological horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "l",
+              "description": "Radius of de Sitter space, a length, the vacuum of the theory at $\\lambda = 1/(2l^2)$"
+            },
+            {
+              "symbol": "b",
+              "description": "Gravitational hair, with dimensions of inverse length"
+            },
+            {
+              "symbol": "\\mu",
+              "description": "Mass parameter, dimensionless; de Sitter space is $b = 0$ and $\\mu = -1$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\phi)$, with $t$ having dimensions of time and $r$ a length, at $m^2 = \\lambda = 1/(2l^2)$. For $b \\neq 0$ the metric does not solve Einstein's equations, its Ricci scalar $R = 6/l^2 - 2b/r$ is not constant, and its curvature is singular at $r = 0$. For $b > 0$ and $0 < \\mu \\le b^2l^2/4$ the event horizon $r_+ = \\tfrac12\\left(bl^2 - l\\sqrt{b^2l^2 - 4\\mu}\\right)$ lies inside the cosmological horizon $r_{++} = \\tfrac12\\left(bl^2 + l\\sqrt{b^2l^2 - 4\\mu}\\right)$.",
+          "line_element": "ds^2 = -\\left(-\\dfrac{r^2}{l^2} + br - \\mu\\right)c^2dt^2 + \\dfrac{dr^2}{-\\dfrac{r^2}{l^2} + br - \\mu} + r^2d\\phi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "\\dfrac{r^2 + l^2\\,\\mu - l^2\\,b\\,r}{l^2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{l^2}{l^2\\,b\\,r - l^2\\,\\mu - r^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6}{l^2} - \\dfrac{2b}{r}",
+          "kretschmann": "K = \\dfrac{2l^4\\,b^2 - 8l^2\\,b\\,r + 12r^2}{l^4\\,r^2}"
+        },
+        {
+          "id": "flat",
+          "name": "Vanishing cosmological constant",
+          "coordinates": [
+            "t",
+            "r",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{(the horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "b",
+              "description": "Gravitational hair, with dimensions of inverse length, $b > 0$ for a black hole"
+            },
+            {
+              "symbol": "\\mu",
+              "description": "Dimensionless constant, with $\\mu > 0$ for a black hole"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\phi)$, with $t$ having dimensions of time and $r$ a length, at $\\lambda = m^2 = 0$, where the field equations multiplied by $m^2$ are $K_{\\mu\\nu} = 0$. For $b \\neq 0$ the metric does not solve Einstein's equations, its Ricci scalar $R = -2b/r$ is not constant, and its curvature is singular at $r = 0$. For $b > 0$ and $\\mu > 0$ the horizon is $r_+ = \\mu/b$.",
+          "line_element": "ds^2 = -\\left(br - \\mu\\right)c^2dt^2 + \\dfrac{dr^2}{br - \\mu} + r^2d\\phi^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(b\\,r - \\mu\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{1}{b\\,r - \\mu}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2b}{r}",
+          "kretschmann": "K = \\dfrac{2b^2}{r^2}"
         }
       ]
     },
@@ -27714,6 +28173,11 @@
           "id": "colliding_bubbles",
           "kind": "generalisation",
           "text": "Two bubbles of new vacuum colliding. With positive vacuum energy the region after the collision is the hyperbolic Schwarzschild solution of de Sitter space, which with $t_0 = 0$ is de Sitter space [chang2008]."
+        },
+        {
+          "id": "bht_black_holes",
+          "kind": "generalisation",
+          "text": "Black holes of a massive gravity in three dimensions with a positive cosmological constant, each inside a cosmological horizon at the temperature of its own horizon. At $b = 0$ and $\\mu = -1$ the metric is this space [oliva2009bht]."
         }
       ],
       "references": [
@@ -27780,7 +28244,8 @@
         "cremona2020",
         "nicolini2006",
         "ansoldi2007",
-        "chang2008"
+        "chang2008",
+        "oliva2009bht"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/de_sitter.json",
@@ -67490,6 +67955,11 @@
           "id": "singular_plane_waves",
           "kind": "limit",
           "text": "The plane wave near $r = 0$, also the Penrose limit along a radial light ray, with frequency square $(z-1)/z^2$. Strings crossing it become infinitely excited for $z > 1$ [horowitz2012lifshitz, mathur2015penrose]."
+        },
+        {
+          "id": "bht_black_holes",
+          "kind": "family",
+          "text": "In three dimensions the new massive gravity has vacua of this kind for each $z$, with couplings that depend on $z$, and at $z = 3$ a black hole that approaches one [ayonbeato2009lifshitz]."
         }
       ],
       "references": [
@@ -67511,7 +67981,8 @@
         "son2008",
         "balasubramanian2008",
         "gouteraux2011",
-        "mathur2015penrose"
+        "mathur2015penrose",
+        "ayonbeato2009lifshitz"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/lifshitz_spacetime.json",
@@ -71210,6 +71681,11 @@
           "id": "constant_curvature_black_hole",
           "kind": "family",
           "text": "Anti-de Sitter space of four or more dimensions identified along one boost, a single black hole whose event horizon in four dimensions is a growing torus [aminneborg1996]."
+        },
+        {
+          "id": "bht_black_holes",
+          "kind": "family",
+          "text": "A wormhole of three dimensions in the vacuum of a massive gravity, with no identification of points, whose neck at $z = 0$ joins two static universes of negative spatial curvature [oliva2009bht]."
         }
       ],
       "references": [
@@ -71225,7 +71701,8 @@
         "skenderis2011",
         "aminneborg1996",
         "holst1996",
-        "holst1999"
+        "holst1999",
+        "oliva2009bht"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/btz_multi_holes_wormholes.json",
@@ -71970,6 +72447,11 @@
           "id": "mtz_black_holes",
           "kind": "generalisation",
           "text": "This black hole as the member $\\nu = 0$ of a family found by Marc Henneaux, Cristián Martínez, Ricardo Troncoso, and Jorge Zanelli in 2002, written there with a minimally coupled field [henneaux2002]."
+        },
+        {
+          "id": "bht_black_holes",
+          "kind": "family",
+          "text": "Static black holes of three dimensions with a hair $b$ that belongs to the metric of a massive gravity, with no field. Their curvature is singular at $r = 0$, and their mass does not depend on $b$ [oliva2009bht]."
         }
       ],
       "references": [
@@ -71987,7 +72469,8 @@
         "cardenas2014",
         "aviles2018",
         "barcelo1999",
-        "papadimitriou2007"
+        "papadimitriou2007",
+        "oliva2009bht"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/dressed_btz.json",
@@ -116271,6 +116754,11 @@
           "id": "warped_ads_black_holes",
           "kind": "family",
           "text": "Black holes made by identifying points of the spacelike stretched space, also obtained from this universe by analytic continuation [anninos2009, moussa2003]."
+        },
+        {
+          "id": "bht_black_holes",
+          "kind": "family",
+          "text": "Black holes of the other massive gravity in three dimensions, the one even under parity, at the special point of its couplings [oliva2009bht, bergshoeff2009nmg]."
         }
       ],
       "references": [
@@ -116289,7 +116777,9 @@
         "chow2010",
         "bengtsson2006",
         "bardeen1999",
-        "boyda2003"
+        "boyda2003",
+        "oliva2009bht",
+        "bergshoeff2009nmg"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/vuorio_warped_ads.json",
@@ -117141,6 +117631,11 @@
           "id": "three_dim_black_string",
           "kind": "family",
           "text": "The black string of three dimensions, built from the Wess-Zumino-Witten model on $SL(2,\\mathbb{R})$. An orbifold of a marginal deformation of that model makes the squashed members of this family backgrounds of string theory [compere2008godel]."
+        },
+        {
+          "id": "bht_black_holes",
+          "kind": "family",
+          "text": "Black holes of the same massive gravity at the special point of its couplings, whose static member adds a term $br$ to the BTZ hole's $f$ [oliva2009bht, clement2009nmg]."
         }
       ],
       "references": [
@@ -117165,7 +117660,8 @@
         "kapec2023photon",
         "detournay2025photon",
         "hristov2026",
-        "chen2010selfdual"
+        "chen2010selfdual",
+        "oliva2009bht"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/warped_ads_black_holes.json",

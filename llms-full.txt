@@ -440,6 +440,21 @@ A conformally flat electrovacuum solution with uniform electromagnetic field, ge
 - chart Static throat: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\dfrac{r^2}{b^2}c^2 dt^2 + \dfrac{b^2}{r^2}dr^2 + b^2 d\Omega^2$$
 - chart Poincaré: coordinates $(t, x, \theta, \phi)$, $$ds^2 = \dfrac{b^2}{x^2}\left(-c^2 dt^2 + dx^2\right) + b^2 d\Omega^2$$
 
+### Black Holes of BHT Massive Gravity
+
+Black holes of the new massive gravity in three dimensions, at the special point of its couplings where the theory has one vacuum, found in 2009 by Julio Oliva, David Tempo, and Ricardo Troncoso and, independently, by Eric A. Bergshoeff, Olaf Hohm, and Paul Townsend. The static black hole, $ds^2 = -f\,dt^2 + dr^2/f + r^2d\phi^2$ with $f = r^2/l^2 + br - \mu$ and $l$ the radius of anti-de Sitter space, has a gravitational hair $b$ that makes the curvature singular at $r = 0$. The same theory has a rotating black hole, a gravitational soliton, a kink, a wormhole, and black holes for positive and vanishing cosmological constant.
+
+- id: `bht_black_holes`
+- tags: alternative theories of gravity, 2+1 dimensional gravity, lower-dimensional gravity, three-dimensional, black hole, black hole hair, BTZ black hole, rotating black hole, rotating, static, stationary, circularly symmetric, negative cosmological constant, positive cosmological constant, cosmological constant, anti-de Sitter, de Sitter, horizon, event horizon, inner horizon, cosmological horizon, extremal, near-horizon limit, curvature singularity, spacelike singularity, timelike singularity, null singularity, conformally flat, soliton, wormhole, mass, angular momentum, black hole thermodynamics, black hole entropy, Hawking temperature, phase transition, holography, AdS/CFT, exact solution, Lorentzian, idealized model
+- signature: (-,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/bht_black_holes.json
+- chart Static: coordinates $(t, r, \phi)$, $$ds^2 = -\left(\dfrac{r^2}{l^2} + br - \mu\right)c^2dt^2 + \dfrac{dr^2}{\dfrac{r^2}{l^2} + br - \mu} + r^2d\phi^2$$
+- chart Gravitational soliton: coordinates $(t, \rho, \phi)$, $$ds^2 = -(\alpha + \cosh\rho)^2c^2dt^2 + l^2\left(d\rho^2 + \sinh^2\rho\,d\phi^2\right)$$
+- chart Gravitational kink: coordinates $(t, z, \phi)$, $$ds^2 = -\left(e^z - \dfrac{bl}{2}\right)^2c^2dt^2 + l^2\left(dz^2 + e^{2z}d\phi^2\right)$$
+- chart Wormhole: coordinates $(t, z, \phi)$, $$ds^2 = -c^2dt^2 + l^2\left(dz^2 + \rho_0^2\cosh^2z\,d\phi^2\right)$$
+- chart Positive cosmological constant: coordinates $(t, r, \phi)$, $$ds^2 = -\left(-\dfrac{r^2}{l^2} + br - \mu\right)c^2dt^2 + \dfrac{dr^2}{-\dfrac{r^2}{l^2} + br - \mu} + r^2d\phi^2$$
+- chart Vanishing cosmological constant: coordinates $(t, r, \phi)$, $$ds^2 = -\left(br - \mu\right)c^2dt^2 + \dfrac{dr^2}{br - \mu} + r^2d\phi^2$$
+
 ### Bianchi Anisotropic Cosmologies
 
 A family of spatially homogeneous but generally anisotropic cosmologies classified by the symmetry group of their spatial slices. They generalize FLRW models to study anisotropy in the early universe.
