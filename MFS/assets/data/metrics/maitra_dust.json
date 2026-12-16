@@ -54,6 +54,11 @@
       "id": "minkowski",
       "kind": "special_case",
       "text": "The dust thinned to nothing, $a \\to \\infty$, where $k$ and $\\gamma$ vanish and the line element is flat space in cylindrical coordinates [chan2024]."
+    },
+    {
+      "id": "cooperstock_tieu_galaxy",
+      "kind": "family",
+      "text": "Dust in rigid rotation as a model of a spiral galaxy, solved to first order in $G$ by Fred I. Cooperstock and Steven Tieu in 2005 and exactly by Herbert Balasin and Daniel Grumiller in 2008 [cooperstock2005, balasin2008]."
     }
   ],
   "references": [
@@ -71,7 +76,9 @@
     "maccallum2015",
     "lewis1932",
     "som1968",
-    "bonnor1977cloud"
+    "bonnor1977cloud",
+    "cooperstock2005",
+    "balasin2008"
   ],
   "coordinates": [
     {

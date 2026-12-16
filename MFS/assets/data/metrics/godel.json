@@ -101,6 +101,11 @@
       "id": "warped_ads_black_holes",
       "kind": "family",
       "text": "Black holes of gravity in three dimensions. Squashed, and with a Maxwell field and a Chern-Simons term, they are the black holes of a universe of this type in three dimensions [banados2006godel, compere2009semi]."
+    },
+    {
+      "id": "cooperstock_tieu_galaxy",
+      "kind": "family",
+      "text": "Rigidly rotating dust as a model of a spiral galaxy, from Fred I. Cooperstock and Steven Tieu in 2005. In Herbert Balasin and Daniel Grumiller's exact version of 2008 the closed timelike curves lie in a narrow region about the axis [cooperstock2005, balasin2008, costa2023]."
     }
   ],
   "references": [
@@ -139,7 +144,10 @@
     "gibbons1999susy",
     "gimon2003",
     "banados2006godel",
-    "compere2009semi"
+    "compere2009semi",
+    "cooperstock2005",
+    "balasin2008",
+    "costa2023"
   ],
   "coordinates": [
     {

@@ -94,6 +94,11 @@
       "id": "fisher_jnw",
       "kind": "family",
       "text": "A static scalar field with no potential, where the halo's field has a negative one [matos2000spherical]."
+    },
+    {
+      "id": "cooperstock_tieu_galaxy",
+      "kind": "family",
+      "text": "A spiral galaxy modelled as rotating dust, whose flat rotation curve Fred I. Cooperstock and Steven Tieu fitted with no halo, to first order in $G$, in 2005 [cooperstock2005]."
     }
   ],
   "references": [
@@ -120,7 +125,8 @@
     "roberts2004galactic",
     "mak2004rotation",
     "bohmer2008dark",
-    "mistele2024indefinitely"
+    "mistele2024indefinitely",
+    "cooperstock2005"
   ],
   "coordinates": [
     {

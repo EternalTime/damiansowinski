@@ -93,6 +93,11 @@
       "id": "flat_rotation_curve",
       "kind": "family",
       "text": "Static spacetimes whose circular orbits share one speed, whatever their matter. With no pressure along the radius the matter is the cluster with one speed [bohmerharko2007]."
+    },
+    {
+      "id": "cooperstock_tieu_galaxy",
+      "kind": "family",
+      "text": "Rotating dust as a model of a spiral galaxy, fitted to flat rotation curves with no halo by Fred I. Cooperstock and Steven Tieu in 2005. Its mass grows in proportion to the radius, as a cluster's does when its particles share one speed [cooperstock2005, menzies2006]."
     }
   ],
   "references": [
@@ -116,7 +121,9 @@
     "morgan1969",
     "bonnor1975",
     "bowers1974",
-    "gleiser2012radiative"
+    "gleiser2012radiative",
+    "cooperstock2005",
+    "menzies2006"
   ],
   "coordinates": [
     {
