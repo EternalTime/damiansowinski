@@ -5927,5 +5927,8 @@ RATES.update(_squashed_kaluza_klein_black_holes.RATES)
 SYSTEM_BUDGET_SECONDS.update(_squashed_kaluza_klein_black_holes.BUDGETS)
 READ_WHOLE.update(_squashed_kaluza_klein_black_holes.READ_WHOLE)
 
+import invisibility_cloak as _invisibility_cloak
+DIMENSIONS.update(_invisibility_cloak.DIMENSIONS)
+
 if __name__ == "__main__":
     sys.exit(main())

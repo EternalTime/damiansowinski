@@ -27,7 +27,7 @@ chaplygin_gas, rg_improved_black_hole, klebanov_strassler, critical_collapse_3d,
 rotating_neutron_star_exterior, alvi_binary, fuzzball, karch_randall, kol_cone, generalized_weyl, black_hole_bubbles,
 mtz_black_holes, zero_scalar_curvature_wormholes, vsi_spacetimes, spacelike_branes, einstein_base_black_holes, godel_black_hole_5d,
 warped_ads_black_holes, singular_plane_waves, football_extra_dimensions, janus, black_rings, loop_quantum_black_hole,
-phantom_wormholes and black_universe, and Godel's cylindrical chart.
+phantom_wormholes, black_universe and invisibility_cloak, and Godel's cylindrical chart.
 
     .venv.noindex/bin/python _tools/derivations/print_charts.py [--metric <id>]... [--budget <seconds>]
     .venv.noindex/bin/python _tools/derivations/verify_metrics.py --system <id>/<system>
@@ -38061,6 +38061,9 @@ _squashed_kaluza_klein_black_holes.register(sys.modules[__name__])
 
 import noncommutative_black_hole as _noncommutative_black_hole
 _noncommutative_black_hole.register(sys.modules[__name__])
+
+import invisibility_cloak as _invisibility_cloak
+_invisibility_cloak.register(sys.modules[__name__])
 
 if __name__ == "__main__":
     main()

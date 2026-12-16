@@ -1,0 +1,604 @@
+{
+  "id": "invisibility_cloak",
+  "name": "Invisibility Cloak",
+  "short_name": "Invisibility Cloak",
+  "description": "Flat spacetime in coordinates that map a point to a sphere, whose null geodesics are the rays of light in the shell of an invisibility cloak.",
+  "tags": [
+    "analogue gravity",
+    "light deflection",
+    "laboratory experiment",
+    "coordinate singularity",
+    "no field equations",
+    "idealized model",
+    "flat",
+    "vacuum",
+    "conformally flat",
+    "static",
+    "stationary",
+    "four-dimensional",
+    "Lorentzian"
+  ],
+  "signature": "(-,+,+,+)",
+  "convention": "We keep factors of $c$ explicit.",
+  "history": "Light in a material moves as it would through a geometry fixed by the material's permittivity and permeability, so a geometry chosen first determines the material [leonhardt2006general]. John Pendry, David Schurig, and David R. Smith proposed in 2006 to hide a ball of radius $a$ inside a shell of outer radius $b$, with the map $r = a + R\\,(b - a)/b$ that compresses the ball $R < b$ of empty space into the shell $a < r < b$ and maps the point $R = 0$ to the sphere $r = a$ [pendry2006controlling]. Maxwell's equations have the same form in the new coordinates, and the shell needs a permittivity equal to its permeability, with radial components $[b/(b - a)]\\,(r - a)^2/r^2$, which vanish at $r = a$, and tangential components $b/(b - a)$ [pendry2006controlling]. Light that would have crossed the ball goes around it and returns to its original path, and no field enters the ball or leaves it [pendry2006controlling]. Ulf Leonhardt designed that year a cloak in two dimensions from a conformal map of the plane onto two Riemann sheets, in an example with an isotropic refractive index between 0 and about 35.9 [leonhardt2006optical]. That cloak guides rays around the hidden region and reflects part of a wave at the boundary between its layers [leonhardt2006optical].¶Walter Gordon had found in 1923 that a moving isotropic medium appears to light as a geometry of spacetime [gordon1923], and Jerzy Plebański had written in 1960 the Maxwell equations of a curved spacetime as those of a medium [plebanski1960, leonhardt2006general]. Leonhardt and Thomas G. Philbin used Plebański's form to design devices in 2006, with permittivity and permeability both equal to $-\\sqrt{-g}\\,g^{ij}/g_{00}$ in Cartesian coordinates of physical space, for a spacetime metric with $g_{0i} = 0$ [leonhardt2006general]. With that rule they gave that year the material of a cylindrical cloak, a lens of negative refraction as a map of space folded back on itself, and an analogue of the event horizon where a moving medium flows as fast as light moves in it [leonhardt2006general]. A map of a point to a region of finite volume sets an eigenvalue of the permittivity to zero at the inner surface of a cloak, where the phase velocity of light diverges [leonhardt2006general]. Schurig, Pendry, and Smith wrote the tensors of both cloaks in Cartesian form that year and computed the paths of rays through them from Hamilton's equations [schurig2006calculation]. Leonhardt and Philbin reviewed transformation optics and the geometry of light in 2009 [leonhardt2009transformation].¶Allan Greenleaf, Matti Lassas, and Gunther Uhlmann wrote down the same map in 2003, for $a = 1$ and $b = 2$, with the metric $4\\,dr^2 + 4(r - 1)^2(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2)$ on the shell, for conductivities with the boundary measurements of a uniform one [greenleaf2003nonuniqueness]. Greenleaf, Yaroslav Kurylev, Lassas, and Uhlmann proved in 2007 that the spherical cloak, a special case of that construction, hides a passive object from waves of every frequency if its material does not disperse [greenleaf2007full]. They found that year hidden conditions at the inner surface, under which Maxwell's equations have no solution of finite energy for generic currents inside, and that a lining of a cylinder's inner surface, or a second matched layer inside it, restores the invisibility [greenleaf2007full]. Zhichao Ruan, Min Yan, Curtis W. Neff, and Min Qiu showed that year that the cylindrical cloak with its ideal parameters scatters no wave, and that a tiny perturbation makes it scatter noticeably [ruan2007ideal].¶Steven A. Cummer, Bogdan-Ioan Popa, Schurig, Smith, and Pendry simulated the cylindrical cloak in 2006, and found that a medium with reduced parameters, one component varying, still bent wave fronts around the hidden region [cummer2006full]. Schurig and coauthors built that cloak for microwaves later that year [schurig2006metamaterial], with split rings whose sizes set its radial permeability at each radius [cai2007optical]. Wenshan Cai, Uday K. Chettiar, Alexander V. Kildishev, and Vladimir M. Shalaev designed in 2007 a cloak for light of wavelength 632.8 nm with no magnetic response, from silver wires set radially in silica [cai2007optical]. Jensen Li and Pendry proposed in 2008 a carpet cloak with no parameter that vanishes or diverges, under which a bump in a conducting sheet hiding an object reflects light as the flat sheet does [li2008hiding]. Jason Valentine, Li, Thomas Zentgraf, Guy Bartal, and Xiang Zhang built a carpet cloak in silicon in 2009, working from 1400 to 1800 nm [valentine2009optical], and Lucas H. Gabrielli, Jaime Cardenas, Carl B. Poitras, and Michal Lipson built another that year at 1550 nm [gabrielli2009silicon].¶Cai and coauthors noted in 2007 that a shell of this kind works only in a narrow band, since a path around the hidden region needs a refractive index below 1, and a material with such an index must disperse to respect causality [cai2007optical]. Huanyang Chen and coauthors showed that year that the ideal cylindrical cloak works at one frequency alone, and that over a band of frequencies the hidden region looks like a thin conducting cylinder that grows thicker as the band widens [chen2007extending]. Leonhardt and Tomáš Tyc avoided the infinite speed of light in 2009 [leonhardt2009broadband], with a cloak in which light circles a region mapped onto a sphere and returns to where it entered, so that no parameter of the medium vanishes or diverges [tyc2010noneuclidean]. Tyc, Chen, Che Ting Chan, and Leonhardt found in 2010 that this cloak works for waves too, nearly undisturbed at frequencies tied to the spherical harmonics and better as the wavelength falls [tyc2010noneuclidean].¶Chen and Chan designed a cloak for sound in three dimensions in 2007 [chen2007acoustic, leonhardt2009transformation]. Shuang Zhang, Dentcho A. Genov, Cheng Sun, and Xiang Zhang designed in 2008 a cloak for matter waves at one energy, from the particle's potential and effective mass [zhang2008cloaking]. Philbin, Chris Kuklewicz, Scott Robertson, Stephen Hill, Friedrich König, and Leonhardt made a moving medium from a pulse of light in an optical fibre that year, and saw probe light rise in frequency at the white hole horizon at the pulse's trailing end [philbin2008fiber]. Moti Fridman, Alessandro Farsi, Yoshitomo Okawachi, and Alexander L. Gaeta built in 2012 the spacetime cloak that Martin W. McCall, Alberto Favaro, Paul Kinsler, and Allan Boardman had proposed in 2011 [mccall2011spacetime], hiding an event of wave mixing in a gap 15 ps long opened in a probe beam in optical fibre [fridman2012demonstration]. Eren Erberk Erkul and Leonhardt extended Plebański's mapping in 2026 to the Einstein equations, as conditions on a medium that varies in space and time, whose small perturbations travel as gravitational waves do [erkul2026einstein].",
+  "related": [
+    {
+      "id": "minkowski",
+      "kind": "locally_same",
+      "text": "Flat spacetime itself, in another coordinate. The shell $a < r < b$ is the ball $R < b$ of Minkowski space without its centre, and at $a = 0$ the two line elements agree [schurig2006calculation]."
+    },
+    {
+      "id": "unruh_acoustic_hole",
+      "kind": "family",
+      "text": "Sound in a flowing fluid moves as light does in a curved spacetime, with a horizon where the flow passes the speed of sound. Light in a moving medium has Gordon's geometry, with a horizon where the flow reaches the speed of light in the medium [leonhardt2006general]."
+    },
+    {
+      "id": "sound_horizons",
+      "kind": "family",
+      "text": "Horizons for sound in condensates and in water. A pulse of light in an optical fibre moves as a medium for probe light, with a white hole horizon at the pulse's trailing end [philbin2008fiber]."
+    }
+  ],
+  "references": [
+    "leonhardt2006general",
+    "pendry2006controlling",
+    "leonhardt2006optical",
+    "gordon1923",
+    "plebanski1960",
+    "schurig2006calculation",
+    "leonhardt2009transformation",
+    "greenleaf2003nonuniqueness",
+    "greenleaf2007full",
+    "ruan2007ideal",
+    "cummer2006full",
+    "schurig2006metamaterial",
+    "cai2007optical",
+    "li2008hiding",
+    "valentine2009optical",
+    "gabrielli2009silicon",
+    "chen2007extending",
+    "leonhardt2009broadband",
+    "tyc2010noneuclidean",
+    "chen2007acoustic",
+    "zhang2008cloaking",
+    "philbin2008fiber",
+    "mccall2011spacetime",
+    "fridman2012demonstration",
+    "erkul2026einstein"
+  ],
+  "coordinates": [
+    {
+      "id": "spherical_cloak",
+      "name": "Spherical Cloak",
+      "coords": [
+        "t",
+        "r",
+        "\\theta",
+        "\\phi"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "r \\in (a, b)",
+        "\\theta \\in [0, \\pi]",
+        "\\phi \\in [0, 2\\pi)"
+      ],
+      "parameters": [
+        {
+          "symbol": "a",
+          "description": "Inner radius of the cloak, the radius of the region it hides"
+        },
+        {
+          "symbol": "b",
+          "description": "Outer radius of the cloak"
+        }
+      ],
+      "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the distance from the centre in physical space, and take components in the chart $x^0 = ct$. We write flat spacetime in the coordinates of a spherical cloak, through the map of a point at distance $b(r - a)/(b - a)$ from the centre of flat space to the radius $r$; it compresses the ball of radius $b$ into the shell $a < r < b$ and is singular at $r = a$, the image of the centre. Light moves along the null geodesics of this metric in a medium whose permittivity and permeability both equal $-\\sqrt{-g}\\,g^{ij}/g_{00}$ in Cartesian coordinates of physical space. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+      "line_element": "ds^2 = -c^2dt^2 + \\left(\\dfrac{b}{b - a}\\right)^2\\left(dr^2 + (r - a)^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "\\dfrac{b^2}{\\left(b - a\\right)^2}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{b^2\\left(r - a\\right)^2}{\\left(b - a\\right)^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{b^2\\left(r - a\\right)^2\\sin^2\\theta}{\\left(b - a\\right)^2}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "r",
+            "r"
+          ],
+          "value": "\\dfrac{\\left(b - a\\right)^2}{b^2}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{\\left(b - a\\right)^2}{b^2\\left(r - a\\right)^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{\\left(b - a\\right)^2\\csc^2\\theta}{b^2\\left(r - a\\right)^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\left(r - a\\right)"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\left(r - a\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{1}{r - a}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r - a}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{1}{r - a}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "\\dfrac{1}{r - a}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\cot\\theta"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\cot\\theta"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "r",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{b^2\\left(a - r\\right)}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "r",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{b^2\\left(a - r\\right)}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "r"
+                ],
+                "value": "-\\dfrac{b^2\\left(a - r\\right)}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "r",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{b^2\\left(a - r\\right)\\sin^2\\theta}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "r",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{b^2\\left(a - r\\right)\\sin^2\\theta}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "r"
+                ],
+                "value": "-\\dfrac{b^2\\left(a - r\\right)\\sin^2\\theta}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{b^2\\left(r - a\\right)^2\\sin\\theta\\cos\\theta}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\theta",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{b^2\\left(r - a\\right)^2\\sin\\theta\\cos\\theta}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{b^2\\left(r - a\\right)^2\\sin\\theta\\cos\\theta}{\\left(b - a\\right)^2}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": []
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": []
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": []
+          }
+        }
+      },
+      "ricci_scalar": "R = 0",
+      "kretschmann": "K = 0",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": []
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": []
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": []
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} = 0",
+        "\\ddot{r} - \\left(r - a\\right)\\dot{\\theta}^2 - \\left(r - a\\right)\\sin^2\\theta\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2}{r - a}\\dot{r}\\dot{\\theta} - \\sin\\theta\\cos\\theta\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\phi} + \\dfrac{2}{r - a}\\dot{r}\\dot{\\phi} + 2\\cot\\theta\\,\\dot{\\theta}\\dot{\\phi} = 0"
+      ]
+    },
+    {
+      "id": "cylindrical_cloak",
+      "name": "Cylindrical Cloak",
+      "coords": [
+        "t",
+        "\\rho",
+        "\\phi",
+        "z"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "\\rho \\in (a, b)",
+        "\\phi \\in [0, 2\\pi)",
+        "z \\in (-\\infty, \\infty)"
+      ],
+      "parameters": [
+        {
+          "symbol": "a",
+          "description": "Inner radius of the cloak, the radius of the region it hides"
+        },
+        {
+          "symbol": "b",
+          "description": "Outer radius of the cloak"
+        }
+      ],
+      "convention": "We use coordinates $(t, \\rho, \\phi, z)$, with $t$ having dimensions of time, $\\rho$ the distance from the axis in physical space, and $z$ a length along the axis, and take components in the chart $x^0 = ct$. We write flat spacetime in the coordinates of a cylindrical cloak, through the map of a point at distance $b(\\rho - a)/(b - a)$ from the axis of flat space to the distance $\\rho$; it compresses the cylinder of radius $b$ into the shell $a < \\rho < b$ and is singular at $\\rho = a$, the image of the axis. Light moves along the null geodesics of this metric in a medium whose permittivity and permeability both equal $-\\sqrt{-g}\\,g^{ij}/g_{00}$ in Cartesian coordinates of physical space. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+      "line_element": "ds^2 = -c^2dt^2 + \\left(\\dfrac{b}{b - a}\\right)^2\\left(d\\rho^2 + (\\rho - a)^2\\,d\\phi^2\\right) + dz^2",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "1"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "\\dfrac{b^2}{\\left(b - a\\right)^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{b^2\\left(\\rho - a\\right)^2}{\\left(b - a\\right)^2}"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "z",
+            "z"
+          ],
+          "value": "1"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "\\dfrac{\\left(b - a\\right)^2}{b^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{\\left(b - a\\right)^2}{b^2\\left(\\rho - a\\right)^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\left(\\rho - a\\right)"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{1}{\\rho - a}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{1}{\\rho - a}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{b^2\\left(a - \\rho\\right)}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{b^2\\left(a - \\rho\\right)}{\\left(b - a\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{b^2\\left(a - \\rho\\right)}{\\left(b - a\\right)^2}"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": []
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": []
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": []
+          }
+        }
+      },
+      "ricci_scalar": "R = 0",
+      "kretschmann": "K = 0",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": []
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": []
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": []
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": []
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": []
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} = 0",
+        "\\ddot{\\rho} - \\left(\\rho - a\\right)\\dot{\\phi}^2 = 0",
+        "\\ddot{\\phi} + \\dfrac{2}{\\rho - a}\\dot{\\rho}\\dot{\\phi} = 0",
+        "\\ddot{z} = 0"
+      ]
+    }
+  ]
+}

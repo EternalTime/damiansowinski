@@ -473,6 +473,11 @@ REGIONS = {
         "why": "the geometries of the page rotate, a > 0, in the frames of the D1 and D5 branes and of the "
                "fundamental string; the naive geometry, the member a = 0, is static and is drawn beside them",
     },
+    "invisibility_cloak": {
+        "regions": [["spherical_cloak"], ["cylindrical_cloak"]],
+        "why": "the spherical cloak, a shell about a ball, and the cylindrical cloak, a shell about a cylinder, "
+               "are two cloaks, each flat space in coordinates of its own shape",
+    },
 }
 
 # Where the charts cannot decide a tag and the entry's history and sources do.
