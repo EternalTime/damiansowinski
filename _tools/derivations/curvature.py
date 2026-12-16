@@ -19511,6 +19511,8 @@ _black_rings_drawings.register_curvature(sys.modules[__name__])
 
 import loop_quantum_black_hole_drawings as _loop_quantum_black_hole_drawings
 _loop_quantum_black_hole_drawings.register_curvature(sys.modules[__name__])
+import phantom_wormholes_drawings as _phantom_wormholes_drawings
+_phantom_wormholes_drawings.register_curvature(sys.modules[__name__])
 
 import jmart_soliton_drawings as _jmart_soliton_drawings
 _jmart_soliton_drawings.register_curvature(sys.modules[__name__])

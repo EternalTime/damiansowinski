@@ -1,0 +1,43 @@
+{
+  "hidden_views": [
+    {
+      "reason": "Sushkov's wormhole and the wormhole of Lobo, Parsaei, and Riazi are other spacetimes than Lobo's wormhole that these drawings show.",
+      "drawings": {
+        "phantom_wormholes/power_law/radial": [
+          "sushkov",
+          "finite_mass"
+        ],
+        "conformal phantom_wormholes/power_law": [
+          "sushkov",
+          "finite_mass"
+        ]
+      }
+    },
+    {
+      "reason": "Lobo's wormhole and the wormhole of Lobo, Parsaei, and Riazi are other spacetimes than Sushkov's wormhole that these drawings show.",
+      "drawings": {
+        "phantom_wormholes/constant_density/radial": [
+          "lobo",
+          "finite_mass"
+        ],
+        "conformal phantom_wormholes/constant_density": [
+          "lobo",
+          "finite_mass"
+        ]
+      }
+    },
+    {
+      "reason": "Lobo's wormhole and Sushkov's wormhole are other spacetimes than the wormhole of Lobo, Parsaei, and Riazi that these drawings show.",
+      "drawings": {
+        "phantom_wormholes/finite_mass/radial": [
+          "lobo",
+          "sushkov"
+        ],
+        "conformal phantom_wormholes/finite_mass": [
+          "lobo",
+          "sushkov"
+        ]
+      }
+    }
+  ]
+}

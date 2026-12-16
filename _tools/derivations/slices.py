@@ -5436,3 +5436,5 @@ _loop_quantum_black_hole_drawings.register_slices(sys.modules[__name__])
 
 import jmart_soliton_drawings as _jmart_soliton_drawings  # noqa: E402
 _jmart_soliton_drawings.register_slices(sys.modules[__name__])
+import phantom_wormholes_drawings as _phantom_wormholes_drawings  # noqa: E402
+_phantom_wormholes_drawings.register_slices(sys.modules[__name__])
