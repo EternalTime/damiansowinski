@@ -126,7 +126,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "e5e4035f8fbb5ea1",
+    "version": "809916cb3db5c2c3",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -848,6 +848,53 @@
     "diagrams": "606c7fd2b39fc9d5",
     "conformal": "ef75cb2ee29e15d6",
     "embedding": "163c135cc969d5f9"
+  },
+  {
+    "id": "black_universe",
+    "name": "Black Universe",
+    "tags": [
+      "black hole",
+      "regular black hole",
+      "no singularity",
+      "black hole interior",
+      "wormhole",
+      "traversable",
+      "throat",
+      "bounce",
+      "horizon",
+      "event horizon",
+      "Killing horizon",
+      "phantom field",
+      "scalar field",
+      "exotic matter",
+      "energy condition violation",
+      "dark energy",
+      "de Sitter",
+      "anti-de Sitter",
+      "cosmological constant",
+      "expanding universe",
+      "cosmology",
+      "causal structure",
+      "maximal extension",
+      "instability",
+      "quasinormal modes",
+      "gravitational lensing",
+      "black hole shadow",
+      "static",
+      "stationary",
+      "spherically symmetric",
+      "asymptotically flat",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "46ef1feeaf9abdae",
+    "diagrams": "86f6bd3aa558b170",
+    "conformal": "b0a5b5b5530232e8",
+    "embedding": "64adc6643cbceadb",
+    "curvature": "58c2cf42d7c35e44"
   },
   {
     "id": "bmpv",
@@ -2364,7 +2411,7 @@
       "spherically symmetric",
       "dark energy"
     ],
-    "version": "25fbce0ef2c56d03",
+    "version": "3737c43192c7693d",
     "diagrams": "b1166493c0272984",
     "conformal": "5b2642d34289c174",
     "embedding": "168a0415f5dda720"
@@ -2907,7 +2954,7 @@
       "idealized model",
       "scalar-tensor theory"
     ],
-    "version": "ec6cbc94ccc0bffb",
+    "version": "970e3882abe1fd12",
     "diagrams": "7b3fbccc74f5b578",
     "conformal": "13e145da297e8d51",
     "embedding": "8c16d5714cfa992a",
@@ -4677,7 +4724,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "bacc48cc2c672c93",
+    "version": "3cf1a9add0e554bd",
     "diagrams": "af83133484b3c126",
     "conformal": "3d575283a2bd08b9",
     "embedding": "7e661e3124d380aa",
@@ -7168,7 +7215,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "366dba935215dc4d",
+    "version": "d9b7e0cfaafea9a0",
     "diagrams": "ba5d2c09720bfe33",
     "conformal": "e57d750b28e79c32",
     "embedding": "0598ceaa35da2c01",
@@ -7977,7 +8024,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "74d8f72c2cc69c61",
+    "version": "f193c235756e11d6",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -8074,7 +8121,7 @@
       "Birkhoff theorem",
       "black hole pair creation"
     ],
-    "version": "47122db796d6dfd1",
+    "version": "53a744a2d5837f18",
     "diagrams": "01986085179076c1",
     "conformal": "49ab4c59d25e2f88",
     "embedding": "2693e5d4af5edd89"
@@ -8312,7 +8359,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "73704991e652d0d0",
+    "version": "fa49b68547f84d75",
     "diagrams": "b8aeabc297db5707",
     "conformal": "09d52a3611b8d1c6",
     "embedding": "bebff634dd864a50",

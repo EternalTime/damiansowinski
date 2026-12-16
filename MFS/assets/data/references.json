@@ -1,5 +1,5 @@
 {
-  "version": "09a8ef7ec2eb20d5",
+  "version": "b80784da3747e215",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -62259,6 +62259,240 @@
         "eprint": "2303.06115",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1088/1361-6382/acef8b"
+      }
+    },
+    "bronnikov2007black": {
+      "type": "article",
+      "fields": {
+        "title": "Regular black holes and black universes",
+        "author": "Bronnikov, K. A. and Dehnen, H. and Melnikov, V. N.",
+        "journal": "General Relativity and Gravitation",
+        "volume": "39",
+        "number": "7",
+        "pages": "973--987",
+        "year": "2007",
+        "doi": "10.1007/s10714-007-0430-6",
+        "eprint": "gr-qc/0611022",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s10714-007-0430-6"
+      }
+    },
+    "bronnikov2011black": {
+      "type": "article",
+      "fields": {
+        "title": "Black universes with trapped ghosts",
+        "author": "Bronnikov, K. A. and Donskoy, E. V.",
+        "journal": "Gravitation and Cosmology",
+        "volume": "17",
+        "number": "2",
+        "pages": "176--180",
+        "year": "2011",
+        "doi": "10.1134/S0202289311020083",
+        "eprint": "1110.6030",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1134/S0202289311020083"
+      }
+    },
+    "bronnikov2012instabilities": {
+      "type": "article",
+      "fields": {
+        "title": "Instabilities of wormholes and regular black holes supported by a phantom scalar field",
+        "author": "Bronnikov, K. A. and Konoplya, R. A. and Zhidenko, A.",
+        "journal": "Physical Review D",
+        "volume": "86",
+        "number": "2",
+        "pages": "024028",
+        "year": "2012",
+        "doi": "10.1103/PhysRevD.86.024028",
+        "eprint": "1205.2224",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.86.024028"
+      }
+    },
+    "bronnikov2010brane": {
+      "type": "article",
+      "fields": {
+        "title": "Possible black universes in a brane world",
+        "author": "Bronnikov, K. A. and Donskoy, E. V.",
+        "journal": "Gravitation and Cosmology",
+        "volume": "16",
+        "number": "1",
+        "pages": "42--49",
+        "year": "2010",
+        "doi": "10.1134/S0202289310010068",
+        "eprint": "0910.4930",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1134/S0202289310010068"
+      }
+    },
+    "bronnikov2010trapped": {
+      "type": "article",
+      "fields": {
+        "title": "Trapped ghosts: a new class of wormholes",
+        "author": "Bronnikov, Kirill A. and Sushkov, Sergey V.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "27",
+        "number": "9",
+        "pages": "095022",
+        "year": "2010",
+        "doi": "10.1088/0264-9381/27/9/095022",
+        "eprint": "1001.3511",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/27/9/095022"
+      }
+    },
+    "bolokhov2012": {
+      "type": "article",
+      "fields": {
+        "title": "Magnetic black universes and wormholes with a phantom scalar",
+        "author": "Bolokhov, S. V. and Bronnikov, K. A. and Skvortsova, M. V.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "29",
+        "number": "24",
+        "pages": "245006",
+        "year": "2012",
+        "doi": "10.1088/0264-9381/29/24/245006",
+        "eprint": "1208.4619",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/29/24/245006"
+      }
+    },
+    "bronnikov2015invisible": {
+      "type": "article",
+      "fields": {
+        "title": "Magnetic wormholes and black universes with invisible ghosts",
+        "author": "Bronnikov, K. A. and Korolyov, P. A.",
+        "journal": "Gravitation and Cosmology",
+        "volume": "21",
+        "number": "2",
+        "pages": "157--165",
+        "year": "2015",
+        "doi": "10.1134/S0202289315020024",
+        "eprint": "1503.02956",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1134/S0202289315020024"
+      }
+    },
+    "bronnikov2016cartan": {
+      "type": "article",
+      "fields": {
+        "title": "Wormholes and black universes without phantom fields in {Einstein}-{Cartan} theory",
+        "author": "Bronnikov, K. A. and Galiakhmetov, A. M.",
+        "journal": "Physical Review D",
+        "volume": "94",
+        "number": "12",
+        "pages": "124006",
+        "year": "2016",
+        "doi": "10.1103/PhysRevD.94.124006",
+        "eprint": "1607.07791",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.94.124006"
+      }
+    },
+    "ding2013lensing": {
+      "type": "article",
+      "fields": {
+        "title": "Strong gravitational lensing in a black-hole spacetime dominated by dark energy",
+        "author": "Ding, Chikun and Liu, Changqing and Xiao, Yuanyuan and Jiang, Liqun and Cai, Rong-Gen",
+        "journal": "Physical Review D",
+        "volume": "88",
+        "number": "10",
+        "pages": "104007",
+        "year": "2013",
+        "doi": "10.1103/PhysRevD.88.104007",
+        "eprint": "1308.5035",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.88.104007"
+      }
+    },
+    "eiroa2013phantom": {
+      "type": "article",
+      "fields": {
+        "title": "Regular phantom black hole gravitational lensing",
+        "author": "Eiroa, Ernesto F. and Sendra, Carlos M.",
+        "journal": "Physical Review D",
+        "volume": "88",
+        "number": "10",
+        "pages": "103007",
+        "year": "2013",
+        "doi": "10.1103/PhysRevD.88.103007",
+        "eprint": "1308.5959",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.88.103007"
+      }
+    },
+    "chen2016phantom": {
+      "type": "article",
+      "fields": {
+        "title": "Testing gravity of a regular and slowly rotating phantom black hole by quasi-periodic oscillations",
+        "author": "Chen, Songbai and Wang, Mei and Jing, Jiliang",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "33",
+        "number": "19",
+        "pages": "195002",
+        "year": "2016",
+        "doi": "10.1088/0264-9381/33/19/195002",
+        "eprint": "1604.07106",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/33/19/195002"
+      }
+    },
+    "li2017phantom": {
+      "type": "article",
+      "fields": {
+        "title": "Gravitational Quasinormal Modes of Regular Phantom Black Hole",
+        "author": "Li, Jin and Lin, Kai and Wen, Hao and Qian, Wei-Liang",
+        "journal": "Advances in High Energy Physics",
+        "volume": "2017",
+        "pages": "5234214",
+        "year": "2017",
+        "doi": "10.1155/2017/5234214",
+        "eprint": "1605.08502",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1155/2017/5234214"
+      }
+    },
+    "qin2021phantom": {
+      "type": "article",
+      "fields": {
+        "title": "Image of a regular phantom compact object and its luminosity under spherical accretions",
+        "author": "Qin, Xin and Chen, Songbai and Jing, Jiliang",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "38",
+        "number": "11",
+        "pages": "115008",
+        "year": "2021",
+        "doi": "10.1088/1361-6382/abf712",
+        "eprint": "2011.04310",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/abf712"
+      }
+    },
+    "cremona2020": {
+      "type": "article",
+      "fields": {
+        "title": "Gauge-invariant spherical linear perturbations of wormholes in {Einstein} gravity minimally coupled to a self-interacting phantom scalar field",
+        "author": "Cremona, Francesco and Pizzocchero, Livio and Sarbach, Olivier",
+        "journal": "Physical Review D",
+        "volume": "101",
+        "number": "10",
+        "pages": "104061",
+        "year": "2020",
+        "doi": "10.1103/PhysRevD.101.104061",
+        "eprint": "1911.13103",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.101.104061"
+      }
+    },
+    "bronnikov2026trapped": {
+      "type": "misc",
+      "fields": {
+        "title": "Stability of wormholes and black universes supported by trapped ghosts",
+        "author": "Bronnikov, Kirill A. and Ibadov, Rustam",
+        "year": "2026",
+        "eprint": "2612.20890",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2612.20890"
       }
     }
   }

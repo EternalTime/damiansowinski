@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 316,
+  "count": 317,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -2006,6 +2006,11 @@
           "id": "janus",
           "kind": "generalisation",
           "text": "Anti-de Sitter space with a dilaton that changes across its slices of anti-de Sitter space of one dimension fewer, dual to a gauge theory whose coupling differs between two halves of the boundary. With a constant dilaton it is this space [bak2003, freedman2004]."
+        },
+        {
+          "id": "black_universe",
+          "kind": "limit_source",
+          "text": "Wormholes of a phantom scalar field between two anti-de Sitter ends, members of the family Kirill Bronnikov and Julio Cesar Fabris found in 2006, whose limit as the radius of their throat tends to zero is anti-de Sitter space [bronnikov2006, cremona2020]."
         }
       ],
       "references": [
@@ -2090,7 +2095,9 @@
         "balasubramanian2002nothing",
         "anninos2009",
         "bak2003",
-        "freedman2004"
+        "freedman2004",
+        "bronnikov2006",
+        "cremona2020"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -10453,6 +10460,254 @@
           ],
           "ricci_scalar": "R = 0",
           "kretschmann": "K = \\dfrac{72r_h^4}{r^8}"
+        }
+      ]
+    },
+    {
+      "id": "black_universe",
+      "name": "Black Universe",
+      "short_name": "Black Universe",
+      "description": "Static, spherically symmetric solutions of Einstein's equations with a phantom scalar field and a potential, found by Kirill Bronnikov and Julio Cesar Fabris in 2006, in which the areal radius has a least value $b$. With positive mass the solution is a black hole, flat far away, beyond whose horizon a Kantowski-Sachs universe expands toward de Sitter space in place of a singularity. With negative mass it is a wormhole whose other end is anti-de Sitter space, and with zero mass a wormhole between two flat regions.",
+      "tags": [
+        "black hole",
+        "regular black hole",
+        "no singularity",
+        "black hole interior",
+        "wormhole",
+        "traversable",
+        "throat",
+        "bounce",
+        "horizon",
+        "event horizon",
+        "Killing horizon",
+        "phantom field",
+        "scalar field",
+        "exotic matter",
+        "energy condition violation",
+        "dark energy",
+        "de Sitter",
+        "anti-de Sitter",
+        "cosmological constant",
+        "expanding universe",
+        "cosmology",
+        "causal structure",
+        "maximal extension",
+        "instability",
+        "quasinormal modes",
+        "gravitational lensing",
+        "black hole shadow",
+        "static",
+        "stationary",
+        "spherically symmetric",
+        "asymptotically flat",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "Each chart solves Einstein's equations with a phantom scalar field $\\phi = \\sqrt{2}\\arctan(\\rho/b)$, in units of $c^2/\\sqrt{8\\pi G}$, and its potential $V = -(k/b^2)(1 + 2\\rho^2/r^2) - (\\rho_0/b^3)(3b\\rho/r^2 + (1 + 2\\rho^2/r^2)\\arctan(\\rho/b))$, an inverse square length, as $G_{\\mu\\nu} = -\\partial_\\mu\\phi\\,\\partial_\\nu\\phi + \\tfrac{1}{2}g_{\\mu\\nu}\\partial^\\alpha\\phi\\,\\partial_\\alpha\\phi - g_{\\mu\\nu}V$, with Bronnikov and Fabris's constant $c$ written $k$, since $c$ is the speed of light. We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "ellis_bronnikov",
+          "kind": "special_case",
+          "text": "The member $k = \\rho_0 = 0$, in which the potential vanishes, $A = 1$, and a throat of radius $b$ joins two flat regions [bronnikov2006]."
+        },
+        {
+          "id": "schwarzschild",
+          "kind": "limit",
+          "text": "As $b \\to 0$ at fixed $m$, the metric on $\\rho > 0$ tends to Schwarzschild's, $A \\to 1 - 2m/\\rho$ [eiroa2013phantom, li2017phantom]."
+        },
+        {
+          "id": "simpson_visser",
+          "kind": "family",
+          "text": "A black bounce with the same $r = \\sqrt{\\rho^2 + b^2}$ and $A = 1 - 2m/r$, whose other side is a second flat region. Kirill Bronnikov and Rahul Kumar Walia found a source for it in a phantom scalar field together with a magnetic field of nonlinear electrodynamics [simpson2019, bronnikov2022]."
+        },
+        {
+          "id": "kantowski_sachs",
+          "kind": "piece",
+          "text": "Beyond the horizon $\\rho$ is a time and the metric is a Kantowski-Sachs universe that expands toward de Sitter space, its least sphere a bounce of one scale factor when it lies beyond the horizon [bronnikov2007black, bronnikov2012instabilities]."
+        },
+        {
+          "id": "de_sitter",
+          "kind": "limit",
+          "text": "The symmetric members $\\rho_0 = 0$ with $-1 < k < 0$ are wormholes between two de Sitter ends with $\\Lambda = -3k/b^2$, and as $b \\to 0$ at fixed $\\Lambda$ they tend to de Sitter space [cremona2020]. The late expansion of a black universe is de Sitter's [bronnikov2007black]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "limit",
+          "text": "The symmetric members $\\rho_0 = 0$ with $k > 0$ are wormholes between two anti-de Sitter ends with $\\Lambda = -3k/b^2$, and as $b \\to 0$ at fixed $\\Lambda$ they tend to anti-de Sitter space. Francesco Cremona, Livio Pizzocchero, and Olivier Sarbach proved them unstable [cremona2020]."
+        },
+        {
+          "id": "schwarzschild_de_sitter",
+          "kind": "family",
+          "text": "The vacuum with a cosmological constant, whose arrangements of horizons are the only ones a static, spherically symmetric solution with a scalar field, canonical or phantom, can have: at most two simple horizons or one double one [bronnikov2006]."
+        },
+        {
+          "id": "phantom_wormholes",
+          "kind": "family",
+          "text": "Static wormholes of phantom energy treated as a fluid. Kirill Bronnikov, Heinz Dehnen, and Vitaly Melnikov found that a scalar field with a nonlinear kinetic term that is equivalent to a perfect fluid gives no black universe [bronnikov2007black]."
+        }
+      ],
+      "references": [
+        "bronnikov2006",
+        "bronnikov2007black",
+        "bronnikov2011black",
+        "bronnikov2012instabilities",
+        "bronnikov2010brane",
+        "bronnikov2010trapped",
+        "bolokhov2012",
+        "bronnikov2015invisible",
+        "bronnikov2016cartan",
+        "ding2013lensing",
+        "eiroa2013phantom",
+        "chen2016phantom",
+        "li2017phantom",
+        "qin2021phantom",
+        "simpson2019",
+        "cremona2020",
+        "bronnikov2022",
+        "bronnikov2026trapped"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/black_universe.json",
+      "charts": [
+        {
+          "id": "quasiglobal",
+          "name": "Quasiglobal",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\theta",
+            "\\varphi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in (-\\infty, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\varphi \\in [0, 2\\pi)",
+            "\\rho = \\rho_h \\;\\text{(the horizons, where}\\; A = 0\\text{)}",
+            "\\rho = 0 \\;\\text{(the least sphere, of radius}\\; b\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "b",
+              "description": "Least areal radius, the radius of the sphere $\\rho = 0$"
+            },
+            {
+              "symbol": "k",
+              "description": "Constant of the solution, a pure number, with $A = 1 + k$ on the least sphere"
+            },
+            {
+              "symbol": "\\rho_0",
+              "description": "Constant of integration, a length: $d(A/r^2)/d\\rho = 2(\\rho_0 - \\rho)/r^4$, so $A/r^2$ is greatest at $\\rho = \\rho_0$"
+            },
+            {
+              "symbol": "A = 1 + \\dfrac{k\\left(\\rho^2 + b^2\\right)}{b^2} + \\dfrac{\\rho_0\\,\\rho}{b^2} + \\dfrac{\\rho_0\\left(\\rho^2 + b^2\\right)}{b^3}\\arctan\\left(\\dfrac{\\rho}{b}\\right)",
+              "description": "Bronnikov and Fabris's $A = -g_{tt}$, zero at the coordinate $\\rho_h$ of each horizon, with the slope $dA/d\\rho = 2(\\rho(A - 1) + \\rho_0)/(\\rho^2 + b^2)$"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\rho, \\theta, \\varphi)$, with $t$ having dimensions of time, $\\rho$ the quasiglobal coordinate and $r = \\sqrt{\\rho^2 + b^2}$ the areal radius, and take components in the chart $x^0 = ct$. This is the whole family: its horizons are the zeros of $A$, at most two simple ones or one double one, and as $\\rho \\to \\pm\\infty$ the metric approaches de Sitter, flat or anti-de Sitter space as $V_\\pm = -(6bk \\pm 3\\pi\\rho_0)/(2b^3)$ is positive, zero or negative. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -A\\,c^2dt^2 + \\dfrac{d\\rho^2}{A} + \\left(\\rho^2 + b^2\\right)\\left(d\\theta^2 + \\sin^2\\theta\\,d\\varphi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-A"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "\\dfrac{1}{A}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\rho^2 + b^2"
+            },
+            {
+              "indices": [
+                "\\varphi",
+                "\\varphi"
+              ],
+              "value": "\\left(\\rho^2 + b^2\\right)\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6A\\left(2\\rho^2 + b^2\\right) - 4\\left(3\\rho^2 - 2\\rho_0\\,\\rho + b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}",
+          "kretschmann": "K = \\dfrac{12A^2\\left(2\\rho^4 + 2b^2\\,\\rho^2 + b^4\\right) - 8A\\left(2\\rho^2 + b^2\\right)\\left(3\\rho^2 - 2\\rho_0\\,\\rho + b^2\\right) + 8\\left(3\\rho^4 - 4\\rho_0\\,\\rho^3 + 2b^2\\,\\rho^2 + 2\\rho_0^2\\,\\rho^2 + b^4\\right)}{\\left(\\rho^2 + b^2\\right)^4}"
+        },
+        {
+          "id": "asymptotically_flat",
+          "name": "Asymptotically Flat",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\theta",
+            "\\varphi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in (-\\infty, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\varphi \\in [0, 2\\pi)",
+            "\\rho = \\rho_h \\;\\text{(the horizons, where}\\; A = 0\\text{)}",
+            "\\rho = 0 \\;\\text{(the least sphere, of radius}\\; b\\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "b",
+              "description": "Least areal radius, the radius of the sphere $\\rho = 0$"
+            },
+            {
+              "symbol": "m",
+              "description": "Mass far away, as a length, $m = GM/c^2$, with $A \\to 1 - 2m/\\rho$ as $\\rho \\to +\\infty$"
+            },
+            {
+              "symbol": "A = 1 + \\dfrac{3m\\rho}{b^2} + \\dfrac{3m\\left(\\rho^2 + b^2\\right)}{b^3}\\left(\\arctan\\left(\\dfrac{\\rho}{b}\\right) - \\dfrac{\\pi}{2}\\right)",
+              "description": "Bronnikov and Fabris's $A = -g_{tt}$, zero at the coordinate $\\rho_h$ of the horizon, with the slope $dA/d\\rho = 2(\\rho(A - 1) + 3m)/(\\rho^2 + b^2)$"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\rho, \\theta, \\varphi)$, with $t$ having dimensions of time, $\\rho$ the quasiglobal coordinate and $r = \\sqrt{\\rho^2 + b^2}$ the areal radius, and take components in the chart $x^0 = ct$. These are the members flat as $\\rho \\to +\\infty$, with $\\rho_0 = 3m$ and $k = -3\\pi m/(2b)$: for $m > 0$ the black universe, with one simple horizon, at a negative $\\rho$ for $3\\pi m < 2b$, and de Sitter space with $\\Lambda = 9\\pi m/b^3$ as $\\rho \\to -\\infty$, and for $m < 0$ a wormhole with no horizon whose other end is anti-de Sitter space. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -A\\,c^2dt^2 + \\dfrac{d\\rho^2}{A} + \\left(\\rho^2 + b^2\\right)\\left(d\\theta^2 + \\sin^2\\theta\\,d\\varphi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-A"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "\\dfrac{1}{A}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\rho^2 + b^2"
+            },
+            {
+              "indices": [
+                "\\varphi",
+                "\\varphi"
+              ],
+              "value": "\\left(\\rho^2 + b^2\\right)\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{6A\\left(2\\rho^2 + b^2\\right) - 4\\left(3\\rho^2 - 6m\\,\\rho + b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}",
+          "kretschmann": "K = \\dfrac{12A^2\\left(2\\rho^4 + 2b^2\\,\\rho^2 + b^4\\right) - 8A\\left(2\\rho^2 + b^2\\right)\\left(3\\rho^2 - 6m\\,\\rho + b^2\\right) + 8\\left(3\\rho^4 - 12m\\,\\rho^3 + 2b^2\\,\\rho^2 + 18m^2\\,\\rho^2 + b^4\\right)}{\\left(\\rho^2 + b^2\\right)^4}"
         }
       ]
     },
@@ -27145,6 +27400,11 @@
           "id": "black_hole_bubbles",
           "kind": "composite",
           "text": "Bubbles of nothing, whose walls sweep out de Sitter space of three dimensions as they expand [aharony2002bubbles]."
+        },
+        {
+          "id": "black_universe",
+          "kind": "limit_source",
+          "text": "Wormholes of a phantom scalar field between two de Sitter ends, members of the family Kirill Bronnikov and Julio Cesar Fabris found in 2006, whose limit as the radius of their throat tends to zero is de Sitter space; the black holes of the same family expand toward it beyond their horizons [bronnikov2006, cremona2020]."
         }
       ],
       "references": [
@@ -27206,7 +27466,9 @@
         "deffayet2002accelerated",
         "kamenshchik2001alternative",
         "bonanno2000",
-        "aharony2002bubbles"
+        "aharony2002bubbles",
+        "bronnikov2006",
+        "cremona2020"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/de_sitter.json",
@@ -34301,6 +34563,11 @@
           "id": "phantom_wormholes",
           "kind": "family",
           "text": "Wormholes threaded by phantom energy treated as a fluid, its radial pressure $p_r = w\\rho$ with $w < -1$, which Sergey Sushkov and Francisco Lobo found independently in 2005 [sushkov2005, lobo2005]."
+        },
+        {
+          "id": "black_universe",
+          "kind": "generalisation",
+          "text": "The wormhole given a potential and a mass by Kirill Bronnikov and Julio Cesar Fabris in 2006, with the same least sphere. With positive mass it is a black hole with no singularity, beyond whose horizon an expanding universe approaches de Sitter space [bronnikov2006]."
         }
       ],
       "references": [
@@ -34331,7 +34598,8 @@
         "giddings1988",
         "barcelo1999",
         "sushkov2005",
-        "lobo2005"
+        "lobo2005",
+        "bronnikov2006"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ellis_bronnikov.json",
@@ -55116,6 +55384,11 @@
           "id": "loop_quantum_black_hole",
           "kind": "composite",
           "text": "A black hole of loop quantum gravity whose inside, between its two horizons, is a Kantowski-Sachs universe. Leonardo Modesto solved the effective equations of that universe in closed form and continued the solution across both horizons to every radius [modesto2010]."
+        },
+        {
+          "id": "black_universe",
+          "kind": "composite",
+          "text": "Black holes of a phantom scalar field whose inside, where the radial coordinate is a time, is a Kantowski-Sachs universe that expands toward de Sitter space, so that an observer who falls in finds no singularity [bronnikov2006, bronnikov2007black]."
         }
       ],
       "references": [
@@ -55141,7 +55414,9 @@
         "gott1998",
         "hartle1983",
         "ashtekar2006bounce",
-        "modesto2010"
+        "modesto2010",
+        "bronnikov2006",
+        "bronnikov2007black"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kantowski_sachs.json",
@@ -82731,6 +83006,11 @@
           "id": "zero_scalar_curvature_wormholes",
           "kind": "family",
           "text": "A piece of one of these wormholes joined to Schwarzschild's exterior is the example on which Matt Visser, Sayan Kar, and Naresh Dadhich showed that the matter breaking the averaged null energy condition can be made arbitrarily small, the measure Lobo used for phantom energy [visser2003small, lobo2005]."
+        },
+        {
+          "id": "black_universe",
+          "kind": "family",
+          "text": "Black holes and wormholes of a phantom scalar field with a potential, found by Kirill Bronnikov and Julio Cesar Fabris in 2006, whose black holes have beyond the horizon an expanding universe that approaches de Sitter space [bronnikov2006]."
         }
       ],
       "references": [
@@ -91700,6 +91980,11 @@
           "id": "phantom_wormholes",
           "kind": "composite",
           "text": "Wormholes of phantom energy cut at a finite radius and joined to Schwarzschild's exterior, Sergey Sushkov's and Francisco Lobo's of 2005 [sushkov2005, lobo2005]."
+        },
+        {
+          "id": "black_universe",
+          "kind": "limit_source",
+          "text": "A black hole of a phantom scalar field whose spheres have a least area, with an expanding universe that approaches de Sitter space beyond its horizon. Its limit as that least radius tends to zero at fixed mass is Schwarzschild's metric [bronnikov2006, eiroa2013phantom]."
         }
       ],
       "references": [
@@ -91869,7 +92154,9 @@
         "magueijo2004",
         "modesto2009",
         "sushkov2005",
-        "lobo2005"
+        "lobo2005",
+        "bronnikov2006",
+        "eiroa2013phantom"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
@@ -92736,6 +93023,11 @@
           "id": "mtz_black_holes",
           "kind": "family",
           "text": "A black hole of de Sitter space dressed in a conformally coupled scalar field; at each mass its theory has this hole as well [martinez2003]."
+        },
+        {
+          "id": "black_universe",
+          "kind": "family",
+          "text": "Black holes and wormholes of a phantom scalar field with a potential, whose horizons are arranged as Schwarzschild-de Sitter's, at most two simple ones or one double one [bronnikov2006]."
         }
       ],
       "references": [
@@ -92762,7 +93054,8 @@
         "kiselev2003",
         "hotta1993",
         "wang1999generalized",
-        "martinez2003"
+        "martinez2003",
+        "bronnikov2006"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild_de_sitter.json",
@@ -95701,6 +95994,11 @@
           "id": "zero_scalar_curvature_wormholes",
           "kind": "family",
           "text": "Another family that passes from black holes to wormholes through an extremal black hole at zero temperature, toward which Bolokhov and Konoplya argued both families evaporate [bolokhov2025]."
+        },
+        {
+          "id": "black_universe",
+          "kind": "family",
+          "text": "Black holes of a phantom scalar field with a potential, found by Kirill Bronnikov and Julio Cesar Fabris in 2006, with the same areal radius and an expanding universe that approaches de Sitter space on the far side of the least sphere [bronnikov2006]."
         }
       ],
       "references": [

@@ -538,6 +538,17 @@ Schwarzschild's black hole extended along one more direction of space, a static 
 - chart Kerr-Schild: coordinates $(T, r, \theta, \phi, z)$, $$ds^2 = -\left(1 - \dfrac{r_s}{r}\right)c^2dT^2 + \dfrac{2r_s}{r}c\,dT\,dr + \left(1 + \dfrac{r_s}{r}\right)dr^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right) + dz^2$$
 - chart Schwarzschild, Six Dimensions: coordinates $(t, r, \psi, \theta, \phi, z)$, $$ds^2 = -\left(1 - \dfrac{r_h^2}{r^2}\right)c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{r_h^2}{r^2}} + r^2\left(d\psi^2 + \sin^2\psi\,d\theta^2 + \sin^2\psi\sin^2\theta\,d\phi^2\right) + dz^2$$
 
+### Black Universe
+
+Static, spherically symmetric solutions of Einstein's equations with a phantom scalar field and a potential, found by Kirill Bronnikov and Julio Cesar Fabris in 2006, in which the areal radius has a least value $b$. With positive mass the solution is a black hole, flat far away, beyond whose horizon a Kantowski-Sachs universe expands toward de Sitter space in place of a singularity. With negative mass it is a wormhole whose other end is anti-de Sitter space, and with zero mass a wormhole between two flat regions.
+
+- id: `black_universe`
+- tags: black hole, regular black hole, no singularity, black hole interior, wormhole, traversable, throat, bounce, horizon, event horizon, Killing horizon, phantom field, scalar field, exotic matter, energy condition violation, dark energy, de Sitter, anti-de Sitter, cosmological constant, expanding universe, cosmology, causal structure, maximal extension, instability, quasinormal modes, gravitational lensing, black hole shadow, static, stationary, spherically symmetric, asymptotically flat, exact solution, Lorentzian, Einstein equations, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/black_universe.json
+- chart Quasiglobal: coordinates $(t, \rho, \theta, \varphi)$, $$ds^2 = -A\,c^2dt^2 + \dfrac{d\rho^2}{A} + \left(\rho^2 + b^2\right)\left(d\theta^2 + \sin^2\theta\,d\varphi^2\right)$$
+- chart Asymptotically Flat: coordinates $(t, \rho, \theta, \varphi)$, $$ds^2 = -A\,c^2dt^2 + \dfrac{d\rho^2}{A} + \left(\rho^2 + b^2\right)\left(d\theta^2 + \sin^2\theta\,d\varphi^2\right)$$
+
 ### Breckenridge-Myers-Peet-Vafa Spinning Black Hole
 
 The extreme charged black hole of five dimensions that Jason Breckenridge, Robert Myers, Amanda Peet, and Cumrun Vafa set spinning in 1996, with angular momenta of equal size and opposite sign in its two planes and a horizon that does not rotate. Spun past its bound it has no horizon and no singularity, and its closed timelike curves are in view from far away.
