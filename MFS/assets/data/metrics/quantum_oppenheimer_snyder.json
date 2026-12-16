@@ -73,6 +73,11 @@
       "text": "The whole universe bouncing, filled with a massless scalar field, the setting where Ashtekar, Pawlowski, and Singh found the bouncing Friedmann equation [ashtekar2006improved]."
     },
     {
+      "id": "loop_quantum_black_hole",
+      "kind": "family",
+      "text": "Another black hole of loop quantum gravity with an outer and an inner horizon, whose spheres shrink to a least area and grow again into a second flat region. Leonardo Modesto solved its effective equations in closed form [modesto2010]."
+    },
+    {
       "id": "ads_dust_collapse",
       "kind": "family",
       "text": "The classical collapse in anti-de Sitter space, in three dimensions and in four. Zijian Shi and Xiangdong Zhang gave the disc of three dimensions the modified Friedmann equation of loop quantum cosmology in 2026, and found a hole joined through a transition region to a white hole [shi2026]."
@@ -95,7 +100,8 @@
     "hayward2006",
     "ashtekar2006improved",
     "shi2026",
-    "bonanno2000"
+    "bonanno2000",
+    "modesto2010"
   ],
   "coordinates": [
     {

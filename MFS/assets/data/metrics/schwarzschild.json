@@ -471,6 +471,11 @@
       "text": "Schwarzschild's metric with one more term, $f = 1 - 2m/r + \\alpha m^2/r^4$ with $r_s = 2m$, the vacuum outside a ball of dust that bounces as loop quantum cosmology has it [lewandowski2023]."
     },
     {
+      "id": "loop_quantum_black_hole",
+      "kind": "generalisation",
+      "text": "Schwarzschild's black hole in loop quantum gravity, whose spheres shrink to a least area and grow again, with an inner horizon and a second flat region at $r \\to 0$. At $P = 0$ and $a_0 = 0$ it is Schwarzschild's, with $r_s = 2m$ [modesto2009]."
+    },
+    {
       "id": "unruh_acoustic_hole",
       "kind": "family",
       "text": "A black hole for sound, a fluid falling into a point faster than sound inside $r_0$. Near its horizon its metric takes the form of Schwarzschild's near his, so it should glow as a black hole does [unruh1981]."
@@ -795,7 +800,8 @@
     "burgess2002cosmological",
     "blau2004penrose",
     "collins2004bumpy",
-    "magueijo2004"
+    "magueijo2004",
+    "modesto2009"
   ],
   "coordinates": [
     {

@@ -92,6 +92,11 @@
       "text": "A quantum relative with an inner horizon too. In the quantum collapse of dust of Husain, Kelly, Santacruz, and Wilson-Ewing there is no mass inflation at the inner horizons [husain2022]."
     },
     {
+      "id": "loop_quantum_black_hole",
+      "kind": "family",
+      "text": "A black hole of loop quantum gravity with an inner horizon. Eric G. Brown, Robert Mann, and Leonardo Modesto found that radiation falling in and coming out makes that horizon a curvature singularity [brown2011inflation]."
+    },
+    {
       "id": "holographic_superconductor",
       "kind": "family",
       "text": "The inside of a charged black hole of anti-de Sitter space with charged scalar hair, which has no inner horizon. The charged condensate removes it, and the inside ends at a spacelike Kasner singularity [hartnoll2021diving]."
@@ -134,7 +139,8 @@
     "hartnoll2021diving",
     "husain1994",
     "bonanno1999",
-    "bonanno2000"
+    "bonanno2000",
+    "brown2011inflation"
   ],
   "coordinates": [
     {

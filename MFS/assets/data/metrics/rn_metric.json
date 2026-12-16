@@ -200,6 +200,11 @@
       "text": "A tower of regions like Reissner and Nordström's, from a correction to Schwarzschild's $f$ that falls off as $r^{-4}$ and a ball of dust that bounces inside it [lewandowski2023]."
     },
     {
+      "id": "loop_quantum_black_hole",
+      "kind": "family",
+      "text": "A black hole of loop quantum gravity with an outer and an inner horizon and a second flat region at $r \\to 0$, whose spacetime structure Leonardo Modesto found \"very similar to the Reissner-Nordström metric\" [modesto2010]."
+    },
+    {
       "id": "jackiw_teitelboim_black_hole",
       "kind": "limit",
       "text": "The black hole of Jackiw and Teitelboim's gravity in two dimensions. Bring the mass down toward the charge and zoom in on the horizon: in that limit the plane of $t$ and $r$ becomes that black hole, with the area of the sphere as its dilaton [mertens2023]."
@@ -351,7 +356,8 @@
     "corley1999",
     "martinez2003",
     "buchel2002tachyon",
-    "wang2004twisting"
+    "wang2004twisting",
+    "modesto2010"
   ],
   "coordinates": [
     {

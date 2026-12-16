@@ -69,6 +69,11 @@
       "id": "hayward",
       "kind": "family",
       "text": "Another end to a collapse with no singularity and no event horizon. Hayward's black hole forms and evaporates with a regular centre, and Haggard and Rovelli count it among the models behind theirs [hayward2006, haggard2015fireworks]."
+    },
+    {
+      "id": "loop_quantum_black_hole",
+      "kind": "family",
+      "text": "Another end to a black hole with no singularity. In Leonardo Modesto's metric the spheres shrink to a least area and grow again, and the inside has a second flat region [modesto2010]."
     }
   ],
   "references": [
@@ -85,7 +90,8 @@
     "christodoulou2016tunnelling",
     "bianchi2018remnants",
     "novikov1965",
-    "hayward2006"
+    "hayward2006",
+    "modesto2010"
   ],
   "coordinates": [
     {

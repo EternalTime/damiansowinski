@@ -92,6 +92,11 @@
       "id": "black_hole_bubbles",
       "kind": "family",
       "text": "Expanding bubbles of nothing. Marco Astorino, Roberto Emparan, and Adriano Viganò regard Nariai's solution as containing an expanding circular bubble of nothing [astorino2022bubbles]."
+    },
+    {
+      "id": "loop_quantum_black_hole",
+      "kind": "family",
+      "text": "Schwarzschild's black hole in loop quantum gravity. With holonomies around loops of the smallest area of the theory, Christian Böhmer and Kevin Vandersloot found its interior ending in a Nariai type universe whose spheres have a radius of the order of the Planck length [bohmer2007]."
     }
   ],
   "references": [
@@ -116,7 +121,8 @@
     "krasinski2001ruban",
     "freund1980",
     "figueroa2003maximally",
-    "astorino2022bubbles"
+    "astorino2022bubbles",
+    "bohmer2007"
   ],
   "coordinates": [
     {
