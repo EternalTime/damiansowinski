@@ -38068,5 +38068,8 @@ _invisibility_cloak.register(sys.modules[__name__])
 import colliding_bubbles as _colliding_bubbles
 _colliding_bubbles.register(sys.modules[__name__])
 
+import fluid_gravity as _fluid_gravity
+_fluid_gravity.register(sys.modules[__name__])
+
 if __name__ == "__main__":
     main()

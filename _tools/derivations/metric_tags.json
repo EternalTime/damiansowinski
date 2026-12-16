@@ -9919,6 +9919,83 @@
    "\\phi"
   ]
  },
+ "fluid_gravity/moving_brane": {
+  "stamp": "e2d0767188e2674b",
+  "relations": {},
+  "orders": null,
+  "dimension": 5,
+  "ricci_flat": false,
+  "einstein": {
+   "k": "-4/L**2",
+   "sign": -1
+  },
+  "conformally_flat": false,
+  "killing": [
+   {
+    "coord": "v",
+    "timelike": true,
+    "hypersurface_orthogonal": false,
+    "translation": true
+   },
+   {
+    "coord": "x",
+    "timelike": false,
+    "hypersurface_orthogonal": false,
+    "translation": true
+   },
+   {
+    "coord": "y",
+    "timelike": false,
+    "hypersurface_orthogonal": true,
+    "translation": true
+   },
+   {
+    "coord": "z",
+    "timelike": false,
+    "hypersurface_orthogonal": true,
+    "translation": true
+   }
+  ],
+  "sphere": null
+ },
+ "fluid_gravity/shear_flow": {
+  "stamp": "21d2e9fbfee982ab",
+  "relations": {},
+  "orders": [
+   {
+    "a": 1
+   },
+   1
+  ],
+  "dimension": 5,
+  "ricci_flat": false,
+  "einstein": {
+   "k": "-4/L**2",
+   "sign": -1
+  },
+  "conformally_flat": false,
+  "killing": [
+   {
+    "coord": "v",
+    "timelike": true,
+    "hypersurface_orthogonal": false,
+    "translation": true
+   },
+   {
+    "coord": "x",
+    "timelike": false,
+    "hypersurface_orthogonal": false,
+    "translation": true
+   },
+   {
+    "coord": "z",
+    "timelike": false,
+    "hypersurface_orthogonal": true,
+    "translation": true
+   }
+  ],
+  "sphere": null
+ },
  "football_extra_dimensions/conformal_plane": {
   "stamp": "a9ddf40fffd4bd94",
   "relations": {},

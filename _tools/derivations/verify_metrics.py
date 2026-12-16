@@ -5933,5 +5933,11 @@ READ_WHOLE.update(_squashed_kaluza_klein_black_holes.READ_WHOLE)
 import invisibility_cloak as _invisibility_cloak
 DIMENSIONS.update(_invisibility_cloak.DIMENSIONS)
 
+import fluid_gravity as _fluid_gravity
+DIMENSIONS.update(_fluid_gravity.DIMENSIONS)
+HELD.update(_fluid_gravity.HELD)
+RATES.update(_fluid_gravity.RATES)
+ORDERS.update(_fluid_gravity.ORDERS)
+
 if __name__ == "__main__":
     sys.exit(main())
