@@ -618,7 +618,7 @@
       "spherically symmetric",
       "quantum cosmology"
     ],
-    "version": "de1843dde84132cb",
+    "version": "88c67da04d519454",
     "diagrams": "3db667c16a7e7f5b",
     "conformal": "ccbbac884fd12a06",
     "embedding": "ceeab6a7ab8b327f"
@@ -726,7 +726,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "de075f3548d756ca",
+    "version": "947f7da2a82aa655",
     "diagrams": "7ebb481e97bbe76c",
     "conformal": "6f624a51fd25bcd5",
     "embedding": "83bb4961a98c0272",
@@ -4598,7 +4598,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "155e97776cc2fd88",
+    "version": "bacc48cc2c672c93",
     "diagrams": "af83133484b3c126",
     "conformal": "3d575283a2bd08b9",
     "embedding": "7e661e3124d380aa",
@@ -5670,6 +5670,46 @@
     "curvature": "e2c3fa2a4fe52fc4"
   },
   {
+    "id": "loop_quantum_black_hole",
+    "name": "Loop Quantum Black Hole",
+    "tags": [
+      "loop quantum gravity",
+      "quantum gravity",
+      "regular black hole",
+      "black hole",
+      "no singularity",
+      "bounce",
+      "horizon",
+      "event horizon",
+      "inner horizon",
+      "Cauchy horizon",
+      "black hole interior",
+      "self-dual",
+      "static",
+      "stationary",
+      "spherically symmetric",
+      "asymptotically flat",
+      "causal structure",
+      "maximal extension",
+      "Hawking radiation",
+      "black hole evaporation",
+      "black hole thermodynamics",
+      "energy conditions",
+      "gravitational lensing",
+      "quasinormal modes",
+      "dark matter",
+      "information paradox",
+      "four-dimensional",
+      "Lorentzian",
+      "idealized model"
+    ],
+    "version": "303d9f6f676b64a0",
+    "diagrams": "a2494bfaa07db07d",
+    "conformal": "9e1e542127df94e6",
+    "embedding": "53c9dccfee8c3c0a",
+    "curvature": "e1f540bd0b26ab0b"
+  },
+  {
     "id": "lynden_bell_pineault",
     "name": "Lynden-Bell-Pineault Discs",
     "tags": [
@@ -6000,7 +6040,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "4a533a117a8df42f",
+    "version": "e12a2842c45078ed",
     "diagrams": "b56d3fe3ca86d14a",
     "conformal": "43d2fa3533d022a9",
     "embedding": "097ceae878d9ed12",
@@ -6603,7 +6643,7 @@
       "Einstein space",
       "stationary"
     ],
-    "version": "9105187825cdaaa3",
+    "version": "5e55d1844f28e04a",
     "diagrams": "37b04b7cf3bacecd",
     "conformal": "4fac9b552eb536ea",
     "embedding": "1199648bcf6666d8"
@@ -7300,7 +7340,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "7558eb89aa76ca25",
+    "version": "4730ee54e1508ef9",
     "diagrams": "43178260a751b2b6",
     "conformal": "92decf923312cfa1",
     "embedding": "cb0d19b9439bbe73",
@@ -7417,7 +7457,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "3fa36a6ccb8cdd11",
+    "version": "3aafd5b53b8e387b",
     "diagrams": "4565bff8ba921a42",
     "conformal": "40fb815a0f8a324b",
     "embedding": "1f6d4a7541295881",
@@ -7825,7 +7865,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "965dbfd60852d2b2",
+    "version": "b8597ac9a1d0b155",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
