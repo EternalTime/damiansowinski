@@ -22,7 +22,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "dca7d933f8f9aa2f",
+    "version": "281a20efe7e3b292",
     "diagrams": "955db54b31a1e1c3",
     "conformal": "dacd55113d63661a",
     "embedding": "4829fb64992692bb",
@@ -126,7 +126,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "809916cb3db5c2c3",
+    "version": "fb67d2e46b8b692c",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -2109,10 +2109,43 @@
       "idealized model",
       "conformally flat"
     ],
-    "version": "1864601e08516b2a",
+    "version": "a9c264e583666972",
     "diagrams": "0a8a12ca162aa30b",
     "conformal": "c502811813a25858",
     "embedding": "eb3e037703b01e9d"
+  },
+  {
+    "id": "colliding_bubbles",
+    "name": "Colliding Bubbles",
+    "tags": [
+      "bubble",
+      "thin shell",
+      "matched solution",
+      "junction conditions",
+      "domain wall",
+      "null dust",
+      "cosmology",
+      "inflation",
+      "hyperbolic space",
+      "de Sitter",
+      "anti-de Sitter",
+      "cosmological constant",
+      "black hole",
+      "event horizon",
+      "timelike singularity",
+      "curvature singularity",
+      "time-dependent",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "84570a0017517e3c",
+    "diagrams": "fcc8c8eb17fcded9",
+    "conformal": "aafc5e90774f2bdb",
+    "embedding": "9051bf1c6a368876",
+    "curvature": "db4b5423f1ec40c5"
   },
   {
     "id": "constant_curvature_black_hole",
@@ -2411,7 +2444,7 @@
       "spherically symmetric",
       "dark energy"
     ],
-    "version": "4211e9a2197ba646",
+    "version": "a4631fce0632791b",
     "diagrams": "b1166493c0272984",
     "conformal": "5b2642d34289c174",
     "embedding": "168a0415f5dda720"
@@ -6327,7 +6360,7 @@
       "spherically symmetric",
       "Einstein equations"
     ],
-    "version": "6155f9d0f6c880da",
+    "version": "dc727e53fea3f5b3",
     "diagrams": "434dbc69f632abef",
     "conformal": "cc9acbf2b37188d5",
     "embedding": "6358a5e6f5a871e8"
@@ -6352,7 +6385,7 @@
       "spherically symmetric",
       "Einstein equations"
     ],
-    "version": "3ab2891686f5fa96",
+    "version": "3d61be2da416d538",
     "diagrams": "8682a860d329f091",
     "conformal": "9da752365c77270b",
     "embedding": "32a5018b0ec61d91"
@@ -8184,7 +8217,7 @@
       "Birkhoff theorem",
       "black hole pair creation"
     ],
-    "version": "5e0460d71e55998f",
+    "version": "7be2d9d2b9b00d1e",
     "diagrams": "01986085179076c1",
     "conformal": "49ab4c59d25e2f88",
     "embedding": "2693e5d4af5edd89"
@@ -9391,7 +9424,7 @@
       "Einstein space",
       "torus"
     ],
-    "version": "e8108a50112dfe5a",
+    "version": "7d9223af7f102849",
     "diagrams": "70598c77af726b80",
     "conformal": "6872f29e07f595c3",
     "embedding": "930f06c7003fad35"
@@ -9551,7 +9584,7 @@
       "cosmic censorship",
       "Birkhoff theorem"
     ],
-    "version": "fbee12acfde9dcfe",
+    "version": "613b19f5b8e60e1c",
     "diagrams": "87052dae566b6395",
     "conformal": "d81c68a5362e7d21",
     "embedding": "dc1a255a7631d404",

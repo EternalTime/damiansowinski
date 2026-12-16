@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 320,
+  "count": 321,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -88,6 +88,11 @@
           "id": "linet_tian",
           "kind": "family",
           "text": "Static cylinders with a cosmological constant. Their member with $\\sigma = 0$ generalises B III to $\\Lambda \\neq 0$, as Jerry Griffiths and Jiří Podolský found [griffiths2010linettian]."
+        },
+        {
+          "id": "colliding_bubbles",
+          "kind": "composite",
+          "text": "Two bubbles of new vacuum colliding. Behind a shell of radiation the region of zero vacuum energy is A II inside its cone [freivogel2007, moss1994]."
         }
       ],
       "references": [
@@ -106,7 +111,9 @@
         "gott1974",
         "kruskal1960",
         "davis1974",
-        "griffiths2010linettian"
+        "griffiths2010linettian",
+        "freivogel2007",
+        "moss1994"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ab_metrics.json",
@@ -2011,6 +2018,11 @@
           "id": "black_universe",
           "kind": "limit_source",
           "text": "Wormholes of a phantom scalar field between two anti-de Sitter ends, members of the family Kirill Bronnikov and Julio Cesar Fabris found in 2006, whose limit as the radius of their throat tends to zero is anti-de Sitter space [bronnikov2006, cremona2020]."
+        },
+        {
+          "id": "colliding_bubbles",
+          "kind": "generalisation",
+          "text": "Two bubbles of new vacuum colliding. With negative vacuum energy the region after the collision is the hyperbolic black hole, which with $M = 0$ is anti-de Sitter space [freivogel2007]."
         }
       ],
       "references": [
@@ -2097,7 +2109,8 @@
         "bak2003",
         "freedman2004",
         "bronnikov2006",
-        "cremona2020"
+        "cremona2020",
+        "freivogel2007"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/anti_de_sitter.json",
@@ -23826,6 +23839,11 @@
           "id": "ads_big_crunch",
           "kind": "family",
           "text": "Hertog and Horowitz's collapse in anti-de Sitter space, the continuation of a bounce whose field tends to a maximum of its potential far away. The crunch reaches the boundary in a finite time [hertog2004crunch]."
+        },
+        {
+          "id": "colliding_bubbles",
+          "kind": "composite",
+          "text": "Two of these bubbles colliding. The second bubble lowers the symmetry to SO(2,1), and each region after the collision is a vacuum with hyperbolic planes in place of spheres [freivogel2007, chang2008]."
         }
       ],
       "references": [
@@ -23856,7 +23874,9 @@
         "coleman1988",
         "brout1979causal",
         "hawking1998open",
-        "hertog2004crunch"
+        "hertog2004crunch",
+        "freivogel2007",
+        "chang2008"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/coleman_de_luccia.json",
@@ -24153,6 +24173,243 @@
           ],
           "ricci_scalar": "R = 4\\Lambda_F",
           "kretschmann": "K = \\dfrac{8\\Lambda_F^2}{3}"
+        }
+      ]
+    },
+    {
+      "id": "colliding_bubbles",
+      "name": "Colliding Bubbles",
+      "short_name": "Colliding Bubbles",
+      "description": "The spacetime of two bubbles of new vacuum that collide in an inflating false vacuum, built by Ben Freivogel, Gary Horowitz, and Stephen Shenker in 2007. Spencer Chang, Matthew Kleban, and Thomas S. Levi, and independently Anthony Aguirre and Matthew Johnson, extended it in 2008 to any pair of vacuum energies. The collision leaves only the rotations about the line between the bubbles and the boosts across it, so each region is a vacuum with hyperbolic planes in place of spheres, joined to the others across shells of radiation and a domain wall.",
+      "tags": [
+        "bubble",
+        "thin shell",
+        "matched solution",
+        "junction conditions",
+        "domain wall",
+        "null dust",
+        "cosmology",
+        "inflation",
+        "hyperbolic space",
+        "de Sitter",
+        "anti-de Sitter",
+        "cosmological constant",
+        "black hole",
+        "event horizon",
+        "timelike singularity",
+        "curvature singularity",
+        "time-dependent",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "coleman_de_luccia",
+          "kind": "piece",
+          "text": "Each bubble before the collision, a bubble of Coleman and De Luccia, whose symmetry SO(3,1) the collision lowers to SO(2,1) [coleman1980, freivogel2007]."
+        },
+        {
+          "id": "ab_metrics",
+          "kind": "piece",
+          "text": "Behind a shell of radiation the region of zero vacuum energy is the hyperbolic Schwarzschild solution, A II of Ehlers and Kundt's table inside its cone, with $b = t_0$ [freivogel2007, moss1994]."
+        },
+        {
+          "id": "topological_black_hole",
+          "kind": "piece",
+          "text": "Behind a shell of radiation the region of negative vacuum energy is the hyperbolic black hole of anti-de Sitter space, which has a horizon for any $GM > -L/(3\\sqrt{3})$ [freivogel2007]."
+        },
+        {
+          "id": "milne",
+          "kind": "piece",
+          "text": "The inside of a bubble of zero vacuum energy before the collision, Milne's universe with its hyperbolic space sliced into hyperbolic planes [bousso2006]."
+        },
+        {
+          "id": "minkowski",
+          "kind": "special_case",
+          "text": "With $t_0 = 0$ the region of zero vacuum energy is flat spacetime, each slice of constant $t$ a line times a hyperbolic plane [freivogel2007, chang2008]."
+        },
+        {
+          "id": "de_sitter",
+          "kind": "special_case",
+          "text": "With $t_0 = 0$ the region of positive vacuum energy is de Sitter space, each slice of constant $t$ a circle times a hyperbolic plane [chang2008, gobbetti2012]."
+        },
+        {
+          "id": "anti_de_sitter",
+          "kind": "special_case",
+          "text": "With $M = 0$ the region of negative vacuum energy is anti-de Sitter space in hyperbolic coordinates, where $r = 0$ is a coordinate singularity [freivogel2007]."
+        },
+        {
+          "id": "schwarzschild_de_sitter",
+          "kind": "dual",
+          "text": "Schwarzschild-de Sitter space with hyperbolic planes in place of spheres is the region of positive vacuum energy after a collision, \"essentially an analytically continued Schwarzschild-de Sitter black hole\" [kleban2011]."
+        },
+        {
+          "id": "vaidya",
+          "kind": "family",
+          "text": "Vaidya's star radiates across spheres; in Kleban's spacetime after a collision ingoing radiation of any profile crosses hyperbolic planes, in a vacuum of positive energy [kleban2011]."
+        }
+      ],
+      "references": [
+        "coleman1980",
+        "chang2008",
+        "freivogel2007",
+        "hawking1982collisions",
+        "kleban2011",
+        "easther2009",
+        "wu1983",
+        "aguirre2011status",
+        "moss1994",
+        "bousso2006",
+        "garriga2007",
+        "aguirre2007",
+        "aguirre2008",
+        "aguirre2009",
+        "chang2009",
+        "johnson2010",
+        "feeney2011",
+        "johnson2012",
+        "gobbetti2012",
+        "wainwright2014",
+        "feeney2015",
+        "johnson2016",
+        "cai2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/colliding_bubbles.json",
+      "charts": [
+        {
+          "id": "positive_vacuum",
+          "name": "Positive Vacuum Energy",
+          "coordinates": [
+            "t",
+            "x",
+            "\\rho",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (0, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "\\rho \\in [0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "t = t_h \\;\\text{(the horizon, for } t_0 > 0 \\text{)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\ell",
+              "description": "Radius of curvature of the de Sitter space of this region, a length, with $\\Lambda = 3/\\ell^2$"
+            },
+            {
+              "symbol": "t_0",
+              "description": "Mass parameter of a region after the collision, a length, zero before the shell of radiation arrives"
+            }
+          ],
+          "convention": "We use units with $c = 1$ and coordinates $(t, x, \\rho, \\phi)$, with $t$ and $x$ having dimensions of length and $\\Lambda = 3/\\ell^2$. The region of positive vacuum energy in a collision is de Sitter space with $t_0 = 0$, which $x$ of period $2\\pi\\ell$ covers once, and a hyperbolic Schwarzschild solution of positive vacuum energy behind a shell of radiation. For $t_0 > 0$ the horizon $t_h$ is the one root of $1 + t^2/\\ell^2 = t_0/t$, and $t = 0$ is a timelike curvature singularity. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\dfrac{dt^2}{1 + \\dfrac{t^2}{\\ell^2} - \\dfrac{t_0}{t}} + \\left(1 + \\dfrac{t^2}{\\ell^2} - \\dfrac{t_0}{t}\\right)dx^2 + t^2\\left(d\\rho^2 + \\sinh^2\\rho\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\ell^2\\,t}{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}{\\ell^2\\,t}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "t^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "t^2\\sinh^2\\rho"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{12}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{24}{\\ell^4} + \\dfrac{12t_0^2}{t^6}"
+        },
+        {
+          "id": "radiation",
+          "name": "Positive Vacuum Energy, Ingoing Radiation",
+          "coordinates": [
+            "w",
+            "t",
+            "\\rho",
+            "\\phi"
+          ],
+          "domains": [
+            "w \\in (-\\infty, \\infty)",
+            "t \\in (0, \\infty)",
+            "\\rho \\in [0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "1 + \\dfrac{t^2}{\\ell^2} = \\dfrac{m}{t} \\;\\text{(the apparent horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\ell",
+              "description": "Radius of curvature of the de Sitter space of this region, a length, with $\\Lambda = 3/\\ell^2$"
+            },
+            {
+              "symbol": "m = m(w)",
+              "description": "Mass function, a length, which grows as radiation falls across the null surfaces of constant $w$"
+            }
+          ],
+          "convention": "We use units with $c = 1$ and coordinates $(w, t, \\rho, \\phi)$, with $w$ and $t$ having dimensions of length and $\\Lambda = 3/\\ell^2$. The region of positive vacuum energy after a collision has radiation falling across it along the null surfaces of constant $w$, with $T_{ww} = m'(w)/(8\\pi G t^2)$. With $m$ constant it is the region without radiation, $t_0 = m$, in $w = x + \\int dt/(1 + t^2/\\ell^2 - m/t)$, and $t = 0$ is a curvature singularity. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = \\left(1 + \\dfrac{t^2}{\\ell^2} - \\dfrac{m}{t}\\right)dw^2 - 2\\,dw\\,dt + t^2\\left(d\\rho^2 + \\sinh^2\\rho\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "w",
+                "w"
+              ],
+              "value": "\\dfrac{t^3 + \\ell^2\\,t - m\\,\\ell^2}{\\ell^2\\,t}"
+            },
+            {
+              "indices": [
+                "w",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "t",
+                "w"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "t^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "t^2\\sinh^2\\rho"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{12}{\\ell^2}",
+          "kretschmann": "K = \\dfrac{24}{\\ell^4} + \\dfrac{12m^2}{t^6}"
         }
       ]
     },
@@ -27428,6 +27685,11 @@
           "id": "noncommutative_black_hole",
           "kind": "limit_source",
           "text": "A black hole whose core is de Sitter space, its mass spread into a Gaussian, with $\\Lambda = M/(\\sqrt\\pi\\,\\theta^{3/2})$ as $r \\to 0$ [nicolini2006, ansoldi2007]."
+        },
+        {
+          "id": "colliding_bubbles",
+          "kind": "generalisation",
+          "text": "Two bubbles of new vacuum colliding. With positive vacuum energy the region after the collision is the hyperbolic Schwarzschild solution of de Sitter space, which with $t_0 = 0$ is de Sitter space [chang2008]."
         }
       ],
       "references": [
@@ -27493,7 +27755,8 @@
         "bronnikov2006",
         "cremona2020",
         "nicolini2006",
-        "ansoldi2007"
+        "ansoldi2007",
+        "chang2008"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/de_sitter.json",
@@ -72361,6 +72624,11 @@
           "id": "spacelike_branes",
           "kind": "family",
           "text": "The S0-brane of Michael Gutperle and Andrew Strominger, a brane that exists for one moment of time, which at late times tends to Milne's universe of three dimensions beside a flat line along the brane [gutperle2002spacelike]."
+        },
+        {
+          "id": "colliding_bubbles",
+          "kind": "composite",
+          "text": "Two bubbles of new vacuum colliding. Before the collision the inside of a bubble of zero vacuum energy is Milne's universe [bousso2006]."
         }
       ],
       "references": [
@@ -72396,7 +72664,8 @@
         "devega1994linear",
         "gott1983",
         "aharony2002bubbles",
-        "gutperle2002spacelike"
+        "gutperle2002spacelike",
+        "bousso2006"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/milne.json",
@@ -72991,6 +73260,11 @@
           "id": "invisibility_cloak",
           "kind": "locally_same",
           "text": "A ball of flat space without its centre, in a coordinate that maps the centre to a sphere. Its null geodesics are the rays of light in the shell of an invisibility cloak [pendry2006controlling, leonhardt2006general]."
+        },
+        {
+          "id": "colliding_bubbles",
+          "kind": "generalisation",
+          "text": "Two bubbles of new vacuum colliding. Behind a shell of radiation the region of zero vacuum energy becomes the hyperbolic Schwarzschild solution, which with $t_0 = 0$ is flat spacetime [freivogel2007]."
         }
       ],
       "references": [
@@ -73093,7 +73367,8 @@
         "kimberly2004",
         "magueijo2004",
         "pendry2006controlling",
-        "leonhardt2006general"
+        "leonhardt2006general",
+        "freivogel2007"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/minkowski.json",
@@ -93850,6 +94125,11 @@
           "id": "noncommutative_black_hole",
           "kind": "limit_source",
           "text": "The same with its point mass spread into a Gaussian, which Robert Mann and Piero Nicolini studied in 2011; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [mann2011]."
+        },
+        {
+          "id": "colliding_bubbles",
+          "kind": "dual",
+          "text": "Its continuation with hyperbolic planes in place of spheres, the region of positive vacuum energy after two bubbles collide [kleban2011]."
         }
       ],
       "references": [
@@ -93878,7 +94158,8 @@
         "wang1999generalized",
         "martinez2003",
         "bronnikov2006",
-        "mann2011"
+        "mann2011",
+        "kleban2011"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild_de_sitter.json",
@@ -109023,6 +109304,11 @@
           "id": "einstein_base_black_holes",
           "kind": "family",
           "text": "In six or more dimensions the horizon can be any Einstein space, such as a product of two spheres. Gary Gibbons and Sean A. Hartnoll found in 2002 such a hole unstable when the Lichnerowicz operator of its horizon has a low enough eigenvalue [gibbons2002gravitational]."
+        },
+        {
+          "id": "colliding_bubbles",
+          "kind": "composite",
+          "text": "Two bubbles of new vacuum colliding. Behind a shell of radiation a bubble of anti-de Sitter space becomes the hyperbolic hole, and a wall at a critical tension hides its crunch \"behind the horizon of a stable hyperbolic black hole\" [freivogel2007]."
         }
       ],
       "references": [
@@ -109066,7 +109352,8 @@
         "behrndt1999",
         "martinez2004",
         "kumar2016probing",
-        "gibbons2002gravitational"
+        "gibbons2002gravitational",
+        "freivogel2007"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/topological_black_hole.json",
@@ -111154,6 +111441,11 @@
           "id": "critical_collapse_3d",
           "kind": "family",
           "text": "A scalar field collapsing in three dimensions at the threshold of black hole formation. Outside the light cone of its singularity it was joined to a metric that depends on the retarded time alone [jalmuzna2015]."
+        },
+        {
+          "id": "colliding_bubbles",
+          "kind": "family",
+          "text": "Ingoing radiation of any profile across hyperbolic planes, in a vacuum of positive energy: Kleban's spacetime after a collision of two bubbles [kleban2011]."
         }
       ],
       "references": [
@@ -111201,7 +111493,8 @@
         "husain1996null",
         "wang1999generalized",
         "bonanno2006",
-        "jalmuzna2015"
+        "jalmuzna2015",
+        "kleban2011"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/vaidya.json",

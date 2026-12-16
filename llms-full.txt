@@ -1005,6 +1005,17 @@ The spacetime of a false vacuum decaying, found by Sidney Coleman and Frank De L
 - chart Static, Inside the Wall: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{\Lambda_T r^2}{3}\right)c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{\Lambda_T r^2}{3}} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 - chart Static, Outside the Wall: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{\Lambda_F r^2}{3}\right)c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{\Lambda_F r^2}{3}} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
 
+### Colliding Bubbles
+
+The spacetime of two bubbles of new vacuum that collide in an inflating false vacuum, built by Ben Freivogel, Gary Horowitz, and Stephen Shenker in 2007. Spencer Chang, Matthew Kleban, and Thomas S. Levi, and independently Anthony Aguirre and Matthew Johnson, extended it in 2008 to any pair of vacuum energies. The collision leaves only the rotations about the line between the bubbles and the boosts across it, so each region is a vacuum with hyperbolic planes in place of spheres, joined to the others across shells of radiation and a domain wall.
+
+- id: `colliding_bubbles`
+- tags: bubble, thin shell, matched solution, junction conditions, domain wall, null dust, cosmology, inflation, hyperbolic space, de Sitter, anti-de Sitter, cosmological constant, black hole, event horizon, timelike singularity, curvature singularity, time-dependent, exact solution, Lorentzian, Einstein equations, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/colliding_bubbles.json
+- chart Positive Vacuum Energy: coordinates $(t, x, \rho, \phi)$, $$ds^2 = -\dfrac{dt^2}{1 + \dfrac{t^2}{\ell^2} - \dfrac{t_0}{t}} + \left(1 + \dfrac{t^2}{\ell^2} - \dfrac{t_0}{t}\right)dx^2 + t^2\left(d\rho^2 + \sinh^2\rho\,d\phi^2\right)$$
+- chart Positive Vacuum Energy, Ingoing Radiation: coordinates $(w, t, \rho, \phi)$, $$ds^2 = \left(1 + \dfrac{t^2}{\ell^2} - \dfrac{m}{t}\right)dw^2 - 2\,dw\,dt + t^2\left(d\rho^2 + \sinh^2\rho\,d\phi^2\right)$$
+
 ### Constant Curvature Black Holes
 
 Anti-de Sitter space of four or more dimensions with its points identified along a boost, a black hole of constant negative curvature whose event horizon in four dimensions is a torus that grows in time.
