@@ -141,6 +141,11 @@
       "id": "alvi_binary",
       "kind": "family",
       "text": "Two black holes without charge that orbit each other, in an approximate solution that Kashif Alvi built [alvi2000]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "family",
+      "text": "Extreme charged black holes of five dimensions at the centres of a space of Kaluza-Klein monopoles, each horizon a round 3-sphere or a lens space [ishihara2006multi]. With one choice of their potentials the metric is this one with a twisted circle of constant size over every point [tomizawa2011review]."
     }
   ],
   "references": [
@@ -187,7 +192,9 @@
     "schein1996",
     "ray2025",
     "denef2000supergravity",
-    "alvi2000"
+    "alvi2000",
+    "ishihara2006multi",
+    "tomizawa2011review"
   ],
   "coordinates": [
     {

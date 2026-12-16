@@ -138,6 +138,11 @@
       "id": "jmart_soliton",
       "kind": "family",
       "text": "Smooth geometries with no horizon and the same three charges; Iosif Bena, Chih-Wei Wang, and Nicholas P. Warner built some with the charges of this black hole, each a very deep throat ending in a cap [bena2006mergers]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "family",
+      "text": "Charged black holes of five dimensions with squashed horizons and a twisted circle far away. The squashing transformation turns this hole into a supersymmetric black hole at the centre of the space of the Kaluza-Klein monopole [tomizawa2011review]."
     }
   ],
   "references": [
@@ -168,7 +173,8 @@
     "bena2016",
     "gimon2003",
     "herdeiro2003kerr",
-    "bena2006mergers"
+    "bena2006mergers",
+    "tomizawa2011review"
   ],
   "coordinates": [
     {

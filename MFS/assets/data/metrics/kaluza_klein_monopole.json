@@ -176,6 +176,11 @@
       "id": "jmart_soliton",
       "kind": "family",
       "text": "Smooth geometries of string theory with three charges, built over bases of the same form with several centres of both signs [bena2006, berglund2006]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "generalisation",
+      "text": "The monopole with a charged black hole of five dimensional Einstein-Maxwell theory at its centre, its horizon a squashed 3-sphere, which Hideki Ishihara and Ken Matsuno found; with $r_+ = r_- = 0$ there is no hole [ishihara2006squashed]. Piotr Bizoń, Tadeusz Chmaj, and Gary Gibbons found that large perturbations of the monopole collapse to the neutral hole [bizon2006kkmonopole]."
     }
   ],
   "references": [
@@ -219,7 +224,9 @@
     "gaiotto2006rings",
     "lunin2002smooth",
     "bena2006",
-    "berglund2006"
+    "berglund2006",
+    "ishihara2006squashed",
+    "bizon2006kkmonopole"
   ],
   "coordinates": [
     {

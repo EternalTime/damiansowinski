@@ -112,6 +112,11 @@
       "id": "jmart_soliton",
       "kind": "family",
       "text": "Smooth solitons of string theory with three charges, which Bidisha Chakrabarty, Jorge V. Rocha, and Amitabh Virmani found to be a charged form of this black hole's Euclidean continuation [chakrabarty2016instanton]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "family",
+      "text": "Charged black holes of five dimensions with squashed horizons and a twisted circle far away. Tower Wang applied the squashing transformation to this hole with equal angular momenta and found a rotating vacuum member [wang2006rotating]."
     }
   ],
   "references": [
@@ -146,7 +151,8 @@
     "barnich2005",
     "elvang2008bicycling",
     "chen2011unbalanced",
-    "chakrabarty2016instanton"
+    "chakrabarty2016instanton",
+    "wang2006rotating"
   ],
   "coordinates": [
     {

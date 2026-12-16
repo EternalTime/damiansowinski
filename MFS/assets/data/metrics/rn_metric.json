@@ -288,6 +288,11 @@
       "id": "spacelike_branes",
       "kind": "dual",
       "text": "The S0-brane of Einstein-Maxwell theory, a brane that exists for one moment of time, which is this black hole at zero mass and imaginary charge, continued so that its spheres become hyperbolic planes [buchel2002tachyon, wang2004twisting]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "limit_source",
+      "text": "Charged black holes of five dimensional Einstein-Maxwell theory whose horizons are squashed 3-spheres. In the limit where both horizons reach $r_\\infty$ with $\\rho_\\pm$ fixed they become this hole with a twisted circle of constant size over every point [ishihara2006squashed]."
     }
   ],
   "references": [
@@ -357,7 +362,8 @@
     "martinez2003",
     "buchel2002tachyon",
     "wang2004twisting",
-    "modesto2010"
+    "modesto2010",
+    "ishihara2006squashed"
   ],
   "coordinates": [
     {

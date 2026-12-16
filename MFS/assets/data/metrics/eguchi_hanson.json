@@ -64,6 +64,11 @@
       "id": "klebanov_strassler",
       "kind": "family",
       "text": "A throat of ten dimensions over the deformed conifold, a cone of six dimensions with its tip replaced by a 3-sphere, smooth and Ricci flat like the Eguchi-Hanson space [klebanovstrassler2000]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "family",
+      "text": "Charged black holes of five dimensions with squashed horizons and a twisted circle far away, found by Hideki Ishihara and Ken Matsuno, and multiple black holes of the same theory on the space of several monopoles [ishihara2006squashed, ishihara2006multi]. Near the horizons the pair of black holes on this space is like those multiple black holes, and far away its spacetime has no compact dimension [ishihara2006]."
     }
   ],
   "references": [
@@ -88,7 +93,9 @@
     "gibbonspope1979",
     "sorkin1983",
     "weinbergyi2007",
-    "klebanovstrassler2000"
+    "klebanovstrassler2000",
+    "ishihara2006squashed",
+    "ishihara2006multi"
   ],
   "coordinates": [
     {

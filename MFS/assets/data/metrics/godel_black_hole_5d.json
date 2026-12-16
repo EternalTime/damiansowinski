@@ -66,6 +66,11 @@
       "id": "pp_wave",
       "kind": "dual",
       "text": "Lifted to eleven dimensions, the universe of this hole is T-dual to a pp-wave of type IIB string theory [boyda2003], and the hole to a black string in a pp-wave whose 3-sphere is squashed at large $r$ [gimon2003]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "family",
+      "text": "Charged black holes of five dimensions with squashed horizons and a twisted circle far away. The squashing transformation turns this hole and its rotating generalisation into Kaluza-Klein black holes with no closed timelike curves outside their horizons [tomizawa2009]."
     }
   ],
   "references": [

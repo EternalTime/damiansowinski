@@ -98,6 +98,11 @@
       "id": "generalized_weyl",
       "kind": "family",
       "text": "On a Kaluza-Klein bubble, where the circle closes, a neutral black hole of five dimensions can be larger than the circle at infinity [elvang2003bubbles]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "family",
+      "text": "Charged black holes of five dimensional Einstein-Maxwell theory whose horizons are squashed 3-spheres, found by Hideki Ishihara and Ken Matsuno. With no Maxwell charge their hole is the magnetic hole here, written in other coordinates [ishihara2006squashed]."
     }
   ],
   "references": [
@@ -123,7 +128,8 @@
     "kallosh1995white",
     "ortin1996",
     "horowitz1997naked",
-    "elvang2003bubbles"
+    "elvang2003bubbles",
+    "ishihara2006squashed"
   ],
   "coordinates": [
     {

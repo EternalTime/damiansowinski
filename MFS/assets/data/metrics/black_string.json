@@ -117,6 +117,11 @@
       "id": "black_rings",
       "kind": "limit_source",
       "text": "Black rings, whose horizon is a circle times a 2-sphere. In the limit of infinite radius a ring that spins only on its 2-sphere straightens into a Kerr black string, and into this string when the 2-sphere is at rest too [figueras2005ring]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "limit_source",
+      "text": "Charged black holes with squashed horizons and a twisted circle far away. In the limit $r_\\pm \\to r_\\infty$ with $\\rho_\\pm$ fixed and then $\\rho_- \\to 0$ they become Schwarzschild's hole times a circle, this string with its line a circle [ishihara2006squashed]."
     }
   ],
   "references": [
@@ -154,7 +159,8 @@
     "kol2003conical",
     "emparan2002weyl",
     "brown2014hot",
-    "figueras2005ring"
+    "figueras2005ring",
+    "ishihara2006squashed"
   ],
   "coordinates": [
     {

@@ -130,6 +130,11 @@
       "id": "godel_black_hole_5d",
       "kind": "generalisation",
       "text": "The static hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the rotating universe of minimal supergravity. When that universe does not rotate, $j = 0$, it is this hole with $D = 5$ [gimon2003]."
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "kind": "generalisation",
+      "text": "The same hole with a Maxwell charge and a circle of finite size far away, its horizons squashed 3-spheres, which Hideki Ishihara and Ken Matsuno found. It is this hole when the charge vanishes and $r_\\infty \\to \\infty$ [ishihara2006squashed]."
     }
   ],
   "references": [
@@ -168,7 +173,8 @@
     "dowker1995",
     "gibbonswiltshire1987",
     "gibbons2002gravitational",
-    "gimon2003"
+    "gimon2003",
+    "ishihara2006squashed"
   ],
   "coordinates": [
     {
