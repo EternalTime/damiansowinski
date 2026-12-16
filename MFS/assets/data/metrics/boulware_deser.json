@@ -75,6 +75,11 @@
       "id": "einstein_base_black_holes",
       "kind": "family",
       "text": "Black holes of Einstein's theory whose horizon is any Einstein space of four or more dimensions. Gustavo Dotti and Reinaldo J. Gleiser found in 2005 that the Gauss-Bonnet term allows such a horizon only under a condition on its Weyl tensor [dotti2005obstructions]."
+    },
+    {
+      "id": "kehagias_sfetsos",
+      "kind": "family",
+      "text": "Kehagias and Sfetsos's black hole of Hořava-Lifshitz gravity in four dimensions has the metric function that Glavan and Lin found in the limit $D \\to 4$ of this one, with the coupling divided by $D - 4$ [kehagias2009, glavan2020, fernandes2022]."
     }
   ],
   "references": [
@@ -103,7 +108,8 @@
     "bueno2025regular",
     "nozawa2006",
     "aviles2026",
-    "dotti2005obstructions"
+    "dotti2005obstructions",
+    "kehagias2009"
   ],
   "coordinates": [
     {

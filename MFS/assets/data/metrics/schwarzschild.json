@@ -649,6 +649,11 @@
       "id": "noncommutative_black_hole",
       "kind": "limit_source",
       "text": "Schwarzschild's metric with its point mass spread into a Gaussian of width near $\\sqrt\\theta$, which has a regular de Sitter core and two horizons above a least mass; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [nicolini2006]."
+    },
+    {
+      "id": "kehagias_sfetsos",
+      "kind": "limit_source",
+      "text": "A black hole of Hořava-Lifshitz gravity found by Kehagias and Sfetsos, $f = 1 + \\omega r^2 - \\sqrt{\\omega^2 r^4 + 2\\omega r_s r}$. In the limit $\\omega \\to \\infty$ its metric function becomes $1 - r_s/r$ [kehagias2009]."
     }
   ],
   "references": [
@@ -821,7 +826,8 @@
     "lobo2005",
     "bronnikov2006",
     "eiroa2013phantom",
-    "nicolini2006"
+    "nicolini2006",
+    "kehagias2009"
   ],
   "coordinates": [
     {

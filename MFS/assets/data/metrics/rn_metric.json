@@ -298,6 +298,11 @@
       "id": "noncommutative_black_hole",
       "kind": "family",
       "text": "A regular black hole with the same two horizons from a neutral Gaussian source, and a charged member that is Reissner-Nordström's far away [ansoldi2007, arraut2010]."
+    },
+    {
+      "id": "kehagias_sfetsos",
+      "kind": "family",
+      "text": "Kehagias and Sfetsos's black hole of Hořava-Lifshitz gravity has horizons of this form with $1/(2\\omega)$ in the place of $r_q^2$, and its singularity is naked for $\\omega r_s^2 < 2$ [castillo2011, goluchova2015]."
     }
   ],
   "references": [
@@ -370,7 +375,9 @@
     "modesto2010",
     "ishihara2006squashed",
     "ansoldi2007",
-    "arraut2010"
+    "arraut2010",
+    "castillo2011",
+    "goluchova2015"
   ],
   "coordinates": [
     {
