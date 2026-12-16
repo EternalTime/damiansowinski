@@ -82,6 +82,11 @@
       "id": "bumpy_black_holes",
       "kind": "family",
       "text": "Kerr's metric with this exterior's quadrupole terms added in one number $\\epsilon$, to first order in $\\epsilon$ and with terms of order $\\epsilon a$ dropped. Without rotation it is this exterior with $q = \\epsilon m^2$ [glampedakis2006quasikerr]."
+    },
+    {
+      "id": "chern_simons_slow_rotation",
+      "kind": "family",
+      "text": "A slowly rotating black hole of dynamical Chern-Simons gravity, which at zero coupling is Kerr's metric expanded to first order in the spin [yunes2009dynamical]."
     }
   ],
   "references": [
@@ -106,7 +111,8 @@
     "chinea1999kramer",
     "bini2009",
     "bertistergioulas2004",
-    "glampedakis2006quasikerr"
+    "glampedakis2006quasikerr",
+    "yunes2009dynamical"
   ],
   "coordinates": [
     {

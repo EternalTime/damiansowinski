@@ -654,6 +654,11 @@
       "id": "kehagias_sfetsos",
       "kind": "limit_source",
       "text": "A black hole of Hořava-Lifshitz gravity found by Kehagias and Sfetsos, $f = 1 + \\omega r^2 - \\sqrt{\\omega^2 r^4 + 2\\omega r_s r}$. In the limit $\\omega \\to \\infty$ its metric function becomes $1 - r_s/r$ [kehagias2009]."
+    },
+    {
+      "id": "chern_simons_slow_rotation",
+      "kind": "generalisation",
+      "text": "The slowly rotating black hole of dynamical Chern-Simons gravity, which is Schwarzschild's metric at zero spin for any value of the coupling [yunes2009dynamical]."
     }
   ],
   "references": [
@@ -827,7 +832,8 @@
     "bronnikov2006",
     "eiroa2013phantom",
     "nicolini2006",
-    "kehagias2009"
+    "kehagias2009",
+    "yunes2009dynamical"
   ],
   "coordinates": [
     {

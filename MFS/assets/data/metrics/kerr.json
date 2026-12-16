@@ -316,6 +316,11 @@
       "id": "noncommutative_black_hole",
       "kind": "limit_source",
       "text": "Kerr's metric with its mass spread into a Gaussian, the Kerrr hole of Anais Smailagic and Euro Spallucci, which has no ring singularity and is Kerr's as $\\theta \\to 0$ [smailagic2010]."
+    },
+    {
+      "id": "chern_simons_slow_rotation",
+      "kind": "generalisation",
+      "text": "Kerr's metric to first order in the spin with a correction from dynamical Chern-Simons gravity, second order in its coupling, that weakens the dragging of inertial frames [yunes2009dynamical, konno2009rotating]."
     }
   ],
   "references": [
@@ -408,7 +413,9 @@
     "tasinato2004regular",
     "glampedakis2006quasikerr",
     "johannsen2013",
-    "smailagic2010"
+    "smailagic2010",
+    "yunes2009dynamical",
+    "konno2009rotating"
   ],
   "coordinates": [
     {
