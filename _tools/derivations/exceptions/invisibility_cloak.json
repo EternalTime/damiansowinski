@@ -1,0 +1,19 @@
+{
+  "flat": "Both cloaks are flat space, so each moment is a flat disc, the plane itself.",
+  "hidden_views": [
+    {
+      "reason": "The equator is a moment of the spherical cloak, a spacetime of its own region, which the cylindrical cloak's chart does not cover.",
+      "drawings": {
+        "invisibility_cloak/cylindrical_cloak/radial": ["equator"],
+        "conformal invisibility_cloak/cylindrical_cloak": ["equator"]
+      }
+    },
+    {
+      "reason": "The plane z = 0 is a moment of the cylindrical cloak, a spacetime of its own region, which the spherical cloak's chart does not cover.",
+      "drawings": {
+        "invisibility_cloak/spherical_cloak/radial": ["plane"],
+        "conformal invisibility_cloak/spherical_cloak": ["plane"]
+      }
+    }
+  ]
+}

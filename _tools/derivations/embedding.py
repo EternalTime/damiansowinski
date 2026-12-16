@@ -23053,6 +23053,8 @@ import phantom_wormholes_drawings as _phantom_wormholes_drawings
 _phantom_wormholes_drawings.register_embedding(sys.modules[__name__])
 import black_universe_drawings as _black_universe_drawings
 _black_universe_drawings.register_embedding(sys.modules[__name__])
+import invisibility_cloak_drawings as _invisibility_cloak_drawings
+_invisibility_cloak_drawings.register_embedding(sys.modules[__name__])
 
 import jmart_soliton_drawings as _jmart_soliton_drawings
 _jmart_soliton_drawings.register_embedding(sys.modules[__name__])
