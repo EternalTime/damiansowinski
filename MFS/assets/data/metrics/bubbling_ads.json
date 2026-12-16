@@ -73,6 +73,11 @@
       "id": "fuzzball",
       "kind": "family",
       "text": "Smooth geometries of D1 and D5 branes with no horizon, one for each ground state of the branes, each fixed by a curve in four dimensions as each of these is by droplets in a plane [lunin2002smooth]."
+    },
+    {
+      "id": "jmart_soliton",
+      "kind": "family",
+      "text": "Smooth geometries of D1-branes, D5-branes, and momentum, each dual to a state reached from the vacuum of their field theory by spectral flow [jejjala2005, giusto2004]."
     }
   ],
   "references": [
@@ -86,7 +91,9 @@
     "blau2002penrose",
     "gauntlett2004deformation",
     "giddings2002hierarchies",
-    "lunin2002smooth"
+    "lunin2002smooth",
+    "jejjala2005",
+    "giusto2004"
   ],
   "coordinates": [
     {

@@ -133,6 +133,11 @@
       "id": "black_rings",
       "kind": "limit_source",
       "text": "The supersymmetric black ring of minimal supergravity, whose horizon is a circle times a round 2-sphere. In the limit where its radius parameter goes to zero, the ring becomes this black hole [elvang2004]."
+    },
+    {
+      "id": "jmart_soliton",
+      "kind": "family",
+      "text": "Smooth geometries with no horizon and the same three charges; Iosif Bena, Chih-Wei Wang, and Nicholas P. Warner built some with the charges of this black hole, each a very deep throat ending in a cap [bena2006mergers]."
     }
   ],
   "references": [
@@ -162,7 +167,8 @@
     "gaiotto2006rings",
     "bena2016",
     "gimon2003",
-    "herdeiro2003kerr"
+    "herdeiro2003kerr",
+    "bena2006mergers"
   ],
   "coordinates": [
     {

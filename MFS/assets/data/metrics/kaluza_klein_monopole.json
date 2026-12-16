@@ -171,6 +171,11 @@
       "id": "black_hole_bubbles",
       "kind": "family",
       "text": "Bubbles of nothing. Reduced along a circle that also turns about the axis, the bubble of the Kerr instanton of five dimensions is a monopole and an antimonopole accelerating apart [dowker1995]."
+    },
+    {
+      "id": "jmart_soliton",
+      "kind": "family",
+      "text": "Smooth geometries of string theory with three charges, built over bases of the same form with several centres of both signs [bena2006, berglund2006]."
     }
   ],
   "references": [
@@ -212,7 +217,9 @@
     "gaiotto2006",
     "chamseddine1998",
     "gaiotto2006rings",
-    "lunin2002smooth"
+    "lunin2002smooth",
+    "bena2006",
+    "berglund2006"
   ],
   "coordinates": [
     {

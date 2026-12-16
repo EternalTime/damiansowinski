@@ -112,6 +112,11 @@
       "id": "fuzzball",
       "kind": "family",
       "text": "With the momentum taken away the hole of five dimensions keeps a horizon of zero area, and the geometries of D1 and D5 branes with a wave of any profile end in caps where that horizon would be [lunin2002]."
+    },
+    {
+      "id": "jmart_soliton",
+      "kind": "family",
+      "text": "Smooth solitons with the same three charges, rotating solutions of the same family whose rotation parameters lie outside the range of the black holes [jejjala2005, cardoso2007]."
     }
   ],
   "references": [
@@ -137,7 +142,9 @@
     "behrndt1999",
     "gutowski2004",
     "bates2011",
-    "lunin2002"
+    "lunin2002",
+    "jejjala2005",
+    "cardoso2007"
   ],
   "coordinates": [
     {

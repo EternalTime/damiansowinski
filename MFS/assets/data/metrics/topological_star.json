@@ -85,6 +85,11 @@
       "id": "black_hole_bubbles",
       "kind": "family",
       "text": "Bubbles of nothing that expand, made from black holes by continuing their time and an angle. With no magnetic flux the topological star is a static bubble of nothing, which is unstable [bah2021]."
+    },
+    {
+      "id": "jmart_soliton",
+      "kind": "family",
+      "text": "Smooth rotating solitons of string theory with three charges, most of them without supersymmetry, found by Vishnu Jejjala, Owen Madden, Simon Ross, and Georgina Titchener [jejjala2005]."
     }
   ],
   "references": [
@@ -103,7 +108,8 @@
     "heidmann2023",
     "dima2024",
     "tangherlini1963",
-    "horowitz1998"
+    "horowitz1998",
+    "jejjala2005"
   ],
   "coordinates": [
     {

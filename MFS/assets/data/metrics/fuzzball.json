@@ -79,6 +79,11 @@
       "id": "three_brane_throat",
       "kind": "family",
       "text": "The throat of three-branes is anti-de Sitter space of five dimensions times a 5-sphere, as the throat of the naive geometry of D1 and D5 branes is of three dimensions times a 3-sphere [lunin2002]."
+    },
+    {
+      "id": "jmart_soliton",
+      "kind": "family",
+      "text": "Smooth geometries of the same branes with momentum as a third charge, found by Vishnu Jejjala, Owen Madden, Simon Ross, and Georgina Titchener; their supersymmetric member with $n = 0$ has no momentum and is the geometry of a circular profile [jejjala2005, eperon2017]."
     }
   ],
   "references": [
@@ -104,7 +109,9 @@
     "bianchi2020",
     "ikeda2021",
     "bacchini2021",
-    "mathur2024"
+    "mathur2024",
+    "jejjala2005",
+    "eperon2017"
   ],
   "coordinates": [
     {

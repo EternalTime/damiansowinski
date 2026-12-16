@@ -107,6 +107,11 @@
       "id": "black_rings",
       "kind": "limit_source",
       "text": "Black rings, whose horizon is a circle times a 2-sphere. The extremal Myers-Perry black hole is a limit of the doubly spinning ring at one edge of its family, and the Myers-Perry black hole with two spins is a limit of the unbalanced ring [elvang2008bicycling, chen2011unbalanced]."
+    },
+    {
+      "id": "jmart_soliton",
+      "kind": "family",
+      "text": "Smooth solitons of string theory with three charges, which Bidisha Chakrabarty, Jorge V. Rocha, and Amitabh Virmani found to be a charged form of this black hole's Euclidean continuation [chakrabarty2016instanton]."
     }
   ],
   "references": [
@@ -140,7 +145,8 @@
     "gimon2003",
     "barnich2005",
     "elvang2008bicycling",
-    "chen2011unbalanced"
+    "chen2011unbalanced",
+    "chakrabarty2016instanton"
   ],
   "coordinates": [
     {
