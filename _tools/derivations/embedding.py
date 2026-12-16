@@ -23062,6 +23062,8 @@ import jmart_soliton_drawings as _jmart_soliton_drawings
 _jmart_soliton_drawings.register_embedding(sys.modules[__name__])
 import noncommutative_black_hole_drawings as _noncommutative_black_hole_drawings
 _noncommutative_black_hole_drawings.register_embedding(sys.modules[__name__])
+import kehagias_sfetsos_drawings as _kehagias_sfetsos_drawings
+_kehagias_sfetsos_drawings.register_embedding(sys.modules[__name__])
 
 import colliding_bubbles_drawings as _colliding_bubbles_drawings
 _colliding_bubbles_drawings.register_embedding(sys.modules[__name__])

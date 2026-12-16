@@ -7180,7 +7180,8 @@ class Slices(unittest.TestCase):
                         for X, T in points:
                             tp, tq = math.tan((T - X) / 2), math.tan((T + X) / 2)
                             self.assertLess(abs(tp * tq - want), 2e-3 * (1 + tp * tp) * (1 + tq * tq), f"{where} at {(X, T)}")
-                    elif metric_id in ("bardeen", "reissner_nordstrom_ads", "quantum_oppenheimer_snyder"):
+                    elif metric_id in ("bardeen", "reissner_nordstrom_ads", "quantum_oppenheimer_snyder",
+                                       "kehagias_sfetsos"):
                         # Inside r- the moment runs through the inner bifurcation sphere, at T = pi, and
                         # outside r+ through the outer one, at T = 0, or a period up, at T = 2 pi, on the
                         # outgoing chart's view, whose exterior is the one above the white hole.
