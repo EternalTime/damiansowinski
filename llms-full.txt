@@ -2136,6 +2136,17 @@ Any number of charged black holes in a universe with a positive cosmological con
 - chart Isotropic: coordinates $(\tau, r, \theta, \phi)$, $$ds^2 = -\dfrac{c^2d\tau^2}{U^2} + U^2\left(dr^2 + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
 - chart Comoving: coordinates $(t, x, y, z)$, $$ds^2 = -\dfrac{c^2dt^2}{\Omega^2} + a^2\Omega^2\left(dx^2 + dy^2 + dz^2\right)$$
 
+### Kehagias-Sfetsos Black Hole
+
+A black hole of Hořava-Lifshitz gravity, the theory in which time scales as the cube of length at short distances, with the metric function $f = 1 + \omega r^2 - \sqrt{\omega^2 r^4 + 4\omega M r}$. Alex Kehagias and Konstadinos Sfetsos found it in 2009 after breaking the theory's detailed balance softly. It approaches Schwarzschild's black hole far away and has two horizons that meet at $\omega M^2 = 1/2$, below which its timelike singularity is naked. Mu-In Park's family joins it to the anti-de Sitter black holes of Hong Lü, Jianwei Mei, and Christopher Pope.
+
+- id: `kehagias_sfetsos`
+- tags: static, stationary, spherically symmetric, black hole, mass, four-dimensional, asymptotically flat, anti-de Sitter, cosmological constant, curvature singularity, timelike singularity, naked singularity, horizon, event horizon, inner horizon, extremal, black hole thermodynamics, Hawking temperature, black hole entropy, gravitational lensing, quantum gravity, alternative theories of gravity, exact solution, Lorentzian, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/kehagias_sfetsos.json
+- chart Static Spherical: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 + \omega r^2 - W\right)c^2dt^2 + \dfrac{dr^2}{1 + \omega r^2 - W} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Park's Family: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 + \left(\omega - \Lambda_W\right)r^2 - W\right)c^2dt^2 + \dfrac{dr^2}{1 + \left(\omega - \Lambda_W\right)r^2 - W} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+
 ### Kerr Rotating Black Hole
 
 The exact vacuum solution for a rotating, uncharged black hole, characterized by mass and angular momentum. It features an ergosphere, frame dragging, and a ring singularity, and describes essentially all astrophysical black holes.

@@ -1309,7 +1309,7 @@
       "idealized model",
       "alternative theories of gravity"
     ],
-    "version": "4c37ad323152b12f",
+    "version": "e293bd3c0f231c0b",
     "diagrams": "aad81dc2048a0547",
     "conformal": "235a9c07b83bc763",
     "embedding": "d857ba18e7d9066a",
@@ -4982,6 +4982,42 @@
     "curvature": "58199d3cc326162d"
   },
   {
+    "id": "kehagias_sfetsos",
+    "name": "Kehagias-Sfetsos",
+    "tags": [
+      "static",
+      "stationary",
+      "spherically symmetric",
+      "black hole",
+      "mass",
+      "four-dimensional",
+      "asymptotically flat",
+      "anti-de Sitter",
+      "cosmological constant",
+      "curvature singularity",
+      "timelike singularity",
+      "naked singularity",
+      "horizon",
+      "event horizon",
+      "inner horizon",
+      "extremal",
+      "black hole thermodynamics",
+      "Hawking temperature",
+      "black hole entropy",
+      "gravitational lensing",
+      "quantum gravity",
+      "alternative theories of gravity",
+      "exact solution",
+      "Lorentzian",
+      "idealized model"
+    ],
+    "version": "ce7fd3cf8ebcb8e7",
+    "diagrams": "a4551e61daa34f84",
+    "conformal": "4a8458a8d225b4fc",
+    "embedding": "59fa7db06fddc9cb",
+    "curvature": "154b78014d6c9daa"
+  },
+  {
     "id": "kerr",
     "name": "Kerr",
     "tags": [
@@ -7770,7 +7806,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "50e2881c34d9188a",
+    "version": "b288074228a60bfa",
     "diagrams": "4565bff8ba921a42",
     "conformal": "40fb815a0f8a324b",
     "embedding": "1f6d4a7541295881",
@@ -8178,7 +8214,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "c9e7e12a45690fa4",
+    "version": "5d86b9795e352fc4",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",

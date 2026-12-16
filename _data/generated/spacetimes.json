@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 323,
+  "count": 324,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -14867,6 +14867,11 @@
           "id": "einstein_base_black_holes",
           "kind": "family",
           "text": "Black holes of Einstein's theory whose horizon is any Einstein space of four or more dimensions. Gustavo Dotti and Reinaldo J. Gleiser found in 2005 that the Gauss-Bonnet term allows such a horizon only under a condition on its Weyl tensor [dotti2005obstructions]."
+        },
+        {
+          "id": "kehagias_sfetsos",
+          "kind": "family",
+          "text": "Kehagias and Sfetsos's black hole of Hořava-Lifshitz gravity in four dimensions has the metric function that Glavan and Lin found in the limit $D \\to 4$ of this one, with the coupling divided by $D - 4$ [kehagias2009, glavan2020, fernandes2022]."
         }
       ],
       "references": [
@@ -14895,7 +14900,8 @@
         "bueno2025regular",
         "nozawa2006",
         "aviles2026",
-        "dotti2005obstructions"
+        "dotti2005obstructions",
+        "kehagias2009"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/boulware_deser.json",
@@ -58180,6 +58186,230 @@
       ]
     },
     {
+      "id": "kehagias_sfetsos",
+      "name": "Kehagias-Sfetsos Black Hole",
+      "short_name": "Kehagias-Sfetsos",
+      "description": "A black hole of Hořava-Lifshitz gravity, the theory in which time scales as the cube of length at short distances, with the metric function $f = 1 + \\omega r^2 - \\sqrt{\\omega^2 r^4 + 4\\omega M r}$. Alex Kehagias and Konstadinos Sfetsos found it in 2009 after breaking the theory's detailed balance softly. It approaches Schwarzschild's black hole far away and has two horizons that meet at $\\omega M^2 = 1/2$, below which its timelike singularity is naked. Mu-In Park's family joins it to the anti-de Sitter black holes of Hong Lü, Jianwei Mei, and Christopher Pope.",
+      "tags": [
+        "static",
+        "stationary",
+        "spherically symmetric",
+        "black hole",
+        "mass",
+        "four-dimensional",
+        "asymptotically flat",
+        "anti-de Sitter",
+        "cosmological constant",
+        "curvature singularity",
+        "timelike singularity",
+        "naked singularity",
+        "horizon",
+        "event horizon",
+        "inner horizon",
+        "extremal",
+        "black hole thermodynamics",
+        "Hawking temperature",
+        "black hole entropy",
+        "gravitational lensing",
+        "quantum gravity",
+        "alternative theories of gravity",
+        "exact solution",
+        "Lorentzian",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "The metric solves the field equations of Hořava-Lifshitz gravity with the coupling $\\lambda$ of their kinetic term at 1 and detailed balance softly broken by the term $\\mu^4 R^{(3)}$, with $R^{(3)}$ the scalar curvature of space and $\\kappa$ and $\\mu$ couplings of Hořava's action; it is no solution of Einstein's equations. We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{ab} = R^c{}_{acb}$.",
+      "related": [
+        {
+          "id": "schwarzschild",
+          "kind": "limit",
+          "text": "The limit $\\omega \\to \\infty$, in which $\\omega r^2 - \\sqrt{\\omega^2 r^4 + 4\\omega M r}$ tends to $-2M/r$ and the metric function becomes $1 - 2M/r$ [kehagias2009]."
+        },
+        {
+          "id": "boulware_deser",
+          "kind": "family",
+          "text": "Boulware and Deser's black hole of Einstein-Gauss-Bonnet gravity, whose limit of four dimensions with the coupling divided by $D - 4$ has the metric function $1 + \\omega r^2 - \\sqrt{\\omega^2 r^4 + 4\\omega M r}$ [glavan2020, fernandes2022]."
+        },
+        {
+          "id": "rn_metric",
+          "kind": "family",
+          "text": "Reissner and Nordström's charged black hole, whose horizons $M \\pm \\sqrt{M^2 - r_q^2}$ have the form of these with $r_q^2$ in the place of $1/(2\\omega)$, and whose singularity is likewise naked once the two horizons have met [castillo2011, goluchova2015]."
+        }
+      ],
+      "references": [
+        "kehagias2009",
+        "park2009",
+        "horava2009",
+        "lu2009",
+        "myung2009",
+        "cai2009thermo",
+        "castillo2011",
+        "myung2010entropy",
+        "wang2010first",
+        "konoplya2009",
+        "chen2009lensing",
+        "iorio2010",
+        "harko2011",
+        "iorio2011",
+        "horvath2011",
+        "dwornik2013",
+        "charmousis2009strong",
+        "blas2009",
+        "blas2010",
+        "kiritsis2010",
+        "kiritsis2010ext",
+        "barausse2011",
+        "blas2011",
+        "wang2017",
+        "cai2010anomaly",
+        "vieira2014",
+        "goluchova2015",
+        "glavan2020",
+        "fernandes2022",
+        "son2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kehagias_sfetsos.json",
+      "charts": [
+        {
+          "id": "static",
+          "name": "Static Spherical",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{(the outer horizon, for}\\; \\omega M^2 \\geq 1/2\\text{)}",
+            "r = r_- \\;\\text{(the inner horizon)}",
+            "r = 0 \\;\\text{(a timelike curvature singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "M",
+              "description": "Mass as a length, $G$ times the mass over $c^2$, measured far away, where the metric function approaches $1 - 2M/r$"
+            },
+            {
+              "symbol": "\\omega",
+              "description": "Inverse area $\\omega = 16\\mu^2/\\kappa^2$, for the couplings $\\kappa$ and $\\mu$ of Hořava's action, that sets the term $\\mu^4 R^{(3)}$ breaking detailed balance softly"
+            },
+            {
+              "symbol": "W = \\sqrt{\\omega^2 r^4 + 4\\omega M r}",
+              "description": "The radical of the metric function, a pure number, in which the metric function is $1 + \\omega r^2 - W$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time, and take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\sigma$ for an affine parameter $\\sigma$. The mass $M$ is a length, $G$ times the mass over $c^2$, the cosmological term $\\Lambda_W$ of Hořava's action is zero, and $\\omega = 16\\mu^2/\\kappa^2$ is an inverse area. For $\\omega M^2 \\geq 1/2$ the horizons are $r_\\pm = M\\left(1 \\pm \\sqrt{1 - 1/(2\\omega M^2)}\\right)$, and $r = 0$ is a timelike curvature singularity, naked for $\\omega M^2 < 1/2$.",
+          "line_element": "ds^2 = -\\left(1 + \\omega r^2 - W\\right)c^2dt^2 + \\dfrac{dr^2}{1 + \\omega r^2 - W} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(1 + \\omega\\,r^2 - W\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{1}{1 + \\omega\\,r^2 - W}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{3\\left(\\omega\\,r^2 - W\\right)^2\\left(3\\omega^2\\,r^4 + 6\\omega\\,r^2\\,W - 5W^2\\right)}{4r^2\\,W^3}",
+          "kretschmann": "K = \\dfrac{3\\left(\\omega\\,r^2 - W\\right)^2\\left(3\\omega^2\\,r^4 + W^2\\right)\\left(9\\omega^4\\,r^8 + 18\\omega^3\\,r^6\\,W - 12\\omega^2\\,r^4\\,W^2 - 26\\omega\\,r^2\\,W^3 + 27W^4\\right)}{16r^4\\,W^6}"
+        },
+        {
+          "id": "park",
+          "name": "Park's Family",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(a timelike curvature singularity)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\omega",
+              "description": "Inverse area $\\omega = 16\\mu^2/\\kappa^2$, for the couplings $\\kappa$ and $\\mu$ of Hořava's action, that sets the term $\\mu^4 R^{(3)}$ breaking detailed balance softly"
+            },
+            {
+              "symbol": "\\Lambda_W",
+              "description": "Cosmological term of Hořava's action, an inverse area, zero or negative; for $\\Lambda_W < 0$ the metric function grows as $r^2$ far away, as anti-de Sitter space's does"
+            },
+            {
+              "symbol": "\\beta",
+              "description": "Constant of integration, an inverse length, $4\\omega M$ at $\\Lambda_W = 0$ for the mass $M$ as a length"
+            },
+            {
+              "symbol": "W = \\sqrt{\\omega\\left(\\omega - 2\\Lambda_W\\right)r^4 + \\beta r}",
+              "description": "The radical of the metric function, a pure number, in which the metric function is $1 + (\\omega - \\Lambda_W)r^2 - W$"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time, and take components in the chart $x^0 = ct$, so $\\dot{t}$ in the geodesic equations means $d(ct)/d\\sigma$ for an affine parameter $\\sigma$. The cosmological term $\\Lambda_W \\leq 0$ of Hořava's action and $\\omega = 16\\mu^2/\\kappa^2$ are inverse areas, and the constant $\\beta$ is an inverse length, $4\\omega M$ at $\\Lambda_W = 0$ for the mass $M$ as a length. The metric is Kehagias and Sfetsos's at $\\Lambda_W = 0$ and that of Lü, Mei, and Pope at $\\omega = 0$, and $r = 0$ is a timelike curvature singularity.",
+          "line_element": "ds^2 = -\\left(1 + \\left(\\omega - \\Lambda_W\\right)r^2 - W\\right)c^2dt^2 + \\dfrac{dr^2}{1 + \\left(\\omega - \\Lambda_W\\right)r^2 - W} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(1 + \\left(\\omega - \\Lambda_W\\right)r^2 - W\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{1}{1 + \\left(\\omega - \\Lambda_W\\right)r^2 - W}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{9\\omega^4\\,r^8 - 36\\omega^3\\,r^8\\,\\Lambda_W + 36\\omega^2\\,r^8\\,\\Lambda_W^2 - 42\\omega^2\\,r^4\\,W^2 + 84\\omega\\,r^4\\,W^2\\,\\Lambda_W + 48\\omega\\,r^2\\,W^3 - 48r^2\\,W^3\\,\\Lambda_W - 15W^4}{4r^2\\,W^3}",
+          "kretschmann": "K = \\left(\\dfrac{W^4 + 8\\left(\\omega - \\Lambda_W\\right)r^2W^3 - 18\\omega\\left(\\omega - 2\\Lambda_W\\right)r^4W^2 + 9\\omega^2\\left(\\omega - 2\\Lambda_W\\right)^2r^8}{4r^2W^3}\\right)^2 + \\dfrac{\\left(W^2 - 4\\left(\\omega - \\Lambda_W\\right)r^2W + 3\\omega\\left(\\omega - 2\\Lambda_W\\right)r^4\\right)^2}{r^4W^2} + \\dfrac{4\\left(W - \\left(\\omega - \\Lambda_W\\right)r^2\\right)^2}{r^4}"
+        }
+      ]
+    },
+    {
       "id": "kerr",
       "name": "Kerr Rotating Black Hole",
       "short_name": "Kerr",
@@ -89582,6 +89812,11 @@
           "id": "noncommutative_black_hole",
           "kind": "family",
           "text": "A regular black hole with the same two horizons from a neutral Gaussian source, and a charged member that is Reissner-Nordström's far away [ansoldi2007, arraut2010]."
+        },
+        {
+          "id": "kehagias_sfetsos",
+          "kind": "family",
+          "text": "Kehagias and Sfetsos's black hole of Hořava-Lifshitz gravity has horizons of this form with $1/(2\\omega)$ in the place of $r_q^2$, and its singularity is naked for $\\omega r_s^2 < 2$ [castillo2011, goluchova2015]."
         }
       ],
       "references": [
@@ -89654,7 +89889,9 @@
         "modesto2010",
         "ishihara2006squashed",
         "ansoldi2007",
-        "arraut2010"
+        "arraut2010",
+        "castillo2011",
+        "goluchova2015"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/rn_metric.json",
@@ -93694,6 +93931,11 @@
           "id": "noncommutative_black_hole",
           "kind": "limit_source",
           "text": "Schwarzschild's metric with its point mass spread into a Gaussian of width near $\\sqrt\\theta$, which has a regular de Sitter core and two horizons above a least mass; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [nicolini2006]."
+        },
+        {
+          "id": "kehagias_sfetsos",
+          "kind": "limit_source",
+          "text": "A black hole of Hořava-Lifshitz gravity found by Kehagias and Sfetsos, $f = 1 + \\omega r^2 - \\sqrt{\\omega^2 r^4 + 2\\omega r_s r}$. In the limit $\\omega \\to \\infty$ its metric function becomes $1 - r_s/r$ [kehagias2009]."
         }
       ],
       "references": [
@@ -93866,7 +94108,8 @@
         "lobo2005",
         "bronnikov2006",
         "eiroa2013phantom",
-        "nicolini2006"
+        "nicolini2006",
+        "kehagias2009"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
