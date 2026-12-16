@@ -5942,5 +5942,10 @@ HELD.update(_fluid_gravity.HELD)
 RATES.update(_fluid_gravity.RATES)
 ORDERS.update(_fluid_gravity.ORDERS)
 
+import kehagias_sfetsos as _kehagias_sfetsos
+DIMENSIONS.update(_kehagias_sfetsos.DIMENSIONS)
+HELD.update(_kehagias_sfetsos.HELD)
+RATES.update(_kehagias_sfetsos.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())
