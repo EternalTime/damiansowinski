@@ -5899,6 +5899,11 @@ ORDERS.update(_cooperstock_tieu_galaxy.ORDERS)
 SQUARED.update(_cooperstock_tieu_galaxy.SQUARED)
 DIFFERENCED.update(_cooperstock_tieu_galaxy.DIFFERENCED)
 
+import noncommutative_black_hole as _noncommutative_black_hole
+DIMENSIONS.update(_noncommutative_black_hole.DIMENSIONS)
+HELD.update(_noncommutative_black_hole.HELD)
+RATES.update(_noncommutative_black_hole.RATES)
+
 import loop_quantum_black_hole as _loop_quantum_black_hole
 DIMENSIONS.update(_loop_quantum_black_hole.DIMENSIONS)
 

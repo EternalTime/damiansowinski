@@ -38059,5 +38059,8 @@ _black_universe.register(sys.modules[__name__])
 import squashed_kaluza_klein_black_holes as _squashed_kaluza_klein_black_holes
 _squashed_kaluza_klein_black_holes.register(sys.modules[__name__])
 
+import noncommutative_black_hole as _noncommutative_black_hole
+_noncommutative_black_hole.register(sys.modules[__name__])
+
 if __name__ == "__main__":
     main()
