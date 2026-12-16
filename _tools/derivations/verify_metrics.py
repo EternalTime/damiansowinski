@@ -5910,5 +5910,12 @@ DIMENSIONS.update(_black_universe.DIMENSIONS)
 HELD.update(_black_universe.HELD)
 RATES.update(_black_universe.RATES)
 
+import squashed_kaluza_klein_black_holes as _squashed_kaluza_klein_black_holes
+DIMENSIONS.update(_squashed_kaluza_klein_black_holes.DIMENSIONS)
+HELD.update(_squashed_kaluza_klein_black_holes.HELD)
+RATES.update(_squashed_kaluza_klein_black_holes.RATES)
+SYSTEM_BUDGET_SECONDS.update(_squashed_kaluza_klein_black_holes.BUDGETS)
+READ_WHOLE.update(_squashed_kaluza_klein_black_holes.READ_WHOLE)
+
 if __name__ == "__main__":
     sys.exit(main())
