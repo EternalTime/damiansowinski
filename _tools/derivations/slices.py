@@ -5431,3 +5431,6 @@ import black_rings_drawings as _black_rings_drawings  # noqa: E402
 _black_rings_drawings.register_slices(sys.modules[__name__])
 import gravitys_rainbow_drawings as _gravitys_rainbow_drawings  # noqa: E402
 _gravitys_rainbow_drawings.register_slices(sys.modules[__name__])
+
+import loop_quantum_black_hole_drawings as _loop_quantum_black_hole_drawings  # noqa: E402
+_loop_quantum_black_hole_drawings.register_slices(sys.modules[__name__])

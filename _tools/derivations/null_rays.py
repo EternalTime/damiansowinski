@@ -19711,5 +19711,8 @@ _gravitys_rainbow_drawings.register_null(sys.modules[__name__])
 import black_rings_drawings as _black_rings_drawings
 _black_rings_drawings.register_null(sys.modules[__name__])
 
+import loop_quantum_black_hole_drawings as _loop_quantum_black_hole_drawings
+_loop_quantum_black_hole_drawings.register_null(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())
