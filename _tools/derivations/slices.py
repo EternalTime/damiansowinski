@@ -5454,3 +5454,6 @@ _noncommutative_black_hole_drawings.register_slices(sys.modules[__name__])
 
 import colliding_bubbles_drawings as _colliding_bubbles_drawings  # noqa: E402
 _colliding_bubbles_drawings.register_slices(sys.modules[__name__])
+
+import lim_spike_drawings as _lim_spike_drawings  # noqa: E402
+_lim_spike_drawings.register_slices(sys.modules[__name__])

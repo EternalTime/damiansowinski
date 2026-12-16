@@ -1,0 +1,12 @@
+{
+  "flat": "Its moments are flat planes, and what the spike does to them is carried by its ring of free particles on the spike.",
+  "hidden": [
+    {
+      "reason": "The Bianchi type II solution the spike is generated from is another spacetime than the spike, whose moments are embedded.",
+      "drawings": [
+        "lim_spike/bianchi_ii/plane",
+        "conformal lim_spike/bianchi_ii"
+      ]
+    }
+  ]
+}

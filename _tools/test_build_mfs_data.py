@@ -3352,6 +3352,7 @@ class StacksAndMovies(unittest.TestCase):
               ("aichelburg_sexl", "ring"): "$u$", ("khan_penrose", "ring"): "$\\tau$",
               ("bell_szekeres", "ring"): "$\\xi$", ("chandrasekhar_xanthopoulos", "ring"): "$\\psi$",
               ("belinski_zakharov", "ring"): "$\\tau$", ("big_rip", "ring"): "$t$", ("extended_inflation", "ring"): "$t/t_0$",
+              ("lim_spike", "ring"): "$\\tau$",
               ("murphy_viscous_universe", "ring"): "$t$",
               ("pre_big_bang", "ring"): "$t$",
               ("linear_dilaton", "ring"): "$q\\tau$",
@@ -4616,6 +4617,10 @@ class Slices(unittest.TestCase):
         if key == "colliding_bubbles/positive_vacuum/region":
             # The hyperbolic plane embedded at t = 2l, x = 0 meets the plane of x and t, at rho = 0, in one point.
             return (lambda X: 2.0), [0.0]
+        if key == "lim_spike/spike/plane":
+            # The plane of y and z on the spike x = 0 at tau = t meets the plane of tau and x, drawn against x and
+            # -tau, in the one point x = 0, -tau = -t.
+            return (lambda X: -t), [0.0]
         if key.startswith("spacelike_branes/"):
             # The one moment of the S0-brane, tau = 2 tau_0 at Q = tau_0 = 1: the line tau = 2 across its plane
             # of tau and chi, and rho = Q tau/tau_0 = 2 across the plane of rho and chi.
@@ -7087,6 +7092,11 @@ class Slices(unittest.TestCase):
                         # The event u = v = sin(t/2) where both waves have passed, drawn with p, q = u, v.
                         for X, T in points:
                             self.assertLess(abs(X) + abs(T - 2 * math.sin(t / 2)), 2e-4, where)
+                    elif metric_id == "lim_spike":
+                        # The event on the spike x = 0 at tau = t: p = q = arctan(e^(-t)), so X = 0 and
+                        # T = 2 arctan(e^(-t)).
+                        for X, T in points:
+                            self.assertLess(abs(X) + abs(T - 2 * math.atan(math.exp(-t))), 2e-4, where)
                     elif metric_id == "belinski_zakharov":
                         # The event on xi = 0 at tau = t, z = 0 at ct = w sinh(t): X = 0 and T = 2 arctan(sinh t).
                         for X, T in points:
