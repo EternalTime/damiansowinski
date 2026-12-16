@@ -634,6 +634,11 @@
       "id": "gravitys_rainbow",
       "kind": "generalisation",
       "text": "Schwarzschild's metric with $dt^2$ divided by $f^2$ and the spatial part by $g^2$, functions of the energy of the probe; the horizon stays at $r_s$ and its area becomes $4\\pi r_s^2/g^2$ [magueijo2004]."
+    },
+    {
+      "id": "phantom_wormholes",
+      "kind": "composite",
+      "text": "Wormholes of phantom energy cut at a finite radius and joined to Schwarzschild's exterior, Sergey Sushkov's and Francisco Lobo's of 2005 [sushkov2005, lobo2005]."
     }
   ],
   "references": [
@@ -801,7 +806,9 @@
     "blau2004penrose",
     "collins2004bumpy",
     "magueijo2004",
-    "modesto2009"
+    "modesto2009",
+    "sushkov2005",
+    "lobo2005"
   ],
   "coordinates": [
     {

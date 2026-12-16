@@ -127,6 +127,11 @@
       "id": "zero_scalar_curvature_wormholes",
       "kind": "special_case",
       "text": "Wormholes of vanishing scalar curvature with $b = r_s$ and $e^{\\Phi} = \\kappa + \\lambda\\sqrt{1 - r_s/r}$, which Dadhich, Kar, Mukherjee, and Visser found in 2002 [dadhich2002]."
+    },
+    {
+      "id": "phantom_wormholes",
+      "kind": "special_case",
+      "text": "Its members whose radial pressure is phantom energy's, $p_r = w\\rho$ with $w < -1$, so that choosing $\\Phi$ or $b$ fixes the other. Sergey Sushkov and Francisco Lobo found them independently in 2005 [sushkov2005, lobo2005]."
     }
   ],
   "references": [
@@ -161,7 +166,9 @@
     "giddings1988",
     "visser1997",
     "barcelo1999",
-    "dadhich2002"
+    "dadhich2002",
+    "sushkov2005",
+    "lobo2005"
   ],
   "coordinates": [
     {

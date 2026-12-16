@@ -99,6 +99,11 @@
       "id": "conformal_scalar_wormholes",
       "kind": "family",
       "text": "A wormhole of a massless scalar field with the ordinary sign of energy, coupled to the curvature with the strength $1/6$. Its effective Newton constant has opposite signs at the two ends [barcelo1999]."
+    },
+    {
+      "id": "phantom_wormholes",
+      "kind": "family",
+      "text": "Wormholes threaded by phantom energy treated as a fluid, its radial pressure $p_r = w\\rho$ with $w < -1$, which Sergey Sushkov and Francisco Lobo found independently in 2005 [sushkov2005, lobo2005]."
     }
   ],
   "references": [
@@ -127,7 +132,9 @@
     "kodama1978",
     "bronnikov2024",
     "giddings1988",
-    "barcelo1999"
+    "barcelo1999",
+    "sushkov2005",
+    "lobo2005"
   ],
   "coordinates": [
     {

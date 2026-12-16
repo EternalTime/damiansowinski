@@ -100,6 +100,11 @@
       "id": "teo_wormhole",
       "kind": "family",
       "text": "Teo's rotating wormhole. Kar, Jana, and Kar set the wormhole with Schwarzschild's space spinning another way, with Kerr's black hole as its limit $\\kappa = 0$ [kar2025rotating]."
+    },
+    {
+      "id": "phantom_wormholes",
+      "kind": "family",
+      "text": "Wormholes threaded by phantom energy, for which Francisco Lobo used the measure of energy condition violation that Matt Visser, Sayan Kar, and Naresh Dadhich tested on a piece of one of these wormholes [lobo2005, visser2003small]."
     }
   ],
   "references": [
@@ -124,7 +129,8 @@
     "bolokhov2025",
     "pappas2025",
     "lutfuoglu2026",
-    "damour2007"
+    "damour2007",
+    "lobo2005"
   ],
   "coordinates": [
     {

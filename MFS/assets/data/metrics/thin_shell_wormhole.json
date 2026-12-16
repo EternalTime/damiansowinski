@@ -2755,6 +2755,11 @@
       "id": "zero_scalar_curvature_wormholes",
       "kind": "family",
       "text": "A smooth wormhole of vanishing scalar curvature, a piece of which Visser, Kar, and Dadhich joined to Schwarzschild's exterior with a thin shell [visser2003small]."
+    },
+    {
+      "id": "phantom_wormholes",
+      "kind": "family",
+      "text": "Wormholes threaded by phantom energy, which Francisco Lobo joined to Schwarzschild's exterior with a thin shell at a radius beyond the throat [lobo2005]. Valerio Faraoni and Werner Israel modelled a wormhole accreting phantom energy as a thin shell [faraoni2005]."
     }
   ],
   "references": [
@@ -2786,6 +2791,8 @@
     "schein1996",
     "visser1997",
     "barcelo1999",
-    "visser2003small"
+    "visser2003small",
+    "lobo2005",
+    "faraoni2005"
   ]
 }

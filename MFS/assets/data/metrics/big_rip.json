@@ -61,6 +61,11 @@
       "id": "chaplygin_gas",
       "kind": "family",
       "text": "With $B < 0$ in its density $\\sqrt{A + B/a^6}$ the gas is a phantom whose density grows toward a constant. Its universe tends to de Sitter space and has no Big Rip [bouhmadi2005escaping]."
+    },
+    {
+      "id": "phantom_wormholes",
+      "kind": "family",
+      "text": "Static wormholes threaded by phantom energy, its radial pressure $p_r = w\\rho$ with $w < -1$ [sushkov2005, lobo2005]. Mauricio Cataldo and Paola Meza found one expanding inside a universe that ends in a Big Rip [cataldo2013]."
     }
   ],
   "references": [
@@ -75,7 +80,10 @@
     "ellis1973",
     "bronnikov2022",
     "murphy1973",
-    "bouhmadi2005escaping"
+    "bouhmadi2005escaping",
+    "sushkov2005",
+    "lobo2005",
+    "cataldo2013"
   ],
   "coordinates": [
     {
