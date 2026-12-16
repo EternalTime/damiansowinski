@@ -1,0 +1,3311 @@
+{
+  "id": "colliding_bubbles",
+  "name": "Colliding Bubbles",
+  "short_name": "Colliding Bubbles",
+  "description": "The spacetime of two bubbles of new vacuum that collide in an inflating false vacuum, built by Ben Freivogel, Gary Horowitz, and Stephen Shenker in 2007. Spencer Chang, Matthew Kleban, and Thomas S. Levi, and independently Anthony Aguirre and Matthew Johnson, extended it in 2008 to any pair of vacuum energies. The collision leaves only the rotations about the line between the bubbles and the boosts across it, so each region is a vacuum with hyperbolic planes in place of spheres, joined to the others across shells of radiation and a domain wall.",
+  "tags": [
+    "bubble",
+    "thin shell",
+    "matched solution",
+    "junction conditions",
+    "domain wall",
+    "null dust",
+    "cosmology",
+    "inflation",
+    "hyperbolic space",
+    "de Sitter",
+    "anti-de Sitter",
+    "cosmological constant",
+    "black hole",
+    "event horizon",
+    "timelike singularity",
+    "curvature singularity",
+    "time-dependent",
+    "exact solution",
+    "Lorentzian",
+    "Einstein equations",
+    "four-dimensional",
+    "idealized model"
+  ],
+  "signature": "(-,+,+,+)",
+  "convention": "The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+  "history": "The bubble of new vacuum that Sidney Coleman and Frank De Luccia described in 1980 is unchanged by the rotations and boosts about the event where it appears, the group SO(3,1) [coleman1980, chang2008]. A second bubble leaves only the rotations about the line through both centres and the boosts across that line, the group SO(2,1) [chang2008, freivogel2007]. Stephen Hawking, Ian Moss, and John Stewart pointed out this symmetry in 1982 and simulated colliding bubbles of a field with two minima [hawking1982collisions, kleban2011, easther2009]. Zhong Chao Wu joined the vacuum regions of two colliding bubbles of zero vacuum energy across thin walls in 1983 and derived a uniqueness theorem for this symmetry, by which each region is flat, de Sitter, pseudo-Schwarzschild, or pseudo-Schwarzschild-de Sitter and has no gravitational radiation [wu1983, aguirre2011status, moss1994]. Moss revisited the collision in 1994 with shells of radiation that leave the point of impact at the speed of light, and found that the metric of any one of the four regions around that point is fixed by the other three, so that two colliding bubbles \"can never form a black hole\" and three can focus the energy of their walls without bound [moss1994].¶Raphael Bousso, Ben Freivogel, and I-Sheng Yang built in 2006 an exact collision of two bubbles of zero vacuum energy in an inflating false vacuum, with the energy of the walls converted to dust, and found that the dust spreads apart without collapsing [bousso2006]. Jaume Garriga, Alan Guth, and Alexander Vilenkin found in 2007 that an observer away from the centre of a bubble sees collisions arrive most often from the outward direction however long after the onset of inflation, an effect they called the \"persistence of memory\" [garriga2007]. Anthony Aguirre, Matthew Johnson, and Assaf Shomer found that year that most observers have many collisions in their past, each covering most of the sky [aguirre2007]. Freivogel, Gary Horowitz, and Stephen Shenker built that year the spacetime of a bubble of zero vacuum energy struck by a crunching bubble of negative vacuum energy, joining pieces of known vacua across two shells of radiation and a domain wall [freivogel2007]. Behind a shell of radiation the flat region becomes the hyperbolic Schwarzschild solution, whose singularity is timelike, so that \"this spacetime does not describe a black hole\", and the region of negative vacuum energy becomes a hyperbolic black hole of anti-de Sitter space [freivogel2007]. A domain wall with more than a critical tension, that of a wall between two supersymmetric vacua, is expelled from the bubble of zero vacuum energy, and a wall at that tension stays inside it, removes \"a finite fraction of future infinity\", and hides the crunch \"behind the horizon of a stable hyperbolic black hole\" [freivogel2007].¶Spencer Chang, Matthew Kleban, and Thomas S. Levi extended the construction in 2008 to any vacuum energy in either bubble, which adds a hyperbolic Schwarzschild solution of positive vacuum energy with a horizon and a timelike singularity [chang2008]. A stationary black hole in four dimensions has a spherical horizon; this spacetime changes with time outside its horizon, and its horizon is a hyperbolic plane [chang2008]. Chang, Kleban, and Levi found that year that the collision breaks the isotropy of the universe inside a bubble along a cosmological \"axis of evil\", and that observers in the bubble with the smaller cosmological constant are safer from the wall between the bubbles [chang2008]. Aguirre and Johnson solved the same problem independently that year and found that the mass parameter a collision leaves is never zero and is set by the radius of the hyperbolic plane on which the bubbles meet [aguirre2008]. With Martin Tysanner they simulated the fields of colliding bubbles in 2009 and found that when the wall between the bubbles accelerates away, the region after the collision develops spacelike surfaces of homogeneity of infinite extent, so that observers can live to the future of a collision [aguirre2009]. Chang, Kleban, and Levi found that year that the mark of a collision on the microwave sky depends only on the angle from the direction of the collision, a disc that can be hot or cold [chang2009].¶Richard Easther, John T. Giblin, Lam Hui, and Eugene A. Lim found in 2009 that the energy of two colliding walls can push the field into a vacuum lower than those of both bubbles, a classical transition [easther2009]. Johnson and Yang added gravity in 2010 and found that the new vacuum can have more energy than the colliding bubbles, but not more than the false vacuum they grew in [johnson2010]. Stephen Feeney, Johnson, Daniel Mortlock, and Hiranya Peiris searched the WMAP sky of seven years for such discs in 2011 and constrained the average number of detectable collisions on the full sky below 1.6 at 68 percent confidence [feeney2011]. Kleban wrote that year a closed form of the spacetime after a collision with vacuum energy and ingoing radiation of any profile, \"the first time this solution has appeared in print\" [kleban2011]. Johnson, Peiris, and Luis Lehner solved the collision in full general relativity in 2012, found the thin wall junction conditions accurate, and showed that slow roll inflation can go on after a collision [johnson2012]. Roberto Gobbetti and Kleban argued that year that whether the disc is hot or cold depends on the kind of vacuum inside the colliding bubble [gobbetti2012].¶Carroll L. Wainwright, Johnson, Peiris, Aguirre, Lehner, and Steven Liebling simulated a collision in 2014 in full general relativity from the nucleation of the bubbles to reheating, and found that for one Lagrangian the temperature profile of the disc is a power law in the cosine of the angle from its centre [wainwright2014]. Feeney, Franz Elsner, Johnson, and Peiris forecast in 2015 that data from the Planck satellite would have \"the final word on bubble collisions in the CMB\" [feeney2015]. Johnson, Wainwright, Aguirre, and Peiris computed the whole spacetime of a collision in 2016 and found surfaces of constant field that become nearly homogeneous deep inside the region the collision affects, even in the bubble into which the wall accelerates, so that \"Such collisions are not fatal\" [johnson2016]. Hongbo Cai, Pengjie Zhang, and Yilun Guan proposed in 2026 to look for a collision in the quadrupole of the microwave background at distant electrons, and forecast constraints about an order of magnitude tighter than those from the primary microwave background [cai2026].",
+  "related": [
+    {
+      "id": "coleman_de_luccia",
+      "kind": "piece",
+      "text": "Each bubble before the collision, a bubble of Coleman and De Luccia, whose symmetry SO(3,1) the collision lowers to SO(2,1) [coleman1980, freivogel2007]."
+    },
+    {
+      "id": "ab_metrics",
+      "kind": "piece",
+      "text": "Behind a shell of radiation the region of zero vacuum energy is the hyperbolic Schwarzschild solution, A II of Ehlers and Kundt's table inside its cone, with $b = t_0$ [freivogel2007, moss1994]."
+    },
+    {
+      "id": "topological_black_hole",
+      "kind": "piece",
+      "text": "Behind a shell of radiation the region of negative vacuum energy is the hyperbolic black hole of anti-de Sitter space, which has a horizon for any $GM > -L/(3\\sqrt{3})$ [freivogel2007]."
+    },
+    {
+      "id": "milne",
+      "kind": "piece",
+      "text": "The inside of a bubble of zero vacuum energy before the collision, Milne's universe with its hyperbolic space sliced into hyperbolic planes [bousso2006]."
+    },
+    {
+      "id": "minkowski",
+      "kind": "special_case",
+      "text": "With $t_0 = 0$ the region of zero vacuum energy is flat spacetime, each slice of constant $t$ a line times a hyperbolic plane [freivogel2007, chang2008]."
+    },
+    {
+      "id": "de_sitter",
+      "kind": "special_case",
+      "text": "With $t_0 = 0$ the region of positive vacuum energy is de Sitter space, each slice of constant $t$ a circle times a hyperbolic plane [chang2008, gobbetti2012]."
+    },
+    {
+      "id": "anti_de_sitter",
+      "kind": "special_case",
+      "text": "With $M = 0$ the region of negative vacuum energy is anti-de Sitter space in hyperbolic coordinates, where $r = 0$ is a coordinate singularity [freivogel2007]."
+    },
+    {
+      "id": "schwarzschild_de_sitter",
+      "kind": "dual",
+      "text": "Schwarzschild-de Sitter space with hyperbolic planes in place of spheres is the region of positive vacuum energy after a collision, \"essentially an analytically continued Schwarzschild-de Sitter black hole\" [kleban2011]."
+    },
+    {
+      "id": "vaidya",
+      "kind": "family",
+      "text": "Vaidya's star radiates across spheres; in Kleban's spacetime after a collision ingoing radiation of any profile crosses hyperbolic planes, in a vacuum of positive energy [kleban2011]."
+    }
+  ],
+  "references": [
+    "coleman1980",
+    "chang2008",
+    "freivogel2007",
+    "hawking1982collisions",
+    "kleban2011",
+    "easther2009",
+    "wu1983",
+    "aguirre2011status",
+    "moss1994",
+    "bousso2006",
+    "garriga2007",
+    "aguirre2007",
+    "aguirre2008",
+    "aguirre2009",
+    "chang2009",
+    "johnson2010",
+    "feeney2011",
+    "johnson2012",
+    "gobbetti2012",
+    "wainwright2014",
+    "feeney2015",
+    "johnson2016",
+    "cai2026"
+  ],
+  "coordinates": [
+    {
+      "id": "positive_vacuum",
+      "name": "Positive Vacuum Energy",
+      "coords": [
+        "t",
+        "x",
+        "\\rho",
+        "\\phi"
+      ],
+      "domains": [
+        "t \\in (0, \\infty)",
+        "x \\in (-\\infty, \\infty)",
+        "\\rho \\in [0, \\infty)",
+        "\\phi \\in [0, 2\\pi)",
+        "t = t_h \\;\\text{(the horizon, for } t_0 > 0 \\text{)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "\\ell",
+          "description": "Radius of curvature of the de Sitter space of this region, a length, with $\\Lambda = 3/\\ell^2$"
+        },
+        {
+          "symbol": "t_0",
+          "description": "Mass parameter of a region after the collision, a length, zero before the shell of radiation arrives"
+        }
+      ],
+      "convention": "We use units with $c = 1$ and coordinates $(t, x, \\rho, \\phi)$, with $t$ and $x$ having dimensions of length and $\\Lambda = 3/\\ell^2$. The region of positive vacuum energy in a collision is de Sitter space with $t_0 = 0$, which $x$ of period $2\\pi\\ell$ covers once, and a hyperbolic Schwarzschild solution of positive vacuum energy behind a shell of radiation. For $t_0 > 0$ the horizon $t_h$ is the one root of $1 + t^2/\\ell^2 = t_0/t$, and $t = 0$ is a timelike curvature singularity. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = -\\dfrac{dt^2}{1 + \\dfrac{t^2}{\\ell^2} - \\dfrac{t_0}{t}} + \\left(1 + \\dfrac{t^2}{\\ell^2} - \\dfrac{t_0}{t}\\right)dx^2 + t^2\\left(d\\rho^2 + \\sinh^2\\rho\\,d\\phi^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{\\ell^2\\,t}{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "\\dfrac{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}{\\ell^2\\,t}"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "t^2"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "t^2\\sinh^2\\rho"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}{\\ell^2\\,t}"
+        },
+        {
+          "indices": [
+            "x",
+            "x"
+          ],
+          "value": "\\dfrac{\\ell^2\\,t}{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "\\dfrac{1}{t^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{1}{t^2\\sinh^2\\rho}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + \\ell^2\\,t_0}{2t\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2t\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2t\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{1}{t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{1}{t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{1}{t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{1}{t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\sinh\\rho\\cosh\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\cosh\\rho}{\\sinh\\rho}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\cosh\\rho}{\\sinh\\rho}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\ell^2\\left(2t^3 + \\ell^2\\,t_0\\right)}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-t"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "t"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "t"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-t^2\\sinh\\rho\\cosh\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "t^2\\sinh\\rho\\cosh\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "t^2\\sinh\\rho\\cosh\\rho"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{\\left(t^3 - \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(t^3 - \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\rho",
+                  "x",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\rho",
+                  "\\rho",
+                  "x"
+                ],
+                "value": "-\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\phi",
+                  "x",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\phi",
+                  "\\phi",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{t^3 - \\ell^2\\,t_0}{t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "-\\dfrac{t^3 - \\ell^2\\,t_0}{t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + \\ell^2\\,t_0}{2t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + \\ell^2\\,t_0}{2t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "x",
+                  "x",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "x",
+                  "\\rho",
+                  "x"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "x",
+                  "x",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "x",
+                  "\\phi",
+                  "x"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(t^3 - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(t^3 - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{t^3 - \\ell^2\\,t_0}{\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t^3 - \\ell^2\\,t_0}{\\ell^2\\,t}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "-\\dfrac{t^3 - \\ell^2\\,t_0}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{t^3 - \\ell^2\\,t_0}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{t^3 - \\ell^2\\,t_0}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "-\\dfrac{t^3 - \\ell^2\\,t_0}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + \\ell^2\\,t_0}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\rho",
+                  "x",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\rho",
+                  "\\rho",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "x",
+                  "x",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "x",
+                  "\\rho",
+                  "x"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\phi",
+                  "x",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\phi",
+                  "\\phi",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "x",
+                  "x",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "x",
+                  "\\phi",
+                  "x"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{t\\left(t^3 - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{t\\left(t^3 - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{t\\left(t^3 - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t\\left(t^3 - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{\\ell^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3t}{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3t^3 + 3\\ell^2\\,t - 3\\ell^2\\,t_0}{\\ell^4\\,t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3t^2}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3t^2\\sinh^2\\rho}{\\ell^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3t^3 + 3\\ell^2\\,t - 3\\ell^2\\,t_0}{\\ell^4\\,t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "\\dfrac{3t}{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3}{\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3}{\\ell^2\\,t^2\\sinh^2\\rho}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{12}{\\ell^2}",
+      "kretschmann": "K = \\dfrac{24}{\\ell^4} + \\dfrac{12t_0^2}{t^6}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3t}{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{3t^3 + 3\\ell^2\\,t - 3\\ell^2\\,t_0}{\\ell^4\\,t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3t^2}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{3t^2\\sinh^2\\rho}{\\ell^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3t^3 + 3\\ell^2\\,t - 3\\ell^2\\,t_0}{\\ell^4\\,t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "x"
+                ],
+                "value": "-\\dfrac{3t}{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\,t^2\\sinh^2\\rho}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "-\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t_0}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{t_0}{2t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\rho",
+                  "x",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t_0}{2t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\rho",
+                  "\\rho",
+                  "x"
+                ],
+                "value": "-\\dfrac{t_0}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{t_0\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{t_0\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\phi",
+                  "x",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{t_0\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\phi",
+                  "\\phi",
+                  "x"
+                ],
+                "value": "-\\dfrac{t_0\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,t_0}{t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{\\ell^2\\,t_0}{t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\ell^2\\,t_0}{2t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,t_0}{2t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\ell^2\\,t_0}{2t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,t_0}{2t^2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "x",
+                  "x",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "x",
+                  "\\rho",
+                  "x"
+                ],
+                "value": "\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "x",
+                  "x",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "x",
+                  "\\phi",
+                  "x"
+                ],
+                "value": "\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{t_0\\sinh^2\\rho}{t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t_0\\sinh^2\\rho}{t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{t_0}{t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{t_0}{t}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "t",
+                  "x"
+                ],
+                "value": "\\dfrac{t_0}{t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "x",
+                  "x",
+                  "t"
+                ],
+                "value": "-\\dfrac{t_0}{t^3}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "t",
+                  "x"
+                ],
+                "value": "-\\dfrac{t_0}{t^3}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "t",
+                  "x",
+                  "t"
+                ],
+                "value": "\\dfrac{t_0}{t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,t_0}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{\\ell^2\\,t_0}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\ell^2\\,t_0}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,t_0}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,t_0\\sinh^2\\rho}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\ell^2\\,t_0\\sinh^2\\rho}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\ell^2\\,t_0\\sinh^2\\rho}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\ell^2\\,t_0\\sinh^2\\rho}{2\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\rho",
+                  "x",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\rho",
+                  "\\rho",
+                  "x"
+                ],
+                "value": "-\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "x",
+                  "x",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "x",
+                  "\\rho",
+                  "x"
+                ],
+                "value": "\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\phi",
+                  "x",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "x",
+                  "\\phi",
+                  "\\phi",
+                  "x"
+                ],
+                "value": "-\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "x",
+                  "x",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "x",
+                  "\\phi",
+                  "x"
+                ],
+                "value": "\\dfrac{t_0\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "-t\\,t_0\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "t\\,t_0\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "t\\,t_0\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "-t\\,t_0\\sinh^2\\rho"
+              }
+            ]
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} - \\dfrac{2t^3 + \\ell^2\\,t_0}{2t\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}\\dot{t}^2 + \\dfrac{\\left(2t^3 + \\ell^2\\,t_0\\right)\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}{2\\ell^4\\,t^3}\\dot{x}^2 + \\dfrac{t^3 + \\ell^2\\,t - \\ell^2\\,t_0}{\\ell^2}\\dot{\\rho}^2 + \\dfrac{\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)\\sinh^2\\rho}{\\ell^2}\\dot{\\phi}^2 = 0",
+        "\\ddot{x} + \\dfrac{2t^3 + \\ell^2\\,t_0}{t\\left(t^3 + \\ell^2\\,t - \\ell^2\\,t_0\\right)}\\dot{t}\\dot{x} = 0",
+        "\\ddot{\\rho} + \\dfrac{2}{t}\\dot{t}\\dot{\\rho} - \\sinh\\rho\\cosh\\rho\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\phi} + \\dfrac{2}{t}\\dot{t}\\dot{\\phi} + \\dfrac{2\\cosh\\rho}{\\sinh\\rho}\\dot{\\rho}\\dot{\\phi} = 0"
+      ]
+    },
+    {
+      "id": "radiation",
+      "name": "Positive Vacuum Energy, Ingoing Radiation",
+      "coords": [
+        "w",
+        "t",
+        "\\rho",
+        "\\phi"
+      ],
+      "domains": [
+        "w \\in (-\\infty, \\infty)",
+        "t \\in (0, \\infty)",
+        "\\rho \\in [0, \\infty)",
+        "\\phi \\in [0, 2\\pi)",
+        "1 + \\dfrac{t^2}{\\ell^2} = \\dfrac{m}{t} \\;\\text{(the apparent horizon)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "\\ell",
+          "description": "Radius of curvature of the de Sitter space of this region, a length, with $\\Lambda = 3/\\ell^2$"
+        },
+        {
+          "symbol": "m = m(w)",
+          "description": "Mass function, a length, which grows as radiation falls across the null surfaces of constant $w$"
+        }
+      ],
+      "convention": "We use units with $c = 1$ and coordinates $(w, t, \\rho, \\phi)$, with $w$ and $t$ having dimensions of length and $\\Lambda = 3/\\ell^2$. The region of positive vacuum energy after a collision has radiation falling across it along the null surfaces of constant $w$, with $T_{ww} = m'(w)/(8\\pi G t^2)$. With $m$ constant it is the region without radiation, $t_0 = m$, in $w = x + \\int dt/(1 + t^2/\\ell^2 - m/t)$, and $t = 0$ is a curvature singularity. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+      "line_element": "ds^2 = \\left(1 + \\dfrac{t^2}{\\ell^2} - \\dfrac{m}{t}\\right)dw^2 - 2\\,dw\\,dt + t^2\\left(d\\rho^2 + \\sinh^2\\rho\\,d\\phi^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "w",
+            "w"
+          ],
+          "value": "\\dfrac{t^3 + \\ell^2\\,t - m\\,\\ell^2}{\\ell^2\\,t}"
+        },
+        {
+          "indices": [
+            "w",
+            "t"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "t",
+            "w"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "t^2"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "t^2\\sinh^2\\rho"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "w",
+            "t"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "t",
+            "w"
+          ],
+          "value": "-1"
+        },
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{t^3 + \\ell^2\\,t - m\\,\\ell^2}{\\ell^2\\,t}"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "\\dfrac{1}{t^2}"
+        },
+        {
+          "indices": [
+            "\\phi",
+            "\\phi"
+          ],
+          "value": "\\dfrac{1}{t^2\\sinh^2\\rho}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "w"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "t"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "w"
+                ],
+                "value": "\\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t^3 + \\ell^2\\,t - m\\,\\ell^2}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\sinh^2\\rho}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{1}{t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{1}{t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{1}{t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{1}{t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\sinh\\rho\\cosh\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\cosh\\rho}{\\sinh\\rho}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\cosh\\rho}{\\sinh\\rho}"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{m'}{2t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-t"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "t"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "t"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-t^2\\sinh\\rho\\cosh\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "t^2\\sinh\\rho\\cosh\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "t^2\\sinh\\rho\\cosh\\rho"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(t^3 - m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{\\left(t^3 - m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{m'}{2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "\\dfrac{m'}{2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{m'\\,\\sinh^2\\rho}{2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "\\dfrac{m'\\,\\sinh^2\\rho}{2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "\\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "\\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(t^3 - m\\,\\ell^2\\right)\\sinh^2\\rho}{\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(t^3 - m\\,\\ell^2\\right)\\sinh^2\\rho}{\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{t^3 - m\\,\\ell^2}{\\ell^2\\,t^3}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "\\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "-\\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\right)\\sinh^2\\rho}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\left(\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\right)\\sinh^2\\rho}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{\\left(\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\right)\\sinh^2\\rho}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "\\dfrac{\\left(\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\right)\\sinh^2\\rho}{2\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "-\\dfrac{\\left(2t^3 + m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{t\\left(t^3 - m\\,\\ell^2\\right)\\sinh^2\\rho}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{t\\left(t^3 - m\\,\\ell^2\\right)\\sinh^2\\rho}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{t\\left(t^3 - m\\,\\ell^2\\right)\\sinh^2\\rho}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{t\\left(t^3 - m\\,\\ell^2\\right)\\sinh^2\\rho}{\\ell^2}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "\\dfrac{\\ell^4\\,m' + 3t\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3t^2}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3t^2\\sinh^2\\rho}{\\ell^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{m'}{t^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\ell^4\\,m' - 3t\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3}{\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{3}{\\ell^2\\,t^2\\sinh^2\\rho}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = \\dfrac{12}{\\ell^2}",
+      "kretschmann": "K = \\dfrac{24}{\\ell^4} + \\dfrac{12m^2}{t^6}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "\\dfrac{\\ell^4\\,m' - 3t\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3t^2}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{3t^2\\sinh^2\\rho}{\\ell^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "w"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{m'}{t^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{3}{\\ell^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{\\ell^4\\,m' + 3t\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{\\ell^4\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{3}{\\ell^2\\,t^2\\sinh^2\\rho}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{m}{t^3}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "w",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{m}{t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{m}{t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{m}{t^3}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "-\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "-\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^2\\,t^4}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{m}{2t^3}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{m}{2t^3}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{m}{2t^3}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "-\\dfrac{m}{2t^3}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{m}{2t^3}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{m}{2t^3}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{m}{2t^3}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "-\\dfrac{m}{2t^3}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{m\\sinh^2\\rho}{t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{m\\sinh^2\\rho}{t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{m}{t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{m}{t}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "w",
+                  "t"
+                ],
+                "value": "\\dfrac{m}{t^3}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "t",
+                  "t",
+                  "w"
+                ],
+                "value": "-\\dfrac{m}{t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "w",
+                  "t"
+                ],
+                "value": "-\\dfrac{m}{t^3}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "w",
+                  "t",
+                  "w"
+                ],
+                "value": "\\dfrac{m}{t^3}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "-\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "w",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "w",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "w"
+                ],
+                "value": "-\\dfrac{m}{2t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "-\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "\\dfrac{m\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\sinh^2\\rho}{2\\ell^2\\,t^2}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "w",
+                  "\\phi",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "-\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\phi",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "t",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "w",
+                  "\\phi",
+                  "t"
+                ],
+                "value": "-\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "w",
+                  "\\phi"
+                ],
+                "value": "\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "t",
+                  "\\phi",
+                  "w"
+                ],
+                "value": "-\\dfrac{m\\sinh^2\\rho}{2t}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "-m\\,t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\phi",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "m\\,t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\rho",
+                  "\\phi"
+                ],
+                "value": "m\\,t\\sinh^2\\rho"
+              },
+              {
+                "indices": [
+                  "\\phi",
+                  "\\rho",
+                  "\\phi",
+                  "\\rho"
+                ],
+                "value": "-m\\,t\\sinh^2\\rho"
+              }
+            ]
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{w} + \\dfrac{2t^3 + m\\,\\ell^2}{2\\ell^2\\,t^2}\\dot{w}^2 + t\\,\\dot{\\rho}^2 + t\\sinh^2\\rho\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{t} + \\dfrac{\\ell^4\\,t^2\\,m' + \\left(2t^3 + m\\,\\ell^2\\right)\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)}{2\\ell^4\\,t^3}\\dot{w}^2 - \\dfrac{2t^3 + m\\,\\ell^2}{\\ell^2\\,t^2}\\dot{w}\\dot{t} + \\dfrac{t^3 + \\ell^2\\,t - m\\,\\ell^2}{\\ell^2}\\dot{\\rho}^2 + \\dfrac{\\left(t^3 + \\ell^2\\,t - m\\,\\ell^2\\right)\\sinh^2\\rho}{\\ell^2}\\dot{\\phi}^2 = 0",
+        "\\ddot{\\rho} + \\dfrac{2}{t}\\dot{t}\\dot{\\rho} - \\sinh\\rho\\cosh\\rho\\,\\dot{\\phi}^2 = 0",
+        "\\ddot{\\phi} + \\dfrac{2}{t}\\dot{t}\\dot{\\phi} + \\dfrac{2\\cosh\\rho}{\\sinh\\rho}\\dot{\\rho}\\dot{\\phi} = 0"
+      ]
+    }
+  ]
+}

@@ -38065,5 +38065,8 @@ _noncommutative_black_hole.register(sys.modules[__name__])
 import invisibility_cloak as _invisibility_cloak
 _invisibility_cloak.register(sys.modules[__name__])
 
+import colliding_bubbles as _colliding_bubbles
+_colliding_bubbles.register(sys.modules[__name__])
+
 if __name__ == "__main__":
     main()

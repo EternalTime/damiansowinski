@@ -488,6 +488,15 @@ REGIONS = {
 WHOLE = {("brane_wall_universe", "gaussian_normal")}
 
 OVERRULED = {
+    ("colliding_bubbles", "stationary"): (
+        False, "the shells of radiation and the wall move through every region of the collision; d_x is timelike "
+               "only between the horizon t = t_h and the timelike singularity, outside the horizon the region of "
+               "positive vacuum energy changes with time, Chang, Kleban, and Levi, arXiv:0712.2261, footnote 1, and "
+               "the chart of radiation has no timelike Killing field where m'(w) is not zero"),
+    ("colliding_bubbles", "static"): (
+        False, "the shells of radiation and the wall move through every region of the collision; d_x is timelike "
+               "only between the horizon t = t_h and the timelike singularity, and outside the horizon the region of "
+               "positive vacuum energy changes with time, Chang, Kleban, and Levi, arXiv:0712.2261, footnote 1"),
     ("karch_randall", "spherically symmetric"): (
         False, "the one-sided global chart writes all of anti-de Sitter space on its 3-spheres of psi, theta and phi, "
                "and the wall sinh(chi) cos(psi) = sinh(r_0/L) cuts each of them, leaving the rotations of the 2-spheres "
