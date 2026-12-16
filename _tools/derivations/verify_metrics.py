@@ -5873,5 +5873,8 @@ RATES.update(_black_rings.RATES)
 import gravitys_rainbow as _gravitys_rainbow
 DIMENSIONS.update(_gravitys_rainbow.DIMENSIONS)
 
+import loop_quantum_black_hole as _loop_quantum_black_hole
+DIMENSIONS.update(_loop_quantum_black_hole.DIMENSIONS)
+
 if __name__ == "__main__":
     sys.exit(main())
