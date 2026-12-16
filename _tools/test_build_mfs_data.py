@@ -4613,6 +4613,9 @@ class Slices(unittest.TestCase):
                 return (lambda X: 0.0), [0.0]
             return (lambda X: 0.0), list(self.reach(surface))
 
+        if key == "colliding_bubbles/positive_vacuum/region":
+            # The hyperbolic plane embedded at t = 2l, x = 0 meets the plane of x and t, at rho = 0, in one point.
+            return (lambda X: 2.0), [0.0]
         if key.startswith("spacelike_branes/"):
             # The one moment of the S0-brane, tau = 2 tau_0 at Q = tau_0 = 1: the line tau = 2 across its plane
             # of tau and chi, and rho = Q tau/tau_0 = 2 across the plane of rho and chi.
@@ -7196,6 +7199,15 @@ class Slices(unittest.TestCase):
                         self.assertTrue(all(X >= -1e-9 for X, _ in points), where)
                         v_end = 4 + 4 * math.tan(qs[-1])
                         self.assertLess(abs((v_end - t) - 6), 2e-2 * (1 + v_end * v_end / 16), where)
+                    elif metric_id == "colliding_bubbles":
+                        # The plane embedded at t = 2l, x = 0 is one point on the axis X = 0, where Kruskal's
+                        # UV = tan p tan q is W(2) = e^(4 t_*(2))/S of colliding_bubbles_drawings.
+                        root7 = math.sqrt(7)
+                        w2 = 0.5 * math.exp(5 / root7 * (math.atan(5 / root7) - math.atan(1 / root7)))
+                        self.assertEqual(len(points), 1, where)
+                        (X, T), = points
+                        self.assertAlmostEqual(X, 0.0, delta=2e-4, msg=where)
+                        self.assertAlmostEqual(math.tan(T / 2) ** 2, w2, delta=1e-3 * w2, msg=where)
                     elif metric_id == "hosotani_universe":
                         # The one maximum-radius sphere is eta=pi/2 across 0<=chi<=pi.
                         self.assertTrue(all(abs(T - math.pi / 2) < 2e-4 for _, T in points), where)

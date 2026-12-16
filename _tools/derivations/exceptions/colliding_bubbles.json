@@ -1,0 +1,10 @@
+{
+  "hidden": [
+    {
+      "reason": "The chart of radiation is drawn with a declared shell, and its w fixes x only up to a constant, so the plane embedded at t = 2l, x = 0 has no one place on it.",
+      "drawings": [
+        "colliding_bubbles/radiation/shell"
+      ]
+    }
+  ]
+}
