@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 315,
+  "count": 316,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -13148,6 +13148,11 @@
           "id": "maitra_dust",
           "kind": "family",
           "text": "Dust in differential rotation filling all of space about an axis, regular everywhere. Bonnor and B. R. Steadman fitted a vacuum around a cylinder of it in 2009 and found no closed timelike curves inside or out [maitra1966, bonnor2009maitra]."
+        },
+        {
+          "id": "cooperstock_tieu_galaxy",
+          "kind": "family",
+          "text": "Cooperstock and Tieu's galaxy of 2005, dust of the same class built from Bessel modes and solved to first order in $G$, whose plane is a curvature singularity of negative mass [cooperstock2005, bratek2007]."
         }
       ],
       "references": [
@@ -24507,6 +24512,373 @@
       ]
     },
     {
+      "id": "cooperstock_tieu_galaxy",
+      "name": "Cooperstock-Tieu Galaxy",
+      "short_name": "Cooperstock-Tieu",
+      "description": "An approximate solution of Einstein's equations, to first order in Newton's constant, for dust turning steadily about an axis, fitted by Fred I. Cooperstock and Steven Tieu to the rotation curves of spiral galaxies in 2005. One function, a sum of Bessel modes, sets the speed and the density of the dust, and its derivative jumps across the plane of the galaxy. Herbert Balasin and Daniel Grumiller found an exact solution of the same kind in 2008 with no jump at the plane.",
+      "tags": [
+        "dust",
+        "rotating",
+        "axisymmetric",
+        "stationary",
+        "rigid rotation",
+        "dark matter",
+        "approximate solution",
+        "exact solution",
+        "harmonic function",
+        "thin shell",
+        "negative mass",
+        "weak energy condition",
+        "frame dragging",
+        "gravitomagnetism",
+        "closed timelike curves",
+        "conical singularity",
+        "cosmic string",
+        "curvature singularity",
+        "gravitational lensing",
+        "weak field",
+        "idealized model",
+        "Lorentzian",
+        "Einstein equations",
+        "four-dimensional"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "Newton's constant is $G$. We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "stockum_dust",
+          "kind": "family",
+          "text": "Willem Jacob van Stockum's cylinder of dust in rigid rotation, an exact member of the class whose equations Cooperstock and Tieu solve to first order in $G$. The cylinder is infinitely long, and the galaxy's dust thins out away from its plane [vanstockum1937, cooperstock2005]."
+        },
+        {
+          "id": "bonnor_rotating_dust",
+          "kind": "family",
+          "text": "William Bonnor's cloud of 1977, dust of the same class in rigid rotation that thins out in every direction. Its total mass is zero, as is the total mass of Balasin and Grumiller's galaxy [bonnor1977cloud, bratek2007, costa2023]."
+        },
+        {
+          "id": "maitra_dust",
+          "kind": "family",
+          "text": "Samaresh C. Maitra's dust of 1966 in differential rotation about an axis, regular everywhere, where the galaxy's dust turns rigidly [maitra1966, cross2006]."
+        },
+        {
+          "id": "godel",
+          "kind": "family",
+          "text": "Kurt Gödel's universe of 1949, rigidly rotating dust of one density, with closed timelike curves through every event. Balasin and Grumiller's galaxy has them in a narrow region about its axis [godel1949, costa2023]."
+        },
+        {
+          "id": "flat_rotation_curve",
+          "kind": "family",
+          "text": "Static, spherically symmetric halos whose circular orbits share one speed at every radius, with a scalar field or a fluid as the dark matter [matos2000spherical]."
+        },
+        {
+          "id": "einstein_cluster",
+          "kind": "family",
+          "text": "Einstein's ball of particles on circular orbits, whose mass grows in proportion to the radius when the particles share one speed, as the mass of Cooperstock and Tieu's galaxy grows [einstein1939, bohmerharko2007, menzies2006]."
+        }
+      ],
+      "references": [
+        "cooperstock2005",
+        "vanstockum1937",
+        "dearaujo2000",
+        "korzynski2005",
+        "vogt2005exotic",
+        "cross2006",
+        "garfinkle2006",
+        "cooperstock2007",
+        "fuchs2006",
+        "menzies2006",
+        "bratek2007",
+        "balasin2008",
+        "dealmeida2016",
+        "crosta2020",
+        "galoppo2022",
+        "beordo2024mnras",
+        "beordo2024",
+        "costa2023",
+        "astesiano2022grg",
+        "costa2024",
+        "galoppo2025",
+        "fontana2025",
+        "ludwig2021",
+        "astesiano2022epjc",
+        "astesiano2022l12",
+        "ciotti2022",
+        "lasenby2023",
+        "glampedakis2023",
+        "bonnor1977cloud",
+        "maitra1966",
+        "godel1949",
+        "matos2000spherical",
+        "einstein1939",
+        "bohmerharko2007"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/cooperstock_tieu_galaxy.json",
+      "charts": [
+        {
+          "id": "first_order",
+          "name": "Milky Way Fit to First Order",
+          "coordinates": [
+            "t",
+            "r",
+            "\\phi",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "z \\in (-\\infty, \\infty)",
+            "z = 0 \\;\\text{(a layer, where } \\partial_zN \\text{ jumps)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "N = N(r,z)",
+              "description": "Cooperstock and Tieu's function, a length, $N = -r\\sum_{n=1}^{10}C_nk_n\\,e^{-k_n|z|}J_1(k_nr)$, with $J_1$ the Bessel function of order one and the wave numbers $k_n$ and coefficients $C_nk_n$ of their fit to the Milky Way, from $k_1 \\approx 0.0687\\ \\text{kpc}^{-1}$ with $-C_1k_1 \\approx 1.26 \\times 10^{-3}$ to $k_{10} \\approx 0.875\\ \\text{kpc}^{-1}$ with $-C_{10}k_{10} \\approx 6.67 \\times 10^{-5}$"
+            },
+            {
+              "symbol": "\\nu = \\nu(r,z)",
+              "description": "Exponent of the conformal factor of the meridian plane, of second order, with $r\\,\\partial_z\\nu = -\\partial_rN\\,\\partial_zN$ and $2r\\,\\partial_r\\nu = (\\partial_zN)^2 - (\\partial_rN)^2$"
+            }
+          ],
+          "convention": "We use Cooperstock and Tieu's comoving cylindrical coordinates $(t, r, \\phi, z)$, with $t$ having dimensions of time, in which the dust is at rest, and count $N$ as first order and $\\nu$ as second, so that second order is first order in $G$. The metric solves Einstein's equations with dust to first order in $G$, and the connection and curvature are expanded through that order. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\left(c\\,dt - N\\,d\\phi\\right)^2 + r^2d\\phi^2 + e^{\\nu}\\left(dr^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "N"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "N"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "e^{\\nu}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "e^{\\nu}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2 - N^2"
+            }
+          ],
+          "ricci_scalar": "\\dfrac{\\left(\\partial_z N\\right)^2 + \\left(\\partial_r N\\right)^2 - 2r^2\\,\\partial_z^2\\nu - 2r^2\\,\\partial_r^2\\nu}{2r^2}",
+          "kretschmann": "K = -\\dfrac{4r^2\\left(\\partial_r\\partial_z N\\right)^2 + 2r^2\\left(\\partial_r^2 N\\right)^2 + 2r^2\\left(\\partial_z^2 N\\right)^2 - 4r\\,\\partial_r N\\,\\partial_r^2 N - 4r\\,\\partial_r\\partial_z N\\,\\partial_z N + 2\\left(\\partial_r N\\right)^2 + 4\\left(\\partial_z N\\right)^2}{r^4}"
+        },
+        {
+          "id": "balasin_grumiller",
+          "name": "Balasin-Grumiller",
+          "coordinates": [
+            "t",
+            "r",
+            "\\phi",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "z \\in (-\\infty, \\infty)",
+            "r = 0,\\ r_0 < |z| < R \\;\\text{(singular rods)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "V_0",
+              "description": "Speed of the dust about the axis in the flat part of the rotation curve"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Radius inside which the speed of the dust grows linearly with the radius"
+            },
+            {
+              "symbol": "R",
+              "description": "Radius beyond which the speed of the dust falls as $1/r$"
+            },
+            {
+              "symbol": "s_1 = \\sqrt{r^2 + \\left(z + r_0\\right)^2}",
+              "description": "Distance from the point $z = -r_0$ of the axis in the flat space of $(r, z)$"
+            },
+            {
+              "symbol": "s_2 = \\sqrt{r^2 + \\left(z - r_0\\right)^2}",
+              "description": "Distance from the point $z = r_0$ of the axis"
+            },
+            {
+              "symbol": "S_1 = \\sqrt{r^2 + \\left(z + R\\right)^2}",
+              "description": "Distance from the point $z = -R$ of the axis"
+            },
+            {
+              "symbol": "S_2 = \\sqrt{r^2 + \\left(z - R\\right)^2}",
+              "description": "Distance from the point $z = R$ of the axis"
+            },
+            {
+              "symbol": "N = N(r,z)",
+              "description": "Balasin and Grumiller's function, a length, $N = \\dfrac{V_0}{2c}\\left(2R - 2r_0 + s_1 + s_2 - S_1 - S_2\\right)$, zero on the axis between $z = -r_0$ and $z = r_0$"
+            },
+            {
+              "symbol": "\\nu = \\nu(r,z)",
+              "description": "Exponent of the conformal factor of the meridian plane, $\\nu = \\dfrac{V_0^2}{2c^2}\\ln\\dfrac{4Rr_0}{\\left(R + r_0\\right)^2} - \\dfrac{V_0^2}{4c^2}\\ln\\dfrac{4s_1\\,s_2\\,S_1\\,S_2\\left(s_1\\,s_2 + r^2 + z^2 - r_0^2\\right)\\left(S_1\\,S_2 + r^2 + z^2 - R^2\\right)}{\\left(s_1\\,S_1 + r^2 + \\left(z + r_0\\right)\\left(z + R\\right)\\right)\\left(s_1\\,S_2 + r^2 + \\left(z + r_0\\right)\\left(z - R\\right)\\right)\\left(s_2\\,S_1 + r^2 + \\left(z - r_0\\right)\\left(z + R\\right)\\right)\\left(s_2\\,S_2 + r^2 + \\left(z - r_0\\right)\\left(z - R\\right)\\right)}$, whose constant term makes the axis between $z = -r_0$ and $z = r_0$ regular"
+            }
+          ],
+          "convention": "We use Balasin and Grumiller's comoving cylindrical coordinates $(t, r, \\phi, z)$, with $t$ having dimensions of time, in which the dust is at rest, and the metric solves Einstein's equations with dust exactly. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\left(c\\,dt - N\\,d\\phi\\right)^2 + r^2d\\phi^2 + e^{\\nu}\\left(dr^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "N"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "N"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "e^{\\nu}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "e^{\\nu}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2 - N^2"
+            }
+          ],
+          "ricci_scalar": "\\dfrac{\\left(\\left(\\partial_z N\\right)^2 + \\left(\\partial_r N\\right)^2 - 2r^2\\,\\partial_z^2\\nu - 2r^2\\,\\partial_r^2\\nu\\right)e^{-\\nu}}{2r^2}",
+          "kretschmann": "K = \\dfrac{\\left(8r^4\\,\\partial_r^2\\nu\\,\\partial_z^2\\nu + 4r^4\\left(\\partial_r^2\\nu\\right)^2 + 4r^4\\left(\\partial_z^2\\nu\\right)^2 + 8r^2\\,\\partial_r N\\,\\partial_r\\nu\\,\\partial_r^2 N - 8r^2\\,\\partial_r N\\,\\partial_r\\nu\\,\\partial_z^2 N + 16r^2\\,\\partial_r N\\,\\partial_r\\partial_z N\\,\\partial_z\\nu + 16r^2\\,\\partial_r\\nu\\,\\partial_r\\partial_z N\\,\\partial_z N - 8r^2\\,\\partial_r^2 N\\,\\partial_z N\\,\\partial_z\\nu + 8r^2\\,\\partial_z N\\,\\partial_z\\nu\\,\\partial_z^2 N - 4r^2\\left(\\partial_r N\\right)^2\\left(\\partial_r\\nu\\right)^2 - 4r^2\\left(\\partial_r N\\right)^2\\left(\\partial_z\\nu\\right)^2 - 4r^2\\left(\\partial_r\\nu\\right)^2\\left(\\partial_z N\\right)^2 - 4r^2\\left(\\partial_z N\\right)^2\\left(\\partial_z\\nu\\right)^2 + 8r^2\\left(\\partial_r\\nu\\right)^2 - 16r^2\\left(\\partial_r\\partial_z N\\right)^2 - 8r^2\\left(\\partial_r^2 N\\right)^2 + 8r^2\\left(\\partial_z\\nu\\right)^2 - 8r^2\\left(\\partial_z^2 N\\right)^2 + 24r\\,\\partial_r N\\,\\partial_z N\\,\\partial_z\\nu - 20r\\,\\partial_r\\nu\\left(\\partial_z N\\right)^2 + 4r\\left(\\partial_r N\\right)^2\\,\\partial_r\\nu + 16r\\,\\partial_r N\\,\\partial_r^2 N + 16r\\,\\partial_r\\partial_z N\\,\\partial_z N + 22\\left(\\partial_r N\\right)^2\\left(\\partial_z N\\right)^2 - 8\\left(\\partial_r N\\right)^2 + 11\\left(\\partial_r N\\right)^4 - 16\\left(\\partial_z N\\right)^2 + 11\\left(\\partial_z N\\right)^4\\right)e^{-2\\nu}}{4r^4}"
+        },
+        {
+          "id": "single_mode",
+          "name": "Single Bessel Mode",
+          "coordinates": [
+            "t",
+            "r",
+            "\\phi",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty)",
+            "\\phi \\in [0, 2\\pi)",
+            "z \\in (-\\infty, \\infty)",
+            "z = 0 \\;\\text{(a layer, where } \\partial_zN \\text{ jumps)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "N = N(r,z)",
+              "description": "de Araujo and Wang's mode, a length, $N = \\alpha r\\,e^{-k|z|}J_1(kr)$, with $J_1$ the Bessel function of order one"
+            },
+            {
+              "symbol": "\\nu = \\nu(r,z)",
+              "description": "Exponent of the conformal factor of the meridian plane, $\\nu = -\\tfrac{1}{2}\\alpha^2kr\\,e^{-2k|z|}J_0(kr)J_1(kr)$, with $J_0$ the Bessel function of order zero"
+            },
+            {
+              "symbol": "\\alpha",
+              "description": "Amplitude of the mode, dimensionless"
+            },
+            {
+              "symbol": "k",
+              "description": "Wave number of the mode, an inverse length"
+            }
+          ],
+          "convention": "We use de Araujo and Wang's comoving cylindrical coordinates $(t, r, \\phi, z)$, with $t$ having dimensions of time, in which the dust is at rest, and keep the wave number $k$ of the mode. The metric solves Einstein's equations with dust exactly on each side of the plane $z = 0$. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\left(c\\,dt - N\\,d\\phi\\right)^2 + r^2d\\phi^2 + e^{\\nu}\\left(dr^2 + dz^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "N"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "N"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "e^{\\nu}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "e^{\\nu}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2 - N^2"
+            }
+          ],
+          "ricci_scalar": "\\dfrac{\\left(\\left(\\partial_z N\\right)^2 + \\left(\\partial_r N\\right)^2 - 2r^2\\,\\partial_z^2\\nu - 2r^2\\,\\partial_r^2\\nu\\right)e^{-\\nu}}{2r^2}",
+          "kretschmann": "K = \\dfrac{\\left(8r^4\\,\\partial_r^2\\nu\\,\\partial_z^2\\nu + 4r^4\\left(\\partial_r^2\\nu\\right)^2 + 4r^4\\left(\\partial_z^2\\nu\\right)^2 + 8r^2\\,\\partial_r N\\,\\partial_r\\nu\\,\\partial_r^2 N - 8r^2\\,\\partial_r N\\,\\partial_r\\nu\\,\\partial_z^2 N + 16r^2\\,\\partial_r N\\,\\partial_r\\partial_z N\\,\\partial_z\\nu + 16r^2\\,\\partial_r\\nu\\,\\partial_r\\partial_z N\\,\\partial_z N - 8r^2\\,\\partial_r^2 N\\,\\partial_z N\\,\\partial_z\\nu + 8r^2\\,\\partial_z N\\,\\partial_z\\nu\\,\\partial_z^2 N - 4r^2\\left(\\partial_r N\\right)^2\\left(\\partial_r\\nu\\right)^2 - 4r^2\\left(\\partial_r N\\right)^2\\left(\\partial_z\\nu\\right)^2 - 4r^2\\left(\\partial_r\\nu\\right)^2\\left(\\partial_z N\\right)^2 - 4r^2\\left(\\partial_z N\\right)^2\\left(\\partial_z\\nu\\right)^2 + 8r^2\\left(\\partial_r\\nu\\right)^2 - 16r^2\\left(\\partial_r\\partial_z N\\right)^2 - 8r^2\\left(\\partial_r^2 N\\right)^2 + 8r^2\\left(\\partial_z\\nu\\right)^2 - 8r^2\\left(\\partial_z^2 N\\right)^2 + 24r\\,\\partial_r N\\,\\partial_z N\\,\\partial_z\\nu - 20r\\,\\partial_r\\nu\\left(\\partial_z N\\right)^2 + 4r\\left(\\partial_r N\\right)^2\\,\\partial_r\\nu + 16r\\,\\partial_r N\\,\\partial_r^2 N + 16r\\,\\partial_r\\partial_z N\\,\\partial_z N + 22\\left(\\partial_r N\\right)^2\\left(\\partial_z N\\right)^2 - 8\\left(\\partial_r N\\right)^2 + 11\\left(\\partial_r N\\right)^4 - 16\\left(\\partial_z N\\right)^2 + 11\\left(\\partial_z N\\right)^4\\right)e^{-2\\nu}}{4r^4}"
+        }
+      ]
+    },
+    {
       "id": "counter_rotating_discs",
       "name": "Counter Rotating Discs as Sources of Vacuum Fields",
       "short_name": "Counter Rotating Disc Sources",
@@ -30610,6 +30982,11 @@
           "id": "flat_rotation_curve",
           "kind": "family",
           "text": "Static spacetimes whose circular orbits share one speed, whatever their matter. With no pressure along the radius the matter is the cluster with one speed [bohmerharko2007]."
+        },
+        {
+          "id": "cooperstock_tieu_galaxy",
+          "kind": "family",
+          "text": "Rotating dust as a model of a spiral galaxy, fitted to flat rotation curves with no halo by Fred I. Cooperstock and Steven Tieu in 2005. Its mass grows in proportion to the radius, as a cluster's does when its particles share one speed [cooperstock2005, menzies2006]."
         }
       ],
       "references": [
@@ -30633,7 +31010,9 @@
         "morgan1969",
         "bonnor1975",
         "bowers1974",
-        "gleiser2012radiative"
+        "gleiser2012radiative",
+        "cooperstock2005",
+        "menzies2006"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/einstein_cluster.json",
@@ -35902,6 +36281,11 @@
           "id": "fisher_jnw",
           "kind": "family",
           "text": "A static scalar field with no potential, where the halo's field has a negative one [matos2000spherical]."
+        },
+        {
+          "id": "cooperstock_tieu_galaxy",
+          "kind": "family",
+          "text": "A spiral galaxy modelled as rotating dust, whose flat rotation curve Fred I. Cooperstock and Steven Tieu fitted with no halo, to first order in $G$, in 2005 [cooperstock2005]."
         }
       ],
       "references": [
@@ -35928,7 +36312,8 @@
         "roberts2004galactic",
         "mak2004rotation",
         "bohmer2008dark",
-        "mistele2024indefinitely"
+        "mistele2024indefinitely",
+        "cooperstock2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/flat_rotation_curve.json",
@@ -42658,6 +43043,11 @@
           "id": "warped_ads_black_holes",
           "kind": "family",
           "text": "Black holes of gravity in three dimensions. Squashed, and with a Maxwell field and a Chern-Simons term, they are the black holes of a universe of this type in three dimensions [banados2006godel, compere2009semi]."
+        },
+        {
+          "id": "cooperstock_tieu_galaxy",
+          "kind": "family",
+          "text": "Rigidly rotating dust as a model of a spiral galaxy, from Fred I. Cooperstock and Steven Tieu in 2005. In Herbert Balasin and Daniel Grumiller's exact version of 2008 the closed timelike curves lie in a narrow region about the axis [cooperstock2005, balasin2008, costa2023]."
         }
       ],
       "references": [
@@ -42696,7 +43086,10 @@
         "gibbons1999susy",
         "gimon2003",
         "banados2006godel",
-        "compere2009semi"
+        "compere2009semi",
+        "cooperstock2005",
+        "balasin2008",
+        "costa2023"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/godel.json",
@@ -64102,6 +64495,11 @@
           "id": "swirling_universe_black_hole",
           "kind": "family",
           "text": "Another universe that turns, a vacuum whose frame dragging runs one way above a plane and the other way below it [astorino2022swirling]."
+        },
+        {
+          "id": "cooperstock_tieu_galaxy",
+          "kind": "family",
+          "text": "Fred I. Cooperstock and Steven Tieu's galaxy of 2005, dust of the same class with Einstein's equations solved to first order in $G$, its one function fitted to the rotation curves of four galaxies [cooperstock2005]."
         }
       ],
       "references": [
@@ -64124,7 +64522,8 @@
         "neugebauer1995",
         "bonnor1979petrov",
         "maitra1966",
-        "astorino2022swirling"
+        "astorino2022swirling",
+        "cooperstock2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/stockum_dust.json",
@@ -67718,6 +68117,11 @@
           "id": "minkowski",
           "kind": "special_case",
           "text": "The dust thinned to nothing, $a \\to \\infty$, where $k$ and $\\gamma$ vanish and the line element is flat space in cylindrical coordinates [chan2024]."
+        },
+        {
+          "id": "cooperstock_tieu_galaxy",
+          "kind": "family",
+          "text": "Dust in rigid rotation as a model of a spiral galaxy, solved to first order in $G$ by Fred I. Cooperstock and Steven Tieu in 2005 and exactly by Herbert Balasin and Daniel Grumiller in 2008 [cooperstock2005, balasin2008]."
         }
       ],
       "references": [
@@ -67735,7 +68139,9 @@
         "maccallum2015",
         "lewis1932",
         "som1968",
-        "bonnor1977cloud"
+        "bonnor1977cloud",
+        "cooperstock2005",
+        "balasin2008"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/maitra_dust.json",

@@ -1011,6 +1011,18 @@ Anti-de Sitter space of four or more dimensions with its points identified along
 - chart Static, Five Dimensions: coordinates $(t, r, \theta, \chi, \varphi)$, $$ds^2 = \left(r^2 - r_+^2\right)\left(-\cos^2\theta\,dt^2 + \dfrac{l^2}{r_+^2}\left(d\theta^2 + \sin^2\theta\,d\chi^2\right)\right) + \dfrac{l^2\,dr^2}{r^2 - r_+^2} + r^2d\varphi^2$$
 - chart Exterior, Five Dimensions: coordinates $(t, r, \theta, \chi, \varphi)$, $$ds^2 = \left(r^2 - r_+^2\right)\left(-dt^2 + \dfrac{l^2}{r_+^2}\cosh^2\left(\dfrac{r_+t}{l}\right)\left(d\theta^2 + \sin^2\theta\,d\chi^2\right)\right) + \dfrac{l^2\,dr^2}{r^2 - r_+^2} + r^2d\varphi^2$$
 
+### Cooperstock-Tieu Galaxy
+
+An approximate solution of Einstein's equations, to first order in Newton's constant, for dust turning steadily about an axis, fitted by Fred I. Cooperstock and Steven Tieu to the rotation curves of spiral galaxies in 2005. One function, a sum of Bessel modes, sets the speed and the density of the dust, and its derivative jumps across the plane of the galaxy. Herbert Balasin and Daniel Grumiller found an exact solution of the same kind in 2008 with no jump at the plane.
+
+- id: `cooperstock_tieu_galaxy`
+- tags: dust, rotating, axisymmetric, stationary, rigid rotation, dark matter, approximate solution, exact solution, harmonic function, thin shell, negative mass, weak energy condition, frame dragging, gravitomagnetism, closed timelike curves, conical singularity, cosmic string, curvature singularity, gravitational lensing, weak field, idealized model, Lorentzian, Einstein equations, four-dimensional
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/cooperstock_tieu_galaxy.json
+- chart Milky Way Fit to First Order: coordinates $(t, r, \phi, z)$, $$ds^2 = -\left(c\,dt - N\,d\phi\right)^2 + r^2d\phi^2 + e^{\nu}\left(dr^2 + dz^2\right)$$
+- chart Balasin-Grumiller: coordinates $(t, r, \phi, z)$, $$ds^2 = -\left(c\,dt - N\,d\phi\right)^2 + r^2d\phi^2 + e^{\nu}\left(dr^2 + dz^2\right)$$
+- chart Single Bessel Mode: coordinates $(t, r, \phi, z)$, $$ds^2 = -\left(c\,dt - N\,d\phi\right)^2 + r^2d\phi^2 + e^{\nu}\left(dr^2 + dz^2\right)$$
+
 ### Counter Rotating Discs as Sources of Vacuum Fields
 
 Two regions of a known vacuum field joined across a thin disc. A displaced cut and reflection can produce positive surface density and two streams of ordinary matter circling in opposite senses.

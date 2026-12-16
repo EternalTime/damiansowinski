@@ -1084,7 +1084,7 @@
       "idealized model",
       "rigid rotation"
     ],
-    "version": "0a96ba49a79e13e0",
+    "version": "6c5427e62db58dc7",
     "diagrams": "f0fbc5b3a954d5c0",
     "conformal": "35ac3817c45f10f9",
     "embedding": "83ef0b04436dd20a",
@@ -2109,6 +2109,40 @@
     "embedding": "7bbb7b7d618ed78e"
   },
   {
+    "id": "cooperstock_tieu_galaxy",
+    "name": "Cooperstock-Tieu",
+    "tags": [
+      "dust",
+      "rotating",
+      "axisymmetric",
+      "stationary",
+      "rigid rotation",
+      "dark matter",
+      "approximate solution",
+      "exact solution",
+      "harmonic function",
+      "thin shell",
+      "negative mass",
+      "weak energy condition",
+      "frame dragging",
+      "gravitomagnetism",
+      "closed timelike curves",
+      "conical singularity",
+      "cosmic string",
+      "curvature singularity",
+      "gravitational lensing",
+      "weak field",
+      "idealized model",
+      "Lorentzian",
+      "Einstein equations",
+      "four-dimensional"
+    ],
+    "version": "f0ad27ba51d6f7fb",
+    "diagrams": "5fa0f5d8b5e51980",
+    "embedding": "0b202f19d9b631ee",
+    "curvature": "59bd7560a561f3b5"
+  },
+  {
     "id": "counter_rotating_discs",
     "name": "Counter Rotating Disc Sources",
     "tags": [
@@ -2627,7 +2661,7 @@
       "idealized model",
       "gravitational redshift"
     ],
-    "version": "4c3c42c39cfff540",
+    "version": "97bceb40831e008e",
     "diagrams": "dd0f4a73eb933b73",
     "conformal": "7807b351c1311ade",
     "embedding": "ab81073436048cb9",
@@ -3100,7 +3134,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "2e04d28fc012d64b",
+    "version": "405d4799f5293bd0",
     "diagrams": "a777729aa50c103f",
     "conformal": "9569888d4fccbeb1",
     "embedding": "ffb8166f5940db20",
@@ -3568,7 +3602,7 @@
       "idealized model",
       "negative cosmological constant"
     ],
-    "version": "2096321f1cdf2588",
+    "version": "0f37be1df384bd18",
     "diagrams": "7bf82d9d4b9ce74d",
     "embedding": "05f185c5abaada89"
   },
@@ -5491,7 +5525,7 @@
       "idealized model",
       "rigid rotation"
     ],
-    "version": "dd7b6c94eac6c7ac",
+    "version": "81eff3347b008647",
     "diagrams": "03d90ee0c12cbe63",
     "embedding": "f63088100c538d20"
   },
@@ -5796,7 +5830,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "e0807b63a2a1e85a",
+    "version": "94657ad1c4650f42",
     "diagrams": "6e297744e2657a6c",
     "embedding": "d134ca04303f9822"
   },

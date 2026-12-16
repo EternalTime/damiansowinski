@@ -1,5 +1,5 @@
 {
-  "version": "eaff2ecb5c5af57e",
+  "version": "09a8ef7ec2eb20d5",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -61904,6 +61904,361 @@
         "eprint": "2503.14738",
         "archiveprefix": "arXiv",
         "url": "https://doi.org/10.1103/tr6y-kpc6"
+      }
+    },
+    "cooperstock2007": {
+      "type": "article",
+      "fields": {
+        "title": "Galactic dynamics via general relativity: a compilation and new developments",
+        "author": "Cooperstock, Fred I. and Tieu, Steven",
+        "journal": "International Journal of Modern Physics A",
+        "volume": "22",
+        "number": "13",
+        "pages": "2293--2325",
+        "year": "2007",
+        "doi": "10.1142/S0217751X0703666X",
+        "eprint": "astro-ph/0610370",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1142/S0217751X0703666X"
+      }
+    },
+    "korzynski2005": {
+      "type": "misc",
+      "fields": {
+        "title": "Singular disk of matter in the {Cooperstock} and {Tieu} galaxy model",
+        "author": "Korzyński, Mikolaj",
+        "year": "2005",
+        "eprint": "astro-ph/0508377",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/astro-ph/0508377"
+      }
+    },
+    "vogt2005exotic": {
+      "type": "misc",
+      "fields": {
+        "title": "Presence of exotic matter in the {Cooperstock} and {Tieu} galaxy model",
+        "author": "Vogt, Daniel and Letelier, Patricio S.",
+        "year": "2005",
+        "eprint": "astro-ph/0510750",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/astro-ph/0510750"
+      }
+    },
+    "cross2006": {
+      "type": "misc",
+      "fields": {
+        "title": "Comments on the {Cooperstock}-{Tieu} galaxy model",
+        "author": "Cross, Daniel J.",
+        "year": "2006",
+        "eprint": "astro-ph/0601191",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/astro-ph/0601191"
+      }
+    },
+    "garfinkle2006": {
+      "type": "article",
+      "fields": {
+        "title": "The need for dark matter in galaxies",
+        "author": "Garfinkle, David",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "23",
+        "number": "4",
+        "pages": "1391--1392",
+        "year": "2006",
+        "doi": "10.1088/0264-9381/23/4/N01",
+        "eprint": "gr-qc/0511082",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/23/4/N01"
+      }
+    },
+    "fuchs2006": {
+      "type": "article",
+      "fields": {
+        "title": "Comment on ``{General} relativity resolves galactic rotation without exotic dark matter'' by {F. I. Cooperstock} and {S. Tieu}",
+        "author": "Fuchs, Burkhard and Phleps, Stefanie",
+        "journal": "New Astronomy",
+        "volume": "11",
+        "number": "8",
+        "pages": "608--610",
+        "year": "2006",
+        "doi": "10.1016/j.newast.2006.04.002",
+        "eprint": "astro-ph/0604022",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.newast.2006.04.002"
+      }
+    },
+    "menzies2006": {
+      "type": "misc",
+      "fields": {
+        "title": "General relativistic galaxy rotation curves: implications for dark matter distribution",
+        "author": "Menzies, Dylan and Mathews, Grant J.",
+        "year": "2006",
+        "eprint": "gr-qc/0604092",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/gr-qc/0604092"
+      }
+    },
+    "balasin2008": {
+      "type": "article",
+      "fields": {
+        "title": "Non-{Newtonian} behavior in weak field general relativity for extended rotating sources",
+        "author": "Balasin, Herbert and Grumiller, Daniel",
+        "journal": "International Journal of Modern Physics D",
+        "volume": "17",
+        "number": "03n04",
+        "pages": "475--488",
+        "year": "2008",
+        "doi": "10.1142/S0218271808012140",
+        "eprint": "astro-ph/0602519",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1142/S0218271808012140"
+      }
+    },
+    "dealmeida2016": {
+      "type": "article",
+      "fields": {
+        "title": "A method for evaluating models that use galaxy rotation curves to derive the density profiles",
+        "author": "de Almeida, Álefe O. F. and Piattella, Oliver F. and Rodrigues, Davi C.",
+        "journal": "Monthly Notices of the Royal Astronomical Society",
+        "volume": "462",
+        "number": "3",
+        "pages": "2706--2714",
+        "year": "2016",
+        "doi": "10.1093/mnras/stw1844",
+        "eprint": "1605.04269",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1093/mnras/stw1844"
+      }
+    },
+    "crosta2020": {
+      "type": "article",
+      "fields": {
+        "title": "On testing {CDM} and geometry-driven {Milky Way} rotation curve models with {Gaia} {DR2}",
+        "author": "Crosta, Mariateresa and Giammaria, Marco and Lattanzi, Mario G. and Poggio, Eloisa",
+        "journal": "Monthly Notices of the Royal Astronomical Society",
+        "volume": "496",
+        "number": "2",
+        "pages": "2107--2122",
+        "year": "2020",
+        "doi": "10.1093/mnras/staa1511",
+        "eprint": "1810.04445",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1093/mnras/staa1511"
+      }
+    },
+    "beordo2024mnras": {
+      "type": "article",
+      "fields": {
+        "title": "Geometry-driven and dark-matter-sustained {Milky Way} rotation curves with {Gaia} {DR3}",
+        "author": "Beordo, William and Crosta, Mariateresa and Lattanzi, Mario G. and {Re Fiorentin}, Paola and Spagna, Alessandro",
+        "journal": "Monthly Notices of the Royal Astronomical Society",
+        "volume": "529",
+        "number": "4",
+        "pages": "4681--4698",
+        "year": "2024",
+        "doi": "10.1093/mnras/stae855",
+        "url": "https://doi.org/10.1093/mnras/stae855"
+      }
+    },
+    "beordo2024": {
+      "type": "article",
+      "fields": {
+        "title": "Exploring {Milky Way} rotation curves with {Gaia} {DR3}: a comparison between {$\\Lambda$CDM}, {MOND}, and general relativistic approaches",
+        "author": "Beordo, William and Crosta, Mariateresa and Lattanzi, Mario Gilberto",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2024",
+        "number": "12",
+        "pages": "024",
+        "year": "2024",
+        "doi": "10.1088/1475-7516/2024/12/024",
+        "eprint": "2407.12482",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2024/12/024"
+      }
+    },
+    "galoppo2022": {
+      "type": "misc",
+      "fields": {
+        "title": "Equatorial lensing in the {Balasin}-{Grumiller} galaxy model",
+        "author": "Galoppo, Marco and Cacciatori, Sergio Luigi and Gorini, Vittorio and Mazza, Mariarosa",
+        "year": "2022",
+        "eprint": "2212.10290",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2212.10290"
+      }
+    },
+    "costa2023": {
+      "type": "article",
+      "fields": {
+        "title": "Reference frames in general relativity and the galactic rotation curves",
+        "author": "Costa, L. Filipe O. and Natário, José and Frutos-Alfaro, Francisco and Soffel, Michael",
+        "journal": "Physical Review D",
+        "volume": "108",
+        "number": "4",
+        "pages": "044056",
+        "year": "2023",
+        "doi": "10.1103/PhysRevD.108.044056",
+        "eprint": "2303.17516",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.108.044056"
+      }
+    },
+    "astesiano2022grg": {
+      "type": "article",
+      "fields": {
+        "title": "Rigid rotation in {GR} and a generalization of the virial theorem for gravitomagnetism",
+        "author": "Astesiano, Davide",
+        "journal": "General Relativity and Gravitation",
+        "volume": "54",
+        "number": "7",
+        "pages": "63",
+        "year": "2022",
+        "doi": "10.1007/s10714-022-02947-y",
+        "eprint": "2201.03959",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/s10714-022-02947-y"
+      }
+    },
+    "costa2024": {
+      "type": "article",
+      "fields": {
+        "title": "Relativistic effects cannot explain galactic dynamics",
+        "author": "Costa, L. Filipe O. and Natário, José",
+        "journal": "Physical Review D",
+        "volume": "110",
+        "number": "6",
+        "pages": "064056",
+        "year": "2024",
+        "doi": "10.1103/PhysRevD.110.064056",
+        "eprint": "2312.12302",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.110.064056"
+      }
+    },
+    "galoppo2025": {
+      "type": "article",
+      "fields": {
+        "title": "Topological constraints on general relativistic galaxy modelling",
+        "author": "Galoppo, Marco",
+        "journal": "The European Physical Journal C",
+        "volume": "85",
+        "number": "4",
+        "pages": "382",
+        "year": "2025",
+        "doi": "10.1140/epjc/s10052-025-14098-w",
+        "eprint": "2310.15382",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1140/epjc/s10052-025-14098-w"
+      }
+    },
+    "fontana2025": {
+      "type": "article",
+      "fields": {
+        "title": "Asymptotically conically {Minkowskian} spacetimes from self-gravitating dust",
+        "author": "Fontana, Matteo and Scali, Federico and Cacciatori, Sergio Luigi",
+        "journal": "Physical Review D",
+        "volume": "112",
+        "number": "2",
+        "pages": "024027",
+        "year": "2025",
+        "doi": "10.1103/47yb-swmq",
+        "eprint": "2412.13048",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/47yb-swmq"
+      }
+    },
+    "astesiano2022epjc": {
+      "type": "article",
+      "fields": {
+        "title": "Towards a full general relativistic approach to galaxies",
+        "author": "Astesiano, Davide and Cacciatori, Sergio L. and Gorini, Vittorio and Re, Federico",
+        "journal": "The European Physical Journal C",
+        "volume": "82",
+        "number": "6",
+        "pages": "554",
+        "year": "2022",
+        "doi": "10.1140/epjc/s10052-022-10506-7",
+        "eprint": "2106.12818",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1140/epjc/s10052-022-10506-7"
+      }
+    },
+    "ludwig2021": {
+      "type": "article",
+      "fields": {
+        "title": "Galactic rotation curve and dark matter according to gravitomagnetism",
+        "author": "Ludwig, Gerson Otto",
+        "journal": "The European Physical Journal C",
+        "volume": "81",
+        "number": "2",
+        "pages": "186",
+        "year": "2021",
+        "doi": "10.1140/epjc/s10052-021-08967-3",
+        "url": "https://doi.org/10.1140/epjc/s10052-021-08967-3"
+      }
+    },
+    "astesiano2022l12": {
+      "type": "article",
+      "fields": {
+        "title": "Can general relativity play a role in galactic dynamics?",
+        "author": "Astesiano, Davide and Ruggiero, Matteo Luca",
+        "journal": "Physical Review D",
+        "volume": "106",
+        "number": "12",
+        "pages": "L121501",
+        "year": "2022",
+        "doi": "10.1103/PhysRevD.106.L121501",
+        "eprint": "2211.11815",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.106.L121501"
+      }
+    },
+    "glampedakis2023": {
+      "type": "article",
+      "fields": {
+        "title": "Pitfalls in applying gravitomagnetism to galactic rotation curve modelling",
+        "author": "Glampedakis, Kostas and Jones, David Ian",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "40",
+        "number": "14",
+        "pages": "147001",
+        "year": "2023",
+        "doi": "10.1088/1361-6382/acdd4a",
+        "eprint": "2303.16679",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/acdd4a"
+      }
+    },
+    "ciotti2022": {
+      "type": "article",
+      "fields": {
+        "title": "On the rotation curve of disk galaxies in general relativity",
+        "author": "Ciotti, Luca",
+        "journal": "The Astrophysical Journal",
+        "volume": "936",
+        "number": "2",
+        "pages": "180",
+        "year": "2022",
+        "doi": "10.3847/1538-4357/ac82b3",
+        "eprint": "2207.09736",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.3847/1538-4357/ac82b3"
+      }
+    },
+    "lasenby2023": {
+      "type": "article",
+      "fields": {
+        "title": "Gravitomagnetism and galaxy rotation curves: a cautionary tale",
+        "author": "Lasenby, Anthony N. and Hobson, Michael Paul and Barker, William",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "40",
+        "number": "21",
+        "pages": "215014",
+        "year": "2023",
+        "doi": "10.1088/1361-6382/acef8b",
+        "eprint": "2303.06115",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/acef8b"
       }
     }
   }
