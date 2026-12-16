@@ -5196,6 +5196,20 @@ class Slices(unittest.TestCase):
                     total += (2 * z ** 3 / slope * cmath.log(1 - r / z)).real
                 return total
             return (lambda X: rstar(X) - X), list(self.reach(surface))
+        if key in ("loop_quantum_black_hole/eddington_finkelstein_ingoing/finkelstein",
+                   "loop_quantum_black_hole/eddington_finkelstein_outgoing/finkelstein"):
+            # At m = 1, P = 1/2 and a_0 = 1/16, dr_*/dr = (r^4 + a_0^2)/(r^2(r - 2)(r - 1/2)), and r_* = r +
+            # (4097/1536) ln|r/2 - 1| - (17/96) ln|2r - 1| + (5/512) ln r - 1/(256 r). Static t = 0 is v = r_* and
+            # u = -r_*, outside r_+ and inside r_-, drawn against v - r and u + r. The horizons r = 2 and r = 1/2 lie
+            # on the grid the drawn points are rounded to, where the moment runs off the top or the bottom of the box,
+            # so the expected height is held to the box there, where the drawn line ends.
+            sign = 1 if "ingoing" in key else -1
+            low, high = view["box"][2], view["box"][3]
+
+            def rstar(r):
+                return (r + 4097 / 1536 * math.log(max(abs(r / 2 - 1), 1e-300))
+                        - 17 / 96 * math.log(max(abs(2 * r - 1), 1e-300)) + 5 / 512 * math.log(r) - 1 / (256 * r))
+            return (lambda X: min(max(sign * (rstar(X) - X), low), high)), list(self.reach(surface))
         if key in ("hayward/evaporating/history", "mass_inflation/ingoing/tail", "rg_improved_black_hole/evaporating/history"):
             # A slice of constant v - r, level against v - r.
             return (lambda X: t), list(self.reach(surface))
@@ -7137,7 +7151,8 @@ class Slices(unittest.TestCase):
                         # outgoing chart's view, whose exterior is the one above the white hole.
                         height = math.pi if mark["view"] == "inside" else 2 * math.pi if view["id"] == "outgoing" else 0.0
                         self.assertTrue(all(abs(T - height) < 2e-4 for _, T in points), where)
-                    elif (metric_id in ("hayward", "regular_black_hole_pure_gravity", "rg_improved_black_hole")
+                    elif (metric_id in ("hayward", "regular_black_hole_pure_gravity", "rg_improved_black_hole",
+                                        "loop_quantum_black_hole")
                           and mark["view"] == "inside"):
                         # Through the inner bifurcation point above the exteriors on the static and ingoing
                         # views, and through the one below them on the outgoing view, whose chart covers it.
