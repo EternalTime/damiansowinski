@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 324,
+  "count": 325,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -30147,6 +30147,276 @@
       ]
     },
     {
+      "id": "chern_simons_slow_rotation",
+      "name": "Slowly Rotating Black Holes in Dynamical Chern-Simons Gravity",
+      "short_name": "Dynamical Chern-Simons Black Holes",
+      "description": "The rotating black holes of dynamical Chern-Simons gravity to first order in the spin, Kerr's metric with a dipole scalar field and a correction, second order in the coupling, that weakens the dragging of inertial frames. Nicolás Yunes and Frans Pretorius, and independently Kohkichi Konno, Toyoki Matsuyama, and Satoshi Tanda, found them in 2009.",
+      "tags": [
+        "rotating",
+        "rotating black hole",
+        "black hole",
+        "stationary",
+        "axisymmetric",
+        "angular momentum",
+        "mass",
+        "frame dragging",
+        "ergoregion",
+        "horizon",
+        "event horizon",
+        "curvature singularity",
+        "black hole hair",
+        "scalar hair",
+        "scalar field",
+        "alternative theories of gravity",
+        "low energy string theory",
+        "Petrov type D",
+        "quasinormal modes",
+        "black hole shadow",
+        "tests of general relativity",
+        "approximate solution",
+        "asymptotically flat",
+        "Lorentzian",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "Dynamical Chern-Simons gravity has the action $S = \\int d^4x\\sqrt{-g}\\left(\\kappa R + \\tfrac{1}{4}\\alpha\\,\\vartheta\\,{}^*\\!RR - \\tfrac{1}{2}\\beta\\,\\nabla_\\mu\\vartheta\\nabla^\\mu\\vartheta\\right)$ of Nicolás Yunes and Frans Pretorius, with $R$ the Ricci scalar, $\\vartheta$ a scalar field, ${}^*\\!RR$ the Pontryagin density, $\\epsilon_{tr\\theta\\phi} = +\\sqrt{-g}$, and the Ricci tensor the standard contraction, $R_{\\mu\\nu} = R^\\sigma{}_{\\mu\\sigma\\nu}$ [yunes2009dynamical]. We measure the couplings in units with $G = c = 1$, in which $\\kappa = 1/(16\\pi)$, $\\alpha$ is an area, and $\\beta$ and $\\vartheta$ are pure numbers, and the metric depends on them through $\\xi = \\alpha^2/(\\beta\\kappa)$, a length to the fourth power.",
+      "related": [
+        {
+          "id": "schwarzschild",
+          "kind": "special_case",
+          "text": "At zero spin, $a = 0$, the metric is Schwarzschild's for any value of the coupling, with the scalar zero [yunes2009dynamical]."
+        },
+        {
+          "id": "kerr",
+          "kind": "special_case",
+          "text": "At zero coupling, $\\xi = 0$, the metric is Kerr's expanded to first order in the spin [yunes2009dynamical]."
+        },
+        {
+          "id": "hartle_thorne",
+          "kind": "family",
+          "text": "Slowly rotating exteriors of general relativity, expanded in the spin; at zero coupling this metric is their vacuum exterior to first order in the spin [yunes2009dynamical]."
+        }
+      ],
+      "references": [
+        "grumiller2008how",
+        "jackiw2003chern",
+        "konno2007does",
+        "yunes2009dynamical",
+        "konno2009rotating",
+        "shiromizu2013static",
+        "sopuerta2009extreme",
+        "yagi2012slowly",
+        "owen2021petrov",
+        "deich2022chaos",
+        "stein2014rapidly",
+        "mcnees2016extremal",
+        "maselli2017geodesic",
+        "chen2018deformation",
+        "delsate2018nonperturbative",
+        "cano2019leading",
+        "chung2025quasinormal",
+        "lam2026spinning",
+        "molina2010gravitational",
+        "delsate2015initial",
+        "kimura2018stability",
+        "wagle2022quasinormal",
+        "amarilla2010null",
+        "alihaimoud2011slowly",
+        "okounkova2019numerical",
+        "silva2021astrophysical"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/chern_simons_slow_rotation.json",
+      "charts": [
+        {
+          "id": "slow_rotation",
+          "name": "Boyer-Lindquist",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (2m, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = 2m \\;\\text{(the horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "m",
+              "description": "Mass of the black hole as a length, $m = GM/c^2$"
+            },
+            {
+              "symbol": "a",
+              "description": "Spin per unit mass, $a = J/(Mc)$ with $J$ the angular momentum, a length small beside $m$"
+            },
+            {
+              "symbol": "\\xi",
+              "description": "Coupling of dynamical Chern-Simons gravity, a length to the fourth power, small beside $m^4$"
+            }
+          ],
+          "convention": "We use Boyer and Lindquist's coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time, and count $a$ as first order, with the connection and curvature expanded through that order. The metric and the scalar field $\\vartheta = \\tfrac{5}{8}\\tfrac{\\alpha}{\\beta}\\tfrac{a\\cos\\theta}{mr^2}\\left(1 + \\tfrac{2m}{r} + \\tfrac{18m^2}{5r^2}\\right)$, a dipole far from the black hole, solve the field equations to first order in $a$ and in $\\xi$, with the horizon at $r = 2m$. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2m}{r}\\right)c^2dt^2 + \\dfrac{dr^2}{1 - \\dfrac{2m}{r}} + r^2d\\theta^2 + r^2\\sin^2\\theta\\,d\\phi^2 - \\dfrac{4am\\sin^2\\theta}{r}c\\,dt\\,d\\phi + \\dfrac{5\\xi a\\sin^2\\theta}{4r^4}\\left(1 + \\dfrac{12m}{7r} + \\dfrac{27m^2}{10r^2}\\right)c\\,dt\\,d\\phi",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(1 - \\dfrac{2m}{r}\\right)"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{2am\\sin^2\\theta}{r} + \\dfrac{5\\xi a\\sin^2\\theta}{8r^4}\\left(1 + \\dfrac{12m}{7r} + \\dfrac{27m^2}{10r^2}\\right)"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-\\dfrac{2am\\sin^2\\theta}{r} + \\dfrac{5\\xi a\\sin^2\\theta}{8r^4}\\left(1 + \\dfrac{12m}{7r} + \\dfrac{27m^2}{10r^2}\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{1}{1 - \\dfrac{2m}{r}}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{48m^2}{r^6}"
+        },
+        {
+          "id": "second_order",
+          "name": "Second Order in the Spin",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (2m, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "m",
+              "description": "Mass of the black hole as a length, $m = GM/c^2$"
+            },
+            {
+              "symbol": "a",
+              "description": "Spin per unit mass, $a = J/(Mc)$ with $J$ the angular momentum, a length small beside $m$"
+            },
+            {
+              "symbol": "\\xi",
+              "description": "Coupling of dynamical Chern-Simons gravity, a length to the fourth power, small beside $m^4$"
+            },
+            {
+              "symbol": "\\Sigma = r^2 + a^2\\cos^2\\theta",
+              "description": "Kerr's $\\Sigma$"
+            },
+            {
+              "symbol": "\\Delta = r^2 - 2mr + a^2",
+              "description": "Kerr's $\\Delta$"
+            },
+            {
+              "symbol": "A_t = 1 + \\dfrac{m}{r} + \\dfrac{4474m^2}{4221r^2} - \\dfrac{2060m^3}{469r^3} + \\dfrac{1500m^4}{469r^4} - \\dfrac{2140m^5}{201r^5} + \\dfrac{9256m^6}{201r^6} - \\dfrac{5376m^7}{67r^7}",
+              "description": "Radial factor of the quadrupole part of the correction to $g_{tt}$"
+            },
+            {
+              "symbol": "B_t = 1 + \\dfrac{100m}{r} + \\dfrac{194m^2}{r^2} + \\dfrac{2220m^3}{7r^3} - \\dfrac{1512m^4}{5r^4}",
+              "description": "Radial factor of the monopole part of the correction to $g_{tt}$"
+            },
+            {
+              "symbol": "A_r = 1 + \\dfrac{1459m}{603r} + \\dfrac{20000m^2}{4221r^2} + \\dfrac{51580m^3}{1407r^3} - \\dfrac{7580m^4}{201r^4} - \\dfrac{22492m^5}{201r^5} - \\dfrac{40320m^6}{67r^6}",
+              "description": "Radial factor of the quadrupole part of the correction to $g_{rr}$"
+            },
+            {
+              "symbol": "B_r = 1 + \\dfrac{3m}{r} + \\dfrac{322m^2}{5r^2} + \\dfrac{198m^3}{5r^3} + \\dfrac{6276m^4}{175r^4} - \\dfrac{17496m^5}{25r^5}",
+              "description": "Radial factor of the monopole part of the correction to $g_{rr}$"
+            },
+            {
+              "symbol": "A_\\theta = 1 + \\dfrac{1420m}{603r} + \\dfrac{18908m^2}{4221r^2} + \\dfrac{1480m^3}{603r^3} + \\dfrac{22460m^4}{1407r^4} + \\dfrac{3848m^5}{201r^5} + \\dfrac{5376m^6}{67r^6}",
+              "description": "Radial factor of the correction to $g_{\\theta\\theta}$ and $g_{\\phi\\phi}$"
+            }
+          ],
+          "convention": "We use Boyer and Lindquist's coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time, and expand the connection and curvature through second order in $a$ and first order in $\\xi$. The metric of Kent Yagi, Nicolás Yunes, and Takahiro Tanaka and the scalar field, unchanged at this order, solve the field equations through that order, and the correction to $g_{rr}$ diverges at $r = 2m$, outside the horizon at $r_H = m + \\sqrt{m^2 - a^2} - \\tfrac{915}{28672}\\,\\xi a^2/m^5$ [yagi2012slowly]. We take components in the chart $x^0 = ct$, and a dot in the geodesic equations is a derivative with respect to an affine parameter, so $\\dot{t}$ means $d(ct)/d\\lambda$.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2mr}{\\Sigma}\\right)c^2dt^2 - \\dfrac{4amr\\sin^2\\theta}{\\Sigma}c\\,dt\\,d\\phi + \\dfrac{\\Sigma}{\\Delta}dr^2 + \\Sigma\\,d\\theta^2 + \\left(r^2 + a^2 + \\dfrac{2a^2mr\\sin^2\\theta}{\\Sigma}\\right)\\sin^2\\theta\\,d\\phi^2 + \\dfrac{5\\xi a\\sin^2\\theta}{4r^4}\\left(1 + \\dfrac{12m}{7r} + \\dfrac{27m^2}{10r^2}\\right)c\\,dt\\,d\\phi + \\dfrac{\\xi a^2}{m^3r^3}\\left(\\left(\\dfrac{201}{1792}A_t\\left(3\\cos^2\\theta - 1\\right) - \\dfrac{5m^2}{384r^2}B_t\\right)c^2dt^2 + \\left(\\dfrac{201A_r\\left(3\\cos^2\\theta - 1\\right)}{1792\\left(1 - \\dfrac{2m}{r}\\right)} - \\dfrac{25mB_r}{384r\\left(1 - \\dfrac{2m}{r}\\right)^2}\\right)dr^2 + \\dfrac{201}{1792}r^2A_\\theta\\left(3\\cos^2\\theta - 1\\right)\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\left(1 - \\dfrac{2mr}{\\Sigma}\\right) + \\dfrac{\\xi a^2}{m^3r^3}\\left(\\dfrac{201}{1792}A_t\\left(3\\cos^2\\theta - 1\\right) - \\dfrac{5m^2}{384r^2}B_t\\right)"
+            },
+            {
+              "indices": [
+                "t",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{2amr\\sin^2\\theta}{\\Sigma} + \\dfrac{5\\xi a\\sin^2\\theta}{8r^4}\\left(1 + \\dfrac{12m}{7r} + \\dfrac{27m^2}{10r^2}\\right)"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "t"
+              ],
+              "value": "-\\dfrac{2amr\\sin^2\\theta}{\\Sigma} + \\dfrac{5\\xi a\\sin^2\\theta}{8r^4}\\left(1 + \\dfrac{12m}{7r} + \\dfrac{27m^2}{10r^2}\\right)"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\Sigma}{\\Delta} + \\dfrac{\\xi a^2}{m^3r^3}\\left(\\dfrac{201A_r\\left(3\\cos^2\\theta - 1\\right)}{1792\\left(1 - \\dfrac{2m}{r}\\right)} - \\dfrac{25mB_r}{384r\\left(1 - \\dfrac{2m}{r}\\right)^2}\\right)"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\Sigma + \\dfrac{201\\xi a^2A_\\theta\\left(3\\cos^2\\theta - 1\\right)}{1792m^3r}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\left(r^2 + a^2 + \\dfrac{2a^2mr\\sin^2\\theta}{\\Sigma}\\right)\\sin^2\\theta + \\dfrac{201\\xi a^2A_\\theta\\left(3\\cos^2\\theta - 1\\right)\\sin^2\\theta}{1792m^3r}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{a^2\\,\\xi\\left(75r^5\\cos^2\\theta + 25r^5 + 300m\\,r^4\\cos^2\\theta + 100m\\,r^4 + 860m^2\\,r^3\\cos^2\\theta + 280m^2\\,r^3 - 720m^3\\,r^2\\cos^2\\theta + 360m^3\\,r^2 - 3780m^4\\,r\\cos^2\\theta + 324m^4\\,r - 10368m^5\\cos^2\\theta\\right)}{128m^2\\,r^{11}}",
+          "kretschmann": "K = \\dfrac{48m^2}{r^6} - \\dfrac{1008a^2\\,m^2\\cos^2\\theta}{r^8} + \\dfrac{a^2\\,\\xi\\left(75978r^7\\cos^2\\theta - 25326r^7 + 115605m\\,r^6\\cos^2\\theta - 40985m\\,r^6 + 186630m^2\\,r^5\\cos^2\\theta - 69560m^2\\,r^5 - 455560m^3\\,r^4\\cos^2\\theta - 52640m^3\\,r^4 - 224280m^4\\,r^3\\cos^2\\theta - 145740m^4\\,r^3 - 1118124m^5\\,r^2\\cos^2\\theta + 113148m^5\\,r^2 + 19276488m^6\\,r\\cos^2\\theta - 138600m^6\\,r - 3048192m^7\\cos^2\\theta + 1016064m^7\\right)}{784m^2\\,r^{15}}"
+        }
+      ]
+    },
+    {
       "id": "early_braneworlds",
       "name": "Early Braneworlds",
       "short_name": "Early Braneworlds",
@@ -47851,6 +48121,11 @@
           "id": "bumpy_black_holes",
           "kind": "family",
           "text": "Kerr's metric with this exterior's quadrupole terms added in one number $\\epsilon$, to first order in $\\epsilon$ and with terms of order $\\epsilon a$ dropped. Without rotation it is this exterior with $q = \\epsilon m^2$ [glampedakis2006quasikerr]."
+        },
+        {
+          "id": "chern_simons_slow_rotation",
+          "kind": "family",
+          "text": "A slowly rotating black hole of dynamical Chern-Simons gravity, which at zero coupling is Kerr's metric expanded to first order in the spin [yunes2009dynamical]."
         }
       ],
       "references": [
@@ -47875,7 +48150,8 @@
         "chinea1999kramer",
         "bini2009",
         "bertistergioulas2004",
-        "glampedakis2006quasikerr"
+        "glampedakis2006quasikerr",
+        "yunes2009dynamical"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/hartle_thorne.json",
@@ -58726,6 +59002,11 @@
           "id": "noncommutative_black_hole",
           "kind": "limit_source",
           "text": "Kerr's metric with its mass spread into a Gaussian, the Kerrr hole of Anais Smailagic and Euro Spallucci, which has no ring singularity and is Kerr's as $\\theta \\to 0$ [smailagic2010]."
+        },
+        {
+          "id": "chern_simons_slow_rotation",
+          "kind": "generalisation",
+          "text": "Kerr's metric to first order in the spin with a correction from dynamical Chern-Simons gravity, second order in its coupling, that weakens the dragging of inertial frames [yunes2009dynamical, konno2009rotating]."
         }
       ],
       "references": [
@@ -58818,7 +59099,9 @@
         "tasinato2004regular",
         "glampedakis2006quasikerr",
         "johannsen2013",
-        "smailagic2010"
+        "smailagic2010",
+        "yunes2009dynamical",
+        "konno2009rotating"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kerr.json",
@@ -93936,6 +94219,11 @@
           "id": "kehagias_sfetsos",
           "kind": "limit_source",
           "text": "A black hole of Hořava-Lifshitz gravity found by Kehagias and Sfetsos, $f = 1 + \\omega r^2 - \\sqrt{\\omega^2 r^4 + 2\\omega r_s r}$. In the limit $\\omega \\to \\infty$ its metric function becomes $1 - r_s/r$ [kehagias2009]."
+        },
+        {
+          "id": "chern_simons_slow_rotation",
+          "kind": "generalisation",
+          "text": "The slowly rotating black hole of dynamical Chern-Simons gravity, which is Schwarzschild's metric at zero spin for any value of the coupling [yunes2009dynamical]."
         }
       ],
       "references": [
@@ -94109,7 +94397,8 @@
         "bronnikov2006",
         "eiroa2013phantom",
         "nicolini2006",
-        "kehagias2009"
+        "kehagias2009",
+        "yunes2009dynamical"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",

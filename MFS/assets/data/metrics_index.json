@@ -2669,6 +2669,42 @@
     "embedding": "a56af22a507838f9"
   },
   {
+    "id": "chern_simons_slow_rotation",
+    "name": "Dynamical Chern-Simons Black Holes",
+    "tags": [
+      "rotating",
+      "rotating black hole",
+      "black hole",
+      "stationary",
+      "axisymmetric",
+      "angular momentum",
+      "mass",
+      "frame dragging",
+      "ergoregion",
+      "horizon",
+      "event horizon",
+      "curvature singularity",
+      "black hole hair",
+      "scalar hair",
+      "scalar field",
+      "alternative theories of gravity",
+      "low energy string theory",
+      "Petrov type D",
+      "quasinormal modes",
+      "black hole shadow",
+      "tests of general relativity",
+      "approximate solution",
+      "asymptotically flat",
+      "Lorentzian",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "da95701ce4103914",
+    "diagrams": "b370e380e3500486",
+    "embedding": "9683ddab9be02af6",
+    "curvature": "ac243d10ce4bd986"
+  },
+  {
     "id": "early_braneworlds",
     "name": "Early Braneworlds",
     "tags": [
@@ -4003,7 +4039,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "8705271a060fe713",
+    "version": "26e2c88177855b27",
     "diagrams": "dfa07fae80435e7d",
     "conformal": "104baef8765896b0",
     "embedding": "cc9efb7cafec7946"
@@ -5045,7 +5081,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "bfe12b872c652ab2",
+    "version": "83cc5b0fc9321a5a",
     "diagrams": "46c8aa74dccf2dc8",
     "conformal": "20eac56de27af9d3",
     "embedding": "48db04f9a5970be7",
@@ -8214,7 +8250,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "5d86b9795e352fc4",
+    "version": "3efd93df049451cd",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",

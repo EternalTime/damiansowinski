@@ -1214,6 +1214,17 @@ The spacetime that sound travels through in a fluid that swirls as it runs down 
 - chart Kerr-like: coordinates $(T, r, \phi)$, $$ds^2 = -\left(1 - \dfrac{A^2 + B^2}{c^2r^2}\right)c^2dT^2 + \dfrac{dr^2}{1 - \dfrac{A^2}{c^2r^2}} - 2B\,dT\,d\phi + r^2d\phi^2$$
 - chart Vortex Filament: coordinates $(t, r, \theta, z)$, $$ds^2 = -c^2dt^2 + \left(dr - \dfrac{A}{r}dt\right)^2 + \left(r\,d\theta - \dfrac{B}{r}dt\right)^2 + dz^2$$
 
+### Slowly Rotating Black Holes in Dynamical Chern-Simons Gravity
+
+The rotating black holes of dynamical Chern-Simons gravity to first order in the spin, Kerr's metric with a dipole scalar field and a correction, second order in the coupling, that weakens the dragging of inertial frames. Nicolás Yunes and Frans Pretorius, and independently Kohkichi Konno, Toyoki Matsuyama, and Satoshi Tanda, found them in 2009.
+
+- id: `chern_simons_slow_rotation`
+- tags: rotating, rotating black hole, black hole, stationary, axisymmetric, angular momentum, mass, frame dragging, ergoregion, horizon, event horizon, curvature singularity, black hole hair, scalar hair, scalar field, alternative theories of gravity, low energy string theory, Petrov type D, quasinormal modes, black hole shadow, tests of general relativity, approximate solution, asymptotically flat, Lorentzian, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/chern_simons_slow_rotation.json
+- chart Boyer-Lindquist: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{2m}{r}\right)c^2dt^2 + \dfrac{dr^2}{1 - \dfrac{2m}{r}} + r^2d\theta^2 + r^2\sin^2\theta\,d\phi^2 - \dfrac{4am\sin^2\theta}{r}c\,dt\,d\phi + \dfrac{5\xi a\sin^2\theta}{4r^4}\left(1 + \dfrac{12m}{7r} + \dfrac{27m^2}{10r^2}\right)c\,dt\,d\phi$$
+- chart Second Order in the Spin: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{2mr}{\Sigma}\right)c^2dt^2 - \dfrac{4amr\sin^2\theta}{\Sigma}c\,dt\,d\phi + \dfrac{\Sigma}{\Delta}dr^2 + \Sigma\,d\theta^2 + \left(r^2 + a^2 + \dfrac{2a^2mr\sin^2\theta}{\Sigma}\right)\sin^2\theta\,d\phi^2 + \dfrac{5\xi a\sin^2\theta}{4r^4}\left(1 + \dfrac{12m}{7r} + \dfrac{27m^2}{10r^2}\right)c\,dt\,d\phi + \dfrac{\xi a^2}{m^3r^3}\left(\left(\dfrac{201}{1792}A_t\left(3\cos^2\theta - 1\right) - \dfrac{5m^2}{384r^2}B_t\right)c^2dt^2 + \left(\dfrac{201A_r\left(3\cos^2\theta - 1\right)}{1792\left(1 - \dfrac{2m}{r}\right)} - \dfrac{25mB_r}{384r\left(1 - \dfrac{2m}{r}\right)^2}\right)dr^2 + \dfrac{201}{1792}r^2A_\theta\left(3\cos^2\theta - 1\right)\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+
 ### Early Braneworlds
 
 Vortices, scalar walls, electric trapping, vacuum geometries, and magnetic membranes in three to six dimensions, developed from 1982 to 1987.
