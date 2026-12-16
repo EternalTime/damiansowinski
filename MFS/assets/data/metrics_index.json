@@ -126,7 +126,7 @@
       "stationary",
       "spherically symmetric"
     ],
-    "version": "fb67d2e46b8b692c",
+    "version": "a249cf04ffa1185f",
     "diagrams": "3126b713e8a7ceb2",
     "conformal": "93d9f9787354d3bc",
     "embedding": "33cf315a311a845d"
@@ -371,7 +371,7 @@
       "Einstein space",
       "conformally flat"
     ],
-    "version": "c77e1e3728639919",
+    "version": "83f3c346670e3491",
     "diagrams": "6ea71ecfd6a99f72",
     "conformal": "1839877814357d2c",
     "embedding": "2c639ca6fbd71045"
@@ -3219,6 +3219,38 @@
     "conformal": "9569888d4fccbeb1",
     "embedding": "ffb8166f5940db20",
     "curvature": "a5dbedd971c7606d"
+  },
+  {
+    "id": "fluid_gravity",
+    "name": "Fluid/Gravity",
+    "tags": [
+      "black brane",
+      "anti-de Sitter",
+      "negative cosmological constant",
+      "cosmological constant",
+      "Einstein space",
+      "AdS/CFT",
+      "holography",
+      "five-dimensional",
+      "higher dimensions",
+      "horizon",
+      "event horizon",
+      "apparent horizon",
+      "curvature singularity",
+      "black hole entropy",
+      "stationary",
+      "time-dependent",
+      "approximate solution",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "f1a8105e2462a317",
+    "diagrams": "bd48860371ee5c05",
+    "conformal": "ddca1ef86630bb97",
+    "embedding": "cdc6aa35f06c33f8",
+    "curvature": "6c31752dbc849627"
   },
   {
     "id": "football_extra_dimensions",
@@ -7758,7 +7790,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "f8e06739ecc3b0ef",
+    "version": "a44b3941153dc97c",
     "diagrams": "84d8aa4c800066d0",
     "conformal": "3d5ddd92f7851875",
     "embedding": "b5e538549e42926e"
@@ -8182,7 +8214,7 @@
       "idealized model",
       "Einstein space"
     ],
-    "version": "90e85eb92b5887aa",
+    "version": "1d72f7718aeee3ef",
     "diagrams": "1fc6612302f13cf4",
     "conformal": "01527c3f93dbe1c9",
     "embedding": "d3f0fd120a6d665b"
@@ -8893,7 +8925,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "858e7481fd2bf434",
+    "version": "363a3fe90406f482",
     "diagrams": "d1309cfdf25404cb",
     "conformal": "62e456dd903bca12",
     "embedding": "4810c28815ff0761",
@@ -9424,7 +9456,7 @@
       "Einstein space",
       "torus"
     ],
-    "version": "7d9223af7f102849",
+    "version": "8db60c9b57d44b69",
     "diagrams": "70598c77af726b80",
     "conformal": "6872f29e07f595c3",
     "embedding": "930f06c7003fad35"
@@ -9584,7 +9616,7 @@
       "cosmic censorship",
       "Birkhoff theorem"
     ],
-    "version": "613b19f5b8e60e1c",
+    "version": "c0d77523d9625ab1",
     "diagrams": "87052dae566b6395",
     "conformal": "d81c68a5362e7d21",
     "embedding": "dc1a255a7631d404",
@@ -9629,7 +9661,7 @@
       "five-dimensional",
       "spherically symmetric"
     ],
-    "version": "666f77576282aa7f",
+    "version": "da43374f398a4c02",
     "diagrams": "a72f42dab2b437ae",
     "conformal": "20d33b0ad03499d3",
     "embedding": "6614b788b39f0b9d",
