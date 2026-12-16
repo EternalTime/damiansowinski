@@ -5891,5 +5891,10 @@ SYSTEM_BUDGET_SECONDS.update(_jmart_soliton.BUDGETS)
 import phantom_wormholes as _phantom_wormholes
 DIMENSIONS.update(_phantom_wormholes.DIMENSIONS)
 
+import black_universe as _black_universe
+DIMENSIONS.update(_black_universe.DIMENSIONS)
+HELD.update(_black_universe.HELD)
+RATES.update(_black_universe.RATES)
+
 if __name__ == "__main__":
     sys.exit(main())

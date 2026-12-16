@@ -1,0 +1,2969 @@
+{
+  "id": "black_universe",
+  "name": "Black Universe",
+  "short_name": "Black Universe",
+  "description": "Static, spherically symmetric solutions of Einstein's equations with a phantom scalar field and a potential, found by Kirill Bronnikov and Julio Cesar Fabris in 2006, in which the areal radius has a least value $b$. With positive mass the solution is a black hole, flat far away, beyond whose horizon a Kantowski-Sachs universe expands toward de Sitter space in place of a singularity. With negative mass it is a wormhole whose other end is anti-de Sitter space, and with zero mass a wormhole between two flat regions.",
+  "tags": [
+    "black hole",
+    "regular black hole",
+    "no singularity",
+    "black hole interior",
+    "wormhole",
+    "traversable",
+    "throat",
+    "bounce",
+    "horizon",
+    "event horizon",
+    "Killing horizon",
+    "phantom field",
+    "scalar field",
+    "exotic matter",
+    "energy condition violation",
+    "dark energy",
+    "de Sitter",
+    "anti-de Sitter",
+    "cosmological constant",
+    "expanding universe",
+    "cosmology",
+    "causal structure",
+    "maximal extension",
+    "instability",
+    "quasinormal modes",
+    "gravitational lensing",
+    "black hole shadow",
+    "static",
+    "stationary",
+    "spherically symmetric",
+    "asymptotically flat",
+    "exact solution",
+    "Lorentzian",
+    "Einstein equations",
+    "four-dimensional",
+    "idealized model"
+  ],
+  "signature": "(-,+,+,+)",
+  "convention": "Each chart solves Einstein's equations with a phantom scalar field $\\phi = \\sqrt{2}\\arctan(\\rho/b)$, in units of $c^2/\\sqrt{8\\pi G}$, and its potential $V = -(k/b^2)(1 + 2\\rho^2/r^2) - (\\rho_0/b^3)(3b\\rho/r^2 + (1 + 2\\rho^2/r^2)\\arctan(\\rho/b))$, an inverse square length, as $G_{\\mu\\nu} = -\\partial_\\mu\\phi\\,\\partial_\\nu\\phi + \\tfrac{1}{2}g_{\\mu\\nu}\\partial^\\alpha\\phi\\,\\partial_\\alpha\\phi - g_{\\mu\\nu}V$, with Bronnikov and Fabris's constant $c$ written $k$, since $c$ is the speed of light. We keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+  "history": "An explorer who crosses the horizon of a black universe finds no singularity and enters an expanding universe that approaches de Sitter space [bronnikov2006, bronnikov2007black]. Kirill Bronnikov and Julio Cesar Fabris found such black holes in 2006 among the static, spherically symmetric solutions of Einstein's equations with a phantom scalar field $\\phi$, one whose kinetic energy is negative, and a potential $V(\\phi)$ [bronnikov2006]. For the metric $ds^2 = -A\\,c^2dt^2 + d\\rho^2/A + r^2d\\Omega^2$, one of Einstein's equations is the same for canonical and phantom fields and integrates to $d(A/r^2)/d\\rho = 2(\\rho_0 - \\rho)/r^4$ with a constant $\\rho_0$ [bronnikov2006]. Hence $A$ has at most two simple zeros or one double zero, and the horizons are arranged as in the Schwarzschild-de Sitter spacetime [bronnikov2006]. The regular solutions form 16 classes, among them traversable wormholes, Kantowski-Sachs universes that begin and end with de Sitter stages, and asymptotically flat black holes [bronnikov2006]. One example has $r = \\sqrt{\\rho^2 + b^2}$, whose least value is $b$, and $\\phi = \\sqrt{2}\\arctan(\\rho/b)$, with $A/r^2 = k/b^2 + 1/r^2 + (\\rho_0/b^3)\\left[b\\rho/r^2 + \\arctan(\\rho/b)\\right]$ for a second constant $k$ [bronnikov2006].¶With $k = \\rho_0 = 0$ the potential vanishes, $A = 1$, and the solution is a wormhole between two flat regions [bronnikov2006]. Flatness as $\\rho \\to +\\infty$ requires $2bk = -\\pi\\rho_0$, and the mass is then $m = \\rho_0/3$ [bronnikov2006]. For $m < 0$ the other end is anti-de Sitter space and the solution a wormhole, and for $m > 0$ the solution is a black hole with one simple horizon, its conformal diagram Schwarzschild's with a de Sitter infinity $r = \\infty$ in place of the singularity [bronnikov2006]. The horizon's areal radius is at least $b$, and the least sphere $\\rho = 0$ is outside the horizon for $3\\pi m < 2b$, on it for $3\\pi m = 2b$, and inside it for $3\\pi m > 2b$ [bronnikov2006]. Beyond the horizon $\\rho$ is a time and the metric a Kantowski-Sachs universe, in which a least sphere is a bounce of one of the two scale factors [bronnikov2011black, bronnikov2012instabilities]. Bronnikov and Fabris wrote in 2006 that this de Sitter infinity gives a falling explorer \"a chance to survive\", and speculated that our own universe could have come from such a collapse in a \"mother\" universe [bronnikov2006].¶Bronnikov, Heinz Dehnen, and Vitaly Melnikov called these regular black holes black universes in 2007 [bronnikov2007black]. In the example the late expansion is de Sitter's, with a cosmological constant $\\Lambda = 3\\pi\\rho_0/b^3$ equal to the value of the potential at that end [bronnikov2007black]. They showed that year that phantom fields in scalar-tensor theories, and scalar fields whose Lagrangian is a nonlinear function of their kinetic term, also give black universes, and that none arise when such a field is equivalent to a perfect fluid or to a Chaplygin gas [bronnikov2007black]. Bronnikov and E. V. Donskoy obtained black universes in 2010 with a canonical scalar field in a braneworld, where a tidal term from the five dimensional bulk breaks the energy conditions [bronnikov2010brane]. Bronnikov and Sergey Sushkov proposed that year a \"trapped ghost\", a scalar field that is phantom only in a strong field region and canonical far away, and built wormholes with it [bronnikov2010trapped]. Bronnikov and Donskoy built black universes with a trapped ghost in 2011 [bronnikov2011black].¶Sergey Bolokhov, Bronnikov, and Milena Skvortsova added a magnetic field in 2012 and found black universes with up to three horizons and other regular configurations with up to four [bolokhov2012]. Bronnikov, Roman Konoplya, and Alexander Zhidenko found that year that the wormholes with an anti-de Sitter end and the black universes they studied are unstable under spherical perturbations, except black universes whose horizon is the least sphere, where $k = -1$ [bronnikov2012instabilities]. With \"invisible ghosts\", phantom fields that decay rapidly in the weak field region, Bronnikov and P. A. Korolyov built magnetic black universes in 2015 [bronnikov2015invisible]. In Einstein-Cartan theory, where torsion induced by a canonical scalar field takes the place of a phantom field, Bronnikov and A. M. Galiakhmetov found black universes in 2016 with that scalar and an electromagnetic field [bronnikov2016cartan].¶Chikun Ding, Changqing Liu, Yuanyuan Xiao, Liqun Jiang, and Rong-Gen Cai, and independently Ernesto Eiroa and Carlos Sendra, worked out the strong deflection of light by the black universe in 2013 and found its photon sphere at $\\rho = 3m$ for every $b$ [ding2013lensing, eiroa2013phantom]. Its relativistic images form a wider ring than those of Schwarzschild's black hole of the same mass, with the same ratio of brightness between the first image and the rest [ding2013lensing, eiroa2013phantom]. Songbai Chen, Mei Wang, and Jiliang Jing found its slowly rotating form in 2016, to first order in the spin, and fitted it to the quasiperiodic oscillations observed from GRO J1655-40 [chen2016phantom]. Jin Li, Kai Lin, Hao Wen, and Wei-Liang Qian found in 2017 that its gravitational ringing decays more slowly and at a lower frequency as $b$ grows [li2017phantom]. Xin Qin, Chen, and Jing found in 2021 that the phantom field enlarges the shadow and darkens the image of gas falling onto the black hole [qin2021phantom].¶Alex Simpson and Matt Visser proposed in 2019 a black bounce with the same $r = \\sqrt{\\rho^2 + b^2}$ and $A = 1 - 2m/r$, whose other side is a second flat region [simpson2019]. Francesco Cremona, Livio Pizzocchero, and Olivier Sarbach proved in 2020 that the symmetric wormhole $\\rho_0 = 0$, $k > 0$, whose two ends are anti-de Sitter space, has a single unstable mode [cremona2020]. Bronnikov and Rahul Kumar Walia showed in 2022 that Simpson and Visser's metric solves Einstein's equations with a phantom scalar field together with a magnetic field of nonlinear electrodynamics, and that neither field alone gives it [bronnikov2022]. Bronnikov and Rustam Ibadov found in a preprint of 2026 that black universes with a trapped ghost are stable under spherical perturbations, except at one isolated mass, when part of the phantom region is outside the horizon, and unstable at every mass when all of it is inside [bronnikov2026trapped].",
+  "related": [
+    {
+      "id": "ellis_bronnikov",
+      "kind": "special_case",
+      "text": "The member $k = \\rho_0 = 0$, in which the potential vanishes, $A = 1$, and a throat of radius $b$ joins two flat regions [bronnikov2006]."
+    },
+    {
+      "id": "schwarzschild",
+      "kind": "limit",
+      "text": "As $b \\to 0$ at fixed $m$, the metric on $\\rho > 0$ tends to Schwarzschild's, $A \\to 1 - 2m/\\rho$ [eiroa2013phantom, li2017phantom]."
+    },
+    {
+      "id": "simpson_visser",
+      "kind": "family",
+      "text": "A black bounce with the same $r = \\sqrt{\\rho^2 + b^2}$ and $A = 1 - 2m/r$, whose other side is a second flat region. Kirill Bronnikov and Rahul Kumar Walia found a source for it in a phantom scalar field together with a magnetic field of nonlinear electrodynamics [simpson2019, bronnikov2022]."
+    },
+    {
+      "id": "kantowski_sachs",
+      "kind": "piece",
+      "text": "Beyond the horizon $\\rho$ is a time and the metric is a Kantowski-Sachs universe that expands toward de Sitter space, its least sphere a bounce of one scale factor when it lies beyond the horizon [bronnikov2007black, bronnikov2012instabilities]."
+    },
+    {
+      "id": "de_sitter",
+      "kind": "limit",
+      "text": "The symmetric members $\\rho_0 = 0$ with $-1 < k < 0$ are wormholes between two de Sitter ends with $\\Lambda = -3k/b^2$, and as $b \\to 0$ at fixed $\\Lambda$ they tend to de Sitter space [cremona2020]. The late expansion of a black universe is de Sitter's [bronnikov2007black]."
+    },
+    {
+      "id": "anti_de_sitter",
+      "kind": "limit",
+      "text": "The symmetric members $\\rho_0 = 0$ with $k > 0$ are wormholes between two anti-de Sitter ends with $\\Lambda = -3k/b^2$, and as $b \\to 0$ at fixed $\\Lambda$ they tend to anti-de Sitter space. Francesco Cremona, Livio Pizzocchero, and Olivier Sarbach proved them unstable [cremona2020]."
+    },
+    {
+      "id": "schwarzschild_de_sitter",
+      "kind": "family",
+      "text": "The vacuum with a cosmological constant, whose arrangements of horizons are the only ones a static, spherically symmetric solution with a scalar field, canonical or phantom, can have: at most two simple horizons or one double one [bronnikov2006]."
+    },
+    {
+      "id": "phantom_wormholes",
+      "kind": "family",
+      "text": "Static wormholes of phantom energy treated as a fluid. Kirill Bronnikov, Heinz Dehnen, and Vitaly Melnikov found that a scalar field with a nonlinear kinetic term that is equivalent to a perfect fluid gives no black universe [bronnikov2007black]."
+    }
+  ],
+  "references": [
+    "bronnikov2006",
+    "bronnikov2007black",
+    "bronnikov2011black",
+    "bronnikov2012instabilities",
+    "bronnikov2010brane",
+    "bronnikov2010trapped",
+    "bolokhov2012",
+    "bronnikov2015invisible",
+    "bronnikov2016cartan",
+    "ding2013lensing",
+    "eiroa2013phantom",
+    "chen2016phantom",
+    "li2017phantom",
+    "qin2021phantom",
+    "simpson2019",
+    "cremona2020",
+    "bronnikov2022",
+    "bronnikov2026trapped"
+  ],
+  "coordinates": [
+    {
+      "id": "quasiglobal",
+      "name": "Quasiglobal",
+      "coords": [
+        "t",
+        "\\rho",
+        "\\theta",
+        "\\varphi"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "\\rho \\in (-\\infty, \\infty)",
+        "\\theta \\in [0, \\pi]",
+        "\\varphi \\in [0, 2\\pi)",
+        "\\rho = \\rho_h \\;\\text{(the horizons, where}\\; A = 0\\text{)}",
+        "\\rho = 0 \\;\\text{(the least sphere, of radius}\\; b\\text{)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "b",
+          "description": "Least areal radius, the radius of the sphere $\\rho = 0$"
+        },
+        {
+          "symbol": "k",
+          "description": "Constant of the solution, a pure number, with $A = 1 + k$ on the least sphere"
+        },
+        {
+          "symbol": "\\rho_0",
+          "description": "Constant of integration, a length: $d(A/r^2)/d\\rho = 2(\\rho_0 - \\rho)/r^4$, so $A/r^2$ is greatest at $\\rho = \\rho_0$"
+        },
+        {
+          "symbol": "A = 1 + \\dfrac{k\\left(\\rho^2 + b^2\\right)}{b^2} + \\dfrac{\\rho_0\\,\\rho}{b^2} + \\dfrac{\\rho_0\\left(\\rho^2 + b^2\\right)}{b^3}\\arctan\\left(\\dfrac{\\rho}{b}\\right)",
+          "description": "Bronnikov and Fabris's $A = -g_{tt}$, whose zeros are the horizons, with the slope $dA/d\\rho = 2(\\rho(A - 1) + \\rho_0)/(\\rho^2 + b^2)$"
+        }
+      ],
+      "convention": "We use coordinates $(t, \\rho, \\theta, \\varphi)$, with $t$ having dimensions of time, $\\rho$ the quasiglobal coordinate and $r = \\sqrt{\\rho^2 + b^2}$ the areal radius, and take components in the chart $x^0 = ct$. This is the whole family: its horizons are the zeros of $A$, at most two simple ones or one double one, and as $\\rho \\to \\pm\\infty$ the metric approaches de Sitter, flat or anti-de Sitter space as $V_\\pm = -(6bk \\pm 3\\pi\\rho_0)/(2b^3)$ is positive, zero or negative. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+      "line_element": "ds^2 = -A\\,c^2dt^2 + \\dfrac{d\\rho^2}{A} + \\left(\\rho^2 + b^2\\right)\\left(d\\theta^2 + \\sin^2\\theta\\,d\\varphi^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-A"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "\\dfrac{1}{A}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\rho^2 + b^2"
+        },
+        {
+          "indices": [
+            "\\varphi",
+            "\\varphi"
+          ],
+          "value": "\\left(\\rho^2 + b^2\\right)\\sin^2\\theta"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{1}{A}"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "A"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{1}{\\rho^2 + b^2}"
+        },
+        {
+          "indices": [
+            "\\varphi",
+            "\\varphi"
+          ],
+          "value": "\\dfrac{\\csc^2\\theta}{\\rho^2 + b^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A\\,\\rho - \\rho + \\rho_0}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho - \\rho + \\rho_0}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\,\\rho - \\rho + \\rho_0}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-A\\,\\rho"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-A\\,\\rho\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\rho}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\rho}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\rho}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\rho}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\cot\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\cot\\theta"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\,\\rho - \\rho + \\rho_0}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\,\\rho - \\rho + \\rho_0}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho - \\rho + \\rho_0}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\,\\rho - \\rho + \\rho_0}{A^2\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\rho"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\rho"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\rho"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\rho\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\rho\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\rho\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\left(\\rho^2 + b^2\\right)\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\left(\\rho^2 + b^2\\right)\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\left(\\rho^2 + b^2\\right)\\sin\\theta\\cos\\theta"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A - 1}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{A - 1}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(A - 1\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(A - 1\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\,\\rho^2 - \\rho^2 - b^2}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\,\\rho^2 - \\rho^2 - b^2}{\\rho^2 + b^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A - 1}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{A - 1}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A - 1}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{A - 1}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + \\rho_0\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)\\right)\\sin^2\\theta}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)\\right)\\sin^2\\theta}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)\\right)\\sin^2\\theta}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - \\rho_0\\right)\\right)\\sin^2\\theta}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "-\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "-\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3A\\left(\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3A\\left(\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(3A\\left(\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^3}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2\\right)\\csc^2\\theta}{\\left(\\rho^2 + b^2\\right)^3}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = -\\dfrac{6A\\left(2\\rho^2 + b^2\\right) - 4\\left(3\\rho^2 - 2\\rho_0\\,\\rho + b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}",
+      "kretschmann": "K = \\dfrac{12A^2\\left(2\\rho^4 + 2b^2\\,\\rho^2 + b^4\\right) - 8A\\left(2\\rho^2 + b^2\\right)\\left(3\\rho^2 - 2\\rho_0\\,\\rho + b^2\\right) + 8\\left(3\\rho^4 - 4\\rho_0\\,\\rho^3 + 2b^2\\,\\rho^2 + 2\\rho_0^2\\,\\rho^2 + b^4\\right)}{\\left(\\rho^2 + b^2\\right)^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3A\\,\\rho^2 - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\left(A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3A\\,\\rho^2 - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A\\left(3A\\,\\rho^2 - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^3}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\left(A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 2\\rho_0\\,\\rho - b^2\\right)\\csc^2\\theta}{\\left(\\rho^2 + b^2\\right)^3}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2\\rho_0\\,\\rho + 2b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2\\rho_0\\,\\rho + 2b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\rho_0\\,\\rho + b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{\\rho_0\\,\\rho + b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\rho_0\\,\\rho + b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\rho_0\\,\\rho + b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\rho_0\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\rho_0\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\rho_0\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\rho_0\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{2\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{2\\rho_0\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2\\rho_0\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{2\\rho_0\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{2\\rho_0\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2\\rho_0\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2\\rho_0\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\rho_0\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\rho_0\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\rho_0\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\rho_0\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{2\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{2\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2\\left(\\rho_0\\,\\rho + b^2\\right)\\sin^2\\theta}{3}"
+              }
+            ]
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} + \\dfrac{2A\\,\\rho + 2\\left(-\\rho + \\rho_0\\right)}{A\\left(\\rho^2 + b^2\\right)}\\dot{t}\\dot{\\rho} = 0",
+        "\\ddot{\\rho} + \\dfrac{A\\left(A\\,\\rho - \\rho + \\rho_0\\right)}{\\rho^2 + b^2}\\dot{t}^2 - \\dfrac{A\\,\\rho - \\rho + \\rho_0}{A\\left(\\rho^2 + b^2\\right)}\\dot{\\rho}^2 - A\\,\\rho\\,\\dot{\\theta}^2 - A\\,\\rho\\sin^2\\theta\\,\\dot{\\varphi}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2\\rho}{\\rho^2 + b^2}\\dot{\\rho}\\dot{\\theta} - \\sin\\theta\\cos\\theta\\,\\dot{\\varphi}^2 = 0",
+        "\\ddot{\\varphi} + \\dfrac{2\\rho}{\\rho^2 + b^2}\\dot{\\rho}\\dot{\\varphi} + 2\\cot\\theta\\,\\dot{\\theta}\\dot{\\varphi} = 0"
+      ]
+    },
+    {
+      "id": "asymptotically_flat",
+      "name": "Asymptotically Flat",
+      "coords": [
+        "t",
+        "\\rho",
+        "\\theta",
+        "\\varphi"
+      ],
+      "domains": [
+        "t \\in (-\\infty, \\infty)",
+        "\\rho \\in (-\\infty, \\infty)",
+        "\\theta \\in [0, \\pi]",
+        "\\varphi \\in [0, 2\\pi)",
+        "\\rho = \\rho_h \\;\\text{(the horizons, where}\\; A = 0\\text{)}",
+        "\\rho = 0 \\;\\text{(the least sphere, of radius}\\; b\\text{)}"
+      ],
+      "parameters": [
+        {
+          "symbol": "b",
+          "description": "Least areal radius, the radius of the sphere $\\rho = 0$"
+        },
+        {
+          "symbol": "m",
+          "description": "Mass far away, as a length, $m = GM/c^2$, with $A \\to 1 - 2m/\\rho$ as $\\rho \\to +\\infty$"
+        },
+        {
+          "symbol": "A = 1 + \\dfrac{3m\\rho}{b^2} + \\dfrac{3m\\left(\\rho^2 + b^2\\right)}{b^3}\\left(\\arctan\\left(\\dfrac{\\rho}{b}\\right) - \\dfrac{\\pi}{2}\\right)",
+          "description": "Bronnikov and Fabris's $A = -g_{tt}$, whose zero is the horizon, with the slope $dA/d\\rho = 2(\\rho(A - 1) + 3m)/(\\rho^2 + b^2)$"
+        }
+      ],
+      "convention": "We use coordinates $(t, \\rho, \\theta, \\varphi)$, with $t$ having dimensions of time, $\\rho$ the quasiglobal coordinate and $r = \\sqrt{\\rho^2 + b^2}$ the areal radius, and take components in the chart $x^0 = ct$. These are the members flat as $\\rho \\to +\\infty$, with $\\rho_0 = 3m$ and $k = -3\\pi m/(2b)$: for $m > 0$ the black universe, with one simple horizon, at a negative $\\rho$ for $3\\pi m < 2b$, and de Sitter space with $\\Lambda = 9\\pi m/b^3$ as $\\rho \\to -\\infty$, and for $m < 0$ a wormhole with no horizon whose other end is anti-de Sitter space. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+      "line_element": "ds^2 = -A\\,c^2dt^2 + \\dfrac{d\\rho^2}{A} + \\left(\\rho^2 + b^2\\right)\\left(d\\theta^2 + \\sin^2\\theta\\,d\\varphi^2\\right)",
+      "metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-A"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "\\dfrac{1}{A}"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\rho^2 + b^2"
+        },
+        {
+          "indices": [
+            "\\varphi",
+            "\\varphi"
+          ],
+          "value": "\\left(\\rho^2 + b^2\\right)\\sin^2\\theta"
+        }
+      ],
+      "inverse_metric_components": [
+        {
+          "indices": [
+            "t",
+            "t"
+          ],
+          "value": "-\\dfrac{1}{A}"
+        },
+        {
+          "indices": [
+            "\\rho",
+            "\\rho"
+          ],
+          "value": "A"
+        },
+        {
+          "indices": [
+            "\\theta",
+            "\\theta"
+          ],
+          "value": "\\dfrac{1}{\\rho^2 + b^2}"
+        },
+        {
+          "indices": [
+            "\\varphi",
+            "\\varphi"
+          ],
+          "value": "\\dfrac{\\csc^2\\theta}{\\rho^2 + b^2}"
+        }
+      ],
+      "christoffel": {
+        "default": "ull",
+        "variants": {
+          "ull": {
+            "note": "\\Gamma^\\mu{}_{\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A\\,\\rho - \\rho + 3m}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho - \\rho + 3m}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\,\\rho - \\rho + 3m}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(A\\,\\rho - \\rho + 3m\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-A\\,\\rho"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-A\\,\\rho\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\rho}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\rho}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\rho}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\rho}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\cot\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\cot\\theta"
+              }
+            ]
+          },
+          "lll": {
+            "note": "\\Gamma_{\\mu\\nu\\rho}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\,\\rho - \\rho + 3m}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\,\\rho - \\rho + 3m}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho - \\rho + 3m}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\,\\rho - \\rho + 3m}{A^2\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\rho"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\rho"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\rho"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\rho\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\rho\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\rho\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\left(\\rho^2 + b^2\\right)\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\left(\\rho^2 + b^2\\right)\\sin\\theta\\cos\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\left(\\rho^2 + b^2\\right)\\sin\\theta\\cos\\theta"
+              }
+            ]
+          }
+        }
+      },
+      "riemann": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "R^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A - 1}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{A - 1}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\rho\\left(A\\,\\rho - \\rho + 3m\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\rho\\left(A\\,\\rho - \\rho + 3m\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(A - 1\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(A - 1\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\,\\rho^2 - \\rho^2 - b^2}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\,\\rho^2 - \\rho^2 - b^2}{\\rho^2 + b^2}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "R_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A - 1}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{A - 1}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A - 1}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{A - 1}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\,\\rho\\left(A\\,\\rho - \\rho + 3m\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)\\right)\\sin^2\\theta}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)\\right)\\sin^2\\theta}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)\\right)\\sin^2\\theta}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(\\rho^2 + b^2\\right) - \\rho\\left(\\rho - 3m\\right)\\right)\\sin^2\\theta}{A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "-\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "-\\left(A\\,\\rho^2 - \\rho^2 - b^2\\right)\\sin^2\\theta"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "R_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3A\\left(\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "R^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3A\\left(\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "R^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{A\\left(3A\\left(\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^3}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(A\\left(3\\rho^2 + b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2\\right)\\csc^2\\theta}{\\left(\\rho^2 + b^2\\right)^3}"
+              }
+            ]
+          }
+        }
+      },
+      "ricci_scalar": "R = -\\dfrac{6A\\left(2\\rho^2 + b^2\\right) - 4\\left(3\\rho^2 - 6m\\,\\rho + b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}",
+      "kretschmann": "K = \\dfrac{12A^2\\left(2\\rho^4 + 2b^2\\,\\rho^2 + b^4\\right) - 8A\\left(2\\rho^2 + b^2\\right)\\left(3\\rho^2 - 6m\\,\\rho + b^2\\right) + 8\\left(3\\rho^4 - 12m\\,\\rho^3 + 2b^2\\,\\rho^2 + 18m^2\\,\\rho^2 + b^4\\right)}{\\left(\\rho^2 + b^2\\right)^4}",
+      "einstein_tensor": {
+        "default": "ll",
+        "variants": {
+          "ll": {
+            "note": "G_{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3A\\,\\rho^2 - 3\\rho^2 + 6m\\,\\rho - b^2}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\rho^2 + b^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\left(A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2\\right)\\sin^2\\theta}{\\rho^2 + b^2}"
+              }
+            ]
+          },
+          "ul": {
+            "note": "G^\\mu{}_\\nu",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3A\\,\\rho^2 - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^2}"
+              }
+            ]
+          },
+          "uu": {
+            "note": "G^{\\mu\\nu}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{A\\left(3A\\,\\rho^2 - 3\\rho^2 + 6m\\,\\rho - b^2\\right)}{\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2}{\\left(\\rho^2 + b^2\\right)^3}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\left(A\\left(3\\rho^2 + 2b^2\\right) - 3\\rho^2 + 6m\\,\\rho - b^2\\right)\\csc^2\\theta}{\\left(\\rho^2 + b^2\\right)^3}"
+              }
+            ]
+          }
+        }
+      },
+      "weyl_tensor": {
+        "default": "ulll",
+        "variants": {
+          "ulll": {
+            "note": "C^\\mu{}_{\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{6m\\,\\rho + 2b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{6m\\,\\rho + 2b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{3m\\,\\rho + b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{3m\\,\\rho + b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{3m\\,\\rho + b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3m\\,\\rho + b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{2A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{2A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{3m\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3m\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{3m\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3m\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{2\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{6m\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{6m\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)}"
+              }
+            ]
+          },
+          "llll": {
+            "note": "C_{\\mu\\nu\\rho\\sigma}",
+            "nonzero": [
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{6m\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\rho",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "\\dfrac{6m\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "t",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{6m\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "t",
+                  "\\rho",
+                  "t"
+                ],
+                "value": "-\\dfrac{6m\\,\\rho + 2b^2}{3\\left(\\rho^2 + b^2\\right)^2}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\theta",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "t",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "t",
+                  "\\theta",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(3m\\,\\rho + b^2\\right)}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{A\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "t",
+                  "\\varphi",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "-\\dfrac{A\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "t",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{A\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "t",
+                  "\\varphi",
+                  "t"
+                ],
+                "value": "\\dfrac{A\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{3m\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\theta",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{3m\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\rho",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{3m\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\rho",
+                  "\\theta",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{3m\\,\\rho + b^2}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\rho",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "\\dfrac{\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\rho",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\rho",
+                  "\\varphi",
+                  "\\rho"
+                ],
+                "value": "-\\dfrac{\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3A\\left(\\rho^2 + b^2\\right)}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "\\dfrac{2\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3}"
+              },
+              {
+                "indices": [
+                  "\\theta",
+                  "\\varphi",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "-\\dfrac{2\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\theta",
+                  "\\varphi"
+                ],
+                "value": "-\\dfrac{2\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3}"
+              },
+              {
+                "indices": [
+                  "\\varphi",
+                  "\\theta",
+                  "\\varphi",
+                  "\\theta"
+                ],
+                "value": "\\dfrac{2\\left(3m\\,\\rho + b^2\\right)\\sin^2\\theta}{3}"
+              }
+            ]
+          }
+        }
+      },
+      "geodesics": [
+        "\\ddot{t} + \\dfrac{2A\\,\\rho + 2\\left(-\\rho + 3m\\right)}{A\\left(\\rho^2 + b^2\\right)}\\dot{t}\\dot{\\rho} = 0",
+        "\\ddot{\\rho} + \\dfrac{A\\left(A\\,\\rho - \\rho + 3m\\right)}{\\rho^2 + b^2}\\dot{t}^2 - \\dfrac{A\\,\\rho - \\rho + 3m}{A\\left(\\rho^2 + b^2\\right)}\\dot{\\rho}^2 - A\\,\\rho\\,\\dot{\\theta}^2 - A\\,\\rho\\sin^2\\theta\\,\\dot{\\varphi}^2 = 0",
+        "\\ddot{\\theta} + \\dfrac{2\\rho}{\\rho^2 + b^2}\\dot{\\rho}\\dot{\\theta} - \\sin\\theta\\cos\\theta\\,\\dot{\\varphi}^2 = 0",
+        "\\ddot{\\varphi} + \\dfrac{2\\rho}{\\rho^2 + b^2}\\dot{\\rho}\\dot{\\varphi} + 2\\cot\\theta\\,\\dot{\\theta}\\dot{\\varphi} = 0"
+      ]
+    }
+  ]
+}

@@ -26,8 +26,8 @@ buchdahl_sphere, ozsvath_dust, kerr_disc_source, cahen_wallach, stu_black_holes,
 chaplygin_gas, rg_improved_black_hole, klebanov_strassler, critical_collapse_3d, sound_horizons, self_tuning_walls,
 rotating_neutron_star_exterior, alvi_binary, fuzzball, karch_randall, kol_cone, generalized_weyl, black_hole_bubbles,
 mtz_black_holes, zero_scalar_curvature_wormholes, vsi_spacetimes, spacelike_branes, einstein_base_black_holes, godel_black_hole_5d,
-warped_ads_black_holes, singular_plane_waves, football_extra_dimensions, janus, black_rings, loop_quantum_black_hole and
-phantom_wormholes, and Godel's cylindrical chart.
+warped_ads_black_holes, singular_plane_waves, football_extra_dimensions, janus, black_rings, loop_quantum_black_hole,
+phantom_wormholes and black_universe, and Godel's cylindrical chart.
 
     .venv.noindex/bin/python _tools/derivations/print_charts.py [--metric <id>]... [--budget <seconds>]
     .venv.noindex/bin/python _tools/derivations/verify_metrics.py --system <id>/<system>
@@ -38052,6 +38052,9 @@ _phantom_wormholes.register(sys.modules[__name__])
 
 import jmart_soliton as _jmart_soliton
 _jmart_soliton.register(sys.modules[__name__])
+
+import black_universe as _black_universe
+_black_universe.register(sys.modules[__name__])
 
 if __name__ == "__main__":
     main()
