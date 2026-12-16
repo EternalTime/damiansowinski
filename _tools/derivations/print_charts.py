@@ -38044,5 +38044,8 @@ import loop_quantum_black_hole as _loop_quantum_black_hole
 _loop_quantum_black_hole.register(sys.modules[__name__])
 
 
+import jmart_soliton as _jmart_soliton
+_jmart_soliton.register(sys.modules[__name__])
+
 if __name__ == "__main__":
     main()

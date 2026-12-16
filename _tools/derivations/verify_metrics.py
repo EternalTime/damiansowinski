@@ -5876,5 +5876,11 @@ DIMENSIONS.update(_gravitys_rainbow.DIMENSIONS)
 import loop_quantum_black_hole as _loop_quantum_black_hole
 DIMENSIONS.update(_loop_quantum_black_hole.DIMENSIONS)
 
+import jmart_soliton as _jmart_soliton
+DIMENSIONS.update(_jmart_soliton.DIMENSIONS)
+HELD.update(_jmart_soliton.HELD)
+RATES.update(_jmart_soliton.RATES)
+SYSTEM_BUDGET_SECONDS.update(_jmart_soliton.BUDGETS)
+
 if __name__ == "__main__":
     sys.exit(main())
