@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 319,
+  "count": 320,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -52322,6 +52322,197 @@
       ]
     },
     {
+      "id": "invisibility_cloak",
+      "name": "Invisibility Cloak",
+      "short_name": "Invisibility Cloak",
+      "description": "Flat spacetime in coordinates that map a point to a sphere, whose null geodesics are the rays of light in the shell of an invisibility cloak.",
+      "tags": [
+        "analogue gravity",
+        "light deflection",
+        "laboratory experiment",
+        "coordinate singularity",
+        "no field equations",
+        "idealized model",
+        "flat",
+        "vacuum",
+        "conformally flat",
+        "static",
+        "stationary",
+        "four-dimensional",
+        "Lorentzian"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "We keep factors of $c$ explicit.",
+      "related": [
+        {
+          "id": "minkowski",
+          "kind": "locally_same",
+          "text": "Flat spacetime itself, in another coordinate. The shell $a < r < b$ is the ball $R < b$ of Minkowski space without its centre, and at $a = 0$ the two line elements agree [schurig2006calculation]."
+        },
+        {
+          "id": "unruh_acoustic_hole",
+          "kind": "family",
+          "text": "Sound in a flowing fluid moves as light does in a curved spacetime, with a horizon where the flow passes the speed of sound. Light in a moving medium has Gordon's geometry, with a horizon where the flow reaches the speed of light in the medium [leonhardt2006general]."
+        },
+        {
+          "id": "sound_horizons",
+          "kind": "family",
+          "text": "Horizons for sound in condensates and in water. A pulse of light in an optical fibre moves as a medium for probe light, with a white hole horizon at the pulse's trailing end [philbin2008fiber]."
+        }
+      ],
+      "references": [
+        "leonhardt2006general",
+        "pendry2006controlling",
+        "leonhardt2006optical",
+        "gordon1923",
+        "plebanski1960",
+        "schurig2006calculation",
+        "leonhardt2009transformation",
+        "greenleaf2003nonuniqueness",
+        "greenleaf2007full",
+        "ruan2007ideal",
+        "cummer2006full",
+        "schurig2006metamaterial",
+        "cai2007optical",
+        "li2008hiding",
+        "valentine2009optical",
+        "gabrielli2009silicon",
+        "chen2007extending",
+        "leonhardt2009broadband",
+        "tyc2010noneuclidean",
+        "chen2007acoustic",
+        "zhang2008cloaking",
+        "philbin2008fiber",
+        "mccall2011spacetime",
+        "fridman2012demonstration",
+        "erkul2026einstein"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/invisibility_cloak.json",
+      "charts": [
+        {
+          "id": "spherical_cloak",
+          "name": "Spherical Cloak",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (a, b)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "a",
+              "description": "Inner radius of the cloak, the radius of the region it hides"
+            },
+            {
+              "symbol": "b",
+              "description": "Outer radius of the cloak"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ the distance from the centre in physical space, and take components in the chart $x^0 = ct$. We write flat spacetime in the coordinates of a spherical cloak, through the map of a point at distance $b(r - a)/(b - a)$ from the centre of flat space to the radius $r$; it compresses the ball of radius $b$ into the shell $a < r < b$ and is singular at $r = a$, the image of the centre. Light moves along the null geodesics of this metric in a medium whose permittivity and permeability both equal $-\\sqrt{-g}\\,g^{ij}/g_{00}$ in Cartesian coordinates of physical space. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -c^2dt^2 + \\left(\\dfrac{b}{b - a}\\right)^2\\left(dr^2 + (r - a)^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{b^2}{\\left(b - a\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{b^2\\left(r - a\\right)^2}{\\left(b - a\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{b^2\\left(r - a\\right)^2\\sin^2\\theta}{\\left(b - a\\right)^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = 0"
+        },
+        {
+          "id": "cylindrical_cloak",
+          "name": "Cylindrical Cloak",
+          "coordinates": [
+            "t",
+            "\\rho",
+            "\\phi",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "\\rho \\in (a, b)",
+            "\\phi \\in [0, 2\\pi)",
+            "z \\in (-\\infty, \\infty)"
+          ],
+          "parameters": [
+            {
+              "symbol": "a",
+              "description": "Inner radius of the cloak, the radius of the region it hides"
+            },
+            {
+              "symbol": "b",
+              "description": "Outer radius of the cloak"
+            }
+          ],
+          "convention": "We use coordinates $(t, \\rho, \\phi, z)$, with $t$ having dimensions of time, $\\rho$ the distance from the axis in physical space, and $z$ a length along the axis, and take components in the chart $x^0 = ct$. We write flat spacetime in the coordinates of a cylindrical cloak, through the map of a point at distance $b(\\rho - a)/(b - a)$ from the axis of flat space to the distance $\\rho$; it compresses the cylinder of radius $b$ into the shell $a < \\rho < b$ and is singular at $\\rho = a$, the image of the axis. Light moves along the null geodesics of this metric in a medium whose permittivity and permeability both equal $-\\sqrt{-g}\\,g^{ij}/g_{00}$ in Cartesian coordinates of physical space. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -c^2dt^2 + \\left(\\dfrac{b}{b - a}\\right)^2\\left(d\\rho^2 + (\\rho - a)^2\\,d\\phi^2\\right) + dz^2",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "\\dfrac{b^2}{\\left(b - a\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{b^2\\left(\\rho - a\\right)^2}{\\left(b - a\\right)^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = 0"
+        }
+      ]
+    },
+    {
       "id": "israel_shell",
       "name": "Israel's Collapsing Shell of Dust",
       "short_name": "Israel Shell",
@@ -72795,6 +72986,11 @@
           "id": "gravitys_rainbow",
           "kind": "generalisation",
           "text": "Flat spacetime with time and space rescaled by functions of the energy of the particle that probes it, the flat member of gravity's rainbow [kimberly2004, magueijo2004]."
+        },
+        {
+          "id": "invisibility_cloak",
+          "kind": "locally_same",
+          "text": "A ball of flat space without its centre, in a coordinate that maps the centre to a sphere. Its null geodesics are the rays of light in the shell of an invisibility cloak [pendry2006controlling, leonhardt2006general]."
         }
       ],
       "references": [
@@ -72895,7 +73091,9 @@
         "matos2000spherical",
         "pravda2002",
         "kimberly2004",
-        "magueijo2004"
+        "magueijo2004",
+        "pendry2006controlling",
+        "leonhardt2006general"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/minkowski.json",
@@ -98266,6 +98464,11 @@
           "id": "minkowski",
           "kind": "special_case",
           "text": "A uniform current in the ring, $b = 0$. Its metric is flat [garay2000]."
+        },
+        {
+          "id": "invisibility_cloak",
+          "kind": "family",
+          "text": "Light in a material moves as in a curved geometry. A pulse in an optical fibre moves as a medium for probe light, with a white hole horizon at the pulse's trailing end [philbin2008fiber]."
         }
       ],
       "references": [
@@ -98285,7 +98488,8 @@
         "weinfurtner2011",
         "euve2020",
         "richartz2015",
-        "pomakov2026"
+        "pomakov2026",
+        "philbin2008fiber"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/sound_horizons.json",
@@ -110616,6 +110820,11 @@
           "id": "sound_horizons",
           "kind": "family",
           "text": "Sound in a condensate, where the speed of sound rises with the density. On a ring of condensate the flow has a white hole horizon as well as a black hole horizon [garay2000]."
+        },
+        {
+          "id": "invisibility_cloak",
+          "kind": "family",
+          "text": "Light in a material moves as in a geometry set by the permittivity and permeability. In an invisibility cloak that geometry is flat space in coordinates that map a point to a sphere [leonhardt2006general, pendry2006controlling]."
         }
       ],
       "references": [
@@ -110628,7 +110837,9 @@
         "munozdenova2019",
         "natario2002",
         "alcubierre1994",
-        "garay2000"
+        "garay2000",
+        "leonhardt2006general",
+        "pendry2006controlling"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/unruh_acoustic_hole.json",

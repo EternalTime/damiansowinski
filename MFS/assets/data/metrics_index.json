@@ -4408,6 +4408,29 @@
     "curvature": "ae3cb1bceb687fed"
   },
   {
+    "id": "invisibility_cloak",
+    "name": "Invisibility Cloak",
+    "tags": [
+      "analogue gravity",
+      "light deflection",
+      "laboratory experiment",
+      "coordinate singularity",
+      "no field equations",
+      "idealized model",
+      "flat",
+      "vacuum",
+      "conformally flat",
+      "static",
+      "stationary",
+      "four-dimensional",
+      "Lorentzian"
+    ],
+    "version": "f8b246d5d4399cc0",
+    "diagrams": "ea4dc0a995fe2e8b",
+    "conformal": "2eb652a776b0a1a2",
+    "embedding": "5dec0a73f995a078"
+  },
+  {
     "id": "israel_shell",
     "name": "Israel Shell",
     "tags": [
@@ -6329,7 +6352,7 @@
       "spherically symmetric",
       "Einstein equations"
     ],
-    "version": "8ddad5e4ead46bd1",
+    "version": "3ab2891686f5fa96",
     "diagrams": "8682a860d329f091",
     "conformal": "9da752365c77270b",
     "embedding": "32a5018b0ec61d91"
@@ -8537,7 +8560,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "a171e5d4139a48a7",
+    "version": "8b35ac7f1f4d59f0",
     "diagrams": "d5d0d779c6a7fdd4",
     "conformal": "d67170af2bdef267",
     "embedding": "cd9e4bd1023490d2",
@@ -9501,7 +9524,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "7d0a447897f5ecb6",
+    "version": "a0fd9458bd1e0249",
     "diagrams": "4e95164bacd8411a",
     "conformal": "cc1f10cab18e5c51",
     "embedding": "b43705e015a05b55"
