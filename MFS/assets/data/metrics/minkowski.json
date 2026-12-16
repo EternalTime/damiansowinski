@@ -368,6 +368,11 @@
       "id": "vsi_spacetimes",
       "kind": "generalisation",
       "text": "Curved spacetimes in which every scalar built from the curvature and its derivatives is zero, the value it takes in flat space [pravda2002]."
+    },
+    {
+      "id": "gravitys_rainbow",
+      "kind": "generalisation",
+      "text": "Flat spacetime with time and space rescaled by functions of the energy of the particle that probes it, the flat member of gravity's rainbow [kimberly2004, magueijo2004]."
     }
   ],
   "references": [
@@ -466,7 +471,9 @@
     "wu2026quantum",
     "garay2000",
     "matos2000spherical",
-    "pravda2002"
+    "pravda2002",
+    "kimberly2004",
+    "magueijo2004"
   ],
   "coordinates": [
     {

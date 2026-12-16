@@ -624,6 +624,11 @@
       "id": "bumpy_black_holes",
       "kind": "generalisation",
       "text": "Schwarzschild's black hole with the potentials of further masses added, a point near each pole or a ring about the equator, to first order in their mass $\\mu$. Each added mass is a naked singularity, and at $\\mu = 0$ the metric is Schwarzschild's [collins2004bumpy]."
+    },
+    {
+      "id": "gravitys_rainbow",
+      "kind": "generalisation",
+      "text": "Schwarzschild's metric with $dt^2$ divided by $f^2$ and the spatial part by $g^2$, functions of the energy of the probe; the horizon stays at $r_s$ and its area becomes $4\\pi r_s^2/g^2$ [magueijo2004]."
     }
   ],
   "references": [
@@ -789,7 +794,8 @@
     "casadio2002",
     "burgess2002cosmological",
     "blau2004penrose",
-    "collins2004bumpy"
+    "collins2004bumpy",
+    "magueijo2004"
   ],
   "coordinates": [
     {

@@ -100,6 +100,11 @@
       "id": "chaplygin_gas",
       "kind": "family",
       "text": "A universe of one gas with a negative pressure. With $B$ in its density $\\sqrt{A + B/a^6}$ smaller than its value for the closed universe at rest, a closed one can bounce in Einstein's theory [kamenshchik2001alternative]."
+    },
+    {
+      "id": "gravitys_rainbow",
+      "kind": "family",
+      "text": "Metrics that depend on the energy of the particle that probes them; for rainbow functions that Ling and Wu chose, the Friedmann member obeys a Friedmann equation of this bouncing form [ling2010bounce]."
     }
   ],
   "references": [
@@ -121,7 +126,8 @@
     "murphy1973",
     "gasperini2003prebigbang",
     "brandenberger1993",
-    "kamenshchik2001alternative"
+    "kamenshchik2001alternative",
+    "ling2010bounce"
   ],
   "coordinates": [
     {

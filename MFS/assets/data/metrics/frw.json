@@ -281,6 +281,11 @@
       "id": "singular_plane_waves",
       "kind": "limit",
       "text": "The Penrose limit along a radial light ray of a flat universe whose scale factor is a power of time, a plane wave whose profile is a constant times $1/u^2$, with frequency square $6/25$ for dust [blau2004penrose]."
+    },
+    {
+      "id": "gravitys_rainbow",
+      "kind": "generalisation",
+      "text": "The Friedmann universe probed by a particle of energy $E$, with $dt^2$ divided by $f^2$ and the spatial part by $g^2$, so that its size and age depend on $E$ [magueijo2004]."
     }
   ],
   "references": [
@@ -375,7 +380,8 @@
     "kamenshchik2001alternative",
     "hertog2004crunch",
     "arkanihamed2000small",
-    "blau2004penrose"
+    "blau2004penrose",
+    "magueijo2004"
   ],
   "coordinates": [
     {
