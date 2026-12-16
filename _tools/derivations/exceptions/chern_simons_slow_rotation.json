@@ -1,0 +1,17 @@
+{
+  "hidden_views": [
+    {
+      "reason": "Each chart's equatorial slice at t = 0 is embedded, the first chart's in the view slow and the second chart's in the view second, and neither slice meets the axis of either chart, the plane each chart's spacetime diagram draws.",
+      "drawings": {
+        "chern_simons_slow_rotation/slow_rotation/axis": [
+          "slow",
+          "second"
+        ],
+        "chern_simons_slow_rotation/second_order/axis": [
+          "slow",
+          "second"
+        ]
+      }
+    }
+  ]
+}

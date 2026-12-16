@@ -19537,5 +19537,8 @@ _squashed_kaluza_klein_black_holes_drawings.register_curvature(sys.modules[__nam
 import fluid_gravity_drawings as _fluid_gravity_drawings
 _fluid_gravity_drawings.register_curvature(sys.modules[__name__])
 
+import chern_simons_slow_rotation_drawings as _chern_simons_slow_rotation_drawings
+_chern_simons_slow_rotation_drawings.register_curvature(sys.modules[__name__])
+
 if __name__ == "__main__":
     sys.exit(main())

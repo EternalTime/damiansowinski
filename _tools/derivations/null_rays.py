@@ -19722,6 +19722,9 @@ _invisibility_cloak_drawings.register_null(sys.modules[__name__])
 import fluid_gravity_drawings as _fluid_gravity_drawings
 _fluid_gravity_drawings.register_null(sys.modules[__name__])
 
+import chern_simons_slow_rotation_drawings as _chern_simons_slow_rotation_drawings
+_chern_simons_slow_rotation_drawings.register_null(sys.modules[__name__])
+
 import jmart_soliton_drawings as _jmart_soliton_drawings
 _jmart_soliton_drawings.register_null(sys.modules[__name__])
 import noncommutative_black_hole_drawings as _noncommutative_black_hole_drawings
