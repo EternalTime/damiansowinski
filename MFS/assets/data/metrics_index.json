@@ -651,7 +651,7 @@
       "spherically symmetric",
       "dark energy"
     ],
-    "version": "49337b10e04a5dc6",
+    "version": "d6d372f5a33f5f4a",
     "diagrams": "bf402edf362bfa5e",
     "conformal": "1634e5cc998338f9",
     "embedding": "c88dabd552d50013"
@@ -2873,7 +2873,7 @@
       "idealized model",
       "scalar-tensor theory"
     ],
-    "version": "f43c82490c44e9ba",
+    "version": "ec6cbc94ccc0bffb",
     "diagrams": "7b3fbccc74f5b578",
     "conformal": "13e145da297e8d51",
     "embedding": "8c16d5714cfa992a",
@@ -6436,7 +6436,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "b6c752bdb8efc904",
+    "version": "e4270138ca9690ec",
     "diagrams": "1de01953e7c22d84",
     "conformal": "956949c7f4a96538",
     "embedding": "2fb2f35ad8d95922",
@@ -7106,6 +7106,39 @@
     "version": "bb91528c3d2bf703",
     "diagrams": "382c56b4dcf64971",
     "embedding": "9f6d91cb4fe80ffb"
+  },
+  {
+    "id": "phantom_wormholes",
+    "name": "Phantom Energy Wormholes",
+    "tags": [
+      "wormhole",
+      "traversable",
+      "throat",
+      "no horizon",
+      "exotic matter",
+      "energy condition violation",
+      "phantom field",
+      "dark energy",
+      "equation of state",
+      "anisotropic pressure",
+      "matched solution",
+      "thin shell",
+      "junction conditions",
+      "static",
+      "stationary",
+      "spherically symmetric",
+      "asymptotically flat",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "366dba935215dc4d",
+    "diagrams": "ba5d2c09720bfe33",
+    "conformal": "e57d750b28e79c32",
+    "embedding": "0598ceaa35da2c01",
+    "curvature": "cde96608c33c59f9"
   },
   {
     "id": "photon_rocket",
@@ -7910,7 +7943,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "b8597ac9a1d0b155",
+    "version": "74d8f72c2cc69c61",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -9466,7 +9499,7 @@
       "Lorentzian",
       "four-dimensional"
     ],
-    "version": "6732c102944b36f5",
+    "version": "015e14ab1fa3cb31",
     "diagrams": "e91d0d87e7b30cdb",
     "conformal": "7da40e2219ce139d",
     "embedding": "6b02c195a3656049",
@@ -9545,7 +9578,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "914d20cd9f2418b4",
+    "version": "f8ac540a61eef6d9",
     "diagrams": "d3c0cce1a6061334",
     "conformal": "651a421afaa54900",
     "embedding": "c9905ef896f1be24",

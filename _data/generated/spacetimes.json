@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 314,
+  "count": 315,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -7923,6 +7923,11 @@
           "id": "chaplygin_gas",
           "kind": "family",
           "text": "With $B < 0$ in its density $\\sqrt{A + B/a^6}$ the gas is a phantom whose density grows toward a constant. Its universe tends to de Sitter space and has no Big Rip [bouhmadi2005escaping]."
+        },
+        {
+          "id": "phantom_wormholes",
+          "kind": "family",
+          "text": "Static wormholes threaded by phantom energy, its radial pressure $p_r = w\\rho$ with $w < -1$ [sushkov2005, lobo2005]. Mauricio Cataldo and Paola Meza found one expanding inside a universe that ends in a Big Rip [cataldo2013]."
         }
       ],
       "references": [
@@ -7937,7 +7942,10 @@
         "ellis1973",
         "bronnikov2022",
         "murphy1973",
-        "bouhmadi2005escaping"
+        "bouhmadi2005escaping",
+        "sushkov2005",
+        "lobo2005",
+        "cataldo2013"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/big_rip.json",
@@ -33909,6 +33917,11 @@
           "id": "conformal_scalar_wormholes",
           "kind": "family",
           "text": "A wormhole of a massless scalar field with the ordinary sign of energy, coupled to the curvature with the strength $1/6$. Its effective Newton constant has opposite signs at the two ends [barcelo1999]."
+        },
+        {
+          "id": "phantom_wormholes",
+          "kind": "family",
+          "text": "Wormholes threaded by phantom energy treated as a fluid, its radial pressure $p_r = w\\rho$ with $w < -1$, which Sergey Sushkov and Francisco Lobo found independently in 2005 [sushkov2005, lobo2005]."
         }
       ],
       "references": [
@@ -33937,7 +33950,9 @@
         "kodama1978",
         "bronnikov2024",
         "giddings1988",
-        "barcelo1999"
+        "barcelo1999",
+        "sushkov2005",
+        "lobo2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/ellis_bronnikov.json",
@@ -74349,6 +74364,11 @@
           "id": "zero_scalar_curvature_wormholes",
           "kind": "special_case",
           "text": "Wormholes of vanishing scalar curvature with $b = r_s$ and $e^{\\Phi} = \\kappa + \\lambda\\sqrt{1 - r_s/r}$, which Dadhich, Kar, Mukherjee, and Visser found in 2002 [dadhich2002]."
+        },
+        {
+          "id": "phantom_wormholes",
+          "kind": "special_case",
+          "text": "Its members whose radial pressure is phantom energy's, $p_r = w\\rho$ with $w < -1$, so that choosing $\\Phi$ or $b$ fixes the other. Sergey Sushkov and Francisco Lobo found them independently in 2005 [sushkov2005, lobo2005]."
         }
       ],
       "references": [
@@ -74383,7 +74403,9 @@
         "giddings1988",
         "visser1997",
         "barcelo1999",
-        "dadhich2002"
+        "dadhich2002",
+        "sushkov2005",
+        "lobo2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/morris_thorne.json",
@@ -82239,6 +82261,316 @@
           ],
           "ricci_scalar": "R = 0",
           "kretschmann": "K = 0"
+        }
+      ]
+    },
+    {
+      "id": "phantom_wormholes",
+      "name": "Phantom Energy Wormholes",
+      "short_name": "Phantom Energy Wormholes",
+      "description": "Static, spherically symmetric traversable wormholes threaded by phantom energy, a fluid whose radial pressure is $w$ times its energy density with $w < -1$, its tangential pressure fixed by Einstein's equations. They include Sergey Sushkov's wormhole with a constant density around the throat joined to Schwarzschild's vacuum, Peter Kuhfittig's family with a power law redshift function, which contains Francisco Lobo's and Oleg Zaslavskii's wormholes, and the asymptotically flat wormhole of finite mass of Lobo, Foad Parsaei, and Nematollah Riazi.",
+      "tags": [
+        "wormhole",
+        "traversable",
+        "throat",
+        "no horizon",
+        "exotic matter",
+        "energy condition violation",
+        "phantom field",
+        "dark energy",
+        "equation of state",
+        "anisotropic pressure",
+        "matched solution",
+        "thin shell",
+        "junction conditions",
+        "static",
+        "stationary",
+        "spherically symmetric",
+        "asymptotically flat",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "Each chart solves Einstein's equations for phantom energy, a fluid of energy density $\\rho$ whose radial pressure is $p_r = w\\rho$ with $w < -1$, in the form $ds^2 = -e^{2\\Phi}c^2dt^2 + dr^2/(1 - b/r) + r^2d\\Omega^2$ with the redshift function $\\Phi$ and the shape function $b$; we keep factors of $c$ explicit, and the Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "morris_thorne",
+          "kind": "generalisation",
+          "text": "The general static wormhole a traveller could cross, with any redshift function $\\Phi$ and shape function $b$. These wormholes are its members with $p_r = w\\rho$ and $w < -1$, so that choosing $\\Phi$ or $b$ fixes the other [sushkov2005, lobo2005]."
+        },
+        {
+          "id": "ellis_bronnikov",
+          "kind": "family",
+          "text": "A wormhole threaded by a massless scalar field whose kinetic term has the opposite of the usual sign, the kind of field behind Robert Caldwell's phantom energy [ellis1973, bronnikov1973, caldwell2002]."
+        },
+        {
+          "id": "schwarzschild",
+          "kind": "piece",
+          "text": "The exterior that Sushkov's wormhole and Lobo's cut wormholes are joined to, its mass $M$ fixed at the junction [sushkov2005, lobo2005]."
+        },
+        {
+          "id": "thin_shell_wormhole",
+          "kind": "family",
+          "text": "Another wormhole built with a thin shell. Lobo's phantom wormholes have one where they are joined to Schwarzschild's exterior, and Valerio Faraoni and Werner Israel modelled a wormhole accreting phantom energy as one [lobo2005, faraoni2005]."
+        },
+        {
+          "id": "big_rip",
+          "kind": "family",
+          "text": "A universe filled with phantom energy as a homogeneous fluid, which ends in a Big Rip. Mauricio Cataldo and Paola Meza found Lobo's wormhole expanding inside it [cataldo2013]."
+        },
+        {
+          "id": "zero_scalar_curvature_wormholes",
+          "kind": "family",
+          "text": "A piece of one of these wormholes joined to Schwarzschild's exterior is the example on which Matt Visser, Sayan Kar, and Naresh Dadhich showed that the matter breaking the averaged null energy condition can be made arbitrarily small, the measure Lobo used for phantom energy [visser2003small, lobo2005]."
+        }
+      ],
+      "references": [
+        "morris1988",
+        "lobo2005",
+        "caldwell2002",
+        "ellis1973",
+        "bronnikov1973",
+        "bronnikov2006",
+        "sushkov2005",
+        "visser2003small",
+        "gonzalez2009",
+        "zaslavskii2005",
+        "kuhfittig2006",
+        "lobo2013",
+        "kuhfittig2016",
+        "ovgun2019",
+        "akhtaryanova2026",
+        "lobo2005stability",
+        "bronnikov2017nogo",
+        "cataldo2016iso",
+        "gonzalezdiaz2004",
+        "faraoni2005",
+        "cataldo2008",
+        "cataldo2013",
+        "desi2025dr2"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/phantom_wormholes.json",
+      "charts": [
+        {
+          "id": "power_law",
+          "name": "Kuhfittig's Power Law Family",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [r_0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "w < -1",
+            "l \\neq -(1 + w)",
+            "r = r_0 \\;\\text{(the throat)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "w",
+              "description": "Ratio of the radial pressure to the energy density, a pure number below $-1$"
+            },
+            {
+              "symbol": "l",
+              "description": "Exponent of the redshift function, a pure number; $l = 0$ is Lobo's wormhole and $l = -1$ is Zaslavskii's"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Throat radius, the least areal radius on this side of the wormhole"
+            },
+            {
+              "symbol": "r_1",
+              "description": "Length at which $e^{2\\Phi} = 1$, setting the rate of the clocks; absent at $l = 0$"
+            },
+            {
+              "symbol": "n = \\dfrac{w + 1 + l}{w}",
+              "description": "Exponent of the shape function, a pure number"
+            }
+          ],
+          "convention": "Kuhfittig's family has $\\Phi = (l/2)\\ln(r/r_1)$ and $b = r - (w + 1)(r - r_0^nr^{1-n})/(w + 1 + l)$. At $l = 0$ it is Lobo's wormhole, the one member flat far away, and at $l = -1$ it is Zaslavskii's. We use coordinates $(t, r, \\theta, \\phi)$ on one side of the throat at $r = r_0$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(\\dfrac{r}{r_1}\\right)^{l}c^2dt^2 + \\dfrac{\\left(w + 1 + l\\right)dr^2}{\\left(w + 1\\right)\\left(1 - \\left(\\dfrac{r_0}{r}\\right)^{n}\\right)} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^l}{r_1^l}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^n\\left(w + l + 1\\right)}{\\left(w + 1\\right)\\left(r^n - r_0^n\\right)}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{w^2\\,l^2\\,r^n - w^2\\,l^2\\,r_0^n + 2w^2\\,l\\,r^n - w^2\\,l\\,r_0^n + w\\,l^2\\,r^n - 2w\\,l\\,r^n + 4w\\,l\\,r_0^n + 4w\\,r_0^n + l^2\\,r_0^n + 5l\\,r_0^n + 4r_0^n}{2w\\,r^{n + 2}\\left(w + l + 1\\right)}",
+          "kretschmann": "K = -\\dfrac{2w^4\\,l^4\\,r_0^n\\,r^n - w^4\\,l^4\\,r^{2 n} - w^4\\,l^4\\,r_0^{2 n} - 10w^4\\,l^3\\,r_0^n\\,r^n + 4w^4\\,l^3\\,r^{2 n} + 6w^4\\,l^3\\,r_0^{2 n} + 28w^4\\,l^2\\,r_0^n\\,r^n - 12w^4\\,l^2\\,r^{2 n} - 17w^4\\,l^2\\,r_0^{2 n} - 24w^4\\,r_0^{2 n} + 2w^3\\,l^4\\,r_0^n\\,r^n - 2w^3\\,l^4\\,r^{2 n} - 18w^3\\,l^3\\,r_0^n\\,r^n + 8w^3\\,l^3\\,r^{2 n} + 8w^3\\,l^3\\,r_0^{2 n} + 60w^3\\,l^2\\,r_0^n\\,r^n - 24w^3\\,l^2\\,r^{2 n} - 40w^3\\,l^2\\,r_0^{2 n} - 32w^3\\,l\\,r_0^n\\,r^n - 16w^3\\,l\\,r_0^{2 n} - 64w^3\\,r_0^{2 n} - 2w^2\\,l^4\\,r_0^n\\,r^n - w^2\\,l^4\\,r^{2 n} + 2w^2\\,l^4\\,r_0^{2 n} - 6w^2\\,l^3\\,r_0^n\\,r^n + 4w^2\\,l^3\\,r^{2 n} - 4w^2\\,l^3\\,r_0^{2 n} + 36w^2\\,l^2\\,r_0^n\\,r^n - 28w^2\\,l^2\\,r^{2 n} - 38w^2\\,l^2\\,r_0^{2 n} - 32w^2\\,l\\,r_0^n\\,r^n - 48w^2\\,l\\,r_0^{2 n} - 64w^2\\,r_0^{2 n} - 2w\\,l^4\\,r_0^n\\,r^n + 2w\\,l^3\\,r_0^n\\,r^n - 8w\\,l^3\\,r_0^{2 n} + 4w\\,l^2\\,r_0^n\\,r^n - 24w\\,l^2\\,r_0^{2 n} - 48w\\,l\\,r_0^{2 n} - 32w\\,r_0^{2 n} - l^4\\,r_0^{2 n} - 2l^3\\,r_0^{2 n} - 9l^2\\,r_0^{2 n} - 16l\\,r_0^{2 n} - 8r_0^{2 n}}{4w^2\\,r^{2 n + 4}\\left(w + l + 1\\right)^2}"
+        },
+        {
+          "id": "constant_density",
+          "name": "Sushkov's Constant Density Region",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [r_0, a]",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "q > 1",
+            "r_0 < a < q r_0",
+            "r = r_0 \\;\\text{(the throat)}",
+            "r = a \\;\\text{(the join to Schwarzschild's exterior)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_0",
+              "description": "Throat radius, the least areal radius on this side of the wormhole"
+            },
+            {
+              "symbol": "q",
+              "description": "Ratio of the largest radius the region of constant density can reach to the throat radius, $q > 1$, Sushkov's $x_+$"
+            },
+            {
+              "symbol": "a",
+              "description": "Radius of the sphere where the region is joined to Schwarzschild's exterior, $r_0 < a < qr_0$"
+            },
+            {
+              "symbol": "C",
+              "description": "Positive constant, fixed by the join so that $g_{tt}$ is continuous at $r = a$"
+            },
+            {
+              "symbol": "w = -\\dfrac{1 + q + q^2}{3}",
+              "description": "Ratio of the radial pressure to the energy density, fixed by $q$"
+            },
+            {
+              "symbol": "\\Psi = \\dfrac{r_0}{r}\\left(q - \\dfrac{r}{r_0}\\right)^{-3w(1 + q)/(1 + 2q)}\\left(1 + q + \\dfrac{r}{r_0}\\right)^{-3wq/(1 + 2q)}",
+              "description": "Sushkov's function of $r/r_0$, with $e^{2\\Phi} = C\\Psi$"
+            }
+          ],
+          "convention": "Sushkov's wormhole has phantom energy of constant density $\\rho = -c^4/(8\\pi Gwr_0^2)$ between the throat and the sphere $r = a$, where it is joined to Schwarzschild's exterior, which is flat far away. We use coordinates $(t, r, \\theta, \\phi)$ on one side of the throat at $r = r_0$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -C\\Psi\\,c^2dt^2 + \\dfrac{\\left(1 + q + q^2\\right)r_0^2r\\,dr^2}{\\left(r - r_0\\right)\\left(r + r_0 + q r_0\\right)\\left(q r_0 - r\\right)} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-C\\,\\Psi"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "-\\dfrac{r_0^2\\,r\\left(q^2 + q + 1\\right)}{\\left(r - r_0\\right)\\left(r - q\\,r_0\\right)\\left(r + q\\,r_0 + r_0\\right)}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{q^4\\,r^2 + 2q^3\\,r^2 + 5q^2\\,r^2 + 4q\\,r^2 + 12r^2 + q^4\\,r_0\\,r + 2q^3\\,r_0\\,r + 5q^2\\,r_0\\,r + 4q\\,r_0\\,r + 12r_0\\,r - 5q^4\\,r_0^2 - 10q^3\\,r_0^2 - 19q^2\\,r_0^2 - 14q\\,r_0^2}{2r_0^2\\left(r - q\\,r_0\\right)\\left(q^2 + q + 1\\right)\\left(r + q\\,r_0 + r_0\\right)}",
+          "kretschmann": "K = \\dfrac{q^8\\,r^{10} + 4q^7\\,r^{10} + 6q^6\\,r^{10} + 4q^5\\,r^{10} + 9q^4\\,r^{10} + 16q^3\\,r^{10} + 8q^2\\,r^{10} + 48r^{10} + 2q^8\\,r_0\\,r^9 + 8q^7\\,r_0\\,r^9 + 12q^6\\,r_0\\,r^9 + 8q^5\\,r_0\\,r^9 + 18q^4\\,r_0\\,r^9 + 32q^3\\,r_0\\,r^9 + 16q^2\\,r_0\\,r^9 + 96r_0\\,r^9 - q^8\\,r_0^2\\,r^8 - 4q^7\\,r_0^2\\,r^8 - 26q^6\\,r_0^2\\,r^8 - 64q^5\\,r_0^2\\,r^8 - 53q^4\\,r_0^2\\,r^8 - 4q^3\\,r_0^2\\,r^8 - 88q^2\\,r_0^2\\,r^8 - 96q\\,r_0^2\\,r^8 + 48r_0^2\\,r^8 - 2q^8\\,r_0^3\\,r^7 - 8q^7\\,r_0^3\\,r^7 - 24q^6\\,r_0^3\\,r^7 - 44q^5\\,r_0^3\\,r^7 - 54q^4\\,r_0^3\\,r^7 - 44q^3\\,r_0^3\\,r^7 - 112q^2\\,r_0^3\\,r^7 - 96q\\,r_0^3\\,r^7 + 9q^8\\,r_0^4\\,r^6 + 36q^7\\,r_0^4\\,r^6 + 74q^6\\,r_0^4\\,r^6 + 96q^5\\,r_0^4\\,r^6 + 89q^4\\,r_0^4\\,r^6 + 60q^3\\,r_0^4\\,r^6 + 20q^2\\,r_0^4\\,r^6 - 8q^8\\,r_0^5\\,r^5 - 32q^7\\,r_0^5\\,r^5 - 16q^6\\,r_0^5\\,r^5 + 64q^5\\,r_0^5\\,r^5 + 56q^4\\,r_0^5\\,r^5 - 32q^3\\,r_0^5\\,r^5 - 32q^2\\,r_0^5\\,r^5 - 8q^8\\,r_0^6\\,r^4 - 32q^7\\,r_0^6\\,r^4 - 24q^6\\,r_0^6\\,r^4 + 40q^5\\,r_0^6\\,r^4 + 96q^4\\,r_0^6\\,r^4 + 88q^3\\,r_0^6\\,r^4 + 32q^2\\,r_0^6\\,r^4 - 8q^8\\,r_0^7\\,r^3 - 32q^7\\,r_0^7\\,r^3 - 32q^6\\,r_0^7\\,r^3 + 16q^5\\,r_0^7\\,r^3 + 136q^4\\,r_0^7\\,r^3 + 208q^3\\,r_0^7\\,r^3 + 96q^2\\,r_0^7\\,r^3 - 96q^6\\,r_0^8\\,r^2 - 288q^5\\,r_0^8\\,r^2 - 240q^4\\,r_0^8\\,r^2 + 48q^2\\,r_0^8\\,r^2 - 96q^6\\,r_0^9\\,r - 288q^5\\,r_0^9\\,r - 288q^4\\,r_0^9\\,r - 96q^3\\,r_0^9\\,r + 48q^8\\,r_0^{10} + 192q^7\\,r_0^{10} + 288q^6\\,r_0^{10} + 192q^5\\,r_0^{10} + 48q^4\\,r_0^{10}}{4r_0^4\\,r^6\\left(r - q\\,r_0\\right)^2\\left(q^2 + q + 1\\right)^2\\left(r + q\\,r_0 + r_0\\right)^2}"
+        },
+        {
+          "id": "finite_mass",
+          "name": "Lobo, Parsaei, and Riazi's Finite Mass Wormhole",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [r_0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "w < -1",
+            "r = r_0 \\;\\text{(the throat)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "w",
+              "description": "Ratio of the radial pressure to the energy density, a pure number below $-1$"
+            },
+            {
+              "symbol": "r_0",
+              "description": "Throat radius, the least areal radius on this side of the wormhole"
+            }
+          ],
+          "convention": "The wormhole of Lobo, Parsaei, and Riazi, with $b = r_0 + (r_0/w)(r_0/r - 1)$, is flat far away with the finite mass $M$ of $2GM/c^2 = r_0(1 - 1/w)$. We use coordinates $(t, r, \\theta, \\phi)$ on one side of the throat at $r = r_0$, with $t$ having dimensions of time and $r$ the areal radius, and take components in the chart $x^0 = ct$. A dot in the geodesic equations is a derivative with respect to an affine parameter $s$, so $\\dot{t}$ means $d(ct)/ds$.",
+          "line_element": "ds^2 = -\\left(1 + \\dfrac{r_0}{wr}\\right)^{1 - w}c^2dt^2 + \\dfrac{wr^2\\,dr^2}{\\left(r - r_0\\right)\\left(wr + r_0\\right)} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{1}{\\left(1 + \\dfrac{r_0}{wr}\\right)^{w - 1}}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{w\\,r^2}{\\left(r - r_0\\right)\\left(w\\,r + r_0\\right)}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\theta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{r_0^2\\left(w + 1\\right)\\left(2w\\,r - w\\,r_0 + 3r_0\\right)}{2w\\,r^4\\left(w\\,r + r_0\\right)}",
+          "kretschmann": "K = \\dfrac{r_0^2\\left(48w^4\\,r^4 - 96w^3\\,r^4 + 48w^2\\,r^4 - 64w^4\\,r_0\\,r^3 + 288w^3\\,r_0\\,r^3 - 320w^2\\,r_0\\,r^3 + 96w\\,r_0\\,r^3 + 52w^4\\,r_0^2\\,r^2 - 224w^3\\,r_0^2\\,r^2 + 516w^2\\,r_0^2\\,r^2 - 344w\\,r_0^2\\,r^2 + 48r_0^2\\,r^2 - 12w^4\\,r_0^3\\,r + 108w^3\\,r_0^3\\,r - 236w^2\\,r_0^3\\,r + 356w\\,r_0^3\\,r - 120r_0^3\\,r + w^4\\,r_0^4 - 12w^3\\,r_0^4 + 54w^2\\,r_0^4 - 76w\\,r_0^4 + 81r_0^4\\right)}{4w^2\\,r^8\\left(w\\,r + r_0\\right)^2}"
         }
       ]
     },
@@ -90957,6 +91289,11 @@
           "id": "gravitys_rainbow",
           "kind": "generalisation",
           "text": "Schwarzschild's metric with $dt^2$ divided by $f^2$ and the spatial part by $g^2$, functions of the energy of the probe; the horizon stays at $r_s$ and its area becomes $4\\pi r_s^2/g^2$ [magueijo2004]."
+        },
+        {
+          "id": "phantom_wormholes",
+          "kind": "composite",
+          "text": "Wormholes of phantom energy cut at a finite radius and joined to Schwarzschild's exterior, Sergey Sushkov's and Francisco Lobo's of 2005 [sushkov2005, lobo2005]."
         }
       ],
       "references": [
@@ -91124,7 +91461,9 @@
         "blau2004penrose",
         "collins2004bumpy",
         "magueijo2004",
-        "modesto2009"
+        "modesto2009",
+        "sushkov2005",
+        "lobo2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
@@ -110583,6 +110922,11 @@
           "id": "teo_wormhole",
           "kind": "family",
           "text": "Teo's rotating wormhole. Kar, Jana, and Kar set the wormhole with Schwarzschild's space spinning another way, with Kerr's black hole as its limit $\\kappa = 0$ [kar2025rotating]."
+        },
+        {
+          "id": "phantom_wormholes",
+          "kind": "family",
+          "text": "Wormholes threaded by phantom energy, for which Francisco Lobo used the measure of energy condition violation that Matt Visser, Sayan Kar, and Naresh Dadhich tested on a piece of one of these wormholes [lobo2005, visser2003small]."
         }
       ],
       "references": [
@@ -110607,7 +110951,8 @@
         "bolokhov2025",
         "pappas2025",
         "lutfuoglu2026",
-        "damour2007"
+        "damour2007",
+        "lobo2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/zero_scalar_curvature_wormholes.json",
@@ -111795,6 +112140,11 @@
           "id": "zero_scalar_curvature_wormholes",
           "kind": "family",
           "text": "A smooth wormhole of vanishing scalar curvature, a piece of which Visser, Kar, and Dadhich joined to Schwarzschild's exterior with a thin shell [visser2003small]."
+        },
+        {
+          "id": "phantom_wormholes",
+          "kind": "family",
+          "text": "Wormholes threaded by phantom energy, which Francisco Lobo joined to Schwarzschild's exterior with a thin shell at a radius beyond the throat [lobo2005]. Valerio Faraoni and Werner Israel modelled a wormhole accreting phantom energy as a thin shell [faraoni2005]."
         }
       ],
       "references": [
@@ -111826,7 +112176,9 @@
         "schein1996",
         "visser1997",
         "barcelo1999",
-        "visser2003small"
+        "visser2003small",
+        "lobo2005",
+        "faraoni2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/thin_shell_wormhole.json",

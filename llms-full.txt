@@ -3001,6 +3001,18 @@ An empty spacetime that is curved and still the same at every event: four symmet
 - chart Petrov: coordinates $(t, r, \phi, z)$, $$ds^2 = dr^2 + e^{-2r/\ell}dz^2 + e^{r/\ell}\left(\cos\psi\left(d\phi^2 - c^2dt^2\right) - 2\sin\psi\,c\,dt\,d\phi\right)$$
 - chart Dust Cylinder: coordinates $(t, r, \phi, z)$, $$ds^2 = -F\,c^2dt^2 - 2M\,c\,dt\,d\phi + \dfrac{\ell^2}{r^2}\left(dr^2 + dz^2\right) + L\,d\phi^2$$
 
+### Phantom Energy Wormholes
+
+Static, spherically symmetric traversable wormholes threaded by phantom energy, a fluid whose radial pressure is $w$ times its energy density with $w < -1$, its tangential pressure fixed by Einstein's equations. They include Sergey Sushkov's wormhole with a constant density around the throat joined to Schwarzschild's vacuum, Peter Kuhfittig's family with a power law redshift function, which contains Francisco Lobo's and Oleg Zaslavskii's wormholes, and the asymptotically flat wormhole of finite mass of Lobo, Foad Parsaei, and Nematollah Riazi.
+
+- id: `phantom_wormholes`
+- tags: wormhole, traversable, throat, no horizon, exotic matter, energy condition violation, phantom field, dark energy, equation of state, anisotropic pressure, matched solution, thin shell, junction conditions, static, stationary, spherically symmetric, asymptotically flat, exact solution, Lorentzian, Einstein equations, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/phantom_wormholes.json
+- chart Kuhfittig's Power Law Family: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(\dfrac{r}{r_1}\right)^{l}c^2dt^2 + \dfrac{\left(w + 1 + l\right)dr^2}{\left(w + 1\right)\left(1 - \left(\dfrac{r_0}{r}\right)^{n}\right)} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Sushkov's Constant Density Region: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -C\Psi\,c^2dt^2 + \dfrac{\left(1 + q + q^2\right)r_0^2r\,dr^2}{\left(r - r_0\right)\left(r + r_0 + q r_0\right)\left(q r_0 - r\right)} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Lobo, Parsaei, and Riazi's Finite Mass Wormhole: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 + \dfrac{r_0}{wr}\right)^{1 - w}c^2dt^2 + \dfrac{wr^2\,dr^2}{\left(r - r_0\right)\left(wr + r_0\right)} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+
 ### Kinnersley Photon Rocket
 
 The field of a point mass that accelerates by shining light unevenly, found by William Kinnersley in 1969. Its mass and its acceleration are arbitrary functions of retarded time, the light is null dust that streams out brightest behind it, and no gravitational waves reach infinity.

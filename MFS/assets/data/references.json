@@ -1,5 +1,5 @@
 {
-  "version": "1dba874e9c903716",
+  "version": "eaff2ecb5c5af57e",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -61635,6 +61635,275 @@
         "eprint": "2612.13853",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/2612.13853"
+      }
+    },
+    "sushkov2005": {
+      "type": "article",
+      "fields": {
+        "title": "Wormholes supported by a phantom energy",
+        "author": "Sushkov, Sergey",
+        "journal": "Physical Review D",
+        "volume": "71",
+        "number": "4",
+        "pages": "043520",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.71.043520",
+        "eprint": "gr-qc/0502084",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.71.043520"
+      }
+    },
+    "lobo2005": {
+      "type": "article",
+      "fields": {
+        "title": "Phantom energy traversable wormholes",
+        "author": "Lobo, Francisco S. N.",
+        "journal": "Physical Review D",
+        "volume": "71",
+        "number": "8",
+        "pages": "084011",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.71.084011",
+        "eprint": "gr-qc/0502099",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.71.084011"
+      }
+    },
+    "gonzalez2009": {
+      "type": "article",
+      "fields": {
+        "title": "Wormholes supported by phantom energy",
+        "author": "Gonz\\'alez, J. A. and Guzm\\'an, F. S. and Montelongo-Garc\\'ia, N. and Zannias, T.",
+        "journal": "Physical Review D",
+        "volume": "79",
+        "number": "6",
+        "pages": "064027",
+        "year": "2009",
+        "doi": "10.1103/PhysRevD.79.064027",
+        "eprint": "0906.5590",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.79.064027"
+      }
+    },
+    "zaslavskii2005": {
+      "type": "article",
+      "fields": {
+        "title": "Exactly solvable model of a wormhole supported by phantom energy",
+        "author": "Zaslavskii, O. B.",
+        "journal": "Physical Review D",
+        "volume": "72",
+        "number": "6",
+        "pages": "061303",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.72.061303",
+        "eprint": "gr-qc/0508057",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.72.061303"
+      }
+    },
+    "kuhfittig2006": {
+      "type": "article",
+      "fields": {
+        "title": "Seeking exactly solvable models of traversable wormholes supported by phantom energy",
+        "author": "Kuhfittig, Peter K. F.",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "23",
+        "number": "20",
+        "pages": "5853--5860",
+        "year": "2006",
+        "doi": "10.1088/0264-9381/23/20/007",
+        "eprint": "gr-qc/0608055",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/23/20/007"
+      }
+    },
+    "kuhfittig2016": {
+      "type": "article",
+      "fields": {
+        "title": "Exactly Solvable Wormhole and Cosmological Models with a Barotropic Equation of State",
+        "author": "Kuhfittig, P. K. F.",
+        "journal": "Acta Physica Polonica B",
+        "volume": "47",
+        "number": "5",
+        "pages": "1263",
+        "year": "2016",
+        "doi": "10.5506/APhysPolB.47.1263",
+        "eprint": "1408.4686",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.5506/APhysPolB.47.1263"
+      }
+    },
+    "lobo2013": {
+      "type": "article",
+      "fields": {
+        "title": "New asymptotically flat phantom wormhole solutions",
+        "author": "Lobo, Francisco S. N. and Parsaei, Foad and Riazi, Nematollah",
+        "journal": "Physical Review D",
+        "volume": "87",
+        "number": "8",
+        "pages": "084030",
+        "year": "2013",
+        "doi": "10.1103/PhysRevD.87.084030",
+        "eprint": "1212.5806",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.87.084030"
+      }
+    },
+    "ovgun2019": {
+      "type": "article",
+      "fields": {
+        "title": "Weak Gravitational lensing by phantom black holes and phantom wormholes using the Gauss-Bonnet theorem",
+        "author": "\\\"Ovg\\\"un, Ali and Gyulchev, Galin and Jusufi, Kimet",
+        "journal": "Annals of Physics",
+        "volume": "406",
+        "pages": "152--172",
+        "year": "2019",
+        "doi": "10.1016/j.aop.2019.04.007",
+        "eprint": "1806.03719",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.aop.2019.04.007"
+      }
+    },
+    "akhtaryanova2026": {
+      "type": "article",
+      "fields": {
+        "title": "Galactic microlensing by Lobo-Parsaei-Riazi phantom wormhole: Paczy\\'nski light curves and probabilistic features",
+        "author": "Akhtaryanova, G. F. and Karimov, R. Kh. and Izmailov, R. N. and Khidirov, U. K.",
+        "journal": "Annals of Physics",
+        "volume": "494",
+        "pages": "170689",
+        "year": "2026",
+        "doi": "10.1016/j.aop.2026.170689",
+        "eprint": "2608.19757",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.aop.2026.170689"
+      }
+    },
+    "lobo2005stability": {
+      "type": "article",
+      "fields": {
+        "title": "Stability of phantom wormholes",
+        "author": "Lobo, Francisco S. N.",
+        "journal": "Physical Review D",
+        "volume": "71",
+        "number": "12",
+        "pages": "124022",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.71.124022",
+        "eprint": "gr-qc/0506001",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.71.124022"
+      }
+    },
+    "bronnikov2017nogo": {
+      "type": "article",
+      "fields": {
+        "title": "Wormholes with fluid sources: A no-go theorem and new examples",
+        "author": "Bronnikov, K. A. and Baleevskikh, K. A. and Skvortsova, M. V.",
+        "journal": "Physical Review D",
+        "volume": "96",
+        "number": "12",
+        "pages": "124039",
+        "year": "2017",
+        "doi": "10.1103/PhysRevD.96.124039",
+        "eprint": "1708.02324",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.96.124039"
+      }
+    },
+    "cataldo2016iso": {
+      "type": "article",
+      "fields": {
+        "title": "Static spherically symmetric wormholes with isotropic pressure",
+        "author": "Cataldo, Mauricio and Liempi, Luis and Rodr\\'iguez, Pablo",
+        "journal": "Physics Letters B",
+        "volume": "757",
+        "pages": "130--135",
+        "year": "2016",
+        "doi": "10.1016/j.physletb.2016.03.057",
+        "eprint": "1604.04578",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2016.03.057"
+      }
+    },
+    "gonzalezdiaz2004": {
+      "type": "article",
+      "fields": {
+        "title": "Achronal Cosmic Future",
+        "author": "Gonz\\'alez-D\\'iaz, Pedro F.",
+        "journal": "Physical Review Letters",
+        "volume": "93",
+        "number": "7",
+        "pages": "071301",
+        "year": "2004",
+        "doi": "10.1103/PhysRevLett.93.071301",
+        "eprint": "astro-ph/0404045",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.93.071301"
+      }
+    },
+    "faraoni2005": {
+      "type": "article",
+      "fields": {
+        "title": "Dark energy, wormholes, and the big rip",
+        "author": "Faraoni, V. and Israel, W.",
+        "journal": "Physical Review D",
+        "volume": "71",
+        "number": "6",
+        "pages": "064017",
+        "year": "2005",
+        "doi": "10.1103/PhysRevD.71.064017",
+        "eprint": "gr-qc/0503005",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.71.064017"
+      }
+    },
+    "cataldo2008": {
+      "type": "article",
+      "fields": {
+        "title": "Evolving Lorentzian wormholes supported by phantom matter with constant state parameters",
+        "author": "Cataldo, Mauricio and Labra\\~na, Pedro and del Campo, Sergio and Crisostomo, Juan and Salgado, Patricio",
+        "journal": "Physical Review D",
+        "volume": "78",
+        "number": "10",
+        "pages": "104006",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.78.104006",
+        "eprint": "0810.2715",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.78.104006"
+      }
+    },
+    "cataldo2013": {
+      "type": "article",
+      "fields": {
+        "title": "Phantom evolving wormholes with big rip singularities",
+        "author": "Cataldo, Mauricio and Meza, Paola",
+        "journal": "Physical Review D",
+        "volume": "87",
+        "number": "6",
+        "pages": "064012",
+        "year": "2013",
+        "doi": "10.1103/PhysRevD.87.064012",
+        "eprint": "1302.3748",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.87.064012"
+      }
+    },
+    "desi2025dr2": {
+      "type": "article",
+      "fields": {
+        "title": "DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints",
+        "author": "{DESI Collaboration} and Abdul Karim, M. and others",
+        "journal": "Physical Review D",
+        "volume": "112",
+        "number": "8",
+        "pages": "083515",
+        "year": "2025",
+        "doi": "10.1103/tr6y-kpc6",
+        "eprint": "2503.14738",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/tr6y-kpc6"
       }
     }
   }
