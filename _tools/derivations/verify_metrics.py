@@ -5947,5 +5947,10 @@ DIMENSIONS.update(_kehagias_sfetsos.DIMENSIONS)
 HELD.update(_kehagias_sfetsos.HELD)
 RATES.update(_kehagias_sfetsos.RATES)
 
+import chern_simons_slow_rotation as _chern_simons_slow_rotation
+DIMENSIONS.update(_chern_simons_slow_rotation.DIMENSIONS)
+ORDERS.update(_chern_simons_slow_rotation.ORDERS)
+READ_WHOLE.update(_chern_simons_slow_rotation.READ_WHOLE)
+
 if __name__ == "__main__":
     sys.exit(main())

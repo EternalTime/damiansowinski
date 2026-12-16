@@ -5450,6 +5450,65 @@
   ],
   "sphere": null
  },
+ "chern_simons_slow_rotation/second_order": {
+  "stamp": "396fc91c81ad8979",
+  "relations": {},
+  "orders": [
+   {
+    "a": 2,
+    "xi": 1
+   },
+   5
+  ],
+  "dimension": 4,
+  "ricci_flat": false,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [
+   {
+    "coord": "t",
+    "timelike": true,
+    "hypersurface_orthogonal": false,
+    "translation": true
+   },
+   {
+    "coord": "\\phi",
+    "timelike": true,
+    "hypersurface_orthogonal": false,
+    "translation": false
+   }
+  ],
+  "sphere": null
+ },
+ "chern_simons_slow_rotation/slow_rotation": {
+  "stamp": "03b2f03c9033c17a",
+  "relations": {},
+  "orders": [
+   {
+    "a": 1
+   },
+   1
+  ],
+  "dimension": 4,
+  "ricci_flat": false,
+  "einstein": null,
+  "conformally_flat": false,
+  "killing": [
+   {
+    "coord": "t",
+    "timelike": true,
+    "hypersurface_orthogonal": false,
+    "translation": true
+   },
+   {
+    "coord": "\\phi",
+    "timelike": false,
+    "hypersurface_orthogonal": false,
+    "translation": false
+   }
+  ],
+  "sphere": null
+ },
  "chodos_detweiler/rescaled": {
   "stamp": "32178efd2f82fba7",
   "relations": {},

@@ -38077,5 +38077,8 @@ _lim_spike.register(sys.modules[__name__])
 import kehagias_sfetsos as _kehagias_sfetsos
 _kehagias_sfetsos.register(sys.modules[__name__])
 
+import chern_simons_slow_rotation as _chern_simons_slow_rotation
+_chern_simons_slow_rotation.register(sys.modules[__name__])
+
 if __name__ == "__main__":
     main()
