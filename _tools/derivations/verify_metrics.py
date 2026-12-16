@@ -5881,6 +5881,8 @@ DIMENSIONS.update(_jmart_soliton.DIMENSIONS)
 HELD.update(_jmart_soliton.HELD)
 RATES.update(_jmart_soliton.RATES)
 SYSTEM_BUDGET_SECONDS.update(_jmart_soliton.BUDGETS)
+import phantom_wormholes as _phantom_wormholes
+DIMENSIONS.update(_phantom_wormholes.DIMENSIONS)
 
 if __name__ == "__main__":
     sys.exit(main())
