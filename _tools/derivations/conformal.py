@@ -8678,7 +8678,6 @@ def schwarzschild_ads(ck, src):
     return views
 
 
-
 QBTZ = {"ell_3": 1, "M": "1/4", "ell": "15/16", "F": "1/4"}
 QBTZ_CONE = {"ell_3": 1, "kappa": 1, "mu": 6, "ell": "1/3"}
 QBTZ_ROTATING = {"ell_3": 1, "kappa": -1, "mu": "19/8", "ell": "3/19", "a": "sqrt(6)/4"}
@@ -24350,7 +24349,6 @@ def chandrasekhar_xanthopoulos(ck, src):
     return views
 
 
-
 def aichelburg_sexl(ck, src):
     """The plane of u and v at x = rho_0/8, y = 0 of the null Cartesian chart, in units of
     8GE/c^4 = rho_0 = 1. Off the shock u = 0 the metric on it is -du dv, flat, and a ray
@@ -26419,7 +26417,6 @@ def sultana_dyer(ck, src):
     return views
 
 
-
 def lifshitz_spacetime(ck, src):
     """Lifshitz spacetime at z = 2 on its plane of the time and the radial coordinate, x and y held
     fixed, which the reflections of x and y make totally geodesic and which is the same at every x
@@ -27471,7 +27468,6 @@ def brane_wall_universe(ck, src):
 
 
 BWU_AT = {"chi": "1/2", "theta": "pi/2", "phi": "0"}
-
 
 
 def stiff_fluid_universes(ck, src):
@@ -32101,7 +32097,6 @@ def check_table():
         raise SystemExit(f"captions for spacetimes that are not drawn: {sorted(stray)}")
 
 
-
 def ghost_neutrinos(ck, src):
     """Taub's half plane of fixed x and y under the ghost neutrinos, at L = 1, in Taub's chart, the
     areal chart and the null chart of Bedran, Calvao, Paiva and Damiao Soares.
@@ -32634,6 +32629,10 @@ _black_rings_drawings.register_conformal(sys.modules[__name__])
 
 import loop_quantum_black_hole_drawings as _loop_quantum_black_hole_drawings
 _loop_quantum_black_hole_drawings.register_conformal(sys.modules[__name__])
+
+import jmart_soliton_drawings as _jmart_soliton_drawings
+_jmart_soliton_drawings.register_conformal(sys.modules[__name__])
+
 
 if __name__ == "__main__":
     sys.exit(main())

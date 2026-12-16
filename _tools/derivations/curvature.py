@@ -6715,8 +6715,6 @@ IS_SHELL_DOMAIN = "r >= israel_r_adv(v)"               # the ingoing chart's dom
 IS_SHELL_FUNCTIONS = {"R": "israel_r_adv(v)"}           # the shell's radius at the advanced time, as its diagram declares it
 
 
-
-
 def israel_shell(ck, src):
     """Israel's shell of dust falling from rest at infinity, mu = r_s/2 and r_s = 1, its Kretschmann
     scalar over the plane of the ingoing chart's v and r.
@@ -17801,7 +17799,6 @@ def brane_wall_universe(ck, src):
     }]
 
 
-
 # ---------------------------------------------------------------- super-entropic black holes
 
 SEB_PARAMS = {"ell": 1.0, "m": 2.0}   # m = 2 ell, where the event horizon is r_+ = ell, as the other drawings take it
@@ -18292,7 +18289,6 @@ def ozsvath_dust(ck, src):
     return views
 
 
-
 NT_CYL_SCALE = {"kind": "symlog", "from": -10.0, "to": 1e4, "linear": 1e-2}   # the colours of K ell^4
 NT_CYL_CELLS = (160, 160)
 
@@ -18351,7 +18347,6 @@ def newman_tamburino_cylindrical(ck, src):
         "settings": "$\\ell = 1$, the unit of $r$.",
         "clip": "Signed log, $-10$ to $10^4$.",
     }]
-
 
 
 NT_SPH_SCALE = {"kind": "symlog", "from": -1e4, "to": 0.1, "linear": 1e-3}   # the colours of K A_0^4
@@ -18713,7 +18708,6 @@ def charged_godel_universe(ck, src):
 
 
 DRAWN["charged_godel_universe"] = charged_godel_universe
-
 
 
 def ghost_neutrinos(ck, src):
@@ -19517,6 +19511,9 @@ _black_rings_drawings.register_curvature(sys.modules[__name__])
 
 import loop_quantum_black_hole_drawings as _loop_quantum_black_hole_drawings
 _loop_quantum_black_hole_drawings.register_curvature(sys.modules[__name__])
+
+import jmart_soliton_drawings as _jmart_soliton_drawings
+_jmart_soliton_drawings.register_curvature(sys.modules[__name__])
 
 
 if __name__ == "__main__":

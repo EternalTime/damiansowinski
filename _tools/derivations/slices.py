@@ -1838,7 +1838,6 @@ def _sads(sign=0):
     return [Mark(m, [np.column_stack([sign * sads_rstar(r), r])])]
 
 
-
 def qbtz_rstar(r):
     """The quantum BTZ hole's tortoise coordinate at l_3 = 1, M = F = 1/4 and l = 15/16, as the
     Eddington-Finkelstein charts fix it, vanishing at r = 0: 1/H = r/(r^3 - r/4 - 15/64), whose cubic
@@ -5434,3 +5433,6 @@ _gravitys_rainbow_drawings.register_slices(sys.modules[__name__])
 
 import loop_quantum_black_hole_drawings as _loop_quantum_black_hole_drawings  # noqa: E402
 _loop_quantum_black_hole_drawings.register_slices(sys.modules[__name__])
+
+import jmart_soliton_drawings as _jmart_soliton_drawings  # noqa: E402
+_jmart_soliton_drawings.register_slices(sys.modules[__name__])

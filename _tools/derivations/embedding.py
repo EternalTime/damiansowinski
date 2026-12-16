@@ -4992,7 +4992,6 @@ def schwarzschild_ads(ck, src):
                           "the surface beyond $r = 1.26\\,L$ is measured with $dX^2 + dY^2 - dZ^2$.")]
 
 
-
 def quantum_btz(ck, src):
     """The moment t = 0 of the quantum BTZ hole at M = F = 1/4 and l = 15 l_3/16 in units of l_3, as
     its conformal diagram draws it, through both exteriors as one surface. g_rr = 1/H with H =
@@ -10860,7 +10859,6 @@ def frw(ck, src):
                         "that no surface in flat space carries the whole of it."])]
 
 
-
 MISNER_MOMENTS = (-2.0, -1.5, -1.0, -0.5)      # ct in any length l
 
 
@@ -10897,8 +10895,6 @@ def misner(ck, src):
                  movie=movie(frames, "$ct$", [f.time for f in frames]),
                  settings="$\\psi_0 = 4\\pi$, and $\\ell$, any length, the unit of every length, since flat space "
                           "has none of its own.")]
-
-
 
 
 UFN_TOP = 2.5                                  # the skirt is drawn up to a = 2.5 l
@@ -10999,7 +10995,6 @@ def self_creating_universe(ck, src):
     return [view("cylinders", "The inflating region", "$r_0$", surfaces, fig.done(),
                  movie=movie(frames, "$c\\tau$", [f.time for f in frames]),
                  settings="$\\beta = 2\\pi r_0$, and $r_0 = 1$, the unit of every length.")]
-
 
 
 GOTT_MOMENTS = (-2.0, -1.0, -0.5, -0.25)       # c tau in the length l
@@ -16425,7 +16420,6 @@ def c_metric(ck, src):
     return views
 
 
-
 def super_entropic(ck, src):
     """The horizon of the super-entropic black hole at one moment, as Gnecchi, Hristov, Klemm,
     Toldo and Vaughan, JHEP 01 (2014) 127, their (3.44) and (3.45) and figure 1, and Hennigar,
@@ -18190,7 +18184,6 @@ def moving_mirror(ck, src):
                         "right of the mirror."])]
 
 
-
 def maximally_supersymmetric_plane_wave(ck, src):
     """The wave front at six values of u of the Brinkmann chart, mu c u = 0 to 3 in units of 1/mu,
     the plane of x_1 and x_2 with every other direction across the wave at zero: a surface of
@@ -18284,7 +18277,6 @@ def maximally_supersymmetric_plane_wave(ck, src):
     return [view("tube", "The ring's world tube", "$1/\\mu$", [tube], tube_fig, settings=settings,
                  height="$\\mu cu$, a height of $0.8/\\mu$ for each $1/\\mu$ of $cu$"),
             view("ring", "A ring of particles", "$1/\\mu$", surfaces, fig.done(), movie=played, settings=settings)]
-
 
 
 def cahen_wallach(ck, src):
@@ -18596,7 +18588,6 @@ def brane_wall_universe(ck, src):
                           "Every length along the surface outside the two circles $r = 1.13\\,\\ell$ is measured with "
                           "$dX^2 + dY^2 - dZ^2$.",
                  input=nr.BWU_INPUT)]
-
 
 
 STIFF_FLUID = {"a": 1, "b": 1, "ell": 1}   # as the spacetime diagrams, the conformal diagram and the curvature maps
@@ -22502,7 +22493,6 @@ def main(argv=None):
     return 0
 
 
-
 def ghost_neutrinos(ck, src):
     """Taub's plane y = 0 at t = 0 in his coordinates, L = 1: dz^2 + z^(4/3) dx^2, a strip of width
     2 pi L in x wrapped once round an axis, whose circles have radius z^(2/3) and grow at
@@ -23056,6 +23046,10 @@ _black_rings_drawings.register_embedding(sys.modules[__name__])
 
 import loop_quantum_black_hole_drawings as _loop_quantum_black_hole_drawings
 _loop_quantum_black_hole_drawings.register_embedding(sys.modules[__name__])
+
+import jmart_soliton_drawings as _jmart_soliton_drawings
+_jmart_soliton_drawings.register_embedding(sys.modules[__name__])
+
 
 if __name__ == "__main__":
     sys.exit(main())

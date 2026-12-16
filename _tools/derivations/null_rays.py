@@ -176,7 +176,6 @@ Markers
               is hatched, and no ray or cone is drawn there.
 
 
-
 Declared inputs
 ---------------
 
@@ -3183,7 +3182,6 @@ PIW = {"k": "3/16"}
 
 # The RP3 geon: the edge of the half of Kruskal's plane its chart covers.
 RP3_EDGE = "the edge $X = 0$, glued to itself by the antipodal map of the sphere"
-
 
 
 # The universe from nothing is drawn at l = 1.
@@ -14302,7 +14300,6 @@ def front_solver(fronts, theta=0.0):
     return _SOLVERS[key]
 
 
-
 def star_solver(metric_id, system_id, star):
     key = (metric_id, system_id, json.dumps(star, sort_keys=True))
     if key not in _SOLVERS:
@@ -19213,7 +19210,6 @@ def charged_godel_diagrams():
 charged_godel_diagrams()
 
 
-
 def ghost_neutrino_diagrams():
     """Taub's vacuum under the ghost neutrinos, at L = 1: the plane of t and z, the plane of t and r,
     and the null chart drawn in (mu + nu)/2 = r^2/4L^2 and (mu - nu)/2 = ct/2L. A ray keeps
@@ -19713,6 +19709,10 @@ _black_rings_drawings.register_null(sys.modules[__name__])
 
 import loop_quantum_black_hole_drawings as _loop_quantum_black_hole_drawings
 _loop_quantum_black_hole_drawings.register_null(sys.modules[__name__])
+
+import jmart_soliton_drawings as _jmart_soliton_drawings
+_jmart_soliton_drawings.register_null(sys.modules[__name__])
+
 
 if __name__ == "__main__":
     sys.exit(main())
