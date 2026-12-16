@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 318,
+  "count": 319,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -5687,6 +5687,11 @@
           "id": "rg_improved_black_hole",
           "kind": "family",
           "text": "A regular black hole from a Newton's constant that runs with distance. It shares Bardeen's two horizons and de Sitter core [bonanno2000]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "family",
+          "text": "A regular black hole from a Gaussian source of width near $\\sqrt\\theta$, with the same de Sitter core [nicolini2006, ansoldi2008]."
         }
       ],
       "references": [
@@ -5718,7 +5723,8 @@
         "bueno2025regular",
         "simpson2022eye",
         "brandenberger1993",
-        "bonanno2000"
+        "bonanno2000",
+        "nicolini2006"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bardeen.json",
@@ -27417,6 +27423,11 @@
           "id": "black_universe",
           "kind": "limit_source",
           "text": "Wormholes of a phantom scalar field between two de Sitter ends, members of the family Kirill Bronnikov and Julio Cesar Fabris found in 2006, whose limit as the radius of their throat tends to zero is de Sitter space; the black holes of the same family expand toward it beyond their horizons [bronnikov2006, cremona2020]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "limit_source",
+          "text": "A black hole whose core is de Sitter space, its mass spread into a Gaussian, with $\\Lambda = M/(\\sqrt\\pi\\,\\theta^{3/2})$ as $r \\to 0$ [nicolini2006, ansoldi2007]."
         }
       ],
       "references": [
@@ -27480,7 +27491,9 @@
         "bonanno2000",
         "aharony2002bubbles",
         "bronnikov2006",
-        "cremona2020"
+        "cremona2020",
+        "nicolini2006",
+        "ansoldi2007"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/de_sitter.json",
@@ -44731,6 +44744,11 @@
           "id": "bowers_liang",
           "kind": "family",
           "text": "A star of uniform density held up by unequal pressures. It can be more compact than $R = \\frac{9}{8}r_s$ with a positive pressure along the radius throughout and no shell [bowers1974]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "family",
+          "text": "A black hole from a Gaussian source with no horizon below a least mass, an object Piero Nicolini suggested calling a \"mini-gravastar\" [nicolini2009]."
         }
       ],
       "references": [
@@ -44753,7 +44771,8 @@
         "visser1989nuclphysb",
         "hayward2006",
         "liebling2023",
-        "bowers1974"
+        "bowers1974",
+        "nicolini2009"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/gravastar.json",
@@ -48661,6 +48680,11 @@
           "id": "sound_horizons",
           "kind": "family",
           "text": "Long waves on shallow water. Over a drain spread evenly across the floor they obey the metric of a core like Hayward's [pomakov2026]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "family",
+          "text": "A regular black hole from a Gaussian source, whose authors called their route dual to Hayward's [nicolini2006]."
         }
       ],
       "references": [
@@ -48692,7 +48716,8 @@
         "brandenberger1993",
         "mkenyeleye2014",
         "bonanno2000",
-        "pomakov2026"
+        "pomakov2026",
+        "nicolini2006"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/hayward.json",
@@ -57637,6 +57662,11 @@
           "id": "bumpy_black_holes",
           "kind": "generalisation",
           "text": "Kerr's metric with its quadrupole moment shifted off Kerr's value in proportion to a number $\\epsilon$, to first order in $\\epsilon$ and with terms of order $\\epsilon a$ dropped. At $\\epsilon = 0$ it is Kerr's metric, and for $\\epsilon \\neq 0$ it has a naked singularity [glampedakis2006quasikerr, johannsen2013]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "limit_source",
+          "text": "Kerr's metric with its mass spread into a Gaussian, the Kerrr hole of Anais Smailagic and Euro Spallucci, which has no ring singularity and is Kerr's as $\\theta \\to 0$ [smailagic2010]."
         }
       ],
       "references": [
@@ -57728,7 +57758,8 @@
         "wang2004twisting",
         "tasinato2004regular",
         "glampedakis2006quasikerr",
-        "johannsen2013"
+        "johannsen2013",
+        "smailagic2010"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kerr.json",
@@ -79768,6 +79799,519 @@
       ]
     },
     {
+      "id": "noncommutative_black_hole",
+      "name": "Noncommutative Geometry Inspired Black Holes",
+      "short_name": "Noncommutative Black Holes",
+      "description": "Black holes whose point mass is spread into a Gaussian of width near $\\sqrt\\theta$, set by the commutator of the coordinates $[x, y] = i\\theta$, and whose source is an anisotropic fluid with radial pressure equal to minus its density. Piero Nicolini, Anais Smailagic, and Euro Spallucci found the neutral one in 2006, with two horizons above a least mass, a de Sitter core, and a cold remnant at the end of its evaporation. Its relatives have charge, rotation, more dimensions, or a cosmological constant.",
+      "tags": [
+        "quantum gravity",
+        "regular black hole",
+        "black hole",
+        "no singularity",
+        "regular centre",
+        "de Sitter core",
+        "anisotropic pressure",
+        "horizon",
+        "inner horizon",
+        "Cauchy horizon",
+        "extremal",
+        "black hole evaporation",
+        "Hawking radiation",
+        "black hole thermodynamics",
+        "energy conditions",
+        "electric charge",
+        "higher dimensions",
+        "maximal extension",
+        "causal structure",
+        "asymptotically flat",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model",
+        "static",
+        "stationary",
+        "spherically symmetric",
+        "four-dimensional",
+        "five-dimensional"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "The Ricci tensor is the standard contraction, $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$.",
+      "related": [
+        {
+          "id": "schwarzschild",
+          "kind": "limit",
+          "text": "The limit $\\theta \\to 0$, where the Gaussian shrinks to a point, $\\gamma(3/2, r^2/(4\\theta))$ tends to $\\sqrt\\pi/2$, and the metric function becomes $1 - 2M/r$ [nicolini2006]."
+        },
+        {
+          "id": "de_sitter",
+          "kind": "limit",
+          "text": "As $r \\to 0$ the curvature scalar tends to $4M/(\\sqrt\\pi\\,\\theta^{3/2})$, de Sitter's with $\\Lambda = M/(\\sqrt\\pi\\,\\theta^{3/2})$ [nicolini2006, ansoldi2007]."
+        },
+        {
+          "id": "rn_metric",
+          "kind": "family",
+          "text": "The charged member is Reissner-Nordström's far from the centre and de Sitter's near it [ansoldi2007]. The neutral hole has the same sequence of horizons and universes, with a regular timelike centre where Reissner-Nordström's has a singularity [arraut2010]."
+        },
+        {
+          "id": "kerr",
+          "kind": "limit",
+          "text": "The rotating member at $\\theta \\to 0$. Anais Smailagic and Euro Spallucci's Kerrr hole has a rotating de Sitter belt and a rotating string of Planck tension where Kerr's has a ring singularity [smailagic2010]."
+        },
+        {
+          "id": "tangherlini",
+          "kind": "limit",
+          "text": "The hole in $4 + n$ dimensions of Thomas G. Rizzo at $\\theta \\to 0$, where its mass function becomes the constant mass of Tangherlini's [rizzo2006]."
+        },
+        {
+          "id": "schwarzschild_de_sitter",
+          "kind": "limit",
+          "text": "The member in de Sitter space of Robert Mann and Piero Nicolini at $\\theta \\to 0$; with $\\theta$ the hole has three, two, or one horizon by its mass [mann2011]."
+        },
+        {
+          "id": "schwarzschild_ads",
+          "kind": "limit",
+          "text": "The member in anti-de Sitter space of Piero Nicolini and Giorgio Torrieri at $\\theta \\to 0$; with $\\theta$ the phase diagram of the hole and its radiation gains a critical point [nicolini2011]."
+        },
+        {
+          "id": "hayward",
+          "kind": "family",
+          "text": "Another regular black hole with a de Sitter core and two horizons above a least mass. Sean Hayward started from the metric [hayward2006], and Piero Nicolini, Anais Smailagic, and Euro Spallucci, who started from a source, called their route dual to Hayward's [nicolini2006]."
+        },
+        {
+          "id": "bardeen",
+          "kind": "family",
+          "text": "The first regular black hole, which James Bardeen presented in 1968 and Stefano Ansoldi reviewed beside the Gaussian hole in 2008 [ansoldi2008]."
+        },
+        {
+          "id": "gravastar",
+          "kind": "family",
+          "text": "Below $M_0$ the Gaussian source has no horizon, and Piero Nicolini suggested calling that object a \"mini-gravastar\" [nicolini2009]."
+        }
+      ],
+      "references": [
+        "smailagic2003",
+        "nicolini2005",
+        "nicolini2006",
+        "myung2007",
+        "banerjee2008",
+        "ansoldi2008",
+        "dymnikova1992",
+        "hayward2006",
+        "rizzo2006",
+        "ansoldi2007",
+        "spallucci2009",
+        "smailagic2010",
+        "modesto2010charged",
+        "casadio2008",
+        "nicolini2009",
+        "gingrich2010",
+        "gingrich2015",
+        "arraut2010",
+        "batic2010",
+        "brown2011",
+        "chinaglia2017",
+        "nicolini2018",
+        "batic2023",
+        "batic2024",
+        "modesto2011",
+        "mann2011",
+        "nicolini2011",
+        "ding2011",
+        "wei2015",
+        "kobayashi2016",
+        "ho2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/noncommutative_black_hole.json",
+      "charts": [
+        {
+          "id": "static",
+          "name": "Static Spherical",
+          "coordinates": [
+            "t",
+            "r",
+            "\\vartheta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty)",
+            "\\vartheta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{(the outer horizon)}",
+            "r = r_- \\;\\text{(the inner horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "M",
+              "description": "Mass measured far away, a length; $M_0 \\approx 1.904\\sqrt\\theta$ is the least mass with a horizon, and $r_0 \\approx 3.022\\sqrt\\theta$ is the radius of its one degenerate horizon"
+            },
+            {
+              "symbol": "\\theta",
+              "description": "Area of noncommutativity, $[x, y] = i\\theta$ for two coordinates $x$ and $y$, so $\\sqrt\\theta$ is the width of the source"
+            },
+            {
+              "symbol": "\\rho = \\dfrac{M e^{-r^2/(4\\theta)}}{\\left(4\\pi\\theta\\right)^{3/2}}",
+              "description": "Density of the Gaussian source, an anisotropic fluid with radial pressure $-\\rho$"
+            },
+            {
+              "symbol": "m = M\\,\\mathrm{erf}\\left(\\dfrac{r}{2\\sqrt{\\theta}}\\right) - \\dfrac{M r}{\\sqrt{\\pi\\theta}}\\,e^{-r^2/(4\\theta)}",
+              "description": "Mass inside the radius $r$, $(2M/\\sqrt\\pi)\\,\\gamma(3/2, r^2/(4\\theta))$, with $\\gamma$ the lower incomplete gamma function and $\\mathrm{erf}$ the error function; $dm/dr = 4\\pi r^2\\rho$, and $m$ grows from zero at the centre to $M$ far away"
+            }
+          ],
+          "convention": "We use units with $G = c = 1$, so $t$, $r$, the mass $M$, and $\\sqrt\\theta$ are lengths, and the polar angle is $\\vartheta$, since $\\theta$ is the area of noncommutativity. The metric solves Einstein's equations with the Gaussian source of an anisotropic fluid, $T^\\mu{}_\\nu = \\mathrm{diag}(-\\rho, -\\rho, p_\\perp, p_\\perp)$ with $p_\\perp = -\\rho\\left(1 - r^2/(4\\theta)\\right)$. For $M > M_0$ the horizons $r_- < r_+$ are the two roots of $r = 2m$, and the centre is regular, with $2m/r \\approx \\Lambda r^2/3$ there, de Sitter's with $\\Lambda = M/(\\sqrt\\pi\\,\\theta^{3/2})$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2m}{r}\\right)dt^2 + \\dfrac{dr^2}{1 - \\dfrac{2m}{r}} + r^2\\left(d\\vartheta^2 + \\sin^2\\vartheta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r - 2m}{r}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r}{r - 2m}"
+            },
+            {
+              "indices": [
+                "\\vartheta",
+                "\\vartheta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\vartheta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{4\\pi\\rho\\left(8\\theta - r^2\\right)}{\\theta}",
+          "kretschmann": "K = \\dfrac{16}{r^6}\\left(\\left(m - \\dfrac{\\pi r^5\\rho}{\\theta}\\right)^2 + \\left(m - 4\\pi r^3\\rho\\right)^2 + m^2\\right)"
+        },
+        {
+          "id": "eddington_finkelstein_ingoing",
+          "name": "Ingoing Eddington-Finkelstein",
+          "coordinates": [
+            "v",
+            "r",
+            "\\vartheta",
+            "\\phi"
+          ],
+          "domains": [
+            "v \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty)",
+            "\\vartheta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{(the outer horizon)}",
+            "r = r_- \\;\\text{(the inner horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "M",
+              "description": "Mass measured far away, a length; $M_0 \\approx 1.904\\sqrt\\theta$ is the least mass with a horizon, and $r_0 \\approx 3.022\\sqrt\\theta$ is the radius of its one degenerate horizon"
+            },
+            {
+              "symbol": "\\theta",
+              "description": "Area of noncommutativity, $[x, y] = i\\theta$ for two coordinates $x$ and $y$, so $\\sqrt\\theta$ is the width of the source"
+            },
+            {
+              "symbol": "\\rho = \\dfrac{M e^{-r^2/(4\\theta)}}{\\left(4\\pi\\theta\\right)^{3/2}}",
+              "description": "Density of the Gaussian source, an anisotropic fluid with radial pressure $-\\rho$"
+            },
+            {
+              "symbol": "m = M\\,\\mathrm{erf}\\left(\\dfrac{r}{2\\sqrt{\\theta}}\\right) - \\dfrac{M r}{\\sqrt{\\pi\\theta}}\\,e^{-r^2/(4\\theta)}",
+              "description": "Mass inside the radius $r$, $(2M/\\sqrt\\pi)\\,\\gamma(3/2, r^2/(4\\theta))$, with $\\gamma$ the lower incomplete gamma function and $\\mathrm{erf}$ the error function; $dm/dr = 4\\pi r^2\\rho$, and $m$ grows from zero at the centre to $M$ far away"
+            }
+          ],
+          "convention": "We use units with $G = c = 1$, so $t$, $r$, the mass $M$, and $\\sqrt\\theta$ are lengths, and the polar angle is $\\vartheta$, since $\\theta$ is the area of noncommutativity. The metric solves Einstein's equations with the Gaussian source of an anisotropic fluid, $T^\\mu{}_\\nu = \\mathrm{diag}(-\\rho, -\\rho, p_\\perp, p_\\perp)$ with $p_\\perp = -\\rho\\left(1 - r^2/(4\\theta)\\right)$. For $M > M_0$ the horizons $r_- < r_+$ are the two roots of $r = 2m$, and the centre is regular, with $2m/r \\approx \\Lambda r^2/3$ there, de Sitter's with $\\Lambda = M/(\\sqrt\\pi\\,\\theta^{3/2})$. The advanced time is $v = t + r_*$ with $dr_*/dr = 1/(1 - 2m/r)$, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2m}{r}\\right)dv^2 + 2\\,dv\\,dr + r^2\\left(d\\vartheta^2 + \\sin^2\\vartheta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "v",
+                "v"
+              ],
+              "value": "-\\dfrac{r - 2m}{r}"
+            },
+            {
+              "indices": [
+                "v",
+                "r"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "r",
+                "v"
+              ],
+              "value": "1"
+            },
+            {
+              "indices": [
+                "\\vartheta",
+                "\\vartheta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\vartheta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{4\\pi\\rho\\left(8\\theta - r^2\\right)}{\\theta}",
+          "kretschmann": "K = \\dfrac{16}{r^6}\\left(\\left(m - \\dfrac{\\pi r^5\\rho}{\\theta}\\right)^2 + \\left(m - 4\\pi r^3\\rho\\right)^2 + m^2\\right)"
+        },
+        {
+          "id": "eddington_finkelstein_outgoing",
+          "name": "Outgoing Eddington-Finkelstein",
+          "coordinates": [
+            "u",
+            "r",
+            "\\vartheta",
+            "\\phi"
+          ],
+          "domains": [
+            "u \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty)",
+            "\\vartheta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{(the outer horizon)}",
+            "r = r_- \\;\\text{(the inner horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "M",
+              "description": "Mass measured far away, a length; $M_0 \\approx 1.904\\sqrt\\theta$ is the least mass with a horizon, and $r_0 \\approx 3.022\\sqrt\\theta$ is the radius of its one degenerate horizon"
+            },
+            {
+              "symbol": "\\theta",
+              "description": "Area of noncommutativity, $[x, y] = i\\theta$ for two coordinates $x$ and $y$, so $\\sqrt\\theta$ is the width of the source"
+            },
+            {
+              "symbol": "\\rho = \\dfrac{M e^{-r^2/(4\\theta)}}{\\left(4\\pi\\theta\\right)^{3/2}}",
+              "description": "Density of the Gaussian source, an anisotropic fluid with radial pressure $-\\rho$"
+            },
+            {
+              "symbol": "m = M\\,\\mathrm{erf}\\left(\\dfrac{r}{2\\sqrt{\\theta}}\\right) - \\dfrac{M r}{\\sqrt{\\pi\\theta}}\\,e^{-r^2/(4\\theta)}",
+              "description": "Mass inside the radius $r$, $(2M/\\sqrt\\pi)\\,\\gamma(3/2, r^2/(4\\theta))$, with $\\gamma$ the lower incomplete gamma function and $\\mathrm{erf}$ the error function; $dm/dr = 4\\pi r^2\\rho$, and $m$ grows from zero at the centre to $M$ far away"
+            }
+          ],
+          "convention": "We use units with $G = c = 1$, so $t$, $r$, the mass $M$, and $\\sqrt\\theta$ are lengths, and the polar angle is $\\vartheta$, since $\\theta$ is the area of noncommutativity. The metric solves Einstein's equations with the Gaussian source of an anisotropic fluid, $T^\\mu{}_\\nu = \\mathrm{diag}(-\\rho, -\\rho, p_\\perp, p_\\perp)$ with $p_\\perp = -\\rho\\left(1 - r^2/(4\\theta)\\right)$. For $M > M_0$ the horizons $r_- < r_+$ are the two roots of $r = 2m$, and the centre is regular, with $2m/r \\approx \\Lambda r^2/3$ there, de Sitter's with $\\Lambda = M/(\\sqrt\\pi\\,\\theta^{3/2})$. The retarded time is $u = t - r_*$ with $dr_*/dr = 1/(1 - 2m/r)$, and a dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2m}{r}\\right)du^2 - 2\\,du\\,dr + r^2\\left(d\\vartheta^2 + \\sin^2\\vartheta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "u",
+                "u"
+              ],
+              "value": "-\\dfrac{r - 2m}{r}"
+            },
+            {
+              "indices": [
+                "u",
+                "r"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "r",
+                "u"
+              ],
+              "value": "-1"
+            },
+            {
+              "indices": [
+                "\\vartheta",
+                "\\vartheta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\vartheta"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{4\\pi\\rho\\left(8\\theta - r^2\\right)}{\\theta}",
+          "kretschmann": "K = \\dfrac{16}{r^6}\\left(\\left(m - \\dfrac{\\pi r^5\\rho}{\\theta}\\right)^2 + \\left(m - 4\\pi r^3\\rho\\right)^2 + m^2\\right)"
+        },
+        {
+          "id": "charged",
+          "name": "Charged, Static Spherical",
+          "coordinates": [
+            "t",
+            "r",
+            "\\vartheta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty)",
+            "\\vartheta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{(the outer horizon)}",
+            "r = r_- \\;\\text{(the inner horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "M",
+              "description": "Mass measured far away, a length, of which $Q^2/\\sqrt{8\\pi\\theta}$ is the energy of the electric field"
+            },
+            {
+              "symbol": "Q",
+              "description": "Electric charge, smeared with the density $\\rho_e$"
+            },
+            {
+              "symbol": "\\theta",
+              "description": "Area of noncommutativity, $[x, y] = i\\theta$ for two coordinates $x$ and $y$, so $\\sqrt\\theta$ is the width of the source"
+            },
+            {
+              "symbol": "\\rho = \\left(M - \\dfrac{Q^2}{\\sqrt{8\\pi\\theta}}\\right)\\dfrac{e^{-r^2/(4\\theta)}}{\\left(4\\pi\\theta\\right)^{3/2}}",
+              "description": "Density of the fluid, the Gaussian of the mass $M - Q^2/\\sqrt{8\\pi\\theta}$, with radial pressure $-\\rho$"
+            },
+            {
+              "symbol": "\\rho_e = \\dfrac{Q e^{-r^2/(4\\theta)}}{\\left(4\\pi\\theta\\right)^{3/2}}",
+              "description": "Density of the smeared charge, the Gaussian of the charge $Q$"
+            },
+            {
+              "symbol": "m = \\left(M - \\dfrac{Q^2}{\\sqrt{8\\pi\\theta}}\\right)\\left(\\mathrm{erf}\\left(\\dfrac{r}{2\\sqrt{\\theta}}\\right) - \\dfrac{r}{\\sqrt{\\pi\\theta}}\\,e^{-r^2/(4\\theta)}\\right) + \\dfrac{Q^2}{\\sqrt{8\\pi\\theta}}\\,\\mathrm{erf}\\left(\\dfrac{r}{\\sqrt{2\\theta}}\\right) - \\dfrac{Q^2}{2r}\\,\\mathrm{erf}\\left(\\dfrac{r}{2\\sqrt{\\theta}}\\right)^2",
+              "description": "Mass inside the radius $r$, the energy of the field included, with $\\mathrm{erf}$ the error function; $dm/dr = 4\\pi r^2\\rho + r^2E^2/2$, and $m$ tends to $M - Q^2/(2r)$ far away"
+            },
+            {
+              "symbol": "E = \\dfrac{Q}{r^2}\\left(\\mathrm{erf}\\left(\\dfrac{r}{2\\sqrt{\\theta}}\\right) - \\dfrac{r}{\\sqrt{\\pi\\theta}}\\,e^{-r^2/(4\\theta)}\\right)",
+              "description": "Electric field, $(2Q/(\\sqrt\\pi\\,r^2))\\,\\gamma(3/2, r^2/(4\\theta))$ with $\\gamma$ the lower incomplete gamma function; $d(r^2E)/dr = 4\\pi r^2\\rho_e$, and $E$ tends to $Q/r^2$ far away"
+            }
+          ],
+          "convention": "We use units with $G = c = 4\\pi\\epsilon_0 = 1$, so $t$, $r$, the mass $M$, the charge $Q$, and $\\sqrt\\theta$ are lengths, and the polar angle is $\\vartheta$, since $\\theta$ is the area of noncommutativity. The metric solves the Einstein-Maxwell equations with the Gaussian charge density $\\rho_e$, its field $E$, and an anisotropic fluid, $T^\\mu{}_\\nu = \\mathrm{diag}(-\\rho, -\\rho, p_\\perp, p_\\perp)$ with $p_\\perp = -\\rho\\left(1 - r^2/(4\\theta)\\right) - r\\rho_e E/2$, the electric force on the smeared charge included. For $M$ above an extremal mass, $M_0$ at $Q = 0$ and growing with $Q$, the horizons $r_- < r_+$ are the two roots of $r = 2m$, and the centre is regular, with $2m/r \\approx \\Lambda r^2/3$ there and $\\Lambda = \\left(M - Q^2/\\sqrt{8\\pi\\theta}\\right)/(\\sqrt\\pi\\,\\theta^{3/2})$, de Sitter's for $\\Lambda > 0$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{2m}{r}\\right)dt^2 + \\dfrac{dr^2}{1 - \\dfrac{2m}{r}} + r^2\\left(d\\vartheta^2 + \\sin^2\\vartheta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r - 2m}{r}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r}{r - 2m}"
+            },
+            {
+              "indices": [
+                "\\vartheta",
+                "\\vartheta"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\vartheta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{4\\pi\\left(\\rho\\,r^2 - 2E\\,\\rho_e\\,\\theta\\,r - 8\\rho\\,\\theta\\right)}{\\theta}",
+          "kretschmann": "K = \\dfrac{16\\pi^2\\,\\rho^2\\,r^{10} - 64\\pi^2\\,E\\,\\rho\\,\\rho_e\\,\\theta\\,r^9 + 32\\pi\\,E^2\\,\\rho\\,\\theta\\,r^8 + 64\\pi^2\\,E^2\\,\\rho_e^2\\,\\theta^2\\,r^8 - 64\\pi\\,E^3\\,\\rho_e\\,\\theta^2\\,r^7 + 20E^4\\,\\theta^2\\,r^6 + 64\\pi\\,E^2\\,\\rho\\,\\theta^2\\,r^6 + 256\\pi^2\\,\\rho^2\\,\\theta^2\\,r^6 - 32\\pi\\,m\\,\\rho\\,\\theta\\,r^5 + 64\\pi\\,m\\,E\\,\\rho_e\\,\\theta^2\\,r^4 - 48m\\,E^2\\,\\theta^2\\,r^3 - 128\\pi\\,m\\,\\rho\\,\\theta^2\\,r^3 + 48m^2\\,\\theta^2}{\\theta^2\\,r^6}"
+        },
+        {
+          "id": "hyperspherical_five",
+          "name": "Hyperspherical, Five Dimensions",
+          "coordinates": [
+            "t",
+            "r",
+            "\\psi",
+            "\\vartheta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty)",
+            "\\psi \\in [0, \\pi]",
+            "\\vartheta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = r_+ \\;\\text{(the outer horizon)}",
+            "r = r_- \\;\\text{(the inner horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "M",
+              "description": "Mass measured far away, a length squared in these units"
+            },
+            {
+              "symbol": "\\theta",
+              "description": "Area of noncommutativity, $[x, y] = i\\theta$ for two coordinates $x$ and $y$, so $\\sqrt\\theta$ is the width of the source"
+            },
+            {
+              "symbol": "\\rho = \\dfrac{M e^{-r^2/(4\\theta)}}{\\left(4\\pi\\theta\\right)^2}",
+              "description": "Density of the Gaussian source in five dimensions, an anisotropic fluid with radial pressure $-\\rho$"
+            },
+            {
+              "symbol": "m = M\\left(1 - \\left(1 + \\dfrac{r^2}{4\\theta}\\right)e^{-r^2/(4\\theta)}\\right)",
+              "description": "Mass inside the radius $r$, $M\\,\\gamma(2, r^2/(4\\theta))$ with $\\gamma$ the lower incomplete gamma function; $dm/dr = 2\\pi^2 r^3\\rho$, and $m$ grows from zero at the centre to $M$ far away"
+            }
+          ],
+          "convention": "We use units with $c = 1$ and Newton's constant of five dimensions $G = 1$, so $t$, $r$, and $\\sqrt\\theta$ are lengths, the mass $M$ is a length squared, and the polar angle is $\\vartheta$, since $\\theta$ is the area of noncommutativity. The metric solves Einstein's equations in five dimensions with the Gaussian source of an anisotropic fluid, $T^\\mu{}_\\nu = \\mathrm{diag}(-\\rho, -\\rho, p_\\perp, p_\\perp, p_\\perp)$ with $p_\\perp = -\\rho\\left(1 - r^2/(6\\theta)\\right)$. For $M$ above $M_0 \\approx 15.79\\,\\theta$ the horizons $r_- < r_+$ are the two roots of $3\\pi r^2 = 8m$, and the centre is regular, with $8m/(3\\pi r^2) \\approx \\Lambda r^2/6$ there, de Sitter's with $\\Lambda = M/(2\\pi\\theta^2)$. A dot in the geodesic equations is a derivative with respect to an affine parameter.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{8m}{3\\pi r^2}\\right)dt^2 + \\dfrac{dr^2}{1 - \\dfrac{8m}{3\\pi r^2}} + r^2\\left(d\\psi^2 + \\sin^2\\psi\\,d\\vartheta^2 + \\sin^2\\psi\\sin^2\\vartheta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{3\\pi\\,r^2 - 8m}{3\\pi\\,r^2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{3\\pi\\,r^2}{3\\pi\\,r^2 - 8m}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "r^2"
+            },
+            {
+              "indices": [
+                "\\vartheta",
+                "\\vartheta"
+              ],
+              "value": "r^2\\sin^2\\psi"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "r^2\\sin^2\\psi\\sin^2\\vartheta"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{8\\pi\\,\\rho\\left(r^2 - 10\\theta\\right)}{3\\theta}",
+          "kretschmann": "K = \\dfrac{64\\pi^4\\,\\rho^2\\,r^{12} + 256\\pi^4\\,\\rho^2\\,\\theta\\,r^{10} + 1792\\pi^4\\,\\rho^2\\,\\theta^2\\,r^8 - 768\\pi^2\\,m\\,\\rho\\,\\theta\\,r^6 - 4608\\pi^2\\,m\\,\\rho\\,\\theta^2\\,r^4 + 4608m^2\\,\\theta^2}{9\\pi^2\\,\\theta^2\\,r^8}"
+        }
+      ]
+    },
+    {
       "id": "nordstrom_scalar",
       "name": "Nordström's Scalar Theory of Gravity",
       "short_name": "Nordström Scalar Gravity",
@@ -87944,6 +88488,11 @@
           "id": "squashed_kaluza_klein_black_holes",
           "kind": "limit_source",
           "text": "Charged black holes of five dimensional Einstein-Maxwell theory whose horizons are squashed 3-spheres. In the limit where both horizons reach $r_\\infty$ with $\\rho_\\pm$ fixed they become this hole with a twisted circle of constant size over every point [ishihara2006squashed]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "family",
+          "text": "A regular black hole with the same two horizons from a neutral Gaussian source, and a charged member that is Reissner-Nordström's far away [ansoldi2007, arraut2010]."
         }
       ],
       "references": [
@@ -88014,7 +88563,9 @@
         "buchel2002tachyon",
         "wang2004twisting",
         "modesto2010",
-        "ishihara2006squashed"
+        "ishihara2006squashed",
+        "ansoldi2007",
+        "arraut2010"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/rn_metric.json",
@@ -92041,6 +92592,11 @@
           "id": "black_universe",
           "kind": "limit_source",
           "text": "A black hole of a phantom scalar field whose spheres have a least area, with an expanding universe that approaches de Sitter space beyond its horizon. Its limit as that least radius tends to zero at fixed mass is Schwarzschild's metric [bronnikov2006, eiroa2013phantom]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "limit_source",
+          "text": "Schwarzschild's metric with its point mass spread into a Gaussian of width near $\\sqrt\\theta$, which has a regular de Sitter core and two horizons above a least mass; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [nicolini2006]."
         }
       ],
       "references": [
@@ -92212,7 +92768,8 @@
         "sushkov2005",
         "lobo2005",
         "bronnikov2006",
-        "eiroa2013phantom"
+        "eiroa2013phantom",
+        "nicolini2006"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",
@@ -92736,6 +93293,11 @@
           "id": "einstein_base_black_holes",
           "kind": "family",
           "text": "The black hole of six or more dimensions whose horizon is any Einstein space, without the cosmological constant. A product of spheres for its horizon makes it unstable below eleven dimensions [gibbons2002gravitational]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "limit_source",
+          "text": "The same with its point mass spread into a Gaussian, whose phase diagram Piero Nicolini and Giorgio Torrieri found to have a critical point in 2011; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [nicolini2011]."
         }
       ],
       "references": [
@@ -92781,7 +93343,8 @@
         "hertog2004crunch",
         "balasubramanian2002nothing",
         "birmingham2002bubbles",
-        "gibbons2002gravitational"
+        "gibbons2002gravitational",
+        "nicolini2011"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild_ads.json",
@@ -93084,6 +93647,11 @@
           "id": "black_universe",
           "kind": "family",
           "text": "Black holes and wormholes of a phantom scalar field with a potential, whose horizons are arranged as Schwarzschild-de Sitter's, at most two simple ones or one double one [bronnikov2006]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "limit_source",
+          "text": "The same with its point mass spread into a Gaussian, which Robert Mann and Piero Nicolini studied in 2011; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [mann2011]."
         }
       ],
       "references": [
@@ -93111,7 +93679,8 @@
         "hotta1993",
         "wang1999generalized",
         "martinez2003",
-        "bronnikov2006"
+        "bronnikov2006",
+        "mann2011"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild_de_sitter.json",
@@ -93454,6 +94023,11 @@
           "id": "squashed_kaluza_klein_black_holes",
           "kind": "generalisation",
           "text": "The same hole with a Maxwell charge and a circle of finite size far away, its horizons squashed 3-spheres, which Hideki Ishihara and Ken Matsuno found. It is this hole when the charge vanishes and $r_\\infty \\to \\infty$ [ishihara2006squashed]."
+        },
+        {
+          "id": "noncommutative_black_hole",
+          "kind": "limit_source",
+          "text": "Tangherlini's hole with its point mass spread into a Gaussian, which Thomas G. Rizzo studied in 2006; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [rizzo2006]."
         }
       ],
       "references": [
@@ -93493,7 +94067,8 @@
         "gibbonswiltshire1987",
         "gibbons2002gravitational",
         "gimon2003",
-        "ishihara2006squashed"
+        "ishihara2006squashed",
+        "rizzo2006"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/tangherlini.json",

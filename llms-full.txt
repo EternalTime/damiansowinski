@@ -2904,6 +2904,20 @@ The vacuum fields whose light rays spread apart and shear without twisting, ever
 - chart Spherical class: coordinates $(u, r, x, y)$, $$ds^2 = -\dfrac{2L\left(a\,r\,s^2 - L\left((r + a)^2x^2 + (r - a)^2y^2\right)\right)}{a^2s}c^2du^2 - 2c\,du\,dr - \dfrac{2x\left(L(r + a)^2 - a\,r\right)}{a\,s^2}c\,du\,dx - \dfrac{2y\left(L(r - a)^2 - a\,r\right)}{a\,s^2}c\,du\,dy + \dfrac{(r + a)^2}{2s^3}dx^2 + \dfrac{(r - a)^2}{2s^3}dy^2$$
 - chart Cylindrical limit: coordinates $(u, r, x, y)$, $$ds^2 = \dfrac{\ln\left(r^2x^4/\ell^2\right)}{x^2}c^2du^2 - 2c\,du\,dr - \dfrac{4r}{x}c\,du\,dx + r^2dx^2 + x^2dy^2$$
 
+### Noncommutative Geometry Inspired Black Holes
+
+Black holes whose point mass is spread into a Gaussian of width near $\sqrt\theta$, set by the commutator of the coordinates $[x, y] = i\theta$, and whose source is an anisotropic fluid with radial pressure equal to minus its density. Piero Nicolini, Anais Smailagic, and Euro Spallucci found the neutral one in 2006, with two horizons above a least mass, a de Sitter core, and a cold remnant at the end of its evaporation. Its relatives have charge, rotation, more dimensions, or a cosmological constant.
+
+- id: `noncommutative_black_hole`
+- tags: quantum gravity, regular black hole, black hole, no singularity, regular centre, de Sitter core, anisotropic pressure, horizon, inner horizon, Cauchy horizon, extremal, black hole evaporation, Hawking radiation, black hole thermodynamics, energy conditions, electric charge, higher dimensions, maximal extension, causal structure, asymptotically flat, exact solution, Lorentzian, Einstein equations, idealized model, static, stationary, spherically symmetric, four-dimensional, five-dimensional
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/noncommutative_black_hole.json
+- chart Static Spherical: coordinates $(t, r, \vartheta, \phi)$, $$ds^2 = -\left(1 - \dfrac{2m}{r}\right)dt^2 + \dfrac{dr^2}{1 - \dfrac{2m}{r}} + r^2\left(d\vartheta^2 + \sin^2\vartheta\,d\phi^2\right)$$
+- chart Ingoing Eddington-Finkelstein: coordinates $(v, r, \vartheta, \phi)$, $$ds^2 = -\left(1 - \dfrac{2m}{r}\right)dv^2 + 2\,dv\,dr + r^2\left(d\vartheta^2 + \sin^2\vartheta\,d\phi^2\right)$$
+- chart Outgoing Eddington-Finkelstein: coordinates $(u, r, \vartheta, \phi)$, $$ds^2 = -\left(1 - \dfrac{2m}{r}\right)du^2 - 2\,du\,dr + r^2\left(d\vartheta^2 + \sin^2\vartheta\,d\phi^2\right)$$
+- chart Charged, Static Spherical: coordinates $(t, r, \vartheta, \phi)$, $$ds^2 = -\left(1 - \dfrac{2m}{r}\right)dt^2 + \dfrac{dr^2}{1 - \dfrac{2m}{r}} + r^2\left(d\vartheta^2 + \sin^2\vartheta\,d\phi^2\right)$$
+- chart Hyperspherical, Five Dimensions: coordinates $(t, r, \psi, \vartheta, \phi)$, $$ds^2 = -\left(1 - \dfrac{8m}{3\pi r^2}\right)dt^2 + \dfrac{dr^2}{1 - \dfrac{8m}{3\pi r^2}} + r^2\left(d\psi^2 + \sin^2\psi\,d\vartheta^2 + \sin^2\psi\sin^2\vartheta\,d\phi^2\right)$$
+
 ### Nordström's Scalar Theory of Gravity
 
 Gravity as one scalar field on flat spacetime, which Albert Einstein and Adriaan Fokker rewrote as a conformally flat spacetime whose curvature scalar is fixed by the trace of the stress-energy tensor of matter. Light keeps the cones of Minkowski space while clocks and rods change from place to place.

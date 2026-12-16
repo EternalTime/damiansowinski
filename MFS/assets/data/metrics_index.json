@@ -442,7 +442,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "0dc540637cc0b0eb",
+    "version": "8af93e18578c8077",
     "diagrams": "af782319d0ede812",
     "conformal": "7ea8e08d66397efe",
     "embedding": "94e932a537f5c39f",
@@ -2411,7 +2411,7 @@
       "spherically symmetric",
       "dark energy"
     ],
-    "version": "3737c43192c7693d",
+    "version": "4211e9a2197ba646",
     "diagrams": "b1166493c0272984",
     "conformal": "5b2642d34289c174",
     "embedding": "168a0415f5dda720"
@@ -3770,7 +3770,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "f104347e9380347c",
+    "version": "bb5be3cdb189b212",
     "diagrams": "313072e69a9fa9b4",
     "conformal": "c44e7367505c4a14",
     "embedding": "eb3c3b7b2d474485",
@@ -4060,7 +4060,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "78ba137739b69af5",
+    "version": "62e77be187fc84ef",
     "diagrams": "a15527f5015cc33a",
     "conformal": "17d38d5b746db304",
     "embedding": "69d565d6dacdbb99",
@@ -4921,7 +4921,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "87ea7113c9b84c42",
+    "version": "bfe12b872c652ab2",
     "diagrams": "46c8aa74dccf2dc8",
     "conformal": "20eac56de27af9d3",
     "embedding": "48db04f9a5970be7",
@@ -6910,6 +6910,46 @@
     "curvature": "0d39271760ddb811"
   },
   {
+    "id": "noncommutative_black_hole",
+    "name": "Noncommutative Black Holes",
+    "tags": [
+      "quantum gravity",
+      "regular black hole",
+      "black hole",
+      "no singularity",
+      "regular centre",
+      "de Sitter core",
+      "anisotropic pressure",
+      "horizon",
+      "inner horizon",
+      "Cauchy horizon",
+      "extremal",
+      "black hole evaporation",
+      "Hawking radiation",
+      "black hole thermodynamics",
+      "energy conditions",
+      "electric charge",
+      "higher dimensions",
+      "maximal extension",
+      "causal structure",
+      "asymptotically flat",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model",
+      "static",
+      "stationary",
+      "spherically symmetric",
+      "four-dimensional",
+      "five-dimensional"
+    ],
+    "version": "101a75be33f60941",
+    "diagrams": "3ff7fc1d9609995e",
+    "conformal": "31a8fe81a8d509a1",
+    "embedding": "cd5aa2f2601b0501",
+    "curvature": "6b4ab9f51b9ef5e5"
+  },
+  {
     "id": "nordstrom_scalar",
     "name": "Nordström Scalar Gravity",
     "tags": [
@@ -7616,7 +7656,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "a70217a8cc1ff04a",
+    "version": "50e2881c34d9188a",
     "diagrams": "4565bff8ba921a42",
     "conformal": "40fb815a0f8a324b",
     "embedding": "1f6d4a7541295881",
@@ -8024,7 +8064,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "f193c235756e11d6",
+    "version": "c9e7e12a45690fa4",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
@@ -8086,7 +8126,7 @@
       "idealized model",
       "Einstein space"
     ],
-    "version": "8a1624fc57b9d799",
+    "version": "90e85eb92b5887aa",
     "diagrams": "1fc6612302f13cf4",
     "conformal": "01527c3f93dbe1c9",
     "embedding": "d3f0fd120a6d665b"
@@ -8121,7 +8161,7 @@
       "Birkhoff theorem",
       "black hole pair creation"
     ],
-    "version": "53a744a2d5837f18",
+    "version": "5e0460d71e55998f",
     "diagrams": "01986085179076c1",
     "conformal": "49ab4c59d25e2f88",
     "embedding": "2693e5d4af5edd89"
@@ -8153,7 +8193,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "1fc1c8bf55cf6c15",
+    "version": "f0251ec0d84636fd",
     "diagrams": "5e6f09418e784399",
     "conformal": "94cab2e957646c35",
     "embedding": "68458b3281a24534"
