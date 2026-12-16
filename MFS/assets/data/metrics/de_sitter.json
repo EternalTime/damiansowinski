@@ -244,6 +244,11 @@
       "id": "noncommutative_black_hole",
       "kind": "limit_source",
       "text": "A black hole whose core is de Sitter space, its mass spread into a Gaussian, with $\\Lambda = M/(\\sqrt\\pi\\,\\theta^{3/2})$ as $r \\to 0$ [nicolini2006, ansoldi2007]."
+    },
+    {
+      "id": "colliding_bubbles",
+      "kind": "generalisation",
+      "text": "Two bubbles of new vacuum colliding. With positive vacuum energy the region after the collision is the hyperbolic Schwarzschild solution of de Sitter space, which with $t_0 = 0$ is de Sitter space [chang2008]."
     }
   ],
   "references": [
@@ -309,7 +314,8 @@
     "bronnikov2006",
     "cremona2020",
     "nicolini2006",
-    "ansoldi2007"
+    "ansoldi2007",
+    "chang2008"
   ],
   "coordinates": [
     {

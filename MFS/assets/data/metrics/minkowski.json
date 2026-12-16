@@ -378,6 +378,11 @@
       "id": "invisibility_cloak",
       "kind": "locally_same",
       "text": "A ball of flat space without its centre, in a coordinate that maps the centre to a sphere. Its null geodesics are the rays of light in the shell of an invisibility cloak [pendry2006controlling, leonhardt2006general]."
+    },
+    {
+      "id": "colliding_bubbles",
+      "kind": "generalisation",
+      "text": "Two bubbles of new vacuum colliding. Behind a shell of radiation the region of zero vacuum energy becomes the hyperbolic Schwarzschild solution, which with $t_0 = 0$ is flat spacetime [freivogel2007]."
     }
   ],
   "references": [
@@ -480,7 +485,8 @@
     "kimberly2004",
     "magueijo2004",
     "pendry2006controlling",
-    "leonhardt2006general"
+    "leonhardt2006general",
+    "freivogel2007"
   ],
   "coordinates": [
     {

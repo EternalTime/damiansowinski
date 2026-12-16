@@ -103,6 +103,11 @@
       "id": "noncommutative_black_hole",
       "kind": "limit_source",
       "text": "The same with its point mass spread into a Gaussian, which Robert Mann and Piero Nicolini studied in 2011; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [mann2011]."
+    },
+    {
+      "id": "colliding_bubbles",
+      "kind": "dual",
+      "text": "Its continuation with hyperbolic planes in place of spheres, the region of positive vacuum energy after two bubbles collide [kleban2011]."
     }
   ],
   "references": [
@@ -131,7 +136,8 @@
     "wang1999generalized",
     "martinez2003",
     "bronnikov2006",
-    "mann2011"
+    "mann2011",
+    "kleban2011"
   ],
   "coordinates": [
     {

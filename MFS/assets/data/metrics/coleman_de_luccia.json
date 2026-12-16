@@ -96,6 +96,11 @@
       "id": "ads_big_crunch",
       "kind": "family",
       "text": "Hertog and Horowitz's collapse in anti-de Sitter space, the continuation of a bounce whose field tends to a maximum of its potential far away. The crunch reaches the boundary in a finite time [hertog2004crunch]."
+    },
+    {
+      "id": "colliding_bubbles",
+      "kind": "composite",
+      "text": "Two of these bubbles colliding. The second bubble lowers the symmetry to SO(2,1), and each region after the collision is a vacuum with hyperbolic planes in place of spheres [freivogel2007, chang2008]."
     }
   ],
   "references": [
@@ -126,7 +131,9 @@
     "coleman1988",
     "brout1979causal",
     "hawking1998open",
-    "hertog2004crunch"
+    "hertog2004crunch",
+    "freivogel2007",
+    "chang2008"
   ],
   "coordinates": [
     {

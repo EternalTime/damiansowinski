@@ -302,6 +302,11 @@
       "id": "black_universe",
       "kind": "limit_source",
       "text": "Wormholes of a phantom scalar field between two anti-de Sitter ends, members of the family Kirill Bronnikov and Julio Cesar Fabris found in 2006, whose limit as the radius of their throat tends to zero is anti-de Sitter space [bronnikov2006, cremona2020]."
+    },
+    {
+      "id": "colliding_bubbles",
+      "kind": "generalisation",
+      "text": "Two bubbles of new vacuum colliding. With negative vacuum energy the region after the collision is the hyperbolic black hole, which with $M = 0$ is anti-de Sitter space [freivogel2007]."
     }
   ],
   "references": [
@@ -388,7 +393,8 @@
     "bak2003",
     "freedman2004",
     "bronnikov2006",
-    "cremona2020"
+    "cremona2020",
+    "freivogel2007"
   ],
   "coordinates": [
     {

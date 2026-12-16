@@ -76,6 +76,11 @@
       "id": "spacelike_branes",
       "kind": "family",
       "text": "The S0-brane of Michael Gutperle and Andrew Strominger, a brane that exists for one moment of time, which at late times tends to Milne's universe of three dimensions beside a flat line along the brane [gutperle2002spacelike]."
+    },
+    {
+      "id": "colliding_bubbles",
+      "kind": "composite",
+      "text": "Two bubbles of new vacuum colliding. Before the collision the inside of a bubble of zero vacuum energy is Milne's universe [bousso2006]."
     }
   ],
   "references": [
@@ -111,7 +116,8 @@
     "devega1994linear",
     "gott1983",
     "aharony2002bubbles",
-    "gutperle2002spacelike"
+    "gutperle2002spacelike",
+    "bousso2006"
   ],
   "coordinates": [
     {

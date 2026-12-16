@@ -153,6 +153,11 @@
       "id": "einstein_base_black_holes",
       "kind": "family",
       "text": "In six or more dimensions the horizon can be any Einstein space, such as a product of two spheres. Gary Gibbons and Sean A. Hartnoll found in 2002 such a hole unstable when the Lichnerowicz operator of its horizon has a low enough eigenvalue [gibbons2002gravitational]."
+    },
+    {
+      "id": "colliding_bubbles",
+      "kind": "composite",
+      "text": "Two bubbles of new vacuum colliding. Behind a shell of radiation a bubble of anti-de Sitter space becomes the hyperbolic hole, and a wall at a critical tension hides its crunch \"behind the horizon of a stable hyperbolic black hole\" [freivogel2007]."
     }
   ],
   "references": [
@@ -196,7 +201,8 @@
     "behrndt1999",
     "martinez2004",
     "kumar2016probing",
-    "gibbons2002gravitational"
+    "gibbons2002gravitational",
+    "freivogel2007"
   ],
   "coordinates": [
     {

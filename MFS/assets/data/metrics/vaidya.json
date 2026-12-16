@@ -180,6 +180,11 @@
       "id": "critical_collapse_3d",
       "kind": "family",
       "text": "A scalar field collapsing in three dimensions at the threshold of black hole formation. Outside the light cone of its singularity it was joined to a metric that depends on the retarded time alone [jalmuzna2015]."
+    },
+    {
+      "id": "colliding_bubbles",
+      "kind": "family",
+      "text": "Ingoing radiation of any profile across hyperbolic planes, in a vacuum of positive energy: Kleban's spacetime after a collision of two bubbles [kleban2011]."
     }
   ],
   "references": [
@@ -227,7 +232,8 @@
     "husain1996null",
     "wang1999generalized",
     "bonanno2006",
-    "jalmuzna2015"
+    "jalmuzna2015",
+    "kleban2011"
   ],
   "coordinates": [
     {
