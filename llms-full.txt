@@ -3578,6 +3578,18 @@ The spacetime around an infinitely thin, straight string that carries angular mo
 - chart Helical Time: coordinates $(\tau, r, \tilde\phi, z)$, $$ds^2 = -c^2d\tau^2 + dr^2 + r^2d\tilde\phi^2 + dz^2$$
 - chart Extended Source: coordinates $(t, r, \phi, z)$, $$ds^2 = -\left(c\,dt + M\,d\phi\right)^2 + dr^2 + \rho^2d\phi^2 + dz^2$$
 
+### Squashed Kaluza-Klein Black Holes
+
+The static charged black holes of five dimensional Einstein-Maxwell theory that Hideki Ishihara and Ken Matsuno found in 2006, whose horizons are squashed 3-spheres, each a circle over a 2-sphere, and whose far region is flat spacetime of four dimensions with a circle twisted over it.
+
+- id: `squashed_kaluza_klein_black_holes`
+- tags: black hole, charged black hole, electric charge, electrovacuum, Einstein-Maxwell, static, stationary, five-dimensional, higher dimensions, Kaluza-Klein, compact dimension, Hopf fibration, three sphere, horizon, event horizon, inner horizon, extremal, supersymmetric, multiple black holes, harmonic function, Gibbons-Hawking, curvature singularity, black hole thermodynamics, Hawking radiation, quasinormal modes, circular orbits, gravitational lensing, black hole shadow, exact solution, Lorentzian, Einstein equations, idealized model
+- signature: (-,+,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/squashed_kaluza_klein_black_holes.json
+- chart Squashed Spheres: coordinates $(t, r, \theta, \phi, \psi)$, $$ds^2 = -f\,c^2dt^2 + \dfrac{k^2}{f}dr^2 + \dfrac{r^2}{4}\left(k\left(d\theta^2 + \sin^2\theta\,d\phi^2\right) + \left(d\psi + \cos\theta\,d\phi\right)^2\right)$$
+- chart Asymptotic Radius: coordinates $(T, \rho, \theta, \phi, \psi)$, $$ds^2 = -\dfrac{\left(\rho - \rho_+\right)\left(\rho - \rho_-\right)}{\rho^2}c^2dT^2 + \dfrac{\rho\left(\rho + \rho_0\right)}{\left(\rho - \rho_+\right)\left(\rho - \rho_-\right)}d\rho^2 + \rho\left(\rho + \rho_0\right)\left(d\theta^2 + \sin^2\theta\,d\phi^2\right) + \dfrac{\left(\rho_0 + \rho_+\right)\left(\rho_0 + \rho_-\right)\rho}{\rho + \rho_0}\left(d\psi + \cos\theta\,d\phi\right)^2$$
+- chart Extremal Hole on Taub-NUT: coordinates $(T, R, \theta, \phi, \zeta)$, $$ds^2 = -\dfrac{c^2dT^2}{H^2} + H\left(\dfrac{dR^2 + R^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)}{V} + V\left(d\zeta + N\cos\theta\,d\phi\right)^2\right)$$
+
 ### Starobinsky's Universe
 
 A semiclassical homogeneous isotropic universe evolving from an unstable de Sitter state into scalaron oscillations.

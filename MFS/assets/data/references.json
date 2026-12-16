@@ -1,5 +1,5 @@
 {
-  "version": "b80784da3747e215",
+  "version": "8729edbe0f6eb6f1",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -62493,6 +62493,421 @@
         "eprint": "2612.20890",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/2612.20890"
+      }
+    },
+    "matsuno2009geodetic": {
+      "type": "article",
+      "fields": {
+        "title": "Geodetic precession in squashed {Kaluza-Klein} black hole spacetimes",
+        "author": "Matsuno, Ken and Ishihara, Hideki",
+        "journal": "Physical Review D",
+        "volume": "80",
+        "number": "10",
+        "pages": "104037",
+        "year": "2009",
+        "doi": "10.1103/PhysRevD.80.104037",
+        "eprint": "0909.0134",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.80.104037"
+      }
+    },
+    "bizon2006kkmonopole": {
+      "type": "article",
+      "fields": {
+        "title": "Nonlinear perturbations of the {Kaluza-Klein} monopole",
+        "author": "Bizo\\'n, Piotr and Chmaj, Tadeusz and Gibbons, Gary",
+        "journal": "Physical Review Letters",
+        "volume": "96",
+        "number": "23",
+        "pages": "231103",
+        "year": "2006",
+        "doi": "10.1103/PhysRevLett.96.231103",
+        "eprint": "gr-qc/0604043",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.96.231103"
+      }
+    },
+    "ishihara2006squashed": {
+      "type": "article",
+      "fields": {
+        "title": "{Kaluza-Klein} black holes with squashed horizons",
+        "author": "Ishihara, Hideki and Matsuno, Ken",
+        "journal": "Progress of Theoretical Physics",
+        "volume": "116",
+        "number": "2",
+        "pages": "417--422",
+        "year": "2006",
+        "doi": "10.1143/PTP.116.417",
+        "eprint": "hep-th/0510094",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1143/PTP.116.417"
+      }
+    },
+    "yazadjiev2006dilaton": {
+      "type": "article",
+      "fields": {
+        "title": "Dilaton black holes with squashed horizons and their thermodynamics",
+        "author": "Yazadjiev, Stoytcho S.",
+        "journal": "Physical Review D",
+        "volume": "74",
+        "number": "2",
+        "pages": "024022",
+        "year": "2006",
+        "doi": "10.1103/PhysRevD.74.024022",
+        "eprint": "hep-th/0605271",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.74.024022"
+      }
+    },
+    "wang2006rotating": {
+      "type": "article",
+      "fields": {
+        "title": "A rotating {Kaluza-Klein} black hole with squashed horizons",
+        "author": "Wang, Tower",
+        "journal": "Nuclear Physics B",
+        "volume": "756",
+        "number": "1-2",
+        "pages": "86--99",
+        "year": "2006",
+        "doi": "10.1016/j.nuclphysb.2006.09.001",
+        "eprint": "hep-th/0605048",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.nuclphysb.2006.09.001"
+      }
+    },
+    "ishihara2006multi": {
+      "type": "article",
+      "fields": {
+        "title": "{Kaluza-Klein} multi-black holes in five-dimensional {Einstein-Maxwell} theory",
+        "author": "Ishihara, Hideki and Kimura, Masashi and Matsuno, Ken and Tomizawa, Shinya",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "23",
+        "number": "23",
+        "pages": "6919--6925",
+        "year": "2006",
+        "doi": "10.1088/0264-9381/23/23/019",
+        "eprint": "hep-th/0605030",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/23/23/019"
+      }
+    },
+    "cai2006squashed": {
+      "type": "article",
+      "fields": {
+        "title": "Mass and thermodynamics of {Kaluza-Klein} black holes with squashed horizons",
+        "author": "Cai, Rong-Gen and Cao, Li-Ming and Ohta, Nobuyoshi",
+        "journal": "Physics Letters B",
+        "volume": "639",
+        "number": "3-4",
+        "pages": "354--361",
+        "year": "2006",
+        "doi": "10.1016/j.physletb.2006.06.027",
+        "eprint": "hep-th/0603197",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2006.06.027"
+      }
+    },
+    "kurita2007mass": {
+      "type": "article",
+      "fields": {
+        "title": "Mass and free energy in the thermodynamics of squashed {Kaluza-Klein} black holes",
+        "author": "Kurita, Yasunari and Ishihara, Hideki",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "24",
+        "number": "17",
+        "pages": "4525--4531",
+        "year": "2007",
+        "doi": "10.1088/0264-9381/24/17/016",
+        "eprint": "0705.0307",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/24/17/016"
+      }
+    },
+    "kurita2008reference": {
+      "type": "article",
+      "fields": {
+        "title": "Thermodynamics of squashed {Kaluza-Klein} black holes and black strings: a comparison of reference backgrounds",
+        "author": "Kurita, Yasunari and Ishihara, Hideki",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "25",
+        "number": "8",
+        "pages": "085006",
+        "year": "2008",
+        "doi": "10.1088/0264-9381/25/8/085006",
+        "eprint": "0801.2842",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/25/8/085006"
+      }
+    },
+    "he2008quasinormal": {
+      "type": "article",
+      "fields": {
+        "title": "Quasinormal modes in the background of charged {Kaluza-Klein} black hole with squashed horizons",
+        "author": "He, Xi and Wang, Bin and Chen, Songbai and Cai, Rong-Gen and Lin, Chi-Yong",
+        "journal": "Physics Letters B",
+        "volume": "665",
+        "number": "5",
+        "pages": "392--400",
+        "year": "2008",
+        "doi": "10.1016/j.physletb.2008.06.038",
+        "eprint": "0802.2449",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2008.06.038"
+      }
+    },
+    "ishihara2007hawking": {
+      "type": "article",
+      "fields": {
+        "title": "{Hawking} radiation from squashed {Kaluza-Klein} black holes: A window to extra dimensions",
+        "author": "Ishihara, Hideki and Soda, Jiro",
+        "journal": "Physical Review D",
+        "volume": "76",
+        "number": "6",
+        "pages": "064022",
+        "year": "2007",
+        "doi": "10.1103/PhysRevD.76.064022",
+        "eprint": "hep-th/0702180",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.76.064022"
+      }
+    },
+    "kimura2008stability": {
+      "type": "article",
+      "fields": {
+        "title": "Stability of squashed {Kaluza-Klein} black holes",
+        "author": "Kimura, Masashi and Murata, Keiju and Ishihara, Hideki and Soda, Jiro",
+        "journal": "Physical Review D",
+        "volume": "77",
+        "number": "6",
+        "pages": "064015",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.77.064015",
+        "eprint": "0712.4202",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.77.064015"
+      }
+    },
+    "ishihara2008evolution": {
+      "type": "article",
+      "fields": {
+        "title": "Evolution of perturbations of squashed {Kaluza-Klein} black holes: Escape from instability",
+        "author": "Ishihara, Hideki and Kimura, Masashi and Konoplya, Roman A. and Murata, Keiju and Soda, Jiro and Zhidenko, Alexander",
+        "journal": "Physical Review D",
+        "volume": "77",
+        "number": "8",
+        "pages": "084019",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.77.084019",
+        "eprint": "0802.0655",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.77.084019"
+      }
+    },
+    "nishikawa2010stability": {
+      "type": "article",
+      "fields": {
+        "title": "Stability analysis of squashed {Kaluza-Klein} black holes with charge",
+        "author": "Nishikawa, Ryusuke and Kimura, Masashi",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "27",
+        "number": "21",
+        "pages": "215020",
+        "year": "2010",
+        "doi": "10.1088/0264-9381/27/21/215020",
+        "eprint": "1005.1367",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/27/21/215020"
+      }
+    },
+    "kimura2019sdeformation": {
+      "type": "article",
+      "fields": {
+        "title": "Stability analysis of black holes by the {$S$}-deformation method for coupled systems",
+        "author": "Kimura, Masashi and Tanaka, Takahiro",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "36",
+        "number": "5",
+        "pages": "055005",
+        "year": "2019",
+        "doi": "10.1088/1361-6382/ab0193",
+        "eprint": "1809.00795",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1361-6382/ab0193"
+      }
+    },
+    "nakagawa2008charged": {
+      "type": "article",
+      "fields": {
+        "title": "Charged rotating {Kaluza-Klein} black holes in five dimensions",
+        "author": "Nakagawa, Toshiharu and Ishihara, Hideki and Matsuno, Ken and Tomizawa, Shinya",
+        "journal": "Physical Review D",
+        "volume": "77",
+        "number": "4",
+        "pages": "044040",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.77.044040",
+        "eprint": "0801.0164",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.77.044040"
+      }
+    },
+    "kimura2008analyticity": {
+      "type": "article",
+      "fields": {
+        "title": "Analyticity of event horizons of five-dimensional multi-black holes with nontrivial asymptotic structure",
+        "author": "Kimura, Masashi",
+        "journal": "Physical Review D",
+        "volume": "78",
+        "number": "4",
+        "pages": "047504",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.78.047504",
+        "eprint": "0805.1125",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.78.047504"
+      }
+    },
+    "matsuno2008godelmulti": {
+      "type": "article",
+      "fields": {
+        "title": "Rotating {Kaluza-Klein} multi-black holes with {G\\\"odel} parameter",
+        "author": "Matsuno, Ken and Ishihara, Hideki and Nakagawa, Toshiharu and Tomizawa, Shinya",
+        "journal": "Physical Review D",
+        "volume": "78",
+        "number": "6",
+        "pages": "064016",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.78.064016",
+        "eprint": "0806.3316",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.78.064016"
+      }
+    },
+    "matsuno2012vacuummulti": {
+      "type": "article",
+      "fields": {
+        "title": "{Kaluza-Klein} vacuum multi-black holes in five dimensions",
+        "author": "Matsuno, Ken and Ishihara, Hideki and Kimura, Masashi and Tatsuoka, Takamitsu",
+        "journal": "Physical Review D",
+        "volume": "86",
+        "number": "4",
+        "pages": "044036",
+        "year": "2012",
+        "doi": "10.1103/PhysRevD.86.044036",
+        "eprint": "1206.4818",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.86.044036"
+      }
+    },
+    "matsuno2012chargedmulti": {
+      "type": "article",
+      "fields": {
+        "title": "Charged rotating {Kaluza-Klein} multiblack holes and multiblack strings in five-dimensional {Einstein-Maxwell} theory",
+        "author": "Matsuno, Ken and Ishihara, Hideki and Kimura, Masashi and Tatsuoka, Takamitsu",
+        "journal": "Physical Review D",
+        "volume": "86",
+        "number": "10",
+        "pages": "104054",
+        "year": "2012",
+        "doi": "10.1103/PhysRevD.86.104054",
+        "eprint": "1208.5536",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.86.104054"
+      }
+    },
+    "liu2010lensing": {
+      "type": "article",
+      "fields": {
+        "title": "Strong gravitational lensing in a squashed {Kaluza-Klein} black hole spacetime",
+        "author": "Liu, Yue and Chen, Songbai and Jing, Jiliang",
+        "journal": "Physical Review D",
+        "volume": "81",
+        "number": "12",
+        "pages": "124017",
+        "year": "2010",
+        "doi": "10.1103/PhysRevD.81.124017",
+        "eprint": "1003.1429",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.81.124017"
+      }
+    },
+    "long2019shadow": {
+      "type": "article",
+      "fields": {
+        "title": "Shadow of a rotating squashed {Kaluza-Klein} black hole",
+        "author": "Long, Fen and Wang, Jieci and Chen, Songbai and Jing, Jiliang",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2019",
+        "number": "10",
+        "pages": "269",
+        "year": "2019",
+        "doi": "10.1007/JHEP10(2019)269",
+        "eprint": "1906.04456",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP10(2019)269"
+      }
+    },
+    "matsuno2021plasma": {
+      "type": "article",
+      "fields": {
+        "title": "Light deflection by squashed {Kaluza-Klein} black holes in a plasma medium",
+        "author": "Matsuno, Ken",
+        "journal": "Physical Review D",
+        "volume": "103",
+        "number": "4",
+        "pages": "044008",
+        "year": "2021",
+        "doi": "10.1103/PhysRevD.103.044008",
+        "eprint": "2011.07742",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.103.044008"
+      }
+    },
+    "tomizawa2021orbits": {
+      "type": "article",
+      "fields": {
+        "title": "Stable circular orbits in {Kaluza-Klein} black hole spacetimes",
+        "author": "Tomizawa, Shinya and Igata, Takahisa",
+        "journal": "Physical Review D",
+        "volume": "103",
+        "number": "12",
+        "pages": "124004",
+        "year": "2021",
+        "doi": "10.1103/PhysRevD.103.124004",
+        "eprint": "2103.08581",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.103.124004"
+      }
+    },
+    "suzuki2021largedimension": {
+      "type": "article",
+      "fields": {
+        "title": "Squashed black holes at large {$D$}",
+        "author": "Suzuki, Ryotaku and Tomizawa, Shinya",
+        "journal": "Journal of High Energy Physics",
+        "volume": "2021",
+        "number": "12",
+        "pages": "194",
+        "year": "2021",
+        "doi": "10.1007/JHEP12(2021)194",
+        "eprint": "2111.04962",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1007/JHEP12(2021)194"
+      }
+    },
+    "tomizawa2011review": {
+      "type": "article",
+      "fields": {
+        "title": "Exact solutions of higher dimensional black holes",
+        "author": "Tomizawa, Shinya and Ishihara, Hideki",
+        "journal": "Progress of Theoretical Physics Supplement",
+        "volume": "189",
+        "pages": "7--51",
+        "year": "2011",
+        "doi": "10.1143/PTPS.189.7",
+        "eprint": "1104.1468",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1143/PTPS.189.7"
       }
     }
   }

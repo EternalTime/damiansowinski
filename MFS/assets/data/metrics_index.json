@@ -844,7 +844,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "ae7496f39bc6696b",
+    "version": "9bd0cf892a0c6f9a",
     "diagrams": "606c7fd2b39fc9d5",
     "conformal": "ef75cb2ee29e15d6",
     "embedding": "163c135cc969d5f9"
@@ -936,7 +936,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "e3ee5947ef9c3e8c",
+    "version": "3822290b03255142",
     "diagrams": "e06db6cd616f0ae4",
     "conformal": "3b2693a7a9691132",
     "embedding": "7d07c7f54d0959fc",
@@ -2679,7 +2679,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "7f468dbef1cc41fe",
+    "version": "44a4d1b5ce0b644a",
     "embedding": "6bc48a526283dfca",
     "curvature": "22c75e43617d680d"
   },
@@ -3570,7 +3570,7 @@
       "mass",
       "angular momentum"
     ],
-    "version": "abeb3db863f3a5b4",
+    "version": "0659e64453ce6cba",
     "diagrams": "99e9085f6f41aa9e",
     "embedding": "886937f0430aae8f",
     "curvature": "eee9de94c4716143"
@@ -4631,7 +4631,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "e42fbbe410c75a0e",
+    "version": "6f2e2384082546bb",
     "diagrams": "90d54985332dcf14",
     "conformal": "5cfc3dbdae277601",
     "embedding": "94f99c7e8cc53d34",
@@ -4698,7 +4698,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "9312fbb87df275b0",
+    "version": "b285af14b684dda8",
     "diagrams": "e9244cb74392e23f",
     "conformal": "f602e8960e9f39f9",
     "embedding": "dfb086757c0677ec"
@@ -5909,7 +5909,7 @@
       "idealized model",
       "black hole shadow"
     ],
-    "version": "b78a5ebae01a7d8d",
+    "version": "bdd3687d44ef4d94",
     "diagrams": "c6edded6cce52897",
     "conformal": "334186f800f59252",
     "embedding": "b9bf3c95064c40a7",
@@ -6668,7 +6668,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "1a6b60c88b64dae4",
+    "version": "1ebc990ee67f00ab",
     "diagrams": "fbe2465fce912260",
     "conformal": "42cc22e76d6903e7",
     "embedding": "b633d0ecea5ae29e",
@@ -7616,7 +7616,7 @@
       "four-dimensional",
       "idealized model"
     ],
-    "version": "3aafd5b53b8e387b",
+    "version": "a70217a8cc1ff04a",
     "diagrams": "4565bff8ba921a42",
     "conformal": "40fb815a0f8a324b",
     "embedding": "1f6d4a7541295881",
@@ -8153,7 +8153,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "162a31c1f2303d89",
+    "version": "1fc1c8bf55cf6c15",
     "diagrams": "5e6f09418e784399",
     "conformal": "94cab2e957646c35",
     "embedding": "68458b3281a24534"
@@ -8597,6 +8597,49 @@
     "diagrams": "9b126a24baab54f6",
     "conformal": "af0aad8daedb8e34",
     "embedding": "8ceb22efb0ed465b"
+  },
+  {
+    "id": "squashed_kaluza_klein_black_holes",
+    "name": "Squashed Kaluza-Klein Black Holes",
+    "tags": [
+      "black hole",
+      "charged black hole",
+      "electric charge",
+      "electrovacuum",
+      "Einstein-Maxwell",
+      "static",
+      "stationary",
+      "five-dimensional",
+      "higher dimensions",
+      "Kaluza-Klein",
+      "compact dimension",
+      "Hopf fibration",
+      "three sphere",
+      "horizon",
+      "event horizon",
+      "inner horizon",
+      "extremal",
+      "supersymmetric",
+      "multiple black holes",
+      "harmonic function",
+      "Gibbons-Hawking",
+      "curvature singularity",
+      "black hole thermodynamics",
+      "Hawking radiation",
+      "quasinormal modes",
+      "circular orbits",
+      "gravitational lensing",
+      "black hole shadow",
+      "exact solution",
+      "Lorentzian",
+      "Einstein equations",
+      "idealized model"
+    ],
+    "version": "74068fcf482568aa",
+    "diagrams": "30ddae54fb25273d",
+    "conformal": "9dadb340d790b4e1",
+    "embedding": "4a547de7108b6bf8",
+    "curvature": "593dc7de7adc700e"
   },
   {
     "id": "starobinsky_universe",

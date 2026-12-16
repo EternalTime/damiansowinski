@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 317,
+  "count": 318,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -10127,6 +10127,11 @@
           "id": "black_rings",
           "kind": "limit_source",
           "text": "Black rings, whose horizon is a circle times a 2-sphere. In the limit of infinite radius a ring that spins only on its 2-sphere straightens into a Kerr black string, and into this string when the 2-sphere is at rest too [figueras2005ring]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "limit_source",
+          "text": "Charged black holes with squashed horizons and a twisted circle far away. In the limit $r_\\pm \\to r_\\infty$ with $\\rho_\\pm$ fixed and then $\\rho_- \\to 0$ they become Schwarzschild's hole times a circle, this string with its line a circle [ishihara2006squashed]."
         }
       ],
       "references": [
@@ -10164,7 +10169,8 @@
         "kol2003conical",
         "emparan2002weyl",
         "brown2014hot",
-        "figueras2005ring"
+        "figueras2005ring",
+        "ishihara2006squashed"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/black_string.json",
@@ -10850,6 +10856,11 @@
           "id": "jmart_soliton",
           "kind": "family",
           "text": "Smooth geometries with no horizon and the same three charges; Iosif Bena, Chih-Wei Wang, and Nicholas P. Warner built some with the charges of this black hole, each a very deep throat ending in a cap [bena2006mergers]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "family",
+          "text": "Charged black holes of five dimensions with squashed horizons and a twisted circle far away. The squashing transformation turns this hole into a supersymmetric black hole at the centre of the space of the Kaluza-Klein monopole [tomizawa2011review]."
         }
       ],
       "references": [
@@ -10880,7 +10891,8 @@
         "bena2016",
         "gimon2003",
         "herdeiro2003kerr",
-        "bena2006mergers"
+        "bena2006mergers",
+        "tomizawa2011review"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bmpv.json",
@@ -30885,6 +30897,11 @@
           "id": "klebanov_strassler",
           "kind": "family",
           "text": "A throat of ten dimensions over the deformed conifold, a cone of six dimensions with its tip replaced by a 3-sphere, smooth and Ricci flat like the Eguchi-Hanson space [klebanovstrassler2000]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "family",
+          "text": "Charged black holes of five dimensions with squashed horizons and a twisted circle far away, found by Hideki Ishihara and Ken Matsuno, and multiple black holes of the same theory on the space of several monopoles [ishihara2006squashed, ishihara2006multi]. Near the horizons the pair of black holes on this space is like those multiple black holes, and far away its spacetime has no compact dimension [ishihara2006]."
         }
       ],
       "references": [
@@ -30909,7 +30926,9 @@
         "gibbonspope1979",
         "sorkin1983",
         "weinbergyi2007",
-        "klebanovstrassler2000"
+        "klebanovstrassler2000",
+        "ishihara2006squashed",
+        "ishihara2006multi"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/eguchi_hanson.json",
@@ -42113,6 +42132,11 @@
           "id": "pp_wave",
           "kind": "dual",
           "text": "Lifted to eleven dimensions, the universe of this hole is T-dual to a pp-wave of type IIB string theory [boyda2003], and the hole to a black string in a pp-wave whose 3-sphere is squashed at large $r$ [gimon2003]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "family",
+          "text": "Charged black holes of five dimensions with squashed horizons and a twisted circle far away. The squashing transformation turns this hole and its rotating generalisation into Kaluza-Klein black holes with no closed timelike curves outside their horizons [tomizawa2009]."
         }
       ],
       "references": [
@@ -54036,6 +54060,11 @@
           "id": "generalized_weyl",
           "kind": "family",
           "text": "On a Kaluza-Klein bubble, where the circle closes, a neutral black hole of five dimensions can be larger than the circle at infinity [elvang2003bubbles]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "family",
+          "text": "Charged black holes of five dimensional Einstein-Maxwell theory whose horizons are squashed 3-spheres, found by Hideki Ishihara and Ken Matsuno. With no Maxwell charge their hole is the magnetic hole here, written in other coordinates [ishihara2006squashed]."
         }
       ],
       "references": [
@@ -54061,7 +54090,8 @@
         "kallosh1995white",
         "ortin1996",
         "horowitz1997naked",
-        "elvang2003bubbles"
+        "elvang2003bubbles",
+        "ishihara2006squashed"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kaluza_klein_black_hole.json",
@@ -55013,6 +55043,11 @@
           "id": "jmart_soliton",
           "kind": "family",
           "text": "Smooth geometries of string theory with three charges, built over bases of the same form with several centres of both signs [bena2006, berglund2006]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "generalisation",
+          "text": "The monopole with a charged black hole of five dimensional Einstein-Maxwell theory at its centre, its horizon a squashed 3-sphere, which Hideki Ishihara and Ken Matsuno found; with $r_+ = r_- = 0$ there is no hole [ishihara2006squashed]. Piotr Bizoń, Tadeusz Chmaj, and Gary Gibbons found that large perturbations of the monopole collapse to the neutral hole [bizon2006kkmonopole]."
         }
       ],
       "references": [
@@ -55056,7 +55091,9 @@
         "gaiotto2006rings",
         "lunin2002smooth",
         "bena2006",
-        "berglund2006"
+        "berglund2006",
+        "ishihara2006squashed",
+        "bizon2006kkmonopole"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kaluza_klein_monopole.json",
@@ -68647,6 +68684,11 @@
           "id": "alvi_binary",
           "kind": "family",
           "text": "Two black holes without charge that orbit each other, in an approximate solution that Kashif Alvi built [alvi2000]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "family",
+          "text": "Extreme charged black holes of five dimensions at the centres of a space of Kaluza-Klein monopoles, each horizon a round 3-sphere or a lens space [ishihara2006multi]. With one choice of their potentials the metric is this one with a twisted circle of constant size over every point [tomizawa2011review]."
         }
       ],
       "references": [
@@ -68693,7 +68735,9 @@
         "schein1996",
         "ray2025",
         "denef2000supergravity",
-        "alvi2000"
+        "alvi2000",
+        "ishihara2006multi",
+        "tomizawa2011review"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/majumdar_papapetrou.json",
@@ -76476,6 +76520,11 @@
           "id": "jmart_soliton",
           "kind": "family",
           "text": "Smooth solitons of string theory with three charges, which Bidisha Chakrabarty, Jorge V. Rocha, and Amitabh Virmani found to be a charged form of this black hole's Euclidean continuation [chakrabarty2016instanton]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "family",
+          "text": "Charged black holes of five dimensions with squashed horizons and a twisted circle far away. Tower Wang applied the squashing transformation to this hole with equal angular momenta and found a rotating vacuum member [wang2006rotating]."
         }
       ],
       "references": [
@@ -76510,7 +76559,8 @@
         "barnich2005",
         "elvang2008bicycling",
         "chen2011unbalanced",
-        "chakrabarty2016instanton"
+        "chakrabarty2016instanton",
+        "wang2006rotating"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/myers_perry.json",
@@ -87889,6 +87939,11 @@
           "id": "spacelike_branes",
           "kind": "dual",
           "text": "The S0-brane of Einstein-Maxwell theory, a brane that exists for one moment of time, which is this black hole at zero mass and imaginary charge, continued so that its spheres become hyperbolic planes [buchel2002tachyon, wang2004twisting]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "limit_source",
+          "text": "Charged black holes of five dimensional Einstein-Maxwell theory whose horizons are squashed 3-spheres. In the limit where both horizons reach $r_\\infty$ with $\\rho_\\pm$ fixed they become this hole with a twisted circle of constant size over every point [ishihara2006squashed]."
         }
       ],
       "references": [
@@ -87958,7 +88013,8 @@
         "martinez2003",
         "buchel2002tachyon",
         "wang2004twisting",
-        "modesto2010"
+        "modesto2010",
+        "ishihara2006squashed"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/rn_metric.json",
@@ -93393,6 +93449,11 @@
           "id": "godel_black_hole_5d",
           "kind": "generalisation",
           "text": "The static hole of five dimensions that Eric Gimon and Akikazu Hashimoto set in the rotating universe of minimal supergravity. When that universe does not rotate, $j = 0$, it is this hole with $D = 5$ [gimon2003]."
+        },
+        {
+          "id": "squashed_kaluza_klein_black_holes",
+          "kind": "generalisation",
+          "text": "The same hole with a Maxwell charge and a circle of finite size far away, its horizons squashed 3-spheres, which Hideki Ishihara and Ken Matsuno found. It is this hole when the charge vanishes and $r_\\infty \\to \\infty$ [ishihara2006squashed]."
         }
       ],
       "references": [
@@ -93431,7 +93492,8 @@
         "dowker1995",
         "gibbonswiltshire1987",
         "gibbons2002gravitational",
-        "gimon2003"
+        "gimon2003",
+        "ishihara2006squashed"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/tangherlini.json",
@@ -99710,6 +99772,416 @@
           ],
           "ricci_scalar": "R = \\dfrac{\\left(\\partial_r M\\right)^2 - 4\\rho\\,\\partial_r^2\\rho}{2\\rho^2}",
           "kretschmann": "K = \\dfrac{11\\left(\\partial_r M\\right)^4 - 24\\rho\\left(\\partial_r M\\right)^2\\,\\partial_r^2\\rho - 8\\left(\\partial_r M\\right)^2\\left(\\partial_r\\rho\\right)^2 + 16\\rho\\,\\partial_r M\\,\\partial_r^2 M\\,\\partial_r\\rho - 8\\rho^2\\left(\\partial_r^2 M\\right)^2 + 16\\rho^2\\left(\\partial_r^2\\rho\\right)^2}{4\\rho^4}"
+        }
+      ]
+    },
+    {
+      "id": "squashed_kaluza_klein_black_holes",
+      "name": "Squashed Kaluza-Klein Black Holes",
+      "short_name": "Squashed Kaluza-Klein Black Holes",
+      "description": "The static charged black holes of five dimensional Einstein-Maxwell theory that Hideki Ishihara and Ken Matsuno found in 2006, whose horizons are squashed 3-spheres, each a circle over a 2-sphere, and whose far region is flat spacetime of four dimensions with a circle twisted over it.",
+      "tags": [
+        "black hole",
+        "charged black hole",
+        "electric charge",
+        "electrovacuum",
+        "Einstein-Maxwell",
+        "static",
+        "stationary",
+        "five-dimensional",
+        "higher dimensions",
+        "Kaluza-Klein",
+        "compact dimension",
+        "Hopf fibration",
+        "three sphere",
+        "horizon",
+        "event horizon",
+        "inner horizon",
+        "extremal",
+        "supersymmetric",
+        "multiple black holes",
+        "harmonic function",
+        "Gibbons-Hawking",
+        "curvature singularity",
+        "black hole thermodynamics",
+        "Hawking radiation",
+        "quasinormal modes",
+        "circular orbits",
+        "gravitational lensing",
+        "black hole shadow",
+        "exact solution",
+        "Lorentzian",
+        "Einstein equations",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+,+)",
+      "convention": "We keep factors of $c$ explicit and take components in the chart $x^0 = ct$, or $x^0 = cT$ in the charts of time $T$, with the Ricci tensor $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. Every chart solves the Einstein-Maxwell equations of five dimensions, $G_{\\mu\\nu} = 2(F_{\\mu\\lambda}F_\\nu{}^\\lambda - \\tfrac{1}{4}g_{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta})$ and $\\nabla_\\mu F^{\\mu\\nu} = 0$ with $F = dA$, and $F \\wedge F = 0$, so a Chern-Simons term changes neither [ishihara2006squashed, ishihara2006multi].",
+      "related": [
+        {
+          "id": "kaluza_klein_black_hole",
+          "kind": "family",
+          "text": "Vacuum black holes of five dimensions whose fifth dimension is a small circle, which in four dimensions have an electric charge, a magnetic charge, or both. With $r_- = 0$ the squashed hole has no Maxwell charge and is their magnetic hole in other coordinates [ishihara2006squashed]."
+        },
+        {
+          "id": "kaluza_klein_monopole",
+          "kind": "special_case",
+          "text": "With $r_+ = r_- = 0$ the spacetime is the monopole, with no horizon and no singularity [ishihara2006squashed]. Under a large perturbation the monopole collapses to the neutral hole [bizon2006kkmonopole]."
+        },
+        {
+          "id": "tangherlini",
+          "kind": "special_case",
+          "text": "The static black hole of five dimensional vacuum gravity, whose horizon is a round 3-sphere. With $r_- = 0$ and $r_\\infty \\to \\infty$ the squashing function is $1$ and the squashed hole is this one [ishihara2006squashed]."
+        },
+        {
+          "id": "rn_metric",
+          "kind": "limit",
+          "text": "Reissner and Nordström's charged black hole of four dimensions. In the limit $r_\\pm \\to r_\\infty$ with $\\rho_\\pm$ fixed the squashed hole is this one with a twisted circle of constant size over every point [ishihara2006squashed]."
+        },
+        {
+          "id": "black_string",
+          "kind": "limit",
+          "text": "Schwarzschild's black hole with a line over every point. In the further limit $\\rho_- \\to 0$ of the limit to Reissner and Nordström's hole, the squashed hole is Schwarzschild's hole times a circle, this string with its line a circle [ishihara2006squashed]."
+        },
+        {
+          "id": "myers_perry",
+          "kind": "family",
+          "text": "The rotating black hole of five dimensional vacuum gravity. Tower Wang squashed it with equal angular momenta into a rotating Kaluza-Klein black hole of vacuum gravity [wang2006rotating], the hole Dobiasch and Maison had found [nakagawa2008charged, dobiasch1982]."
+        },
+        {
+          "id": "godel_black_hole_5d",
+          "kind": "family",
+          "text": "A black hole in the rotating universe of minimal supergravity. Shinya Tomizawa, Hideki Ishihara, Ken Matsuno, and Toshiharu Nakagawa squashed it and its rotating generalisation into Kaluza-Klein black holes with no closed timelike curves outside their horizons [tomizawa2009]."
+        },
+        {
+          "id": "bmpv",
+          "kind": "family",
+          "text": "The spinning supersymmetric black hole of five dimensions. The squashing transformation turns it into a supersymmetric black hole at the centre of the monopole's space [tomizawa2011review], the supersymmetric limit of the charged rotating squashed holes [nakagawa2008charged]."
+        },
+        {
+          "id": "majumdar_papapetrou",
+          "kind": "family",
+          "text": "Extreme charged black holes of four dimensions in equilibrium wherever they are placed. Hideki Ishihara, Masashi Kimura, Ken Matsuno, and Shinya Tomizawa placed such holes in five dimensions at the centres of a space of Kaluza-Klein monopoles [ishihara2006multi], and with one choice of potentials their metric is this one with a twisted circle of constant size [tomizawa2011review]."
+        },
+        {
+          "id": "eguchi_hanson",
+          "kind": "family",
+          "text": "The smooth space of four dimensions that is Gibbons and Hawking's metric with two centres and no constant in its potential. Hideki Ishihara, Masashi Kimura, Ken Matsuno, and Shinya Tomizawa set a pair of charged black holes on it, one at each pole of its bolt, with the metric and field of their multiple black holes, and far away the space is the same in all four directions, with no compact dimension [ishihara2006, ishihara2006multi]."
+        }
+      ],
+      "references": [
+        "dobiasch1982",
+        "matsuno2009geodetic",
+        "grossperry1983",
+        "sorkin1983",
+        "bizon2006kkmonopole",
+        "gibbonswiltshire1986",
+        "ishihara2006squashed",
+        "yazadjiev2006dilaton",
+        "wang2006rotating",
+        "ishihara2006multi",
+        "cai2006squashed",
+        "kurita2007mass",
+        "kurita2008reference",
+        "he2008quasinormal",
+        "ishihara2007hawking",
+        "kimura2008stability",
+        "ishihara2008evolution",
+        "nishikawa2010stability",
+        "kimura2019sdeformation",
+        "nakagawa2008charged",
+        "kimura2008analyticity",
+        "matsuno2008godelmulti",
+        "tomizawa2009",
+        "matsuno2012vacuummulti",
+        "matsuno2012chargedmulti",
+        "liu2010lensing",
+        "long2019shadow",
+        "matsuno2021plasma",
+        "tomizawa2021orbits",
+        "suzuki2021largedimension",
+        "tomizawa2011review",
+        "ishihara2006"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/squashed_kaluza_klein_black_holes.json",
+      "charts": [
+        {
+          "id": "squashed",
+          "name": "Squashed Spheres",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (0, r_\\infty)",
+            "\\theta \\in [0, \\pi)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\psi \\in [0, 4\\pi)",
+            "r = r_+ \\;\\text{(the outer horizon)}",
+            "r = r_- \\;\\text{(the inner horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_+",
+              "description": "Radius of the circle fibre on the outer horizon, a length, with $0 \\le r_- \\le r_+ < r_\\infty$"
+            },
+            {
+              "symbol": "r_-",
+              "description": "Radius of the circle fibre on the inner horizon, a length; $r_- = 0$ is no charge and $r_- = r_+$ the extremal hole"
+            },
+            {
+              "symbol": "r_\\infty",
+              "description": "Radius of the circle at spatial infinity, a length"
+            },
+            {
+              "symbol": "f = \\dfrac{\\left(r^2 - r_+^2\\right)\\left(r^2 - r_-^2\\right)}{r^4}",
+              "description": "Dimensionless, zero on both horizons"
+            },
+            {
+              "symbol": "k = \\dfrac{\\left(r_\\infty^2 - r_+^2\\right)\\left(r_\\infty^2 - r_-^2\\right)}{\\left(r_\\infty^2 - r^2\\right)^2}",
+              "description": "Squashing function, the aspect ratio of the base 2-sphere to the circle fibre on the 3-sphere of constant $r$, at least $1$ on the outer horizon and at most $1$ on the inner one"
+            }
+          ],
+          "convention": "We use Ishihara and Matsuno's coordinates $(t, r, \\theta, \\phi, \\psi)$ on five dimensions, with $t$ having dimensions of time and $\\theta$, $\\phi$, and $\\psi$ Euler angles on each 3-sphere of constant $r$ [ishihara2006squashed]. The field of the Einstein-Maxwell theory is $A = \\pm(\\sqrt{3}/2)(r_+r_-/r^2)\\,c\\,dt$. The outer horizon is at $r = r_+$ and the inner horizon at $r = r_-$, with $0 < r < r_\\infty$, and as $r \\to r_\\infty$ the chart reaches spatial infinity, flat spacetime of four dimensions with a twisted circle of radius $r_\\infty$ over it.",
+          "line_element": "ds^2 = -f\\,c^2dt^2 + \\dfrac{k^2}{f}dr^2 + \\dfrac{r^2}{4}\\left(k\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right) + \\left(d\\psi + \\cos\\theta\\,d\\phi\\right)^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{\\left(r + r_+\\right)\\left(r + r_-\\right)\\left(r - r_+\\right)\\left(r - r_-\\right)}{r^4}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r^4\\left(r_+ + r_\\infty\\right)^2\\left(r_+ - r_\\infty\\right)^2\\left(r_- + r_\\infty\\right)^2\\left(r_- - r_\\infty\\right)^2}{\\left(r + r_+\\right)\\left(r + r_-\\right)\\left(r + r_\\infty\\right)^4\\left(r - r_+\\right)\\left(r - r_-\\right)\\left(r - r_\\infty\\right)^4}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r^2\\left(r_+ + r_\\infty\\right)\\left(r_+ - r_\\infty\\right)\\left(r_- + r_\\infty\\right)\\left(r_- - r_\\infty\\right)}{4\\left(r + r_\\infty\\right)^2\\left(r - r_\\infty\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "-\\dfrac{r^2\\left(r^4\\sin^2\\theta - r^4 - 2r_\\infty^2\\,r^2\\sin^2\\theta + 2r_\\infty^2\\,r^2 - r_-^2\\,r_+^2\\sin^2\\theta + r_\\infty^2\\,r_+^2\\sin^2\\theta + r_\\infty^2\\,r_-^2\\sin^2\\theta - r_\\infty^4\\right)}{4\\left(r + r_\\infty\\right)^2\\left(r - r_\\infty\\right)^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{r^2\\cos\\theta}{4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{r^2\\cos\\theta}{4}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{r^2}{4}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{2r_-^2\\,r_+^2\\left(r + r_\\infty\\right)^4\\left(r - r_\\infty\\right)^4}{r^6\\left(r_+ + r_\\infty\\right)^2\\left(r_+ - r_\\infty\\right)^2\\left(r_- + r_\\infty\\right)^2\\left(r_- - r_\\infty\\right)^2}",
+          "kretschmann": "K = \\dfrac{4\\left(r + r_\\infty\\right)^6\\left(r - r_\\infty\\right)^6\\left(96r^{12} - 96r_+^2\\,r^{10} - 96r_-^2\\,r^{10} + 18r_+^4\\,r^8 + 84r_-^2\\,r_+^2\\,r^8 + 18r_-^4\\,r^8 - 18r_-^2\\,r_+^4\\,r^6 + 12r_\\infty^2\\,r_+^4\\,r^6 - 18r_-^4\\,r_+^2\\,r^6 + 24r_\\infty^2\\,r_-^2\\,r_+^2\\,r^6 + 12r_\\infty^2\\,r_-^4\\,r^6 + 31r_-^4\\,r_+^4\\,r^4 - 36r_\\infty^2\\,r_-^2\\,r_+^4\\,r^4 + 18r_\\infty^4\\,r_+^4\\,r^4 - 36r_\\infty^2\\,r_-^4\\,r_+^2\\,r^4 + 36r_\\infty^4\\,r_-^2\\,r_+^2\\,r^4 + 18r_\\infty^4\\,r_-^4\\,r^4 - 14r_\\infty^2\\,r_-^4\\,r_+^4\\,r^2 - 90r_\\infty^4\\,r_-^2\\,r_+^4\\,r^2 - 90r_\\infty^4\\,r_-^4\\,r_+^2\\,r^2 + 127r_\\infty^4\\,r_-^4\\,r_+^4\\right)}{r^{12}\\left(r_+ + r_\\infty\\right)^4\\left(r_+ - r_\\infty\\right)^4\\left(r_- + r_\\infty\\right)^4\\left(r_- - r_\\infty\\right)^4}"
+        },
+        {
+          "id": "asymptotic",
+          "name": "Asymptotic Radius",
+          "coordinates": [
+            "T",
+            "\\rho",
+            "\\theta",
+            "\\phi",
+            "\\psi"
+          ],
+          "domains": [
+            "T \\in (-\\infty, \\infty)",
+            "\\rho \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi)",
+            "\\phi \\in [0, 2\\pi)",
+            "\\psi \\in [0, 4\\pi)",
+            "\\rho = \\rho_+ \\;\\text{(the outer horizon)}",
+            "\\rho = \\rho_- \\;\\text{(the inner horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "\\rho_0",
+              "description": "Length, $\\rho_0 = \\sqrt{(r_\\infty^2 - r_+^2)(r_\\infty^2 - r_-^2)}/(2r_\\infty)$, with $r_\\infty = 2\\sqrt{(\\rho_0 + \\rho_+)(\\rho_0 + \\rho_-)}$"
+            },
+            {
+              "symbol": "\\rho_+",
+              "description": "Outer horizon, a length, $\\rho_+ = \\rho_0r_+^2/(r_\\infty^2 - r_+^2)$"
+            },
+            {
+              "symbol": "\\rho_-",
+              "description": "Inner horizon, a length, $\\rho_- = \\rho_0r_-^2/(r_\\infty^2 - r_-^2)$"
+            }
+          ],
+          "convention": "We use Ishihara and Matsuno's coordinates $(T, \\rho, \\theta, \\phi, \\psi)$ on five dimensions, with $T = 2\\rho_0 t/r_\\infty$ having dimensions of time, $\\rho = \\rho_0 r^2/(r_\\infty^2 - r^2)$, and the angles of the squashed chart [ishihara2006squashed]. The field of the Einstein-Maxwell theory is $A = \\pm(\\sqrt{3}/2)(\\sqrt{\\rho_+\\rho_-}/\\rho)\\,c\\,dT$. The outer horizon is at $\\rho = \\rho_+$ and the inner horizon at $\\rho = \\rho_-$, with $0 < \\rho < \\infty$, and as $\\rho \\to \\infty$ the metric tends to $-c^2dT^2 + d\\rho^2 + \\rho^2(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2) + (r_\\infty^2/4)(d\\psi + \\cos\\theta\\,d\\phi)^2$, flat spacetime of four dimensions with a twisted circle of radius $r_\\infty$ over it.",
+          "line_element": "ds^2 = -\\dfrac{\\left(\\rho - \\rho_+\\right)\\left(\\rho - \\rho_-\\right)}{\\rho^2}c^2dT^2 + \\dfrac{\\rho\\left(\\rho + \\rho_0\\right)}{\\left(\\rho - \\rho_+\\right)\\left(\\rho - \\rho_-\\right)}d\\rho^2 + \\rho\\left(\\rho + \\rho_0\\right)\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right) + \\dfrac{\\left(\\rho_0 + \\rho_+\\right)\\left(\\rho_0 + \\rho_-\\right)\\rho}{\\rho + \\rho_0}\\left(d\\psi + \\cos\\theta\\,d\\phi\\right)^2",
+          "metric_components": [
+            {
+              "indices": [
+                "T",
+                "T"
+              ],
+              "value": "-\\dfrac{\\left(\\rho - \\rho_+\\right)\\left(\\rho - \\rho_-\\right)}{\\rho^2}"
+            },
+            {
+              "indices": [
+                "\\rho",
+                "\\rho"
+              ],
+              "value": "\\dfrac{\\rho\\left(\\rho + \\rho_0\\right)}{\\left(\\rho - \\rho_+\\right)\\left(\\rho - \\rho_-\\right)}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\rho\\left(\\rho + \\rho_0\\right)"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\rho\\left(\\rho^2\\sin^2\\theta + 2\\rho_0\\,\\rho\\sin^2\\theta + \\rho_0^2 - \\rho_+\\,\\rho_0\\sin^2\\theta + \\rho_+\\,\\rho_0 - \\rho_-\\,\\rho_0\\sin^2\\theta + \\rho_-\\,\\rho_0 - \\rho_-\\,\\rho_+\\sin^2\\theta + \\rho_-\\,\\rho_+\\right)}{\\rho + \\rho_0}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{\\rho\\left(\\rho_0 + \\rho_+\\right)\\left(\\rho_0 + \\rho_-\\right)\\cos\\theta}{\\rho + \\rho_0}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\rho\\left(\\rho_0 + \\rho_+\\right)\\left(\\rho_0 + \\rho_-\\right)\\cos\\theta}{\\rho + \\rho_0}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "\\dfrac{\\rho\\left(\\rho_0 + \\rho_+\\right)\\left(\\rho_0 + \\rho_-\\right)}{\\rho + \\rho_0}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{\\rho_-\\,\\rho_+}{2\\rho^3\\left(\\rho + \\rho_0\\right)}",
+          "kretschmann": "K = \\dfrac{96\\rho_0^2\\,\\rho^6 + 96\\rho_+\\,\\rho_0\\,\\rho^6 + 96\\rho_-\\,\\rho_0\\,\\rho^6 + 48\\rho_+^2\\,\\rho^6 + 144\\rho_-\\,\\rho_+\\,\\rho^6 + 48\\rho_-^2\\,\\rho^6 - 96\\rho_+\\,\\rho_0^2\\,\\rho^5 - 96\\rho_-\\,\\rho_0^2\\,\\rho^5 + 48\\rho_+^2\\,\\rho_0\\,\\rho^5 + 48\\rho_-^2\\,\\rho_0\\,\\rho^5 - 264\\rho_-\\,\\rho_+^2\\,\\rho^5 - 264\\rho_-^2\\,\\rho_+\\,\\rho^5 + 162\\rho_+^2\\,\\rho_0^2\\,\\rho^4 + 372\\rho_-\\,\\rho_+\\,\\rho_0^2\\,\\rho^4 + 162\\rho_-^2\\,\\rho_0^2\\,\\rho^4 - 474\\rho_-\\,\\rho_+^2\\,\\rho_0\\,\\rho^4 - 474\\rho_-^2\\,\\rho_+\\,\\rho_0\\,\\rho^4 + 307\\rho_-^2\\,\\rho_+^2\\,\\rho^4 + 84\\rho_+^2\\,\\rho_0^3\\,\\rho^3 + 168\\rho_-\\,\\rho_+\\,\\rho_0^3\\,\\rho^3 + 84\\rho_-^2\\,\\rho_0^3\\,\\rho^3 - 726\\rho_-\\,\\rho_+^2\\,\\rho_0^2\\,\\rho^3 - 726\\rho_-^2\\,\\rho_+\\,\\rho_0^2\\,\\rho^3 + 736\\rho_-^2\\,\\rho_+^2\\,\\rho_0\\,\\rho^3 + 18\\rho_+^2\\,\\rho_0^4\\,\\rho^2 + 36\\rho_-\\,\\rho_+\\,\\rho_0^4\\,\\rho^2 + 18\\rho_-^2\\,\\rho_0^4\\,\\rho^2 - 414\\rho_-\\,\\rho_+^2\\,\\rho_0^3\\,\\rho^2 - 414\\rho_-^2\\,\\rho_+\\,\\rho_0^3\\,\\rho^2 + 966\\rho_-^2\\,\\rho_+^2\\,\\rho_0^2\\,\\rho^2 - 90\\rho_-\\,\\rho_+^2\\,\\rho_0^4\\,\\rho - 90\\rho_-^2\\,\\rho_+\\,\\rho_0^4\\,\\rho + 568\\rho_-^2\\,\\rho_+^2\\,\\rho_0^3\\,\\rho + 127\\rho_-^2\\,\\rho_+^2\\,\\rho_0^4}{4\\rho^6\\left(\\rho + \\rho_0\\right)^6}"
+        },
+        {
+          "id": "taub_nut",
+          "name": "Extremal Hole on Taub-NUT",
+          "coordinates": [
+            "T",
+            "R",
+            "\\theta",
+            "\\phi",
+            "\\zeta"
+          ],
+          "domains": [
+            "T \\in (-\\infty, \\infty)",
+            "R \\in (0, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\zeta \\in [0, 2\\pi r_\\infty)",
+            "R = 0 \\;\\text{(the degenerate horizon)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "M",
+              "description": "Mass parameter, a length; for $n = 1$ and $M < N$ the hole is the squashed hole with $r_- = r_+$, $\\rho_+ = \\rho_- = M$, and $\\rho_0 = N - M$"
+            },
+            {
+              "symbol": "N",
+              "description": "Nut charge, a length, $N = nr_\\infty/2$ for a positive integer $n$"
+            },
+            {
+              "symbol": "H = 1 + \\dfrac{M}{R}",
+              "description": "Harmonic function, dimensionless"
+            },
+            {
+              "symbol": "V = \\dfrac{R}{R + N}",
+              "description": "Dimensionless, the potential of the Taub-NUT space"
+            }
+          ],
+          "convention": "We use Ishihara, Kimura, Matsuno, and Tomizawa's coordinates $(T, R, \\theta, \\phi, \\zeta)$ on five dimensions for the extremal hole, with $T$ having dimensions of time and $\\zeta \\sim \\zeta + 2\\pi r_\\infty$ around the circle [ishihara2006multi]. The metric of four dimensions that $H$ multiplies is the self dual Taub-NUT space, and the field of the Einstein-Maxwell theory is $A = \\pm(\\sqrt{3}/2)H^{-1}c\\,dT$. The degenerate horizon is at $R = 0$, a round 3-sphere for $n = 1$ and the lens space $L(n;1)$ for $n \\ge 2$, with $0 < R < \\infty$, and as $R \\to \\infty$ the spacetime is flat spacetime of four dimensions with a twisted circle of radius $r_\\infty$ over it, each sphere of constant $R$ the lens space $L(n;1)$.",
+          "line_element": "ds^2 = -\\dfrac{c^2dT^2}{H^2} + H\\left(\\dfrac{dR^2 + R^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)}{V} + V\\left(d\\zeta + N\\cos\\theta\\,d\\phi\\right)^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "T",
+                "T"
+              ],
+              "value": "-\\dfrac{R^2}{\\left(R + M\\right)^2}"
+            },
+            {
+              "indices": [
+                "R",
+                "R"
+              ],
+              "value": "\\dfrac{\\left(R + M\\right)\\left(R + N\\right)}{R^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\left(R + M\\right)\\left(R + N\\right)"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\left(R + M\\right)\\left(R^2\\sin^2\\theta + 2N\\,R\\sin^2\\theta + N^2\\right)}{R + N}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\zeta"
+              ],
+              "value": "\\dfrac{N\\left(R + M\\right)\\cos\\theta}{R + N}"
+            },
+            {
+              "indices": [
+                "\\zeta",
+                "\\phi"
+              ],
+              "value": "\\dfrac{N\\left(R + M\\right)\\cos\\theta}{R + N}"
+            },
+            {
+              "indices": [
+                "\\zeta",
+                "\\zeta"
+              ],
+              "value": "\\dfrac{R + M}{R + N}"
+            }
+          ],
+          "ricci_scalar": "R = -\\dfrac{M^2}{2\\left(R + M\\right)^3\\left(R + N\\right)}",
+          "kretschmann": "K = \\dfrac{144M^2\\,R^6 + 96N^2\\,R^6 + 48M^3\\,R^5 + 480N\\,M^2\\,R^5 + 384N^2\\,M\\,R^5 + 31M^4\\,R^4 + 60N\\,M^3\\,R^4 + 1176N^2\\,M^2\\,R^4 + 88N\\,M^4\\,R^3 + 324N^2\\,M^3\\,R^3 + 336N^3\\,M^2\\,R^3 + 198N^2\\,M^4\\,R^2 - 108N^3\\,M^3\\,R^2 + 72N^4\\,M^2\\,R^2 + 64N^3\\,M^4\\,R - 36N^4\\,M^3\\,R + 19N^4\\,M^4}{4\\left(R + M\\right)^6\\left(R + N\\right)^6}"
         }
       ]
     },
