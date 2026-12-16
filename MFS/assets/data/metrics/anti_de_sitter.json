@@ -297,6 +297,11 @@
       "id": "janus",
       "kind": "generalisation",
       "text": "Anti-de Sitter space with a dilaton that changes across its slices of anti-de Sitter space of one dimension fewer, dual to a gauge theory whose coupling differs between two halves of the boundary. With a constant dilaton it is this space [bak2003, freedman2004]."
+    },
+    {
+      "id": "black_universe",
+      "kind": "limit_source",
+      "text": "Wormholes of a phantom scalar field between two anti-de Sitter ends, members of the family Kirill Bronnikov and Julio Cesar Fabris found in 2006, whose limit as the radius of their throat tends to zero is anti-de Sitter space [bronnikov2006, cremona2020]."
     }
   ],
   "references": [
@@ -381,7 +386,9 @@
     "balasubramanian2002nothing",
     "anninos2009",
     "bak2003",
-    "freedman2004"
+    "freedman2004",
+    "bronnikov2006",
+    "cremona2020"
   ],
   "coordinates": [
     {

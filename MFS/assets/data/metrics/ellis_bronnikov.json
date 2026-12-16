@@ -104,6 +104,11 @@
       "id": "phantom_wormholes",
       "kind": "family",
       "text": "Wormholes threaded by phantom energy treated as a fluid, its radial pressure $p_r = w\\rho$ with $w < -1$, which Sergey Sushkov and Francisco Lobo found independently in 2005 [sushkov2005, lobo2005]."
+    },
+    {
+      "id": "black_universe",
+      "kind": "generalisation",
+      "text": "The wormhole given a potential and a mass by Kirill Bronnikov and Julio Cesar Fabris in 2006, with the same least sphere. With positive mass it is a black hole with no singularity, beyond whose horizon an expanding universe approaches de Sitter space [bronnikov2006]."
     }
   ],
   "references": [
@@ -134,7 +139,8 @@
     "giddings1988",
     "barcelo1999",
     "sushkov2005",
-    "lobo2005"
+    "lobo2005",
+    "bronnikov2006"
   ],
   "coordinates": [
     {

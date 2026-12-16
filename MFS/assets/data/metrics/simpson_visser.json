@@ -102,6 +102,11 @@
       "id": "zero_scalar_curvature_wormholes",
       "kind": "family",
       "text": "Another family that passes from black holes to wormholes through an extremal black hole at zero temperature, toward which Bolokhov and Konoplya argued both families evaporate [bolokhov2025]."
+    },
+    {
+      "id": "black_universe",
+      "kind": "family",
+      "text": "Black holes of a phantom scalar field with a potential, found by Kirill Bronnikov and Julio Cesar Fabris in 2006, with the same areal radius and an expanding universe that approaches de Sitter space on the far side of the least sphere [bronnikov2006]."
     }
   ],
   "references": [

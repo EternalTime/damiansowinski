@@ -93,6 +93,11 @@
       "id": "mtz_black_holes",
       "kind": "family",
       "text": "A black hole of de Sitter space dressed in a conformally coupled scalar field; at each mass its theory has this hole as well [martinez2003]."
+    },
+    {
+      "id": "black_universe",
+      "kind": "family",
+      "text": "Black holes and wormholes of a phantom scalar field with a potential, whose horizons are arranged as Schwarzschild-de Sitter's, at most two simple ones or one double one [bronnikov2006]."
     }
   ],
   "references": [
@@ -119,7 +124,8 @@
     "kiselev2003",
     "hotta1993",
     "wang1999generalized",
-    "martinez2003"
+    "martinez2003",
+    "bronnikov2006"
   ],
   "coordinates": [
     {

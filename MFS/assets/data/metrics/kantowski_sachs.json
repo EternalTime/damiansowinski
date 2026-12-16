@@ -79,6 +79,11 @@
       "id": "loop_quantum_black_hole",
       "kind": "composite",
       "text": "A black hole of loop quantum gravity whose inside, between its two horizons, is a Kantowski-Sachs universe. Leonardo Modesto solved the effective equations of that universe in closed form and continued the solution across both horizons to every radius [modesto2010]."
+    },
+    {
+      "id": "black_universe",
+      "kind": "composite",
+      "text": "Black holes of a phantom scalar field whose inside, where the radial coordinate is a time, is a Kantowski-Sachs universe that expands toward de Sitter space, so that an observer who falls in finds no singularity [bronnikov2006, bronnikov2007black]."
     }
   ],
   "references": [
@@ -104,7 +109,9 @@
     "gott1998",
     "hartle1983",
     "ashtekar2006bounce",
-    "modesto2010"
+    "modesto2010",
+    "bronnikov2006",
+    "bronnikov2007black"
   ],
   "coordinates": [
     {

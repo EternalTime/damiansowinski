@@ -234,6 +234,11 @@
       "id": "black_hole_bubbles",
       "kind": "composite",
       "text": "Bubbles of nothing, whose walls sweep out de Sitter space of three dimensions as they expand [aharony2002bubbles]."
+    },
+    {
+      "id": "black_universe",
+      "kind": "limit_source",
+      "text": "Wormholes of a phantom scalar field between two de Sitter ends, members of the family Kirill Bronnikov and Julio Cesar Fabris found in 2006, whose limit as the radius of their throat tends to zero is de Sitter space; the black holes of the same family expand toward it beyond their horizons [bronnikov2006, cremona2020]."
     }
   ],
   "references": [
@@ -295,7 +300,9 @@
     "deffayet2002accelerated",
     "kamenshchik2001alternative",
     "bonanno2000",
-    "aharony2002bubbles"
+    "aharony2002bubbles",
+    "bronnikov2006",
+    "cremona2020"
   ],
   "coordinates": [
     {

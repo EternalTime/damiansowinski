@@ -60,6 +60,11 @@
       "id": "zero_scalar_curvature_wormholes",
       "kind": "family",
       "text": "A piece of one of these wormholes joined to Schwarzschild's exterior is the example on which Matt Visser, Sayan Kar, and Naresh Dadhich showed that the matter breaking the averaged null energy condition can be made arbitrarily small, the measure Lobo used for phantom energy [visser2003small, lobo2005]."
+    },
+    {
+      "id": "black_universe",
+      "kind": "family",
+      "text": "Black holes and wormholes of a phantom scalar field with a potential, found by Kirill Bronnikov and Julio Cesar Fabris in 2006, whose black holes have beyond the horizon an expanding universe that approaches de Sitter space [bronnikov2006]."
     }
   ],
   "references": [
