@@ -3282,6 +3282,8 @@ GREEK = [
     "theta", "phi", "eta", "omega", "Omega", "ell", "pi", "lambda", "mu", "nu",
     "rho", "sigma", "tau", "chi", "psi", "alpha", "beta", "gamma", "delta",
     "epsilon", "kappa", "xi", "zeta", "Lambda", "Phi", "Theta", "Psi", "Sigma", "Delta", "Xi",
+    # The polar angle of the noncommutative black hole, whose theta is the area of the commutator.
+    "vartheta",
 ]
 
 # The Dirac delta and its derivatives the reader reads, as \delta, \delta' and \delta''.
@@ -3409,6 +3411,9 @@ FUNCTIONS = {
     # The complete elliptic integrals of the first and second kinds, \\mathrm{K}(m) and
     # \\mathrm{E}(m) with m the parameter, for the potential of Bach and Weyl's ring.
     "ELLIPK": EllipticK, "ELLIPE": EllipticE,
+    # The error function, \\mathrm{erf}, for the mass inside the radius r of the Gaussian source of
+    # the noncommutative black hole.
+    "ERF": sp.erf,
 }
 
 
@@ -4610,7 +4615,7 @@ class Reader:
         text = text.replace("\\exp", " exp ").replace("\\ln", " log ").replace("\\log", " log ")
         text = text.replace("\\arctan", " ATAN ")
         text = text.replace("\\mathrm{arsinh}", " ASINH ").replace("\\arcsin", " ASIN ").replace("\\arccos", " ACOS ")
-        text = text.replace("\\mathrm{W}", " LAMBERTW ")
+        text = text.replace("\\mathrm{W}", " LAMBERTW ").replace("\\mathrm{erf}", " ERF ")
         text = text.replace("\\mathrm{F}", " ELLIPF ").replace("\\mid", ",")
         text = text.replace("\\mathrm{K}", " ELLIPK ").replace("\\mathrm{E}", " ELLIPE ")
         text = expand_superscript_braces(text)

@@ -14343,7 +14343,8 @@ def smoothed(expr, pulse):
 
 def numeric_modules(expr):
     """What lambdify evaluates an expression with: numpy, and scipy as well where a declared
-    function holds a Bessel function, as Gowdy's wave does, which numpy does not have."""
+    function holds a Bessel function, as Gowdy's wave does, or the error function, as the mass
+    of the noncommutative geometry inspired black hole does, which numpy does not have."""
     exprs = [sp.sympify(e) for e in (expr if isinstance(expr, (list, tuple)) else [expr])]
     if any(e.has(sp.LambertW) for e in exprs):
         # Lambert's function on its principal branch, real where its argument is at least -1/e, which is
@@ -14354,7 +14355,7 @@ def numeric_modules(expr):
             x = np.asarray(x, dtype=float)
             return np.where(x >= -np.exp(-1.0), lambertw(np.maximum(x, -np.exp(-1.0))).real, np.nan)
         return [{"LambertW": principal}, "numpy"]
-    held = any(e.has(sp.besselj, sp.bessely) for e in exprs)
+    held = any(e.has(sp.besselj, sp.bessely, sp.erf) for e in exprs)
     return ["scipy", "numpy"] if held else "numpy"
 
 
@@ -14435,8 +14436,9 @@ class Chart:
         self.same_as_grr = True
         if spec.areal:
             # R^2 = g_theta theta. Derivatives are taken of R^2 and divided by 2R, so that a
-            # regular centre, where R^2 = r^2, is not read as a stationary point of R.
-            ith = coords.index("\\theta")
+            # regular centre, where R^2 = r^2, is not read as a stationary point of R. The polar
+            # angle is vartheta where theta names a parameter, as the noncommutative area does.
+            ith = coords.index("\\theta" if "\\theta" in coords else "\\vartheta")
             R2 = prep(g[ith, ith])
             dR2 = [sp.diff(R2, self.x0), sp.diff(R2, self.xr)]
             gi2 = [prep(gi[a, a]), prep(gi[a, b]), prep(gi[b, b])]
