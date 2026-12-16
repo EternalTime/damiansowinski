@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 313,
+  "count": 314,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -10582,6 +10582,11 @@
           "id": "black_rings",
           "kind": "limit_source",
           "text": "The supersymmetric black ring of minimal supergravity, whose horizon is a circle times a round 2-sphere. In the limit where its radius parameter goes to zero, the ring becomes this black hole [elvang2004]."
+        },
+        {
+          "id": "jmart_soliton",
+          "kind": "family",
+          "text": "Smooth geometries with no horizon and the same three charges; Iosif Bena, Chih-Wei Wang, and Nicholas P. Warner built some with the charges of this black hole, each a very deep throat ending in a cap [bena2006mergers]."
         }
       ],
       "references": [
@@ -10611,7 +10616,8 @@
         "gaiotto2006rings",
         "bena2016",
         "gimon2003",
-        "herdeiro2003kerr"
+        "herdeiro2003kerr",
+        "bena2006mergers"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bmpv.json",
@@ -19024,6 +19030,11 @@
           "id": "fuzzball",
           "kind": "family",
           "text": "Smooth geometries of D1 and D5 branes with no horizon, one for each ground state of the branes, each fixed by a curve in four dimensions as each of these is by droplets in a plane [lunin2002smooth]."
+        },
+        {
+          "id": "jmart_soliton",
+          "kind": "family",
+          "text": "Smooth geometries of D1-branes, D5-branes, and momentum, each dual to a state reached from the vacuum of their field theory by spectral flow [jejjala2005, giusto2004]."
         }
       ],
       "references": [
@@ -19037,7 +19048,9 @@
         "blau2002penrose",
         "gauntlett2004deformation",
         "giddings2002hierarchies",
-        "lunin2002smooth"
+        "lunin2002smooth",
+        "jejjala2005",
+        "giusto2004"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/bubbling_ads.json",
@@ -38433,6 +38446,11 @@
           "id": "three_brane_throat",
           "kind": "family",
           "text": "The throat of three-branes is anti-de Sitter space of five dimensions times a 5-sphere, as the throat of the naive geometry of D1 and D5 branes is of three dimensions times a 3-sphere [lunin2002]."
+        },
+        {
+          "id": "jmart_soliton",
+          "kind": "family",
+          "text": "Smooth geometries of the same branes with momentum as a third charge, found by Vishnu Jejjala, Owen Madden, Simon Ross, and Georgina Titchener; their supersymmetric member with $n = 0$ has no momentum and is the geometry of a circular profile [jejjala2005, eperon2017]."
         }
       ],
       "references": [
@@ -38458,7 +38476,9 @@
         "bianchi2020",
         "ikeda2021",
         "bacchini2021",
-        "mathur2024"
+        "mathur2024",
+        "jejjala2005",
+        "eperon2017"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/fuzzball.json",
@@ -44318,6 +44338,11 @@
           "id": "hawking_turok_instanton",
           "kind": "family",
           "text": "A Riemannian space of four dimensions with a scalar field, regular at one pole and singular at the other, with a finite action [hawking1998open]."
+        },
+        {
+          "id": "jmart_soliton",
+          "kind": "family",
+          "text": "Smooth solitons of string theory with three charges, which Bidisha Chakrabarty, Jorge V. Rocha, and Amitabh Virmani found to be charged gravitational instantons of five dimensions [chakrabarty2016instanton]."
         }
       ],
       "references": [
@@ -44341,7 +44366,8 @@
         "atiyahhitchin1985",
         "gibbonsmanton1995",
         "giddings1988",
-        "hawking1998open"
+        "hawking1998open",
+        "chakrabarty2016instanton"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/gravitational_instantons.json",
@@ -52986,6 +53012,256 @@
       ]
     },
     {
+      "id": "jmart_soliton",
+      "name": "JMaRT Solitons",
+      "short_name": "JMaRT Solitons",
+      "description": "Smooth geometries of D1-branes, D5-branes, and momentum along a circle with no horizon and no singularity, labelled by integers $m$ and $n$, that Vishnu Jejjala, Owen Madden, Simon Ross, and Georgina Titchener found in 2005 among the rotating solutions with those charges, with an ergoregion and an instability unless $m = n + 1$. The supersymmetric members with $m = n + 1$ are the case with two centres of the bubbling geometries of Iosif Bena and Nicholas P. Warner and of Per Berglund, Eric Gimon, and Thomas S. Levi, built over the multicentre space of Gary Gibbons and Stephen Hawking with centres of both signs.",
+      "tags": [
+        "soliton",
+        "no horizon",
+        "no singularity",
+        "string theory",
+        "supergravity",
+        "brane",
+        "AdS/CFT",
+        "holography",
+        "black hole entropy",
+        "information paradox",
+        "Hawking radiation",
+        "black hole mimicker",
+        "Kaluza-Klein",
+        "anti-de Sitter",
+        "harmonic function",
+        "throat",
+        "dilaton",
+        "rotating",
+        "stationary",
+        "angular momentum",
+        "ergoregion",
+        "instability",
+        "quasinormal modes",
+        "photon sphere",
+        "orbifold",
+        "supersymmetric",
+        "topology",
+        "gravitational instanton",
+        "higher dimensions",
+        "six-dimensional",
+        "asymptotically flat",
+        "exact solution",
+        "Lorentzian",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+,+,+)",
+      "convention": "We keep factors of $c$ explicit and take components in the chart $x^0 = ct$, with the Ricci tensor $R_{\\mu\\nu} = R^\\alpha{}_{\\mu\\alpha\\nu}$. The integers $m$ and $n$ are those of Jejjala and coauthors' conditions for smoothness, with $m = n + 1$ the supersymmetric members [jejjala2005].",
+      "related": [
+        {
+          "id": "fuzzball",
+          "kind": "family",
+          "text": "Geometries of D1-branes and D5-branes with no momentum, one for each profile of a string. The supersymmetric member with $n = 0$ has no momentum and is the geometry of a circular profile [eperon2017]."
+        },
+        {
+          "id": "bmpv",
+          "kind": "family",
+          "text": "The spinning supersymmetric black hole of three charges. Iosif Bena, Chih-Wei Wang, and Nicholas P. Warner built bubbling geometries with its charges, each a very deep throat ending in a cap [bena2006mergers]."
+        },
+        {
+          "id": "string_bh_three_four_charges",
+          "kind": "family",
+          "text": "The black holes of the same three charges. The JMaRT solitons are rotating solutions of the same family whose rotation parameters lie outside the range of the black holes [cardoso2007]."
+        },
+        {
+          "id": "myers_perry",
+          "kind": "family",
+          "text": "The rotating black hole of five dimensions. The JMaRT solitons are a charged form of its Euclidean continuation [chakrabarty2016instanton]."
+        },
+        {
+          "id": "gravitational_instantons",
+          "kind": "family",
+          "text": "Euclidean solutions of gravity. The JMaRT solitons are charged gravitational instantons [chakrabarty2016instanton], and the nonextremal solutions of Iosif Bena, Stefano Giusto, Clément Ruef, and Nicholas P. Warner have a Euclidean black hole with flux on its bolt as their base [bena2009bolt]."
+        },
+        {
+          "id": "kaluza_klein_monopole",
+          "kind": "family",
+          "text": "The monopole of Kaluza-Klein theory. The bubbling geometries have bases of the same form with several centres of both signs [bena2006, berglund2006]."
+        },
+        {
+          "id": "topological_star",
+          "kind": "family",
+          "text": "Smooth bubbles of five dimensions supported by magnetic flux. Ibrahima Bah and Pierre Heidmann built them without supersymmetry with the mass and charge of black holes of four dimensions [bah2021]."
+        },
+        {
+          "id": "bubbling_ads",
+          "kind": "family",
+          "text": "Another family of smooth geometries for states of a dual field theory. With $k = 1$ each JMaRT soliton is dual to the vacuum of the field theory of the branes after spectral flow [jejjala2005]."
+        }
+      ],
+      "references": [
+        "jejjala2005",
+        "cardoso2006instability",
+        "chakrabarty2016instanton",
+        "giusto2004",
+        "lunin2004",
+        "martinec2018",
+        "gibbonshawking1978",
+        "giusto2005geometry",
+        "bena2006",
+        "berglund2006",
+        "gimon2007",
+        "cardoso2007",
+        "chowdhury2008radiation",
+        "avery2009emission",
+        "chakrabarty2015",
+        "bena2006mergers",
+        "deboer2009",
+        "bena2009bolt",
+        "bena2016",
+        "bah2021",
+        "gibbons2014fuzzballs",
+        "delange2015",
+        "eperon2016",
+        "marolf2017",
+        "keir2020",
+        "bianchi2020penrose",
+        "bianchi2021",
+        "bufalini2021",
+        "bianchi2023",
+        "dima2026",
+        "eperon2017"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/jmart_soliton.json",
+      "charts": [
+        {
+          "id": "two_charge",
+          "name": "Two Charges, Six Dimensions",
+          "coordinates": [
+            "t",
+            "y",
+            "r",
+            "\\theta",
+            "\\phi",
+            "\\psi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "y \\in [0, 2\\pi R)",
+            "r \\in [0, \\infty)",
+            "\\theta \\in [0, \\pi/2]",
+            "\\phi \\in [0, 2\\pi)",
+            "\\psi \\in [0, 2\\pi)",
+            "r = 0 \\;\\text{(the circle of } \\partial_y - (m/R)\\partial_\\phi \\text{ shrinks to a point)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "M",
+              "description": "Mass parameter, an area below $a^2$, with $m = a/\\sqrt{a^2 - M}$ the integer of the conditions for smoothness and $n = 0$"
+            },
+            {
+              "symbol": "a",
+              "description": "Rotation parameter, a length"
+            },
+            {
+              "symbol": "\\mu_1",
+              "description": "Area, $\\mu_1 = M\\sinh^2\\delta_1$ for the charge $Q_1 = M\\sinh\\delta_1\\cosh\\delta_1$ of the D1-branes"
+            },
+            {
+              "symbol": "\\mu_5",
+              "description": "Area, $\\mu_5 = M\\sinh^2\\delta_5$ for the charge $Q_5 = M\\sinh\\delta_5\\cosh\\delta_5$ of the D5-branes"
+            },
+            {
+              "symbol": "f = r^2 + a^2\\sin^2\\theta",
+              "description": "Area, equal to $M$ on the ergosurface"
+            },
+            {
+              "symbol": "H_1 = f + \\mu_1",
+              "description": "Area, positive everywhere"
+            },
+            {
+              "symbol": "H_5 = f + \\mu_5",
+              "description": "Area, positive everywhere"
+            }
+          ],
+          "convention": "We use the coordinates $(t, y, r, \\theta, \\phi, \\psi)$ of Jejjala, Madden, Ross, and Titchener on six dimensions with their second rotation and their momentum set to zero, with $t$ having dimensions of time and $y \\sim y + 2\\pi R$ around the circle of radius $R = \\sqrt{\\mu_1\\mu_5/(a^2 - M)}$ [jejjala2005]. The metric is the Einstein metric and the string metric of type IIB supergravity reduced on a 4-torus of metric $\\sqrt{H_1/H_5}\\,dz_i\\,dz_i$, with the dilaton $e^{2\\Phi} = H_1/H_5$. At $r = 0$ the circle of $\\partial_y - (m/R)\\partial_\\phi$ shrinks to a point; at $M = 0$, where $m = 1$, the chart is the supersymmetric geometry of a circular profile [eperon2017].",
+          "line_element": "ds^2 = \\dfrac{1}{\\sqrt{H_1\\,H_5}}\\left(-\\left(f - M\\right)\\left(c\\,dt - \\dfrac{a\\sqrt{\\left(M + \\mu_1\\right)\\left(M + \\mu_5\\right)}\\cos^2\\theta}{f - M}d\\psi\\right)^2 + f\\left(dy + \\dfrac{a\\sqrt{\\mu_1\\,\\mu_5}\\sin^2\\theta}{f}d\\phi\\right)^2\\right) + \\sqrt{H_1\\,H_5}\\left(\\dfrac{dr^2}{r^2 + a^2 - M} + d\\theta^2 + \\dfrac{r^2\\sin^2\\theta}{f}d\\phi^2 + \\dfrac{\\left(r^2 + a^2 - M\\right)\\cos^2\\theta}{f - M}d\\psi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{r^2 - M + a^2\\sin^2\\theta}{\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}}"
+            },
+            {
+              "indices": [
+                "t",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{a\\,\\sqrt{M + \\mu_1}\\sqrt{M + \\mu_5}\\left(\\sin\\theta + 1\\right)\\left(\\sin\\theta - 1\\right)}{\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "t"
+              ],
+              "value": "-\\dfrac{a\\,\\sqrt{M + \\mu_1}\\sqrt{M + \\mu_5}\\left(\\sin\\theta + 1\\right)\\left(\\sin\\theta - 1\\right)}{\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{r^2 + a^2\\sin^2\\theta}{\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}}"
+            },
+            {
+              "indices": [
+                "y",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\sqrt{\\mu_5}\\sqrt{\\mu_1}\\,a\\sin^2\\theta}{\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "y"
+              ],
+              "value": "\\dfrac{\\sqrt{\\mu_5}\\sqrt{\\mu_1}\\,a\\sin^2\\theta}{\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}}{r^2 - M + a^2}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{\\left(r^4 + a^2\\,r^2\\sin^2\\theta + \\mu_1\\,r^2 + \\mu_5\\,r^2 + \\mu_5\\,\\mu_1\\right)\\sin^2\\theta}{\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}}"
+            },
+            {
+              "indices": [
+                "\\psi",
+                "\\psi"
+              ],
+              "value": "-\\dfrac{\\left(\\sin\\theta + 1\\right)\\left(\\sin\\theta - 1\\right)\\left(r^4 + a^2\\,r^2\\sin^2\\theta + a^2\\,r^2 + \\mu_1\\,r^2 + \\mu_5\\,r^2 - a^2\\,M\\sin^2\\theta + a^2\\,M + a^4\\sin^2\\theta + \\mu_1\\,a^2 + \\mu_5\\,a^2 + \\mu_5\\,\\mu_1\\right)}{\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_1}\\sqrt{r^2 + a^2\\sin^2\\theta + \\mu_5}}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{\\left(\\mu_1 - \\mu_5\\right)^2\\left(r^4 - M\\,r^2 + a^2\\,r^2 + a^4\\sin^2\\theta - a^4\\sin^4\\theta\\right)}{\\left(r^2 + a^2\\sin^2\\theta + \\mu_1\\right)^{5/2}\\left(r^2 + a^2\\sin^2\\theta + \\mu_5\\right)^{5/2}}",
+          "kretschmann": "K = \\dfrac{144M^2\\,r^{12} + 192\\mu_1\\,M\\,r^{12} + 192\\mu_5\\,M\\,r^{12} + 96\\mu_1^2\\,r^{12} + 192\\mu_5\\,\\mu_1\\,r^{12} + 96\\mu_5^2\\,r^{12} + 96a^2\\,M^2\\,r^{10}\\sin^2\\theta + 240\\mu_1\\,M^2\\,r^{10} + 240\\mu_5\\,M^2\\,r^{10} + 128\\mu_1\\,a^2\\,M\\,r^{10}\\sin^2\\theta + 128\\mu_1\\,a^2\\,M\\,r^{10} + 128\\mu_5\\,a^2\\,M\\,r^{10}\\sin^2\\theta + 128\\mu_5\\,a^2\\,M\\,r^{10} + 144\\mu_1^2\\,M\\,r^{10} + 864\\mu_5\\,\\mu_1\\,M\\,r^{10} + 144\\mu_5^2\\,M\\,r^{10} + 64\\mu_1^2\\,a^2\\,r^{10}\\sin^2\\theta + 256\\mu_1^2\\,a^2\\,r^{10} + 128\\mu_5\\,\\mu_1\\,a^2\\,r^{10}\\sin^2\\theta + 512\\mu_5\\,\\mu_1\\,a^2\\,r^{10} + 64\\mu_5^2\\,a^2\\,r^{10}\\sin^2\\theta + 256\\mu_5^2\\,a^2\\,r^{10} + 48\\mu_1^3\\,r^{10} + 720\\mu_5\\,\\mu_1^2\\,r^{10} + 720\\mu_5^2\\,\\mu_1\\,r^{10} + 48\\mu_5^3\\,r^{10} - 912a^4\\,M^2\\,r^8\\sin^4\\theta - 208\\mu_1\\,a^2\\,M^2\\,r^8\\sin^2\\theta - 208\\mu_5\\,a^2\\,M^2\\,r^8\\sin^2\\theta + 240\\mu_1^2\\,M^2\\,r^8 + 192\\mu_5\\,\\mu_1\\,M^2\\,r^8 + 240\\mu_5^2\\,M^2\\,r^8 + 384\\mu_1\\,a^4\\,M\\,r^8\\sin^2\\theta - 1216\\mu_1\\,a^4\\,M\\,r^8\\sin^4\\theta + 384\\mu_5\\,a^4\\,M\\,r^8\\sin^2\\theta - 1216\\mu_5\\,a^4\\,M\\,r^8\\sin^4\\theta - 400\\mu_1^2\\,a^2\\,M\\,r^8\\sin^2\\theta - 80\\mu_1^2\\,a^2\\,M\\,r^8 - 608\\mu_5\\,\\mu_1\\,a^2\\,M\\,r^8\\sin^2\\theta + 416\\mu_5\\,\\mu_1\\,a^2\\,M\\,r^8 - 400\\mu_5^2\\,a^2\\,M\\,r^8\\sin^2\\theta - 80\\mu_5^2\\,a^2\\,M\\,r^8 + 92\\mu_1^3\\,M\\,r^8 + 340\\mu_5\\,\\mu_1^2\\,M\\,r^8 + 340\\mu_5^2\\,\\mu_1\\,M\\,r^8 + 92\\mu_5^3\\,M\\,r^8 + 768\\mu_1^2\\,a^4\\,r^8\\sin^2\\theta - 608\\mu_1^2\\,a^4\\,r^8\\sin^4\\theta + 192\\mu_1^2\\,a^4\\,r^8 + 1536\\mu_5\\,\\mu_1\\,a^4\\,r^8\\sin^2\\theta - 1216\\mu_5\\,\\mu_1\\,a^4\\,r^8\\sin^4\\theta + 384\\mu_5\\,\\mu_1\\,a^4\\,r^8 + 768\\mu_5^2\\,a^4\\,r^8\\sin^2\\theta - 608\\mu_5^2\\,a^4\\,r^8\\sin^4\\theta + 192\\mu_5^2\\,a^4\\,r^8 - 112\\mu_1^3\\,a^2\\,r^8\\sin^2\\theta + 176\\mu_1^3\\,a^2\\,r^8 - 144\\mu_5\\,\\mu_1^2\\,a^2\\,r^8\\sin^2\\theta + 1872\\mu_5\\,\\mu_1^2\\,a^2\\,r^8 - 144\\mu_5^2\\,\\mu_1\\,a^2\\,r^8\\sin^2\\theta + 1872\\mu_5^2\\,\\mu_1\\,a^2\\,r^8 - 112\\mu_5^3\\,a^2\\,r^8\\sin^2\\theta + 176\\mu_5^3\\,a^2\\,r^8 + 17\\mu_1^4\\,r^8 + 356\\mu_5\\,\\mu_1^3\\,r^8 + 1606\\mu_5^2\\,\\mu_1^2\\,r^8 + 356\\mu_5^3\\,\\mu_1\\,r^8 + 17\\mu_5^4\\,r^8 - 1728a^6\\,M^2\\,r^6\\sin^6\\theta - 1696\\mu_1\\,a^4\\,M^2\\,r^6\\sin^4\\theta - 1696\\mu_5\\,a^4\\,M^2\\,r^6\\sin^4\\theta - 96\\mu_1^2\\,a^2\\,M^2\\,r^6\\sin^2\\theta - 704\\mu_5\\,\\mu_1\\,a^2\\,M^2\\,r^6\\sin^2\\theta - 96\\mu_5^2\\,a^2\\,M^2\\,r^6\\sin^2\\theta + 100\\mu_1^3\\,M^2\\,r^6 + 284\\mu_5\\,\\mu_1^2\\,M^2\\,r^6 + 284\\mu_5^2\\,\\mu_1\\,M^2\\,r^6 + 100\\mu_5^3\\,M^2\\,r^6 + 256\\mu_1\\,a^6\\,M\\,r^6\\sin^4\\theta - 2304\\mu_1\\,a^6\\,M\\,r^6\\sin^6\\theta + 256\\mu_5\\,a^6\\,M\\,r^6\\sin^4\\theta - 2304\\mu_5\\,a^6\\,M\\,r^6\\sin^6\\theta - 544\\mu_1^2\\,a^4\\,M\\,r^6\\sin^2\\theta - 1664\\mu_1^2\\,a^4\\,M\\,r^6\\sin^4\\theta + 64\\mu_5\\,\\mu_1\\,a^4\\,M\\,r^6\\sin^2\\theta - 5632\\mu_5\\,\\mu_1\\,a^4\\,M\\,r^6\\sin^4\\theta - 544\\mu_5^2\\,a^4\\,M\\,r^6\\sin^2\\theta - 1664\\mu_5^2\\,a^4\\,M\\,r^6\\sin^4\\theta - 200\\mu_1^3\\,a^2\\,M\\,r^6\\sin^2\\theta - 116\\mu_1^3\\,a^2\\,M\\,r^6 - 2168\\mu_5\\,\\mu_1^2\\,a^2\\,M\\,r^6\\sin^2\\theta - 652\\mu_5\\,\\mu_1^2\\,a^2\\,M\\,r^6 - 2168\\mu_5^2\\,\\mu_1\\,a^2\\,M\\,r^6\\sin^2\\theta - 652\\mu_5^2\\,\\mu_1\\,a^2\\,M\\,r^6 - 200\\mu_5^3\\,a^2\\,M\\,r^6\\sin^2\\theta - 116\\mu_5^3\\,a^2\\,M\\,r^6 + 10\\mu_1^4\\,M\\,r^6 + 240\\mu_5\\,\\mu_1^3\\,M\\,r^6 - 884\\mu_5^2\\,\\mu_1^2\\,M\\,r^6 + 240\\mu_5^3\\,\\mu_1\\,M\\,r^6 + 10\\mu_5^4\\,M\\,r^6 + 768\\mu_1^2\\,a^6\\,r^6\\sin^2\\theta + 512\\mu_1^2\\,a^6\\,r^6\\sin^4\\theta - 1152\\mu_1^2\\,a^6\\,r^6\\sin^6\\theta + 1536\\mu_5\\,\\mu_1\\,a^6\\,r^6\\sin^2\\theta + 1024\\mu_5\\,\\mu_1\\,a^6\\,r^6\\sin^4\\theta - 2304\\mu_5\\,\\mu_1\\,a^6\\,r^6\\sin^6\\theta + 768\\mu_5^2\\,a^6\\,r^6\\sin^2\\theta + 512\\mu_5^2\\,a^6\\,r^6\\sin^4\\theta - 1152\\mu_5^2\\,a^6\\,r^6\\sin^6\\theta + 352\\mu_1^3\\,a^4\\,r^6\\sin^2\\theta - 576\\mu_1^3\\,a^4\\,r^6\\sin^4\\theta + 192\\mu_1^3\\,a^4\\,r^6 + 3744\\mu_5\\,\\mu_1^2\\,a^4\\,r^6\\sin^2\\theta - 4032\\mu_5\\,\\mu_1^2\\,a^4\\,r^6\\sin^4\\theta + 1344\\mu_5\\,\\mu_1^2\\,a^4\\,r^6 + 3744\\mu_5^2\\,\\mu_1\\,a^4\\,r^6\\sin^2\\theta - 4032\\mu_5^2\\,\\mu_1\\,a^4\\,r^6\\sin^4\\theta + 1344\\mu_5^2\\,\\mu_1\\,a^4\\,r^6 + 352\\mu_5^3\\,a^4\\,r^6\\sin^2\\theta - 576\\mu_5^3\\,a^4\\,r^6\\sin^4\\theta + 192\\mu_5^3\\,a^4\\,r^6 - 32\\mu_1^4\\,a^2\\,r^6\\sin^2\\theta + 50\\mu_1^4\\,a^2\\,r^6 - 720\\mu_5\\,\\mu_1^3\\,a^2\\,r^6\\sin^2\\theta + 1072\\mu_5\\,\\mu_1^3\\,a^2\\,r^6 - 1376\\mu_5^2\\,\\mu_1^2\\,a^2\\,r^6\\sin^2\\theta + 3900\\mu_5^2\\,\\mu_1^2\\,a^2\\,r^6 - 720\\mu_5^3\\,\\mu_1\\,a^2\\,r^6\\sin^2\\theta + 1072\\mu_5^3\\,\\mu_1\\,a^2\\,r^6 - 32\\mu_5^4\\,a^2\\,r^6\\sin^2\\theta + 50\\mu_5^4\\,a^2\\,r^6 + 88\\mu_5\\,\\mu_1^4\\,r^6 + 776\\mu_5^2\\,\\mu_1^3\\,r^6 + 776\\mu_5^3\\,\\mu_1^2\\,r^6 + 88\\mu_5^4\\,\\mu_1\\,r^6 - 912a^8\\,M^2\\,r^4\\sin^8\\theta - 1440\\mu_1\\,a^6\\,M^2\\,r^4\\sin^6\\theta - 1440\\mu_5\\,a^6\\,M^2\\,r^4\\sin^6\\theta - 560\\mu_1^2\\,a^4\\,M^2\\,r^4\\sin^4\\theta - 992\\mu_5\\,\\mu_1\\,a^4\\,M^2\\,r^4\\sin^4\\theta - 560\\mu_5^2\\,a^4\\,M^2\\,r^4\\sin^4\\theta - 24\\mu_1^3\\,a^2\\,M^2\\,r^4\\sin^2\\theta + 408\\mu_5\\,\\mu_1^2\\,a^2\\,M^2\\,r^4\\sin^2\\theta + 408\\mu_5^2\\,\\mu_1\\,a^2\\,M^2\\,r^4\\sin^2\\theta - 24\\mu_5^3\\,a^2\\,M^2\\,r^4\\sin^2\\theta + 21\\mu_1^4\\,M^2\\,r^4 + 76\\mu_5\\,\\mu_1^3\\,M^2\\,r^4 + 718\\mu_5^2\\,\\mu_1^2\\,M^2\\,r^4 + 76\\mu_5^3\\,\\mu_1\\,M^2\\,r^4 + 21\\mu_5^4\\,M^2\\,r^4 - 256\\mu_1\\,a^8\\,M\\,r^4\\sin^6\\theta - 1216\\mu_1\\,a^8\\,M\\,r^4\\sin^8\\theta - 256\\mu_5\\,a^8\\,M\\,r^4\\sin^6\\theta - 1216\\mu_5\\,a^8\\,M\\,r^4\\sin^8\\theta - 1152\\mu_1^2\\,a^6\\,M\\,r^4\\sin^4\\theta - 1152\\mu_1^2\\,a^6\\,M\\,r^4\\sin^6\\theta - 2304\\mu_5\\,\\mu_1\\,a^6\\,M\\,r^4\\sin^4\\theta - 4608\\mu_5\\,\\mu_1\\,a^6\\,M\\,r^4\\sin^6\\theta - 1152\\mu_5^2\\,a^6\\,M\\,r^4\\sin^4\\theta - 1152\\mu_5^2\\,a^6\\,M\\,r^4\\sin^6\\theta - 500\\mu_1^3\\,a^4\\,M\\,r^4\\sin^2\\theta - 408\\mu_1^3\\,a^4\\,M\\,r^4\\sin^4\\theta - 3340\\mu_5\\,\\mu_1^2\\,a^4\\,M\\,r^4\\sin^2\\theta - 3144\\mu_5\\,\\mu_1^2\\,a^4\\,M\\,r^4\\sin^4\\theta - 3340\\mu_5^2\\,\\mu_1\\,a^4\\,M\\,r^4\\sin^2\\theta - 3144\\mu_5^2\\,\\mu_1\\,a^4\\,M\\,r^4\\sin^4\\theta - 500\\mu_5^3\\,a^4\\,M\\,r^4\\sin^2\\theta - 408\\mu_5^3\\,a^4\\,M\\,r^4\\sin^4\\theta - 52\\mu_1^4\\,a^2\\,M\\,r^4\\sin^2\\theta - 38\\mu_1^4\\,a^2\\,M\\,r^4 - 624\\mu_5\\,\\mu_1^3\\,a^2\\,M\\,r^4\\sin^2\\theta - 536\\mu_5\\,\\mu_1^3\\,a^2\\,M\\,r^4 - 1848\\mu_5^2\\,\\mu_1^2\\,a^2\\,M\\,r^4\\sin^2\\theta - 2436\\mu_5^2\\,\\mu_1^2\\,a^2\\,M\\,r^4 - 624\\mu_5^3\\,\\mu_1\\,a^2\\,M\\,r^4\\sin^2\\theta - 536\\mu_5^3\\,\\mu_1\\,a^2\\,M\\,r^4 - 52\\mu_5^4\\,a^2\\,M\\,r^4\\sin^2\\theta - 38\\mu_5^4\\,a^2\\,M\\,r^4 + 52\\mu_5\\,\\mu_1^4\\,M\\,r^4 - 340\\mu_5^2\\,\\mu_1^3\\,M\\,r^4 - 340\\mu_5^3\\,\\mu_1^2\\,M\\,r^4 + 52\\mu_5^4\\,\\mu_1\\,M\\,r^4 + 1152\\mu_1^2\\,a^8\\,r^4\\sin^4\\theta - 512\\mu_1^2\\,a^8\\,r^4\\sin^6\\theta - 608\\mu_1^2\\,a^8\\,r^4\\sin^8\\theta + 2304\\mu_5\\,\\mu_1\\,a^8\\,r^4\\sin^4\\theta - 1024\\mu_5\\,\\mu_1\\,a^8\\,r^4\\sin^6\\theta - 1216\\mu_5\\,\\mu_1\\,a^8\\,r^4\\sin^8\\theta + 1152\\mu_5^2\\,a^8\\,r^4\\sin^4\\theta - 512\\mu_5^2\\,a^8\\,r^4\\sin^6\\theta - 608\\mu_5^2\\,a^8\\,r^4\\sin^8\\theta + 576\\mu_1^3\\,a^6\\,r^4\\sin^2\\theta - 576\\mu_1^3\\,a^6\\,r^4\\sin^6\\theta + 4032\\mu_5\\,\\mu_1^2\\,a^6\\,r^4\\sin^2\\theta - 4032\\mu_5\\,\\mu_1^2\\,a^6\\,r^4\\sin^6\\theta + 4032\\mu_5^2\\,\\mu_1\\,a^6\\,r^4\\sin^2\\theta - 4032\\mu_5^2\\,\\mu_1\\,a^6\\,r^4\\sin^6\\theta + 576\\mu_5^3\\,a^6\\,r^4\\sin^2\\theta - 576\\mu_5^3\\,a^6\\,r^4\\sin^6\\theta + 50\\mu_1^4\\,a^4\\,r^4\\sin^2\\theta - 98\\mu_1^4\\,a^4\\,r^4\\sin^4\\theta + 65\\mu_1^4\\,a^4\\,r^4 + 1072\\mu_5\\,\\mu_1^3\\,a^4\\,r^4\\sin^2\\theta - 2152\\mu_5\\,\\mu_1^3\\,a^4\\,r^4\\sin^4\\theta + 908\\mu_5\\,\\mu_1^3\\,a^4\\,r^4 + 3900\\mu_5^2\\,\\mu_1^2\\,a^4\\,r^4\\sin^2\\theta - 5964\\mu_5^2\\,\\mu_1^2\\,a^4\\,r^4\\sin^4\\theta + 2662\\mu_5^2\\,\\mu_1^2\\,a^4\\,r^4 + 1072\\mu_5^3\\,\\mu_1\\,a^4\\,r^4\\sin^2\\theta - 2152\\mu_5^3\\,\\mu_1\\,a^4\\,r^4\\sin^4\\theta + 908\\mu_5^3\\,\\mu_1\\,a^4\\,r^4 + 50\\mu_5^4\\,a^4\\,r^4\\sin^2\\theta - 98\\mu_5^4\\,a^4\\,r^4\\sin^4\\theta + 65\\mu_5^4\\,a^4\\,r^4 - 200\\mu_5\\,\\mu_1^4\\,a^2\\,r^4\\sin^2\\theta + 232\\mu_5\\,\\mu_1^4\\,a^2\\,r^4 - 1304\\mu_5^2\\,\\mu_1^3\\,a^2\\,r^4\\sin^2\\theta + 1816\\mu_5^2\\,\\mu_1^3\\,a^2\\,r^4 - 1304\\mu_5^3\\,\\mu_1^2\\,a^2\\,r^4\\sin^2\\theta + 1816\\mu_5^3\\,\\mu_1^2\\,a^2\\,r^4 - 200\\mu_5^4\\,\\mu_1\\,a^2\\,r^4\\sin^2\\theta + 232\\mu_5^4\\,\\mu_1\\,a^2\\,r^4 + 184\\mu_5^2\\,\\mu_1^4\\,r^4 + 304\\mu_5^3\\,\\mu_1^3\\,r^4 + 184\\mu_5^4\\,\\mu_1^2\\,r^4 + 96a^{10}\\,M^2\\,r^2\\sin^{10}\\theta + 176\\mu_1\\,a^8\\,M^2\\,r^2\\sin^8\\theta + 176\\mu_5\\,a^8\\,M^2\\,r^2\\sin^8\\theta + 128\\mu_1^2\\,a^6\\,M^2\\,r^2\\sin^6\\theta + 896\\mu_5\\,\\mu_1\\,a^6\\,M^2\\,r^2\\sin^6\\theta + 128\\mu_5^2\\,a^6\\,M^2\\,r^2\\sin^6\\theta + 52\\mu_1^3\\,a^4\\,M^2\\,r^2\\sin^4\\theta + 1100\\mu_5\\,\\mu_1^2\\,a^4\\,M^2\\,r^2\\sin^4\\theta + 1100\\mu_5^2\\,\\mu_1\\,a^4\\,M^2\\,r^2\\sin^4\\theta + 52\\mu_5^3\\,a^4\\,M^2\\,r^2\\sin^4\\theta + 4\\mu_1^4\\,a^2\\,M^2\\,r^2\\sin^2\\theta + 384\\mu_5\\,\\mu_1^3\\,a^2\\,M^2\\,r^2\\sin^2\\theta + 1304\\mu_5^2\\,\\mu_1^2\\,a^2\\,M^2\\,r^2\\sin^2\\theta + 384\\mu_5^3\\,\\mu_1\\,a^2\\,M^2\\,r^2\\sin^2\\theta + 4\\mu_5^4\\,a^2\\,M^2\\,r^2\\sin^2\\theta + 4\\mu_5\\,\\mu_1^4\\,M^2\\,r^2 + 332\\mu_5^2\\,\\mu_1^3\\,M^2\\,r^2 + 332\\mu_5^3\\,\\mu_1^2\\,M^2\\,r^2 + 4\\mu_5^4\\,\\mu_1\\,M^2\\,r^2 - 384\\mu_1\\,a^{10}\\,M\\,r^2\\sin^8\\theta + 128\\mu_1\\,a^{10}\\,M\\,r^2\\sin^{10}\\theta - 384\\mu_5\\,a^{10}\\,M\\,r^2\\sin^8\\theta + 128\\mu_5\\,a^{10}\\,M\\,r^2\\sin^{10}\\theta - 992\\mu_1^2\\,a^8\\,M\\,r^2\\sin^6\\theta + 368\\mu_1^2\\,a^8\\,M\\,r^2\\sin^8\\theta - 3136\\mu_5\\,\\mu_1\\,a^8\\,M\\,r^2\\sin^6\\theta + 928\\mu_5\\,\\mu_1\\,a^8\\,M\\,r^2\\sin^8\\theta - 992\\mu_5^2\\,a^8\\,M\\,r^2\\sin^6\\theta + 368\\mu_5^2\\,a^8\\,M\\,r^2\\sin^8\\theta - 652\\mu_1^3\\,a^6\\,M\\,r^2\\sin^4\\theta + 152\\mu_1^3\\,a^6\\,M\\,r^2\\sin^6\\theta - 4724\\mu_5\\,\\mu_1^2\\,a^6\\,M\\,r^2\\sin^4\\theta + 1576\\mu_5\\,\\mu_1^2\\,a^6\\,M\\,r^2\\sin^6\\theta - 4724\\mu_5^2\\,\\mu_1\\,a^6\\,M\\,r^2\\sin^4\\theta + 1576\\mu_5^2\\,\\mu_1\\,a^6\\,M\\,r^2\\sin^6\\theta - 652\\mu_5^3\\,a^6\\,M\\,r^2\\sin^4\\theta + 152\\mu_5^3\\,a^6\\,M\\,r^2\\sin^6\\theta - 130\\mu_1^4\\,a^4\\,M\\,r^2\\sin^2\\theta - 2\\mu_1^4\\,a^4\\,M\\,r^2\\sin^4\\theta - 1816\\mu_5\\,\\mu_1^3\\,a^4\\,M\\,r^2\\sin^2\\theta + 448\\mu_5\\,\\mu_1^3\\,a^4\\,M\\,r^2\\sin^4\\theta - 5324\\mu_5^2\\,\\mu_1^2\\,a^4\\,M\\,r^2\\sin^2\\theta + 2052\\mu_5^2\\,\\mu_1^2\\,a^4\\,M\\,r^2\\sin^4\\theta - 1816\\mu_5^3\\,\\mu_1\\,a^4\\,M\\,r^2\\sin^2\\theta + 448\\mu_5^3\\,\\mu_1\\,a^4\\,M\\,r^2\\sin^4\\theta - 130\\mu_5^4\\,a^4\\,M\\,r^2\\sin^2\\theta - 2\\mu_5^4\\,a^4\\,M\\,r^2\\sin^4\\theta - 56\\mu_5\\,\\mu_1^4\\,a^2\\,M\\,r^2\\sin^2\\theta - 116\\mu_5\\,\\mu_1^4\\,a^2\\,M\\,r^2 + 504\\mu_5^2\\,\\mu_1^3\\,a^2\\,M\\,r^2\\sin^2\\theta - 1292\\mu_5^2\\,\\mu_1^3\\,a^2\\,M\\,r^2 + 504\\mu_5^3\\,\\mu_1^2\\,a^2\\,M\\,r^2\\sin^2\\theta - 1292\\mu_5^3\\,\\mu_1^2\\,a^2\\,M\\,r^2 - 56\\mu_5^4\\,\\mu_1\\,a^2\\,M\\,r^2\\sin^2\\theta - 116\\mu_5^4\\,\\mu_1\\,a^2\\,M\\,r^2 - 40\\mu_5^2\\,\\mu_1^4\\,M\\,r^2 + 80\\mu_5^3\\,\\mu_1^3\\,M\\,r^2 - 40\\mu_5^4\\,\\mu_1^2\\,M\\,r^2 + 768\\mu_1^2\\,a^{10}\\,r^2\\sin^6\\theta - 768\\mu_1^2\\,a^{10}\\,r^2\\sin^8\\theta + 64\\mu_1^2\\,a^{10}\\,r^2\\sin^{10}\\theta + 1536\\mu_5\\,\\mu_1\\,a^{10}\\,r^2\\sin^6\\theta - 1536\\mu_5\\,\\mu_1\\,a^{10}\\,r^2\\sin^8\\theta + 128\\mu_5\\,\\mu_1\\,a^{10}\\,r^2\\sin^{10}\\theta + 768\\mu_5^2\\,a^{10}\\,r^2\\sin^6\\theta - 768\\mu_5^2\\,a^{10}\\,r^2\\sin^8\\theta + 64\\mu_5^2\\,a^{10}\\,r^2\\sin^{10}\\theta + 576\\mu_1^3\\,a^8\\,r^2\\sin^4\\theta - 352\\mu_1^3\\,a^8\\,r^2\\sin^6\\theta - 112\\mu_1^3\\,a^8\\,r^2\\sin^8\\theta + 4032\\mu_5\\,\\mu_1^2\\,a^8\\,r^2\\sin^4\\theta - 3744\\mu_5\\,\\mu_1^2\\,a^8\\,r^2\\sin^6\\theta - 144\\mu_5\\,\\mu_1^2\\,a^8\\,r^2\\sin^8\\theta + 4032\\mu_5^2\\,\\mu_1\\,a^8\\,r^2\\sin^4\\theta - 3744\\mu_5^2\\,\\mu_1\\,a^8\\,r^2\\sin^6\\theta - 144\\mu_5^2\\,\\mu_1\\,a^8\\,r^2\\sin^8\\theta + 576\\mu_5^3\\,a^8\\,r^2\\sin^4\\theta - 352\\mu_5^3\\,a^8\\,r^2\\sin^6\\theta - 112\\mu_5^3\\,a^8\\,r^2\\sin^8\\theta + 130\\mu_1^4\\,a^6\\,r^2\\sin^2\\theta - 50\\mu_1^4\\,a^6\\,r^2\\sin^4\\theta - 32\\mu_1^4\\,a^6\\,r^2\\sin^6\\theta + 1816\\mu_5\\,\\mu_1^3\\,a^6\\,r^2\\sin^2\\theta - 1072\\mu_5\\,\\mu_1^3\\,a^6\\,r^2\\sin^4\\theta - 720\\mu_5\\,\\mu_1^3\\,a^6\\,r^2\\sin^6\\theta + 5324\\mu_5^2\\,\\mu_1^2\\,a^6\\,r^2\\sin^2\\theta - 3900\\mu_5^2\\,\\mu_1^2\\,a^6\\,r^2\\sin^4\\theta - 1376\\mu_5^2\\,\\mu_1^2\\,a^6\\,r^2\\sin^6\\theta + 1816\\mu_5^3\\,\\mu_1\\,a^6\\,r^2\\sin^2\\theta - 1072\\mu_5^3\\,\\mu_1\\,a^6\\,r^2\\sin^4\\theta - 720\\mu_5^3\\,\\mu_1\\,a^6\\,r^2\\sin^6\\theta + 130\\mu_5^4\\,a^6\\,r^2\\sin^2\\theta - 50\\mu_5^4\\,a^6\\,r^2\\sin^4\\theta - 32\\mu_5^4\\,a^6\\,r^2\\sin^6\\theta - 200\\mu_5\\,\\mu_1^4\\,a^4\\,r^2\\sin^4\\theta + 208\\mu_5\\,\\mu_1^4\\,a^4\\,r^2 - 1304\\mu_5^2\\,\\mu_1^3\\,a^4\\,r^2\\sin^4\\theta + 1328\\mu_5^2\\,\\mu_1^3\\,a^4\\,r^2 - 1304\\mu_5^3\\,\\mu_1^2\\,a^4\\,r^2\\sin^4\\theta + 1328\\mu_5^3\\,\\mu_1^2\\,a^4\\,r^2 - 200\\mu_5^4\\,\\mu_1\\,a^4\\,r^2\\sin^4\\theta + 208\\mu_5^4\\,\\mu_1\\,a^4\\,r^2 - 256\\mu_5^2\\,\\mu_1^4\\,a^2\\,r^2\\sin^2\\theta + 312\\mu_5^2\\,\\mu_1^4\\,a^2\\,r^2 - 192\\mu_5^3\\,\\mu_1^3\\,a^2\\,r^2\\sin^2\\theta + 400\\mu_5^3\\,\\mu_1^3\\,a^2\\,r^2 - 256\\mu_5^4\\,\\mu_1^2\\,a^2\\,r^2\\sin^2\\theta + 312\\mu_5^4\\,\\mu_1^2\\,a^2\\,r^2 + 96\\mu_5^3\\,\\mu_1^4\\,r^2 + 96\\mu_5^4\\,\\mu_1^3\\,r^2 + 144a^{12}\\,M^2\\sin^{12}\\theta + 368\\mu_1\\,a^{10}\\,M^2\\sin^{10}\\theta + 368\\mu_5\\,a^{10}\\,M^2\\sin^{10}\\theta + 352\\mu_1^2\\,a^8\\,M^2\\sin^8\\theta + 992\\mu_5\\,\\mu_1\\,a^8\\,M^2\\sin^8\\theta + 352\\mu_5^2\\,a^8\\,M^2\\sin^8\\theta + 176\\mu_1^3\\,a^6\\,M^2\\sin^6\\theta + 976\\mu_5\\,\\mu_1^2\\,a^6\\,M^2\\sin^6\\theta + 976\\mu_5^2\\,\\mu_1\\,a^6\\,M^2\\sin^6\\theta + 176\\mu_5^3\\,a^6\\,M^2\\sin^6\\theta + 48\\mu_1^4\\,a^4\\,M^2\\sin^4\\theta + 448\\mu_5\\,\\mu_1^3\\,a^4\\,M^2\\sin^4\\theta + 944\\mu_5^2\\,\\mu_1^2\\,a^4\\,M^2\\sin^4\\theta + 448\\mu_5^3\\,\\mu_1\\,a^4\\,M^2\\sin^4\\theta + 48\\mu_5^4\\,a^4\\,M^2\\sin^4\\theta + 96\\mu_5\\,\\mu_1^4\\,a^2\\,M^2\\sin^2\\theta + 368\\mu_5^2\\,\\mu_1^3\\,a^2\\,M^2\\sin^2\\theta + 368\\mu_5^3\\,\\mu_1^2\\,a^2\\,M^2\\sin^2\\theta + 96\\mu_5^4\\,\\mu_1\\,a^2\\,M^2\\sin^2\\theta + 48\\mu_5^2\\,\\mu_1^4\\,M^2 + 96\\mu_5^3\\,\\mu_1^3\\,M^2 + 48\\mu_5^4\\,\\mu_1^2\\,M^2 - 128\\mu_1\\,a^{12}\\,M\\sin^{10}\\theta + 192\\mu_1\\,a^{12}\\,M\\sin^{12}\\theta - 128\\mu_5\\,a^{12}\\,M\\sin^{10}\\theta + 192\\mu_5\\,a^{12}\\,M\\sin^{12}\\theta - 304\\mu_1^2\\,a^{10}\\,M\\sin^8\\theta + 400\\mu_1^2\\,a^{10}\\,M\\sin^{10}\\theta - 1184\\mu_5\\,\\mu_1\\,a^{10}\\,M\\sin^8\\theta + 1376\\mu_5\\,\\mu_1\\,a^{10}\\,M\\sin^{10}\\theta - 304\\mu_5^2\\,a^{10}\\,M\\sin^8\\theta + 400\\mu_5^2\\,a^{10}\\,M\\sin^{10}\\theta - 268\\mu_1^3\\,a^8\\,M\\sin^6\\theta + 268\\mu_1^3\\,a^8\\,M\\sin^8\\theta - 2036\\mu_5\\,\\mu_1^2\\,a^8\\,M\\sin^6\\theta + 2212\\mu_5\\,\\mu_1^2\\,a^8\\,M\\sin^8\\theta - 2036\\mu_5^2\\,\\mu_1\\,a^8\\,M\\sin^6\\theta + 2212\\mu_5^2\\,\\mu_1\\,a^8\\,M\\sin^8\\theta - 268\\mu_5^3\\,a^8\\,M\\sin^6\\theta + 268\\mu_5^3\\,a^8\\,M\\sin^8\\theta - 92\\mu_1^4\\,a^6\\,M\\sin^4\\theta + 60\\mu_1^4\\,a^6\\,M\\sin^6\\theta - 1280\\mu_5\\,\\mu_1^3\\,a^6\\,M\\sin^4\\theta + 1312\\mu_5\\,\\mu_1^3\\,a^6\\,M\\sin^6\\theta - 2888\\mu_5^2\\,\\mu_1^2\\,a^6\\,M\\sin^4\\theta + 3016\\mu_5^2\\,\\mu_1^2\\,a^6\\,M\\sin^6\\theta - 1280\\mu_5^3\\,\\mu_1\\,a^6\\,M\\sin^4\\theta + 1312\\mu_5^3\\,\\mu_1\\,a^6\\,M\\sin^6\\theta - 92\\mu_5^4\\,a^6\\,M\\sin^4\\theta + 60\\mu_5^4\\,a^6\\,M\\sin^6\\theta - 300\\mu_5\\,\\mu_1^4\\,a^4\\,M\\sin^2\\theta + 284\\mu_5\\,\\mu_1^4\\,a^4\\,M\\sin^4\\theta - 1364\\mu_5^2\\,\\mu_1^3\\,a^4\\,M\\sin^2\\theta + 1476\\mu_5^2\\,\\mu_1^3\\,a^4\\,M\\sin^4\\theta - 1364\\mu_5^3\\,\\mu_1^2\\,a^4\\,M\\sin^2\\theta + 1476\\mu_5^3\\,\\mu_1^2\\,a^4\\,M\\sin^4\\theta - 300\\mu_5^4\\,\\mu_1\\,a^4\\,M\\sin^2\\theta + 284\\mu_5^4\\,\\mu_1\\,a^4\\,M\\sin^4\\theta + 272\\mu_5^2\\,\\mu_1^4\\,a^2\\,M\\sin^2\\theta - 208\\mu_5^2\\,\\mu_1^4\\,a^2\\,M + 480\\mu_5^3\\,\\mu_1^3\\,a^2\\,M\\sin^2\\theta - 352\\mu_5^3\\,\\mu_1^3\\,a^2\\,M + 272\\mu_5^4\\,\\mu_1^2\\,a^2\\,M\\sin^2\\theta - 208\\mu_5^4\\,\\mu_1^2\\,a^2\\,M + 48\\mu_5^3\\,\\mu_1^4\\,M + 48\\mu_5^4\\,\\mu_1^3\\,M + 192\\mu_1^2\\,a^{12}\\sin^8\\theta - 256\\mu_1^2\\,a^{12}\\sin^{10}\\theta + 96\\mu_1^2\\,a^{12}\\sin^{12}\\theta + 384\\mu_5\\,\\mu_1\\,a^{12}\\sin^8\\theta - 512\\mu_5\\,\\mu_1\\,a^{12}\\sin^{10}\\theta + 192\\mu_5\\,\\mu_1\\,a^{12}\\sin^{12}\\theta + 192\\mu_5^2\\,a^{12}\\sin^8\\theta - 256\\mu_5^2\\,a^{12}\\sin^{10}\\theta + 96\\mu_5^2\\,a^{12}\\sin^{12}\\theta + 192\\mu_1^3\\,a^{10}\\sin^6\\theta - 176\\mu_1^3\\,a^{10}\\sin^8\\theta + 48\\mu_1^3\\,a^{10}\\sin^{10}\\theta + 1344\\mu_5\\,\\mu_1^2\\,a^{10}\\sin^6\\theta - 1872\\mu_5\\,\\mu_1^2\\,a^{10}\\sin^8\\theta + 720\\mu_5\\,\\mu_1^2\\,a^{10}\\sin^{10}\\theta + 1344\\mu_5^2\\,\\mu_1\\,a^{10}\\sin^6\\theta - 1872\\mu_5^2\\,\\mu_1\\,a^{10}\\sin^8\\theta + 720\\mu_5^2\\,\\mu_1\\,a^{10}\\sin^{10}\\theta + 192\\mu_5^3\\,a^{10}\\sin^6\\theta - 176\\mu_5^3\\,a^{10}\\sin^8\\theta + 48\\mu_5^3\\,a^{10}\\sin^{10}\\theta + 65\\mu_1^4\\,a^8\\sin^4\\theta - 50\\mu_1^4\\,a^8\\sin^6\\theta + 17\\mu_1^4\\,a^8\\sin^8\\theta + 908\\mu_5\\,\\mu_1^3\\,a^8\\sin^4\\theta - 1072\\mu_5\\,\\mu_1^3\\,a^8\\sin^6\\theta + 356\\mu_5\\,\\mu_1^3\\,a^8\\sin^8\\theta + 2662\\mu_5^2\\,\\mu_1^2\\,a^8\\sin^4\\theta - 3900\\mu_5^2\\,\\mu_1^2\\,a^8\\sin^6\\theta + 1606\\mu_5^2\\,\\mu_1^2\\,a^8\\sin^8\\theta + 908\\mu_5^3\\,\\mu_1\\,a^8\\sin^4\\theta - 1072\\mu_5^3\\,\\mu_1\\,a^8\\sin^6\\theta + 356\\mu_5^3\\,\\mu_1\\,a^8\\sin^8\\theta + 65\\mu_5^4\\,a^8\\sin^4\\theta - 50\\mu_5^4\\,a^8\\sin^6\\theta + 17\\mu_5^4\\,a^8\\sin^8\\theta + 208\\mu_5\\,\\mu_1^4\\,a^6\\sin^2\\theta - 232\\mu_5\\,\\mu_1^4\\,a^6\\sin^4\\theta + 88\\mu_5\\,\\mu_1^4\\,a^6\\sin^6\\theta + 1328\\mu_5^2\\,\\mu_1^3\\,a^6\\sin^2\\theta - 1816\\mu_5^2\\,\\mu_1^3\\,a^6\\sin^4\\theta + 776\\mu_5^2\\,\\mu_1^3\\,a^6\\sin^6\\theta + 1328\\mu_5^3\\,\\mu_1^2\\,a^6\\sin^2\\theta - 1816\\mu_5^3\\,\\mu_1^2\\,a^6\\sin^4\\theta + 776\\mu_5^3\\,\\mu_1^2\\,a^6\\sin^6\\theta + 208\\mu_5^4\\,\\mu_1\\,a^6\\sin^2\\theta - 232\\mu_5^4\\,\\mu_1\\,a^6\\sin^4\\theta + 88\\mu_5^4\\,\\mu_1\\,a^6\\sin^6\\theta - 312\\mu_5^2\\,\\mu_1^4\\,a^4\\sin^2\\theta + 184\\mu_5^2\\,\\mu_1^4\\,a^4\\sin^4\\theta + 208\\mu_5^2\\,\\mu_1^4\\,a^4 - 400\\mu_5^3\\,\\mu_1^3\\,a^4\\sin^2\\theta + 304\\mu_5^3\\,\\mu_1^3\\,a^4\\sin^4\\theta + 352\\mu_5^3\\,\\mu_1^3\\,a^4 - 312\\mu_5^4\\,\\mu_1^2\\,a^4\\sin^2\\theta + 184\\mu_5^4\\,\\mu_1^2\\,a^4\\sin^4\\theta + 208\\mu_5^4\\,\\mu_1^2\\,a^4 + 96\\mu_5^3\\,\\mu_1^4\\,a^2\\sin^2\\theta + 96\\mu_5^4\\,\\mu_1^3\\,a^2\\sin^2\\theta + 48\\mu_5^4\\,\\mu_1^4}{2\\left(r^2 + a^2\\sin^2\\theta + \\mu_1\\right)^5\\left(r^2 + a^2\\sin^2\\theta + \\mu_5\\right)^5}"
+        }
+      ]
+    },
+    {
       "id": "kaluza_klein_black_hole",
       "name": "Kaluza-Klein Black Holes",
       "short_name": "Kaluza-Klein Black Holes",
@@ -54056,6 +54332,11 @@
           "id": "black_hole_bubbles",
           "kind": "family",
           "text": "Bubbles of nothing. Reduced along a circle that also turns about the axis, the bubble of the Kerr instanton of five dimensions is a monopole and an antimonopole accelerating apart [dowker1995]."
+        },
+        {
+          "id": "jmart_soliton",
+          "kind": "family",
+          "text": "Smooth geometries of string theory with three charges, built over bases of the same form with several centres of both signs [bena2006, berglund2006]."
         }
       ],
       "references": [
@@ -54097,7 +54378,9 @@
         "gaiotto2006",
         "chamseddine1998",
         "gaiotto2006rings",
-        "lunin2002smooth"
+        "lunin2002smooth",
+        "bena2006",
+        "berglund2006"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/kaluza_klein_monopole.json",
@@ -75485,6 +75768,11 @@
           "id": "black_rings",
           "kind": "limit_source",
           "text": "Black rings, whose horizon is a circle times a 2-sphere. The extremal Myers-Perry black hole is a limit of the doubly spinning ring at one edge of its family, and the Myers-Perry black hole with two spins is a limit of the unbalanced ring [elvang2008bicycling, chen2011unbalanced]."
+        },
+        {
+          "id": "jmart_soliton",
+          "kind": "family",
+          "text": "Smooth solitons of string theory with three charges, which Bidisha Chakrabarty, Jorge V. Rocha, and Amitabh Virmani found to be a charged form of this black hole's Euclidean continuation [chakrabarty2016instanton]."
         }
       ],
       "references": [
@@ -75518,7 +75806,8 @@
         "gimon2003",
         "barnich2005",
         "elvang2008bicycling",
-        "chen2011unbalanced"
+        "chen2011unbalanced",
+        "chakrabarty2016instanton"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/myers_perry.json",
@@ -103721,6 +104010,11 @@
           "id": "fuzzball",
           "kind": "family",
           "text": "With the momentum taken away the hole of five dimensions keeps a horizon of zero area, and the geometries of D1 and D5 branes with a wave of any profile end in caps where that horizon would be [lunin2002]."
+        },
+        {
+          "id": "jmart_soliton",
+          "kind": "family",
+          "text": "Smooth solitons with the same three charges, rotating solutions of the same family whose rotation parameters lie outside the range of the black holes [jejjala2005, cardoso2007]."
         }
       ],
       "references": [
@@ -103746,7 +104040,9 @@
         "behrndt1999",
         "gutowski2004",
         "bates2011",
-        "lunin2002"
+        "lunin2002",
+        "jejjala2005",
+        "cardoso2007"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/string_bh_three_four_charges.json",
@@ -106965,6 +107261,11 @@
           "id": "black_hole_bubbles",
           "kind": "family",
           "text": "Bubbles of nothing that expand, made from black holes by continuing their time and an angle. With no magnetic flux the topological star is a static bubble of nothing, which is unstable [bah2021]."
+        },
+        {
+          "id": "jmart_soliton",
+          "kind": "family",
+          "text": "Smooth rotating solitons of string theory with three charges, most of them without supersymmetry, found by Vishnu Jejjala, Owen Madden, Simon Ross, and Georgina Titchener [jejjala2005]."
         }
       ],
       "references": [
@@ -106983,7 +107284,8 @@
         "heidmann2023",
         "dima2024",
         "tangherlini1963",
-        "horowitz1998"
+        "horowitz1998",
+        "jejjala2005"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/topological_star.json",

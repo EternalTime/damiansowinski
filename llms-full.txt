@@ -1960,6 +1960,16 @@ Anti-de Sitter space sliced by copies of anti-de Sitter space of one dimension f
 - chart Static Black Hole: coordinates $(t, w, r)$, $$ds^2 = f\left(-\dfrac{r_0^2\left(w^2 - 1\right)}{L^2}c^2dt^2 + \dfrac{L^2dw^2}{w^2 - 1}\right) + dr^2$$
 - chart Black Hole Changing in Time: coordinates $(t, \theta, r)$, $$ds^2 = f\left(-c^2dt^2 + r_0^2\cos^2\left(\dfrac{ct}{L}\right)d\theta^2\right) + dr^2$$
 
+### JMaRT Solitons
+
+Smooth geometries of D1-branes, D5-branes, and momentum along a circle with no horizon and no singularity, labelled by integers $m$ and $n$, that Vishnu Jejjala, Owen Madden, Simon Ross, and Georgina Titchener found in 2005 among the rotating solutions with those charges, with an ergoregion and an instability unless $m = n + 1$. The supersymmetric members with $m = n + 1$ are the case with two centres of the bubbling geometries of Iosif Bena and Nicholas P. Warner and of Per Berglund, Eric Gimon, and Thomas S. Levi, built over the multicentre space of Gary Gibbons and Stephen Hawking with centres of both signs.
+
+- id: `jmart_soliton`
+- tags: soliton, no horizon, no singularity, string theory, supergravity, brane, AdS/CFT, holography, black hole entropy, information paradox, Hawking radiation, black hole mimicker, Kaluza-Klein, anti-de Sitter, harmonic function, throat, dilaton, rotating, stationary, angular momentum, ergoregion, instability, quasinormal modes, photon sphere, orbifold, supersymmetric, topology, gravitational instanton, higher dimensions, six-dimensional, asymptotically flat, exact solution, Lorentzian, idealized model
+- signature: (-,+,+,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/jmart_soliton.json
+- chart Two Charges, Six Dimensions: coordinates $(t, y, r, \theta, \phi, \psi)$, $$ds^2 = \dfrac{1}{\sqrt{H_1\,H_5}}\left(-\left(f - M\right)\left(c\,dt - \dfrac{a\sqrt{\left(M + \mu_1\right)\left(M + \mu_5\right)}\cos^2\theta}{f - M}d\psi\right)^2 + f\left(dy + \dfrac{a\sqrt{\mu_1\,\mu_5}\sin^2\theta}{f}d\phi\right)^2\right) + \sqrt{H_1\,H_5}\left(\dfrac{dr^2}{r^2 + a^2 - M} + d\theta^2 + \dfrac{r^2\sin^2\theta}{f}d\phi^2 + \dfrac{\left(r^2 + a^2 - M\right)\cos^2\theta}{f - M}d\psi^2\right)$$
+
 ### Kaluza-Klein Black Holes
 
 The charged black holes of gravity in five dimensions with the fifth dimension a small circle, vacuum solutions that reduce in four dimensions to black holes with an electric charge, a magnetic charge, or both, and a scalar field. The electric hole is Schwarzschild's black string set moving around the circle, and Gary Gibbons and David Wiltshire classified the family in 1986.

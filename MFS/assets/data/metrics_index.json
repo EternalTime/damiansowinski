@@ -889,7 +889,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "91265d852d5d5c79",
+    "version": "e3ee5947ef9c3e8c",
     "diagrams": "e06db6cd616f0ae4",
     "conformal": "3b2693a7a9691132",
     "embedding": "7d07c7f54d0959fc",
@@ -1641,7 +1641,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "af984f17f2313727",
+    "version": "af61fa6b7e259bd4",
     "diagrams": "bdaefdbb18d751c9",
     "conformal": "b92adf8ac5f81806",
     "embedding": "eabc5caf8eb84bcd",
@@ -3227,7 +3227,7 @@
       "Lorentzian",
       "idealized model"
     ],
-    "version": "f465e3bf0b0325f0",
+    "version": "03f668a4659a6158",
     "diagrams": "8edbb9658ce01b20",
     "conformal": "3702cbb7747745ed",
     "embedding": "03c738715b30a261",
@@ -3721,7 +3721,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "febb183c559de382",
+    "version": "3c6e15ccf3c46c0a",
     "embedding": "9506b0f6bee702ce",
     "curvature": "23007b402fd37c38"
   },
@@ -4466,6 +4466,51 @@
     "curvature": "58c3f31408679491"
   },
   {
+    "id": "jmart_soliton",
+    "name": "JMaRT Solitons",
+    "tags": [
+      "soliton",
+      "no horizon",
+      "no singularity",
+      "string theory",
+      "supergravity",
+      "brane",
+      "AdS/CFT",
+      "holography",
+      "black hole entropy",
+      "information paradox",
+      "Hawking radiation",
+      "black hole mimicker",
+      "Kaluza-Klein",
+      "anti-de Sitter",
+      "harmonic function",
+      "throat",
+      "dilaton",
+      "rotating",
+      "stationary",
+      "angular momentum",
+      "ergoregion",
+      "instability",
+      "quasinormal modes",
+      "photon sphere",
+      "orbifold",
+      "supersymmetric",
+      "topology",
+      "gravitational instanton",
+      "higher dimensions",
+      "six-dimensional",
+      "asymptotically flat",
+      "exact solution",
+      "Lorentzian",
+      "idealized model"
+    ],
+    "version": "1deb814ecb9bcf3a",
+    "diagrams": "5a64871a5638d9ae",
+    "conformal": "37d3c5e73611f19a",
+    "embedding": "30e5ea1ad6ce550a",
+    "curvature": "bcbc0c7e837dda42"
+  },
+  {
     "id": "kaluza_klein_black_hole",
     "name": "Kaluza-Klein Black Holes",
     "tags": [
@@ -4572,7 +4617,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "efac8bd896db9ed3",
+    "version": "9312fbb87df275b0",
     "diagrams": "e9244cb74392e23f",
     "conformal": "f602e8960e9f39f9",
     "embedding": "dfb086757c0677ec"
@@ -6542,7 +6587,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "3e3174f4bda0e9d7",
+    "version": "1a6b60c88b64dae4",
     "diagrams": "fbe2465fce912260",
     "conformal": "42cc22e76d6903e7",
     "embedding": "b633d0ecea5ae29e",
@@ -8916,7 +8961,7 @@
       "idealized model",
       "dyon"
     ],
-    "version": "b99faef385857504",
+    "version": "8a66776376c707a8",
     "diagrams": "3ed264d5e1cddbce",
     "conformal": "0d346a206bbd9515",
     "embedding": "1154c266ff9d9f93"
@@ -9173,7 +9218,7 @@
       "Einstein equations",
       "idealized model"
     ],
-    "version": "b6c5040dfb71025a",
+    "version": "2c96c93c340243ce",
     "diagrams": "56374ab8866166ca",
     "conformal": "21c461f09f96be29",
     "embedding": "30db83ef9fd21560",
