@@ -19529,6 +19529,8 @@ _colliding_bubbles_drawings.register_curvature(sys.modules[__name__])
 import squashed_kaluza_klein_black_holes_drawings as _squashed_kaluza_klein_black_holes_drawings
 _squashed_kaluza_klein_black_holes_drawings.register_curvature(sys.modules[__name__])
 
+import fluid_gravity_drawings as _fluid_gravity_drawings
+_fluid_gravity_drawings.register_curvature(sys.modules[__name__])
 
 if __name__ == "__main__":
     sys.exit(main())

@@ -5442,6 +5442,8 @@ import black_universe_drawings as _black_universe_drawings  # noqa: E402
 _black_universe_drawings.register_slices(sys.modules[__name__])
 import invisibility_cloak_drawings as _invisibility_cloak_drawings  # noqa: E402
 _invisibility_cloak_drawings.register_slices(sys.modules[__name__])
+import fluid_gravity_drawings as _fluid_gravity_drawings  # noqa: E402
+_fluid_gravity_drawings.register_slices(sys.modules[__name__])
 import cooperstock_tieu_galaxy_drawings as _cooperstock_tieu_galaxy_drawings  # noqa: E402
 _cooperstock_tieu_galaxy_drawings.register_slices(sys.modules[__name__])
 

@@ -5129,6 +5129,12 @@ class Slices(unittest.TestCase):
                 return (0.25 * math.log(abs(1 - r)) - 0.125 * math.log((r * r + r + 2) / 2)
                         + 5 / (4 * w) * (math.atan((2 * r + 1) / w) - math.atan(1 / w)))
             return (lambda X: sign * (rstar(X) - (X if finkelstein else 0))), list(self.reach(surface))
+        if key == "fluid_gravity/moving_brane/finkelstein":
+            # The brane at rest at b = 1 and L = 1, where 1/(r^2 f) = r^2/(r^4 - 1) and r_* = (1/4) ln|(r - 1)/(r + 1)|
+            # + (1/2) arctan r, which vanishes at r = 0. Static t = 0 is v = r_*, drawn against v - r.
+            def rstar(r):
+                return 0.25 * math.log(abs((r - 1) / (r + 1))) + 0.5 * math.atan(r)
+            return (lambda X: rstar(X) - X), list(self.reach(surface))
         if key.startswith("quantum_btz/eddington_finkelstein"):
             # At l_3 = 1, M = F = 1/4 and l = 15/16, 1/H = r/(r^3 - r/4 - 15/64) with the root 3/4 and a
             # complex pair -3/8 +- i sqrt(11)/8, and r_* = Re sum_i A_i ln(1 - r/r_i), A_i = r_i/(3r_i^2 - 1/4), vanishes at r = 0.
