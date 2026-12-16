@@ -1,5 +1,5 @@
 {
-  "version": "f7c4ca3e179f01ab",
+  "version": "b05fc57e59d581fd",
   "entries": {
     "minkowski1908": {
       "type": "article",
@@ -60560,6 +60560,385 @@
         "eprint": "2611.09812",
         "archiveprefix": "arXiv",
         "url": "https://arxiv.org/abs/2611.09812"
+      }
+    },
+    "magueijo2004": {
+      "type": "article",
+      "fields": {
+        "title": "Gravity's rainbow",
+        "author": "Magueijo, Jo{\\~a}o and Smolin, Lee",
+        "journal": "Classical and Quantum Gravity",
+        "volume": "21",
+        "number": "7",
+        "pages": "1725--1736",
+        "year": "2004",
+        "doi": "10.1088/0264-9381/21/7/001",
+        "eprint": "gr-qc/0305055",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/0264-9381/21/7/001"
+      }
+    },
+    "kimberly2004": {
+      "type": "article",
+      "fields": {
+        "title": "Nonlinear relativity in position space",
+        "author": "Kimberly, Dagny and Magueijo, Jo{\\~a}o and Medeiros, Jo{\\~a}o",
+        "journal": "Physical Review D",
+        "volume": "70",
+        "number": "8",
+        "pages": "084007",
+        "year": "2004",
+        "doi": "10.1103/PhysRevD.70.084007",
+        "eprint": "gr-qc/0303067",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.70.084007"
+      }
+    },
+    "amelinocamelia2001": {
+      "type": "article",
+      "fields": {
+        "title": "Testable scenario for relativity with minimum length",
+        "author": "Amelino-Camelia, Giovanni",
+        "journal": "Physics Letters B",
+        "volume": "510",
+        "number": "1-4",
+        "pages": "255--263",
+        "year": "2001",
+        "doi": "10.1016/S0370-2693(01)00506-8",
+        "eprint": "hep-th/0012238",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/S0370-2693(01)00506-8"
+      }
+    },
+    "amelinocamelia2002": {
+      "type": "article",
+      "fields": {
+        "title": "Relativity in spacetimes with short-distance structure governed by an observer-independent ({P}lanckian) length scale",
+        "author": "Amelino-Camelia, Giovanni",
+        "journal": "International Journal of Modern Physics D",
+        "volume": "11",
+        "number": "01",
+        "pages": "35--59",
+        "year": "2002",
+        "doi": "10.1142/S0218271802001330",
+        "eprint": "gr-qc/0012051",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1142/S0218271802001330"
+      }
+    },
+    "magueijo2002": {
+      "type": "article",
+      "fields": {
+        "title": "{L}orentz Invariance with an Invariant Energy Scale",
+        "author": "Magueijo, Jo{\\~a}o and Smolin, Lee",
+        "journal": "Physical Review Letters",
+        "volume": "88",
+        "number": "19",
+        "pages": "190403",
+        "year": "2002",
+        "doi": "10.1103/PhysRevLett.88.190403",
+        "eprint": "hep-th/0112090",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.88.190403"
+      }
+    },
+    "smolin2006": {
+      "type": "article",
+      "fields": {
+        "title": "Falsifiable predictions from semiclassical quantum gravity",
+        "author": "Smolin, Lee",
+        "journal": "Nuclear Physics B",
+        "volume": "742",
+        "number": "1-3",
+        "pages": "142--157",
+        "year": "2006",
+        "doi": "10.1016/j.nuclphysb.2006.02.017",
+        "eprint": "hep-th/0501091",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.nuclphysb.2006.02.017"
+      }
+    },
+    "grillo2008": {
+      "type": "article",
+      "fields": {
+        "title": "Time delay of light signals in an energy-dependent spacetime metric",
+        "author": "Grillo, A. F. and Luzio, E. and M{\\'e}ndez, F.",
+        "journal": "Physical Review D",
+        "volume": "77",
+        "number": "10",
+        "pages": "104033",
+        "year": "2008",
+        "doi": "10.1103/PhysRevD.77.104033",
+        "eprint": "0808.2259",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.77.104033"
+      }
+    },
+    "abdo2009": {
+      "type": "article",
+      "fields": {
+        "title": "A limit on the variation of the speed of light arising from quantum gravity effects",
+        "author": "{Fermi LAT and GBM Collaborations} and Abdo, A. A. and others",
+        "journal": "Nature",
+        "volume": "462",
+        "number": "7271",
+        "pages": "331--334",
+        "year": "2009",
+        "doi": "10.1038/nature08574",
+        "eprint": "0908.1832",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1038/nature08574"
+      }
+    },
+    "cao2024": {
+      "type": "article",
+      "fields": {
+        "title": "Stringent Tests of {L}orentz Invariance Violation from {LHAASO} Observations of {GRB} 221009A",
+        "author": "{LHAASO Collaboration} and Cao, Zhen and others",
+        "journal": "Physical Review Letters",
+        "volume": "133",
+        "number": "7",
+        "pages": "071501",
+        "year": "2024",
+        "doi": "10.1103/PhysRevLett.133.071501",
+        "eprint": "2402.06009",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.133.071501"
+      }
+    },
+    "galan2006": {
+      "type": "article",
+      "fields": {
+        "title": "Entropy and temperature of black holes in a gravity's rainbow",
+        "author": "Gal{\\'a}n, Pablo and Mena Marug{\\'a}n, Guillermo A.",
+        "journal": "Physical Review D",
+        "volume": "74",
+        "number": "4",
+        "pages": "044035",
+        "year": "2006",
+        "doi": "10.1103/PhysRevD.74.044035",
+        "eprint": "gr-qc/0608061",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.74.044035"
+      }
+    },
+    "ling2007thermo": {
+      "type": "article",
+      "fields": {
+        "title": "Thermodynamics of modified black holes from gravity's rainbow",
+        "author": "Ling, Yi and Li, Xiang and Zhang, Hongbao",
+        "journal": "Modern Physics Letters A",
+        "volume": "22",
+        "number": "36",
+        "pages": "2749--2756",
+        "year": "2007",
+        "doi": "10.1142/S0217732307022931",
+        "eprint": "gr-qc/0512084",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1142/S0217732307022931"
+      }
+    },
+    "ali2014": {
+      "type": "article",
+      "fields": {
+        "title": "Black hole remnant from gravity's rainbow",
+        "author": "Ali, Ahmed Farag",
+        "journal": "Physical Review D",
+        "volume": "89",
+        "number": "10",
+        "pages": "104040",
+        "year": "2014",
+        "doi": "10.1103/PhysRevD.89.104040",
+        "eprint": "1402.5320",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.89.104040"
+      }
+    },
+    "hendi2015": {
+      "type": "article",
+      "fields": {
+        "title": "Black holes in {G}auss-{B}onnet gravity's rainbow",
+        "author": "Hendi, Seyed Hossein and Faizal, Mir",
+        "journal": "Physical Review D",
+        "volume": "92",
+        "number": "4",
+        "pages": "044027",
+        "year": "2015",
+        "doi": "10.1103/PhysRevD.92.044027",
+        "eprint": "1506.08062",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.92.044027"
+      }
+    },
+    "boumali2026": {
+      "type": "article",
+      "fields": {
+        "title": "Black-hole thermodynamics in doubly special relativity: Near-horizon $g/f$ temperature scaling under a shared operational scale",
+        "author": "Boumali, Abdelmalek and Jafari, Nosratollah",
+        "journal": "International Journal of Modern Physics D",
+        "volume": "35",
+        "number": "10",
+        "pages": "2650028",
+        "year": "2026",
+        "doi": "10.1142/s0218271826500288",
+        "eprint": "2602.15216",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1142/s0218271826500288"
+      }
+    },
+    "ling2007universe": {
+      "type": "article",
+      "fields": {
+        "title": "Rainbow universe",
+        "author": "Ling, Yi",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2007",
+        "number": "08",
+        "pages": "017",
+        "year": "2007",
+        "doi": "10.1088/1475-7516/2007/08/017",
+        "eprint": "gr-qc/0609129",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2007/08/017"
+      }
+    },
+    "ling2010bounce": {
+      "type": "article",
+      "fields": {
+        "title": "The big bounce in rainbow universe",
+        "author": "Ling, Yi and Wu, Qingzhang",
+        "journal": "Physics Letters B",
+        "volume": "687",
+        "number": "2-3",
+        "pages": "103--109",
+        "year": "2010",
+        "doi": "10.1016/j.physletb.2010.03.028",
+        "eprint": "0811.2615",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1016/j.physletb.2010.03.028"
+      }
+    },
+    "awad2013": {
+      "type": "article",
+      "fields": {
+        "title": "Nonsingular rainbow universes",
+        "author": "Awad, Adel and Ali, Ahmed Farag and Majumder, Barun",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2013",
+        "number": "10",
+        "pages": "052",
+        "year": "2013",
+        "doi": "10.1088/1475-7516/2013/10/052",
+        "eprint": "1308.4343",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2013/10/052"
+      }
+    },
+    "santos2015": {
+      "type": "article",
+      "fields": {
+        "title": "On the initial singularity problem in rainbow cosmology",
+        "author": "Santos, Grasiele and Gubitosi, Giulia and Amelino-Camelia, Giovanni",
+        "journal": "Journal of Cosmology and Astroparticle Physics",
+        "volume": "2015",
+        "number": "08",
+        "pages": "005",
+        "year": "2015",
+        "doi": "10.1088/1475-7516/2015/08/005",
+        "eprint": "1502.02833",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1088/1475-7516/2015/08/005"
+      }
+    },
+    "girelli2007": {
+      "type": "article",
+      "fields": {
+        "title": "{P}lanck-scale modified dispersion relations and {F}insler geometry",
+        "author": "Girelli, F. and Liberati, S. and Sindoni, L.",
+        "journal": "Physical Review D",
+        "volume": "75",
+        "number": "6",
+        "pages": "064015",
+        "year": "2007",
+        "doi": "10.1103/PhysRevD.75.064015",
+        "eprint": "gr-qc/0611024",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.75.064015"
+      }
+    },
+    "hossenfelder2007": {
+      "type": "article",
+      "fields": {
+        "title": "Multiparticle states in deformed special relativity",
+        "author": "Hossenfelder, S.",
+        "journal": "Physical Review D",
+        "volume": "75",
+        "number": "10",
+        "pages": "105005",
+        "year": "2007",
+        "doi": "10.1103/PhysRevD.75.105005",
+        "eprint": "hep-th/0702016",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.75.105005"
+      }
+    },
+    "hossenfelder2010": {
+      "type": "article",
+      "fields": {
+        "title": "Bounds on an Energy-Dependent and Observer-Independent Speed of Light from Violations of Locality",
+        "author": "Hossenfelder, Sabine",
+        "journal": "Physical Review Letters",
+        "volume": "104",
+        "number": "14",
+        "pages": "140402",
+        "year": "2010",
+        "doi": "10.1103/PhysRevLett.104.140402",
+        "eprint": "1004.0418",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevLett.104.140402"
+      }
+    },
+    "amelinocamelia2011": {
+      "type": "article",
+      "fields": {
+        "title": "Principle of relative locality",
+        "author": "Amelino-Camelia, Giovanni and Freidel, Laurent and Kowalski-Glikman, Jerzy and Smolin, Lee",
+        "journal": "Physical Review D",
+        "volume": "84",
+        "number": "8",
+        "pages": "084010",
+        "year": "2011",
+        "doi": "10.1103/PhysRevD.84.084010",
+        "eprint": "1101.0931",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1103/PhysRevD.84.084010"
+      }
+    },
+    "lobo2017": {
+      "type": "article",
+      "fields": {
+        "title": "Rainbows without unicorns: metric structures in theories with modified dispersion relations",
+        "author": "Lobo, Iarley P. and Loret, Niccol{\\'o} and Nettel, Francisco",
+        "journal": "The European Physical Journal C",
+        "volume": "77",
+        "number": "7",
+        "pages": "451",
+        "year": "2017",
+        "doi": "10.1140/epjc/s10052-017-5017-0",
+        "eprint": "1610.04277",
+        "archiveprefix": "arXiv",
+        "url": "https://doi.org/10.1140/epjc/s10052-017-5017-0"
+      }
+    },
+    "lizhu2026": {
+      "type": "misc",
+      "fields": {
+        "title": "On the Consistency of Covariant Light-Speed Variation in Doubly Special Relativity",
+        "author": "Li, Hao and Zhu, Jie",
+        "year": "2026",
+        "eprint": "2605.04422",
+        "archiveprefix": "arXiv",
+        "url": "https://arxiv.org/abs/2605.04422"
       }
     }
   }

@@ -4,7 +4,7 @@
   "page_url": "https://damiansowinski.com/MFS/",
   "references_url": "https://damiansowinski.com/MFS/assets/data/references.json",
   "note": "The catalogue page chooses a spacetime in the browser and has no address per spacetime, so page_url is the catalogue itself. data_url is the full record the page draws from: Christoffel symbols, Riemann, Ricci, Einstein and Weyl tensors, geodesic equations and the history with its references.",
-  "count": 311,
+  "count": 312,
   "spacetimes": [
     {
       "id": "ab_metrics",
@@ -7641,6 +7641,11 @@
           "id": "chaplygin_gas",
           "kind": "family",
           "text": "A universe of one gas with a negative pressure. With $B$ in its density $\\sqrt{A + B/a^6}$ smaller than its value for the closed universe at rest, a closed one can bounce in Einstein's theory [kamenshchik2001alternative]."
+        },
+        {
+          "id": "gravitys_rainbow",
+          "kind": "family",
+          "text": "Metrics that depend on the energy of the particle that probes them; for rainbow functions that Ling and Wu chose, the Friedmann member obeys a Friedmann equation of this bouncing form [ling2010bounce]."
         }
       ],
       "references": [
@@ -7662,7 +7667,8 @@
         "murphy1973",
         "gasperini2003prebigbang",
         "brandenberger1993",
-        "kamenshchik2001alternative"
+        "kamenshchik2001alternative",
+        "ling2010bounce"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/lqc_bounce.json",
@@ -38104,6 +38110,11 @@
           "id": "singular_plane_waves",
           "kind": "limit",
           "text": "The Penrose limit along a radial light ray of a flat universe whose scale factor is a power of time, a plane wave whose profile is a constant times $1/u^2$, with frequency square $6/25$ for dust [blau2004penrose]."
+        },
+        {
+          "id": "gravitys_rainbow",
+          "kind": "generalisation",
+          "text": "The Friedmann universe probed by a particle of energy $E$, with $dt^2$ divided by $f^2$ and the spatial part by $g^2$, so that its size and age depend on $E$ [magueijo2004]."
         }
       ],
       "references": [
@@ -38198,7 +38209,8 @@
         "kamenshchik2001alternative",
         "hertog2004crunch",
         "arkanihamed2000small",
-        "blau2004penrose"
+        "blau2004penrose",
+        "magueijo2004"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/frw.json",
@@ -45165,6 +45177,286 @@
           ],
           "ricci_scalar": "R = \\dfrac{f^2\\,c^2t^2\\left(\\partial_t P\\right)^2 - f^2\\,c^2t^2\\left(\\partial_z P\\right)^2 + f^2\\,c^2t^2e^{2P}\\left(\\partial_t Q\\right)^2 - f^2\\,c^2t^2e^{2P}\\left(\\partial_z Q\\right)^2 - f^2 + 2f\\,c^2t^2\\,\\partial_t^2 f - 2f\\,c^2t^2\\,\\partial_z^2 f - 2c^2t^2\\left(\\partial_t f\\right)^2 + 2c^2t^2\\left(\\partial_z f\\right)^2}{2f^3\\,c^2t^2}",
           "kretschmann": "K = \\dfrac{3f^4\\,c^4t^4\\left(\\partial_t P\\right)^4 - 6f^4\\,c^4t^4\\left(\\partial_t P\\right)^2\\left(\\partial_z P\\right)^2 + 38f^4\\,c^4t^4e^{2P}\\left(\\partial_t P\\right)^2\\left(\\partial_t Q\\right)^2 - 30f^4\\,c^4t^4e^{2P}\\left(\\partial_t P\\right)^2\\left(\\partial_z Q\\right)^2 + 2f^4\\,c^2t^2\\left(\\partial_t P\\right)^2 - 16f^4\\,c^4t^4e^{2P}\\partial_t P\\,\\partial_z P\\,\\partial_t Q\\,\\partial_z Q + 16f^4\\,c^3t^3e^{2P}\\partial_t P\\left(\\partial_t Q\\right)^2 + 32f^4\\,c^4t^4e^{2P}\\partial_t P\\,\\partial_t Q\\,\\partial_t^2 Q - 16f^4\\,c^3t^3e^{2P}\\partial_t P\\left(\\partial_z Q\\right)^2 - 32f^4\\,c^4t^4e^{2P}\\partial_t P\\,\\partial_z Q\\,\\partial_t\\partial_z Q + 16f^4\\,c^3t^3\\,\\partial_t P\\,\\partial_t^2 P + 3f^4\\,c^4t^4\\left(\\partial_z P\\right)^4 - 30f^4\\,c^4t^4e^{2P}\\left(\\partial_z P\\right)^2\\left(\\partial_t Q\\right)^2 + 38f^4\\,c^4t^4e^{2P}\\left(\\partial_z P\\right)^2\\left(\\partial_z Q\\right)^2 - 2f^4\\,c^2t^2\\left(\\partial_z P\\right)^2 - 32f^4\\,c^4t^4e^{2P}\\partial_z P\\,\\partial_t Q\\,\\partial_t\\partial_z Q + 32f^4\\,c^4t^4e^{2P}\\partial_z P\\,\\partial_z Q\\,\\partial_z^2 Q - 16f^4\\,c^3t^3\\,\\partial_z P\\,\\partial_t\\partial_z P + 11f^4\\,c^4t^4e^{4P}\\left(\\partial_t Q\\right)^4 - 22f^4\\,c^4t^4e^{4P}\\left(\\partial_t Q\\right)^2\\left(\\partial_z Q\\right)^2 - 16f^4\\,c^4t^4e^{2P}\\left(\\partial_t Q\\right)^2\\,\\partial_t^2 P + 2f^4\\,c^2t^2e^{2P}\\left(\\partial_t Q\\right)^2 + 32f^4\\,c^4t^4e^{2P}\\partial_t Q\\,\\partial_z Q\\,\\partial_t\\partial_z P + 16f^4\\,c^3t^3e^{2P}\\partial_t Q\\,\\partial_t^2 Q + 11f^4\\,c^4t^4e^{4P}\\left(\\partial_z Q\\right)^4 - 16f^4\\,c^4t^4e^{2P}\\left(\\partial_z Q\\right)^2\\,\\partial_z^2 P - 2f^4\\,c^2t^2e^{2P}\\left(\\partial_z Q\\right)^2 - 16f^4\\,c^3t^3e^{2P}\\partial_z Q\\,\\partial_t\\partial_z Q + 8f^4\\,c^4t^4\\left(\\partial_t^2 P\\right)^2 - 16f^4\\,c^4t^4\\left(\\partial_t\\partial_z P\\right)^2 + 8f^4\\,c^4t^4\\left(\\partial_z^2 P\\right)^2 + 8f^4\\,c^4t^4e^{2P}\\left(\\partial_t^2 Q\\right)^2 - 16f^4\\,c^4t^4e^{2P}\\left(\\partial_t\\partial_z Q\\right)^2 + 8f^4\\,c^4t^4e^{2P}\\left(\\partial_z^2 Q\\right)^2 + 3f^4 - 12f^3\\,c^3t^3\\,\\partial_t f\\left(\\partial_t P\\right)^2 - 8f^3\\,c^4t^4e^{2P}\\partial_t f\\,\\partial_t P\\left(\\partial_t Q\\right)^2 + 24f^3\\,c^4t^4e^{2P}\\partial_t f\\,\\partial_t P\\left(\\partial_z Q\\right)^2 - 8f^3\\,c^4t^4\\,\\partial_t f\\,\\partial_t P\\,\\partial_t^2 P - 8f^3\\,c^4t^4\\,\\partial_t f\\,\\partial_t P\\,\\partial_z^2 P + 4f^3\\,c^3t^3\\,\\partial_t f\\left(\\partial_z P\\right)^2 - 16f^3\\,c^4t^4e^{2P}\\partial_t f\\,\\partial_z P\\,\\partial_t Q\\,\\partial_z Q + 16f^3\\,c^4t^4\\,\\partial_t f\\,\\partial_z P\\,\\partial_t\\partial_z P - 12f^3\\,c^3t^3e^{2P}\\partial_t f\\left(\\partial_t Q\\right)^2 - 8f^3\\,c^4t^4e^{2P}\\partial_t f\\,\\partial_t Q\\,\\partial_t^2 Q - 8f^3\\,c^4t^4e^{2P}\\partial_t f\\,\\partial_t Q\\,\\partial_z^2 Q + 4f^3\\,c^3t^3e^{2P}\\partial_t f\\left(\\partial_z Q\\right)^2 + 16f^3\\,c^4t^4e^{2P}\\partial_t f\\,\\partial_z Q\\,\\partial_t\\partial_z Q + 4f^3\\,ct\\,\\partial_t f + 8f^3\\,c^3t^3\\,\\partial_z f\\,\\partial_t P\\,\\partial_z P - 16f^3\\,c^4t^4e^{2P}\\partial_z f\\,\\partial_t P\\,\\partial_t Q\\,\\partial_z Q + 16f^3\\,c^4t^4\\,\\partial_z f\\,\\partial_t P\\,\\partial_t\\partial_z P + 24f^3\\,c^4t^4e^{2P}\\partial_z f\\,\\partial_z P\\left(\\partial_t Q\\right)^2 - 8f^3\\,c^4t^4e^{2P}\\partial_z f\\,\\partial_z P\\left(\\partial_z Q\\right)^2 - 8f^3\\,c^4t^4\\,\\partial_z f\\,\\partial_z P\\,\\partial_t^2 P - 8f^3\\,c^4t^4\\,\\partial_z f\\,\\partial_z P\\,\\partial_z^2 P + 8f^3\\,c^3t^3e^{2P}\\partial_z f\\,\\partial_t Q\\,\\partial_z Q + 16f^3\\,c^4t^4e^{2P}\\partial_z f\\,\\partial_t Q\\,\\partial_t\\partial_z Q - 8f^3\\,c^4t^4e^{2P}\\partial_z f\\,\\partial_z Q\\,\\partial_t^2 Q - 8f^3\\,c^4t^4e^{2P}\\partial_z f\\,\\partial_z Q\\,\\partial_z^2 Q + 4f^2\\,c^4t^4\\left(\\partial_t f\\right)^2\\left(\\partial_t P\\right)^2 - 4f^2\\,c^4t^4\\left(\\partial_t f\\right)^2\\left(\\partial_z P\\right)^2 + 4f^2\\,c^4t^4e^{2P}\\left(\\partial_t f\\right)^2\\left(\\partial_t Q\\right)^2 - 4f^2\\,c^4t^4e^{2P}\\left(\\partial_t f\\right)^2\\left(\\partial_z Q\\right)^2 + 4f^2\\,c^2t^2\\left(\\partial_t f\\right)^2 - 4f^2\\,c^4t^4\\left(\\partial_z f\\right)^2\\left(\\partial_t P\\right)^2 + 4f^2\\,c^4t^4\\left(\\partial_z f\\right)^2\\left(\\partial_z P\\right)^2 - 4f^2\\,c^4t^4e^{2P}\\left(\\partial_z f\\right)^2\\left(\\partial_t Q\\right)^2 + 4f^2\\,c^4t^4e^{2P}\\left(\\partial_z f\\right)^2\\left(\\partial_z Q\\right)^2 - 4f^2\\,c^2t^2\\left(\\partial_z f\\right)^2 + 4f^2\\,c^4t^4\\left(\\partial_t^2 f\\right)^2 - 8f^2\\,c^4t^4\\,\\partial_t^2 f\\,\\partial_z^2 f + 4f^2\\,c^4t^4\\left(\\partial_z^2 f\\right)^2 - 8f\\,c^4t^4\\left(\\partial_t f\\right)^2\\,\\partial_t^2 f + 8f\\,c^4t^4\\left(\\partial_t f\\right)^2\\,\\partial_z^2 f + 8f\\,c^4t^4\\left(\\partial_z f\\right)^2\\,\\partial_t^2 f - 8f\\,c^4t^4\\left(\\partial_z f\\right)^2\\,\\partial_z^2 f + 4c^4t^4\\left(\\partial_t f\\right)^4 - 8c^4t^4\\left(\\partial_t f\\right)^2\\left(\\partial_z f\\right)^2 + 4c^4t^4\\left(\\partial_z f\\right)^4}{4f^6\\,c^4t^4}"
+        }
+      ]
+    },
+    {
+      "id": "gravitys_rainbow",
+      "name": "Gravity's Rainbow",
+      "short_name": "Gravity's Rainbow",
+      "description": "Metrics that depend on the energy $E$ of the particle that probes them, $ds^2 = -c^2dt^2/f^2 + d\\vec x^{\\,2}/g^2$ for flat spacetime, with members for Schwarzschild's black hole and for Friedmann's universe. João Magueijo and Lee Smolin proposed them in 2004 as an extension of general relativity that accommodates doubly special relativity.",
+      "tags": [
+        "quantum gravity",
+        "alternative theories of gravity",
+        "black hole",
+        "horizon",
+        "event horizon",
+        "black hole thermodynamics",
+        "Hawking temperature",
+        "cosmology",
+        "expanding universe",
+        "FLRW",
+        "homogeneous",
+        "isotropic",
+        "big bang",
+        "static",
+        "stationary",
+        "spherically symmetric",
+        "asymptotically flat",
+        "mass",
+        "curvature singularity",
+        "time-dependent",
+        "Einstein equations",
+        "Lorentzian",
+        "four-dimensional",
+        "idealized model"
+      ],
+      "signature": "(-,+,+,+)",
+      "convention": "Here $E_P$ is the Planck energy, and the rainbow functions $f$ and $g$ are functions of $E/E_P$, constants at fixed $E$ that tend to 1 as $E/E_P \\to 0$. We keep factors of $c$ explicit.",
+      "related": [
+        {
+          "id": "minkowski",
+          "kind": "special_case",
+          "text": "With $f = g = 1$ the flat member of the rainbow metric is Minkowski space, and for each fixed energy it is Minkowski space with time scaled by $1/f$ and space by $1/g$ [kimberly2004, magueijo2004]."
+        },
+        {
+          "id": "schwarzschild",
+          "kind": "special_case",
+          "text": "With $f = g = 1$ the rainbow Schwarzschild metric is Schwarzschild's; at each energy its horizon stays at $r = r_s$ with area $4\\pi r_s^2/g^2$ [magueijo2004]."
+        },
+        {
+          "id": "frw",
+          "kind": "special_case",
+          "text": "With $f = g = 1$ the rainbow Friedmann metric is the Friedmann universe, with comoving distances and an age that are the same for every probe [magueijo2004]."
+        },
+        {
+          "id": "lqc_bounce",
+          "kind": "family",
+          "text": "The bouncing universe of loop quantum cosmology; for rainbow functions that Ling and Wu chose, the rainbow Friedmann equation has the form of its effective Friedmann equation [ling2010bounce]."
+        }
+      ],
+      "references": [
+        "magueijo2004",
+        "kimberly2004",
+        "amelinocamelia2001",
+        "amelinocamelia2002",
+        "magueijo2002",
+        "smolin2006",
+        "grillo2008",
+        "abdo2009",
+        "cao2024",
+        "galan2006",
+        "ling2007thermo",
+        "ali2014",
+        "hendi2015",
+        "boumali2026",
+        "ling2007universe",
+        "ling2010bounce",
+        "awad2013",
+        "santos2015",
+        "girelli2007",
+        "hossenfelder2007",
+        "hossenfelder2010",
+        "amelinocamelia2011",
+        "lobo2017",
+        "lizhu2026"
+      ],
+      "page_url": "https://damiansowinski.com/MFS/",
+      "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/gravitys_rainbow.json",
+      "charts": [
+        {
+          "id": "cartesian",
+          "name": "Flat Member",
+          "coordinates": [
+            "t",
+            "x",
+            "y",
+            "z"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "x \\in (-\\infty, \\infty)",
+            "y \\in (-\\infty, \\infty)",
+            "z \\in (-\\infty, \\infty)"
+          ],
+          "parameters": [
+            {
+              "symbol": "f",
+              "description": "Rainbow function of time, $f(E/E_P)$, at the probe energy $E$ ($f > 0$)"
+            },
+            {
+              "symbol": "g",
+              "description": "Rainbow function of space, $g(E/E_P)$, at the probe energy $E$ ($g > 0$)"
+            }
+          ],
+          "convention": "We use coordinates $(t, x, y, z)$, with $t$ having dimensions of time and $x$, $y$, and $z$ lengths, take components in the chart $x^0 = ct$, and write a dot in the geodesic equations for a derivative with respect to an affine parameter. The energy $E$ of the particle that probes the geometry is a parameter of the chart, and at each $E$ the chart solves Magueijo and Smolin's field equations in vacuum with no cosmological constant.",
+          "line_element": "ds^2 = -\\dfrac{c^2dt^2}{f^2} + \\dfrac{dx^2 + dy^2 + dz^2}{g^2}",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{1}{f^2}"
+            },
+            {
+              "indices": [
+                "x",
+                "x"
+              ],
+              "value": "\\dfrac{1}{g^2}"
+            },
+            {
+              "indices": [
+                "y",
+                "y"
+              ],
+              "value": "\\dfrac{1}{g^2}"
+            },
+            {
+              "indices": [
+                "z",
+                "z"
+              ],
+              "value": "\\dfrac{1}{g^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = 0"
+        },
+        {
+          "id": "schwarzschild",
+          "name": "Schwarzschild Member",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in (r_s, \\infty)",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)"
+          ],
+          "parameters": [
+            {
+              "symbol": "r_s",
+              "description": "Schwarzschild radius, $r_s = 2GM/c^2$, with Newton's constant at $E = 0$"
+            },
+            {
+              "symbol": "f",
+              "description": "Rainbow function of time, $f(E/E_P)$, at the probe energy $E$ ($f > 0$)"
+            },
+            {
+              "symbol": "g",
+              "description": "Rainbow function of space, $g(E/E_P)$, at the probe energy $E$ ($g > 0$)"
+            }
+          ],
+          "convention": "We use coordinates $(t, r, \\theta, \\phi)$, with $t$ having dimensions of time and $r$ a length that is the same for every $E$, take components in the chart $x^0 = ct$, and write a dot in the geodesic equations for a derivative with respect to an affine parameter. The energy $E$ of the particle that probes the geometry is a parameter of the chart, and at each $E$ the chart solves Magueijo and Smolin's field equations in vacuum with no cosmological constant, which are Einstein's vacuum equations.",
+          "line_element": "ds^2 = -\\left(1 - \\dfrac{r_s}{r}\\right)\\dfrac{c^2dt^2}{f^2} + \\dfrac{dr^2}{g^2\\left(1 - \\dfrac{r_s}{r}\\right)} + \\dfrac{r^2}{g^2}\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "\\dfrac{r_s - r}{r\\,f^2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "\\dfrac{r}{g^2\\left(r - r_s\\right)}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{r^2}{g^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{r^2\\sin^2\\theta}{g^2}"
+            }
+          ],
+          "ricci_scalar": "R = 0",
+          "kretschmann": "K = \\dfrac{12r_s^2\\,g^4}{r^6}"
+        },
+        {
+          "id": "friedmann",
+          "name": "Friedmann Member",
+          "coordinates": [
+            "t",
+            "r",
+            "\\theta",
+            "\\phi"
+          ],
+          "domains": [
+            "t \\in (-\\infty, \\infty)",
+            "r \\in [0, \\infty) \\;\\text{for}\\; k \\le 0",
+            "r \\in [0, 1/\\sqrt{k}) \\;\\text{for}\\; k > 0",
+            "\\theta \\in [0, \\pi]",
+            "\\phi \\in [0, 2\\pi)",
+            "r = 1/\\sqrt{k} \\;\\text{(the equator of } S^3\\text{; the coordinates cover one hemisphere)}"
+          ],
+          "parameters": [
+            {
+              "symbol": "a = a(t)",
+              "description": "Scale factor ($a > 0$)"
+            },
+            {
+              "symbol": "k",
+              "description": "Spatial curvature ($k \\in \\{-1,0,+1\\}$)"
+            },
+            {
+              "symbol": "f",
+              "description": "Rainbow function of time, $f(E/E_P)$, at the probe energy $E$ ($f > 0$)"
+            },
+            {
+              "symbol": "g",
+              "description": "Rainbow function of space, $g(E/E_P)$, at the probe energy $E$ ($g > 0$)"
+            }
+          ],
+          "convention": "We use cosmic time $t$ and a comoving radial coordinate $r$, with $t$ having dimensions of time and the scale factor $a(t)$ dimensionless, take components in the chart $x^0 = ct$, and write a dot on $a$ for $d/d(ct)$ and a dot in the geodesic equations for a derivative with respect to an affine parameter. The energy $E$ of the particle that probes the geometry is a parameter of the chart, and with a perfect fluid the chart solves Magueijo and Smolin's field equations, with Newton's constant and the cosmological constant taken at $E$, when $a$ obeys their Friedmann equations at $E$.",
+          "line_element": "ds^2 = -\\dfrac{c^2dt^2}{f^2} + \\dfrac{a^2}{g^2}\\left(\\dfrac{dr^2}{1 - kr^2} + r^2\\left(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\right)\\right)",
+          "metric_components": [
+            {
+              "indices": [
+                "t",
+                "t"
+              ],
+              "value": "-\\dfrac{1}{f^2}"
+            },
+            {
+              "indices": [
+                "r",
+                "r"
+              ],
+              "value": "-\\dfrac{a^2}{g^2\\left(k\\,r^2 - 1\\right)}"
+            },
+            {
+              "indices": [
+                "\\theta",
+                "\\theta"
+              ],
+              "value": "\\dfrac{a^2\\,r^2}{g^2}"
+            },
+            {
+              "indices": [
+                "\\phi",
+                "\\phi"
+              ],
+              "value": "\\dfrac{a^2\\,r^2\\sin^2\\theta}{g^2}"
+            }
+          ],
+          "ricci_scalar": "R = \\dfrac{6a\\,f^2\\,\\ddot{a} + 6f^2\\,\\dot{a}^2 + 6g^2\\,k}{a^2}",
+          "kretschmann": "K = \\dfrac{12a^2\\,f^4\\,\\ddot{a}^2 + 12f^4\\,\\dot{a}^4 + 24f^2\\,g^2\\,k\\,\\dot{a}^2 + 12g^4\\,k^2}{a^4}"
         }
       ]
     },
@@ -71092,6 +71384,11 @@
           "id": "vsi_spacetimes",
           "kind": "generalisation",
           "text": "Curved spacetimes in which every scalar built from the curvature and its derivatives is zero, the value it takes in flat space [pravda2002]."
+        },
+        {
+          "id": "gravitys_rainbow",
+          "kind": "generalisation",
+          "text": "Flat spacetime with time and space rescaled by functions of the energy of the particle that probes it, the flat member of gravity's rainbow [kimberly2004, magueijo2004]."
         }
       ],
       "references": [
@@ -71190,7 +71487,9 @@
         "wu2026quantum",
         "garay2000",
         "matos2000spherical",
-        "pravda2002"
+        "pravda2002",
+        "kimberly2004",
+        "magueijo2004"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/minkowski.json",
@@ -89989,6 +90288,11 @@
           "id": "bumpy_black_holes",
           "kind": "generalisation",
           "text": "Schwarzschild's black hole with the potentials of further masses added, a point near each pole or a ring about the equator, to first order in their mass $\\mu$. Each added mass is a naked singularity, and at $\\mu = 0$ the metric is Schwarzschild's [collins2004bumpy]."
+        },
+        {
+          "id": "gravitys_rainbow",
+          "kind": "generalisation",
+          "text": "Schwarzschild's metric with $dt^2$ divided by $f^2$ and the spatial part by $g^2$, functions of the energy of the probe; the horizon stays at $r_s$ and its area becomes $4\\pi r_s^2/g^2$ [magueijo2004]."
         }
       ],
       "references": [
@@ -90154,7 +90458,8 @@
         "casadio2002",
         "burgess2002cosmological",
         "blau2004penrose",
-        "collins2004bumpy"
+        "collins2004bumpy",
+        "magueijo2004"
       ],
       "page_url": "https://damiansowinski.com/MFS/",
       "data_url": "https://damiansowinski.com/MFS/assets/data/metrics/schwarzschild.json",

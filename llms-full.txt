@@ -1693,6 +1693,18 @@ Exact vacuum solutions made by the inverse scattering method of Vladimir Belinsk
 - chart Pole Coordinates: coordinates $(\tau, \xi, x, y)$, $$ds^2 = \dfrac{w^2N}{\sqrt{\sinh\tau\cosh\xi}}\left(-d\tau^2 + d\xi^2\right) + \dfrac{\sinh\tau\cosh\xi}{N}\left(\left(N + 2 + 2\cosh\beta\cosh\tau\right)dx^2 - 4\sinh\beta\sinh\xi\,dx\,dy + \left(N + 2 - 2\cosh\beta\cosh\tau\right)dy^2\right)$$
 - chart Belinski and Zakharov's Chart: coordinates $(t, z, x, y)$, $$ds^2 = f\left(-c^2dt^2 + dz^2\right) + \dfrac{ct}{w}\left(e^{P}\left(dx + Q\,dy\right)^2 + e^{-P}dy^2\right)$$
 
+### Gravity's Rainbow
+
+Metrics that depend on the energy $E$ of the particle that probes them, $ds^2 = -c^2dt^2/f^2 + d\vec x^{\,2}/g^2$ for flat spacetime, with members for Schwarzschild's black hole and for Friedmann's universe. João Magueijo and Lee Smolin proposed them in 2004 as an extension of general relativity that accommodates doubly special relativity.
+
+- id: `gravitys_rainbow`
+- tags: quantum gravity, alternative theories of gravity, black hole, horizon, event horizon, black hole thermodynamics, Hawking temperature, cosmology, expanding universe, FLRW, homogeneous, isotropic, big bang, static, stationary, spherically symmetric, asymptotically flat, mass, curvature singularity, time-dependent, Einstein equations, Lorentzian, four-dimensional, idealized model
+- signature: (-,+,+,+)
+- full data: https://damiansowinski.com/MFS/assets/data/metrics/gravitys_rainbow.json
+- chart Flat Member: coordinates $(t, x, y, z)$, $$ds^2 = -\dfrac{c^2dt^2}{f^2} + \dfrac{dx^2 + dy^2 + dz^2}{g^2}$$
+- chart Schwarzschild Member: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\left(1 - \dfrac{r_s}{r}\right)\dfrac{c^2dt^2}{f^2} + \dfrac{dr^2}{g^2\left(1 - \dfrac{r_s}{r}\right)} + \dfrac{r^2}{g^2}\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)$$
+- chart Friedmann Member: coordinates $(t, r, \theta, \phi)$, $$ds^2 = -\dfrac{c^2dt^2}{f^2} + \dfrac{a^2}{g^2}\left(\dfrac{dr^2}{1 - kr^2} + r^2\left(d\theta^2 + \sin^2\theta\,d\phi^2\right)\right)$$
+
 ### Gutowski-Reall Black Hole
 
 The supersymmetric black hole of anti-de Sitter space in five dimensions that Jan B. Gutowski and Harvey S. Reall found in 2004, a charged hole with a regular horizon. It spins equally in two planes, its angular momentum cannot vanish, and its horizon turns at the speed of light relative to infinity.

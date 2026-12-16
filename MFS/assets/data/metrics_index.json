@@ -618,7 +618,7 @@
       "spherically symmetric",
       "quantum cosmology"
     ],
-    "version": "be40ffbfd209a41f",
+    "version": "de1843dde84132cb",
     "diagrams": "3db667c16a7e7f5b",
     "conformal": "ccbbac884fd12a06",
     "embedding": "ceeab6a7ab8b327f"
@@ -3191,7 +3191,7 @@
       "conformally flat",
       "spherically symmetric"
     ],
-    "version": "9c75c571e44634ca",
+    "version": "2ecf21e2cfb36e3b",
     "diagrams": "8ba167a0fd9be7b3",
     "conformal": "8eae1f29962efe8c",
     "embedding": "36a4b8cf07813dbb"
@@ -3749,6 +3749,40 @@
     "conformal": "06e065e27b7e360f",
     "embedding": "ad3b787488c249a5",
     "curvature": "c69ba0965ba4f95e"
+  },
+  {
+    "id": "gravitys_rainbow",
+    "name": "Gravity's Rainbow",
+    "tags": [
+      "quantum gravity",
+      "alternative theories of gravity",
+      "black hole",
+      "horizon",
+      "event horizon",
+      "black hole thermodynamics",
+      "Hawking temperature",
+      "cosmology",
+      "expanding universe",
+      "FLRW",
+      "homogeneous",
+      "isotropic",
+      "big bang",
+      "static",
+      "stationary",
+      "spherically symmetric",
+      "asymptotically flat",
+      "mass",
+      "curvature singularity",
+      "time-dependent",
+      "Einstein equations",
+      "Lorentzian",
+      "four-dimensional",
+      "idealized model"
+    ],
+    "version": "25191d7759e4e55f",
+    "diagrams": "14446b335c687647",
+    "embedding": "b8d276efe938bcbf",
+    "curvature": "47893c666cd3b97d"
   },
   {
     "id": "gutowski_reall",
@@ -6129,7 +6163,7 @@
       "spherically symmetric",
       "Einstein equations"
     ],
-    "version": "5a67ddcf49004559",
+    "version": "8ddad5e4ead46bd1",
     "diagrams": "8682a860d329f091",
     "conformal": "9da752365c77270b",
     "embedding": "32a5018b0ec61d91"
@@ -7791,7 +7825,7 @@
       "Birkhoff theorem",
       "gravitational redshift"
     ],
-    "version": "91decc56091a9d5a",
+    "version": "965dbfd60852d2b2",
     "diagrams": "60920c375eef2fab",
     "conformal": "7690624610632b5b",
     "embedding": "9b1644f6000a6db1",
