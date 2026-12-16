@@ -5462,3 +5462,6 @@ _colliding_bubbles_drawings.register_slices(sys.modules[__name__])
 
 import lim_spike_drawings as _lim_spike_drawings  # noqa: E402
 _lim_spike_drawings.register_slices(sys.modules[__name__])
+
+import bht_black_holes_drawings as _bht_black_holes_drawings  # noqa: E402
+_bht_black_holes_drawings.register_slices(sys.modules[__name__])

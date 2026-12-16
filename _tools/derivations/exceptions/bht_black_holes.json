@@ -1,0 +1,14 @@
+{
+  "hidden": [
+    {
+      "reason": "The gravitational soliton, the kink, the wormhole, and the black holes of positive and vanishing cosmological constant are other spacetimes than the static black hole, whose moment t = 0 is embedded.",
+      "drawings": [
+        "bht_black_holes/soliton/radial",
+        "bht_black_holes/kink/radial",
+        "bht_black_holes/wormhole/radial",
+        "bht_black_holes/de_sitter/radial",
+        "bht_black_holes/flat/radial"
+      ]
+    }
+  ]
+}
