@@ -5872,6 +5872,13 @@ HELD.update(_black_rings.HELD)
 RATES.update(_black_rings.RATES)
 import gravitys_rainbow as _gravitys_rainbow
 DIMENSIONS.update(_gravitys_rainbow.DIMENSIONS)
+import cooperstock_tieu_galaxy as _cooperstock_tieu_galaxy
+DIMENSIONS.update(_cooperstock_tieu_galaxy.DIMENSIONS)
+HELD.update(_cooperstock_tieu_galaxy.HELD)
+RATES.update(_cooperstock_tieu_galaxy.RATES)
+ORDERS.update(_cooperstock_tieu_galaxy.ORDERS)
+SQUARED.update(_cooperstock_tieu_galaxy.SQUARED)
+DIFFERENCED.update(_cooperstock_tieu_galaxy.DIFFERENCED)
 
 import loop_quantum_black_hole as _loop_quantum_black_hole
 DIMENSIONS.update(_loop_quantum_black_hole.DIMENSIONS)

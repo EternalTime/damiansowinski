@@ -38040,6 +38040,8 @@ import black_rings as _black_rings
 _black_rings.register(sys.modules[__name__])
 import gravitys_rainbow as _gravitys_rainbow
 _gravitys_rainbow.register(sys.modules[__name__])
+import cooperstock_tieu_galaxy as _cooperstock_tieu_galaxy
+_cooperstock_tieu_galaxy.register(sys.modules[__name__])
 
 import loop_quantum_black_hole as _loop_quantum_black_hole
 _loop_quantum_black_hole.register(sys.modules[__name__])
