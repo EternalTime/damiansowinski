@@ -105,6 +105,11 @@
       "id": "black_hole_bound_states",
       "kind": "family",
       "text": "Bound states of black holes in the STU model of four dimensions with its three scalar fields equal, where each pair has a fixed distance [bates2011]."
+    },
+    {
+      "id": "fluid_gravity",
+      "kind": "family",
+      "text": "The uncharged black brane of the same space, moving with its temperature and velocity varying slowly from place to place, dual to a viscous fluid on the boundary [bhattacharyya2008nonlinear]."
     }
   ],
   "references": [
@@ -116,7 +121,8 @@
     "gutowski2004",
     "son2006",
     "gladden2025",
-    "bates2011"
+    "bates2011",
+    "bhattacharyya2008nonlinear"
   ],
   "coordinates": [
     {

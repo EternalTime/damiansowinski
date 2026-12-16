@@ -88,6 +88,11 @@
       "id": "gutowski_reall",
       "kind": "family",
       "text": "A charged hole of anti-de Sitter space in five dimensions that is supersymmetric and has a horizon. It has to spin [gutowski2004]."
+    },
+    {
+      "id": "fluid_gravity",
+      "kind": "family",
+      "text": "The black brane of anti-de Sitter space of five dimensions without charge, moving with its temperature and velocity varying slowly, dual to a viscous fluid [bhattacharyya2008nonlinear]. Charged, its fluid has a current with a term along its vorticity [banerjee2011hydrodynamics, erdmenger2009fluid]."
     }
   ],
   "references": [
@@ -109,7 +114,10 @@
     "awada1983",
     "hartnoll2021diving",
     "myers2001",
-    "gutowski2004"
+    "gutowski2004",
+    "bhattacharyya2008nonlinear",
+    "banerjee2011hydrodynamics",
+    "erdmenger2009fluid"
   ],
   "coordinates": [
     {

@@ -307,6 +307,11 @@
       "id": "colliding_bubbles",
       "kind": "generalisation",
       "text": "Two bubbles of new vacuum colliding. With negative vacuum energy the region after the collision is the hyperbolic black hole, which with $M = 0$ is anti-de Sitter space [freivogel2007]."
+    },
+    {
+      "id": "fluid_gravity",
+      "kind": "generalisation",
+      "text": "The black brane of anti-de Sitter space of five dimensions, with temperature $T$ and a velocity. With $T = 0$ it is anti-de Sitter space. When its temperature and velocity vary slowly, it is dual to a viscous fluid on the boundary [bhattacharyya2008nonlinear]."
     }
   ],
   "references": [
@@ -394,7 +399,8 @@
     "freedman2004",
     "bronnikov2006",
     "cremona2020",
-    "freivogel2007"
+    "freivogel2007",
+    "bhattacharyya2008nonlinear"
   ],
   "coordinates": [
     {

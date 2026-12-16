@@ -185,6 +185,11 @@
       "id": "colliding_bubbles",
       "kind": "family",
       "text": "Ingoing radiation of any profile across hyperbolic planes, in a vacuum of positive energy: Kleban's spacetime after a collision of two bubbles [kleban2011]."
+    },
+    {
+      "id": "fluid_gravity",
+      "kind": "family",
+      "text": "Black branes of anti-de Sitter space in the same ingoing coordinates, with temperature and velocity varying slowly. Their event horizon is located as this star's is, as a series in derivatives [bhattacharyya2008local]."
     }
   ],
   "references": [
@@ -233,7 +238,8 @@
     "wang1999generalized",
     "bonanno2006",
     "jalmuzna2015",
-    "kleban2011"
+    "kleban2011",
+    "bhattacharyya2008local"
   ],
   "coordinates": [
     {

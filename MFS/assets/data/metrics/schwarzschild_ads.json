@@ -148,6 +148,11 @@
       "id": "noncommutative_black_hole",
       "kind": "limit_source",
       "text": "The same with its point mass spread into a Gaussian, whose phase diagram Piero Nicolini and Giorgio Torrieri found to have a critical point in 2011; the Gaussian shrinks to the point mass as $\\theta \\to 0$ [nicolini2011]."
+    },
+    {
+      "id": "fluid_gravity",
+      "kind": "family",
+      "text": "The flat black brane of anti-de Sitter space of five dimensions with its temperature and velocity varying slowly, dual to a viscous fluid [bhattacharyya2008nonlinear]. On a curved boundary its metric has this black hole of five dimensions among its solutions, \"reproduced exactly at second order in the fluid expansion\" [bhattacharyya2009forced]."
     }
   ],
   "references": [
@@ -194,7 +199,9 @@
     "balasubramanian2002nothing",
     "birmingham2002bubbles",
     "gibbons2002gravitational",
-    "nicolini2011"
+    "nicolini2011",
+    "bhattacharyya2008nonlinear",
+    "bhattacharyya2009forced"
   ],
   "coordinates": [
     {

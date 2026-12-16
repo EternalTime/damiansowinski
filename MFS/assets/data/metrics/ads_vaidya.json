@@ -107,6 +107,11 @@
       "id": "generalised_vaidya",
       "kind": "family",
       "text": "Vaidya's metric with the mass inside each sphere depending on the radius as well. Anti-de Sitter space of four dimensions is the term $\\Lambda r^3/6$ in that mass with $\\Lambda < 0$ [wang1999generalized]."
+    },
+    {
+      "id": "fluid_gravity",
+      "kind": "family",
+      "text": "The flat black brane of anti-de Sitter space of five dimensions in the same ingoing coordinates, with its temperature and velocity varying slowly in space and time, dual to a viscous fluid on the boundary [bhattacharyya2008nonlinear]."
     }
   ],
   "references": [
@@ -128,7 +133,8 @@
     "anous2016",
     "cardona2026",
     "aviles2018",
-    "wang1999generalized"
+    "wang1999generalized",
+    "bhattacharyya2008nonlinear"
   ],
   "coordinates": [
     {

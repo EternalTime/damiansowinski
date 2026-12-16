@@ -158,6 +158,11 @@
       "id": "colliding_bubbles",
       "kind": "composite",
       "text": "Two bubbles of new vacuum colliding. Behind a shell of radiation a bubble of anti-de Sitter space becomes the hyperbolic hole, and a wall at a critical tension hides its crunch \"behind the horizon of a stable hyperbolic black hole\" [freivogel2007]."
+    },
+    {
+      "id": "fluid_gravity",
+      "kind": "family",
+      "text": "The flat black brane of anti-de Sitter space of five dimensions, moving with its temperature and velocity varying slowly, dual to a viscous fluid on the boundary [bhattacharyya2008nonlinear]. The same construction works around the brane here [bhattacharyya2008conformal]."
     }
   ],
   "references": [
@@ -202,7 +207,9 @@
     "martinez2004",
     "kumar2016probing",
     "gibbons2002gravitational",
-    "freivogel2007"
+    "freivogel2007",
+    "bhattacharyya2008nonlinear",
+    "bhattacharyya2008conformal"
   ],
   "coordinates": [
     {

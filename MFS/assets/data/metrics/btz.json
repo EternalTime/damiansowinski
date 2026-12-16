@@ -226,6 +226,11 @@
       "id": "janus",
       "kind": "generalisation",
       "text": "Black holes of anti-de Sitter space of three dimensions with a dilaton that changes across slices of anti-de Sitter space of two dimensions. With a constant dilaton each of them is this black hole [bak2021, kawamoto2025]."
+    },
+    {
+      "id": "fluid_gravity",
+      "kind": "family",
+      "text": "The black brane of anti-de Sitter space with its temperature and velocity varying slowly, a solution order by order in its gradients. In three dimensions it is exact at every order, and in other coordinates it is this hole without rotation [haack2008nonlinear]."
     }
   ],
   "references": [
@@ -278,7 +283,8 @@
     "skenderis2008",
     "henneaux2002",
     "bak2021",
-    "kawamoto2025"
+    "kawamoto2025",
+    "haack2008nonlinear"
   ],
   "coordinates": [
     {
