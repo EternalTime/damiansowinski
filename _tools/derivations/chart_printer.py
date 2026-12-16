@@ -34,6 +34,11 @@ TRIG = (sp.sin, sp.cos, sp.tan, sp.cot, sp.csc, sp.sec, sp.sinh, sp.cosh, sp.tan
 def tex_name(name):
     if name in ACCENTED:
         return ACCENTED[name]
+    # A letter whose subscript is a command, which the reader reads whole for a spelling of
+    # vm.READ_WHOLE, as r_\infty as r_infty, keeps it.
+    letter, _, subscript = name.partition("_")
+    if subscript and letter + "_\\" + subscript in vm.READ_WHOLE:
+        return letter + "_\\" + subscript
     # A Greek letter with a subscript, as rho_0, keeps its command.
     return "\\" + name if name in GREEK or name.partition("_")[0] in GREEK else name
 

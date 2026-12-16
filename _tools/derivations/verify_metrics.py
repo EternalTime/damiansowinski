@@ -4138,6 +4138,12 @@ def expand_superscript_braces(text):
     return "".join(out)
 
 
+# Parameter spellings a page's module declares the reader reads whole: a letter whose subscript is a
+# command, as r_\infty, and a Greek letter with a sign, as \rho_+. It is empty here, each page's module
+# adds its own spellings, and every other spelling is read as before.
+READ_WHOLE = set()
+
+
 class Reader:
     """The LaTeX dialect the metric files are written in, translated into sympy.
 
@@ -4182,6 +4188,14 @@ class Reader:
                 self.spelled[spelling] = self._plain(spelling)
             elif re.fullmatch(r"[A-Za-z]+_[+-]", spelling):
                 read = spelling[:-1] + ("plus" if spelling.endswith("+") else "minus")
+                self.spelled[spelling] = read
+                signed[read] = self._plain(spelling)
+            elif spelling in READ_WHOLE and re.fullmatch(r"[A-Za-z]+_\\[A-Za-z]+", spelling):
+                # A letter whose subscript is a command, as r_\infty, read whole as r_infty.
+                self.spelled[spelling] = self._plain(spelling)
+            elif spelling in READ_WHOLE and re.fullmatch(r"\\[A-Za-z]+_[+-]", spelling):
+                # A Greek letter with a sign, as \rho_+, read as rho_plus.
+                read = self._plain(spelling)[:-1] + ("plus" if spelling.endswith("+") else "minus")
                 self.spelled[spelling] = read
                 signed[read] = self._plain(spelling)
         self.allowed = (
