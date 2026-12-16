@@ -446,13 +446,14 @@ class Slice:
 
             def near(e):
                 exact = self.exact[root]
-                if self._radical(e) or e.has(sp.exp) or (isinstance(exact, sp.Float) and e.has(sp.sin, sp.cos)):
+                if self._radical(e) or e.has(sp.exp) or (isinstance(exact, sp.Float) and e.has(sp.sin, sp.cos, sp.atan)):
                     # A metric with a square root or an exponential in it, as the eye of the storm's
                     # e^{-ell/r}, is no rational function of u, so it is evaluated at root + u in sixty
                     # digits, the root itself taken to seventy, which keeps what cancels at the root to
                     # far below any u the quadrature asks for. So is a metric of sines and cosines of x
                     # whose horizon horizon_between found, as Vaidya's Kerr hole in Einstein's universe,
-                    # whose root is no algebraic number.
+                    # whose root is no algebraic number, and so is one of an arctangent, as the black
+                    # universe's.
                     f = sp.lambdify(self.x, e, "mpmath")
                     with mpmath.workdps(70):
                         x0 = mpmath.mpf(str(exact.evalf(70)))
