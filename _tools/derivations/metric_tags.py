@@ -223,6 +223,11 @@ REGIONS = {
                "collapse, and the uniformly accelerating one, which alone is at rest in a static chart; a mirror "
                "on a general world line leaves the spacetime to its right no symmetry",
     },
+    "lim_spike": {
+        "regions": [["spike"]],
+        "why": "bianchi_ii is the vacuum Bianchi type II solution from which Lim generates the spike, a homogeneous "
+               "spacetime of its own with a third Killing vector d_x - w z d_y that the spike lacks, Lim 2008, (24)-(26)",
+    },
     "bubbling_ads": {
         "regions": [["rings"]],
         "why": "global and plane_wave are two members of the family, the black disc and the black half plane, "

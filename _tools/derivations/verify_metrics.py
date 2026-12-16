@@ -5907,6 +5907,9 @@ RATES.update(_noncommutative_black_hole.RATES)
 import colliding_bubbles as _colliding_bubbles
 DIMENSIONS.update(_colliding_bubbles.DIMENSIONS)
 
+import lim_spike as _lim_spike
+DIMENSIONS.update(_lim_spike.DIMENSIONS)
+
 import loop_quantum_black_hole as _loop_quantum_black_hole
 DIMENSIONS.update(_loop_quantum_black_hole.DIMENSIONS)
 

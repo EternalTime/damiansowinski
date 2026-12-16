@@ -38071,5 +38071,8 @@ _colliding_bubbles.register(sys.modules[__name__])
 import fluid_gravity as _fluid_gravity
 _fluid_gravity.register(sys.modules[__name__])
 
+import lim_spike as _lim_spike
+_lim_spike.register(sys.modules[__name__])
+
 if __name__ == "__main__":
     main()
