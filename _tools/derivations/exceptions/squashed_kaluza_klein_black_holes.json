@@ -1,0 +1,10 @@
+{
+  "hidden": [
+    {
+      "reason": "The extremal hole on the Taub-NUT space is another member of the family than the hole whose moment t = 0 is embedded, at r_+ = 3 r_inf/4 and r_- = 9 r_inf/16, and its horizon is degenerate, with no bifurcation surface.",
+      "drawings": [
+        "squashed_kaluza_klein_black_holes/taub_nut/radial"
+      ]
+    }
+  ]
+}

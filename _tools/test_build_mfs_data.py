@@ -6154,6 +6154,10 @@ class Slices(unittest.TestCase):
             if "/space_isotropic/" in key:
                 return (lambda X: 0.0), [(math.sqrt(x * x + 1) + x) ** 2 / 4 for x in self.reach(surface)]
             return (lambda X: 0.0), [x / math.sqrt(x * x + 1) for x in self.reach(surface)]
+        if key == "squashed_kaluza_klein_black_holes/asymptotic/radial":
+            # The moment t = 0 of the squashed chart at r_+ = 3r_inf/4, r_- = 9r_inf/16 and r_inf = 1, drawn at
+            # T = 0 along the asymptotic chart's rho = rho_0 r^2/(r_inf^2 - r^2), rho_0 = 35/128.
+            return (lambda X: 0.0), [35 / 128 * r * r / (1 - r * r) for r in self.reach(surface)]
         if surface["pieces"][0].get("grid"):
             u = surface["pieces"][0]["grid"]["u"][-1]
             return (lambda X: 0.0), [-u, u]
