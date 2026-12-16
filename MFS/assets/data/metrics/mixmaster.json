@@ -58,6 +58,11 @@
       "id": "holographic_superconductor",
       "kind": "family",
       "text": "The inside of a holographic superconductor, which can also run through a sequence of Kasner epochs. The charge of its scalar field sets off each transition, and the sequence is endless only at a discrete set of temperatures [hartnoll2021diving]."
+    },
+    {
+      "id": "lim_spike",
+      "kind": "programme",
+      "text": "Near a spike the oscillation between Kasner states departs from the homogeneous pattern, and the spike solution describes one such spike transition in closed form [lim2008, lim2009]."
     }
   ],
   "references": [
@@ -83,7 +88,9 @@
     "belinskii1978bianchi",
     "eguchihanson1979",
     "belinskii1973",
-    "hartnoll2021diving"
+    "hartnoll2021diving",
+    "lim2008",
+    "lim2009"
   ],
   "coordinates": [
     {

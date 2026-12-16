@@ -127,6 +127,11 @@
       "id": "singular_plane_waves",
       "kind": "limit",
       "text": "The Penrose limit along a light ray, a plane wave whose profile is a constant times $1/u^2$; the approach to its null singularity is not chaotic [kunze2003tduality, kunze2005behavior]."
+    },
+    {
+      "id": "lim_spike",
+      "kind": "family",
+      "text": "The spike solution is generated from the Kasner solution by two transformations that generate solutions, and along each of its worldlines it passes between Kasner states [lim2008]."
     }
   ],
   "references": [
@@ -158,7 +163,8 @@
     "alekseev1995",
     "townsend2003accelerating",
     "kunze2003tduality",
-    "kunze2005behavior"
+    "kunze2005behavior",
+    "lim2008"
   ],
   "coordinates": [
     {

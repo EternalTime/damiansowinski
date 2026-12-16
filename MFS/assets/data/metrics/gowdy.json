@@ -93,6 +93,11 @@
       "id": "waves_in_friedmann",
       "kind": "family",
       "text": "Gowdy-type closed universes filled with a stiff fluid, in which Jiří Bičák and Jerry B. Griffiths followed toroidal gravitational waves from one axis at the big bang to the other at the big crunch [bicak1996]."
+    },
+    {
+      "id": "lim_spike",
+      "kind": "family",
+      "text": "The spike solution has the form of the Gowdy metric with its inhomogeneous coordinate on the whole real line, and a narrow spike forms on one surface as the singularity is approached [lim2008, heinzle2012]."
     }
   ],
   "references": [
@@ -128,7 +133,9 @@
     "charach1979",
     "nungesser_rendall2009",
     "moncrief1981nut",
-    "bicak1996"
+    "bicak1996",
+    "lim2008",
+    "heinzle2012"
   ],
   "coordinates": [
     {

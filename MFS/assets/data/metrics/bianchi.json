@@ -85,6 +85,11 @@
       "id": "pre_big_bang",
       "kind": "special_case",
       "text": "The type I universes of low energy string theory, with scale factors $(-t)^{\\beta_i}$ and a dilaton, where $\\sum_i\\beta_i^2 = 1$ [gasperini2003prebigbang]."
+    },
+    {
+      "id": "lim_spike",
+      "kind": "family",
+      "text": "The vacuum Bianchi type II solution is the seed from which the spike solution is generated [lim2008]."
     }
   ],
   "references": [
@@ -108,7 +113,8 @@
     "king1973",
     "rosen1962",
     "jacobs1969",
-    "gasperini2003prebigbang"
+    "gasperini2003prebigbang",
+    "lim2008"
   ],
   "coordinates": [
     {
