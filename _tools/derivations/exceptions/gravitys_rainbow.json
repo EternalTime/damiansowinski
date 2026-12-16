@@ -1,0 +1,11 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The view hole embeds the equatorial slice at t = 0 of the Schwarzschild member. At each probe energy the flat and Friedmann members are other spacetimes, Minkowski space and a Friedmann universe with t scaled by 1/f and lengths by 1/g, so their planes mark no moment of the hole.",
+      "drawings": {
+        "gravitys_rainbow/cartesian/tx": ["hole"],
+        "gravitys_rainbow/friedmann/radial": ["hole"]
+      }
+    }
+  ]
+}
