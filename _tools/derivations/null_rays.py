@@ -19713,6 +19713,8 @@ import loop_quantum_black_hole_drawings as _loop_quantum_black_hole_drawings
 _loop_quantum_black_hole_drawings.register_null(sys.modules[__name__])
 import phantom_wormholes_drawings as _phantom_wormholes_drawings
 _phantom_wormholes_drawings.register_null(sys.modules[__name__])
+import black_universe_drawings as _black_universe_drawings
+_black_universe_drawings.register_null(sys.modules[__name__])
 
 import jmart_soliton_drawings as _jmart_soliton_drawings
 _jmart_soliton_drawings.register_null(sys.modules[__name__])

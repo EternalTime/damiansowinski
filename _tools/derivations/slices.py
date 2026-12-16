@@ -5438,5 +5438,7 @@ import jmart_soliton_drawings as _jmart_soliton_drawings  # noqa: E402
 _jmart_soliton_drawings.register_slices(sys.modules[__name__])
 import phantom_wormholes_drawings as _phantom_wormholes_drawings  # noqa: E402
 _phantom_wormholes_drawings.register_slices(sys.modules[__name__])
+import black_universe_drawings as _black_universe_drawings  # noqa: E402
+_black_universe_drawings.register_slices(sys.modules[__name__])
 import cooperstock_tieu_galaxy_drawings as _cooperstock_tieu_galaxy_drawings  # noqa: E402
 _cooperstock_tieu_galaxy_drawings.register_slices(sys.modules[__name__])
