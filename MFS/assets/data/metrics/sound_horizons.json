@@ -65,6 +65,11 @@
       "id": "minkowski",
       "kind": "special_case",
       "text": "A uniform current in the ring, $b = 0$. Its metric is flat [garay2000]."
+    },
+    {
+      "id": "invisibility_cloak",
+      "kind": "family",
+      "text": "Light in a material moves as in a curved geometry. A pulse in an optical fibre moves as a medium for probe light, with a white hole horizon at the pulse's trailing end [philbin2008fiber]."
     }
   ],
   "references": [
@@ -84,7 +89,8 @@
     "weinfurtner2011",
     "euve2020",
     "richartz2015",
-    "pomakov2026"
+    "pomakov2026",
+    "philbin2008fiber"
   ],
   "coordinates": [
     {

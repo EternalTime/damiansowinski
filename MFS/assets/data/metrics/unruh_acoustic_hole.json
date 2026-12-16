@@ -57,6 +57,11 @@
       "id": "sound_horizons",
       "kind": "family",
       "text": "Sound in a condensate, where the speed of sound rises with the density. On a ring of condensate the flow has a white hole horizon as well as a black hole horizon [garay2000]."
+    },
+    {
+      "id": "invisibility_cloak",
+      "kind": "family",
+      "text": "Light in a material moves as in a geometry set by the permittivity and permeability. In an invisibility cloak that geometry is flat space in coordinates that map a point to a sphere [leonhardt2006general, pendry2006controlling]."
     }
   ],
   "references": [
@@ -69,7 +74,9 @@
     "munozdenova2019",
     "natario2002",
     "alcubierre1994",
-    "garay2000"
+    "garay2000",
+    "leonhardt2006general",
+    "pendry2006controlling"
   ],
   "coordinates": [
     {

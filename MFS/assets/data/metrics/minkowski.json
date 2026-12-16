@@ -373,6 +373,11 @@
       "id": "gravitys_rainbow",
       "kind": "generalisation",
       "text": "Flat spacetime with time and space rescaled by functions of the energy of the particle that probes it, the flat member of gravity's rainbow [kimberly2004, magueijo2004]."
+    },
+    {
+      "id": "invisibility_cloak",
+      "kind": "locally_same",
+      "text": "A ball of flat space without its centre, in a coordinate that maps the centre to a sphere. Its null geodesics are the rays of light in the shell of an invisibility cloak [pendry2006controlling, leonhardt2006general]."
     }
   ],
   "references": [
@@ -473,7 +478,9 @@
     "matos2000spherical",
     "pravda2002",
     "kimberly2004",
-    "magueijo2004"
+    "magueijo2004",
+    "pendry2006controlling",
+    "leonhardt2006general"
   ],
   "coordinates": [
     {
