@@ -1,0 +1,18 @@
+{
+  "hidden_views": [
+    {
+      "reason": "The view tube embeds the tube r = 5 r_0 of Balasin and Grumiller's galaxy at t = 0, which meets that galaxy's drawn plane z = 0 in one circle, a single point of the plane of t and r; the first-order chart and the single mode draw other members of the class, so no plane marks a moment of it.",
+      "drawings": {
+        "cooperstock_tieu_galaxy/first_order/plane": [
+          "tube"
+        ],
+        "cooperstock_tieu_galaxy/balasin_grumiller/plane": [
+          "tube"
+        ],
+        "cooperstock_tieu_galaxy/single_mode/plane": [
+          "tube"
+        ]
+      }
+    }
+  ]
+}

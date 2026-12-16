@@ -32623,6 +32623,8 @@ import bumpy_black_holes_drawings as _bumpy_black_holes_drawings
 _bumpy_black_holes_drawings.register_conformal(sys.modules[__name__])
 import gravitys_rainbow_drawings as _gravitys_rainbow_drawings
 _gravitys_rainbow_drawings.register_conformal(sys.modules[__name__])
+import cooperstock_tieu_galaxy_drawings as _cooperstock_tieu_galaxy_drawings
+_cooperstock_tieu_galaxy_drawings.register_conformal(sys.modules[__name__])
 
 import black_rings_drawings as _black_rings_drawings
 _black_rings_drawings.register_conformal(sys.modules[__name__])
